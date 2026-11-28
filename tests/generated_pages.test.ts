@@ -46,6 +46,16 @@ function assertGeneratedTagsLabel(): void {
 }
 
 describe("generated pages", (): void => {
+    test.each([
+        ["blog/search.html", "../index.html", "Home", "Go home"],
+        ["ru/search.html", "../ru.html", "Домой", "На главную"],
+    ])("keeps the sidebar home icon localized on %s", (page, href, label, title): void => {
+        const icon = loadGeneratedPage(page).window.document.querySelector(".sidebar_header .home-icon");
+        const link = icon?.closest("a");
+        expect(icon?.textContent).toBe(label);
+        expect(link?.getAttribute("href")).toBe(href);
+        expect(link?.title).toBe(title);
+    });
     test("keeps search configuration and accessibility markup synchronized", assertGeneratedSearchPage);
     test("renders every localized Russian search message", assertGeneratedRussianSearchMessages);
     test("renders the translated tags label with punctuation", assertGeneratedTagsLabel);
