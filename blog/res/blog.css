@@ -923,7 +923,6 @@ input#menu-btn {
     display: none;
 }
 
-#sidebar .menu-btn, /* specificity fix */
 .menu-btn {
     /* Label*/
     user-select: none;
@@ -1118,7 +1117,6 @@ input#menu-btn:checked ~ #sidebar {
 
 #sidebar a,
 #sidebar a:visited {
-    display: inline;
     color: var(--sidebar-link-color);
     text-decoration: none;
     user-select: none;
