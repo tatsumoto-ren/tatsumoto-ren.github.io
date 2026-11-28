@@ -58,7 +58,7 @@
     </header>
     <div id="sidebar">
         <form action="" name="sidebar_header" class="sidebar_header">
-            <a href="{{ ctx.blog_landing_path | as_rel }}" title="{{ tr("Go home") }}">{{ tr("Home") }}</a>
+            <a class="menu-btn home-btn" href="{{ ctx.blog_landing_path | as_rel }}" title="{{ tr("Go home") }}"><span class="menu-icon home-icon">{{ tr("Home") }}</span></a>
             <input title="Light theme" type="radio" name="blog-theme" id="light" checked>
             <input title="Pink theme" type="radio" name="blog-theme" id="pink">
             <input title="Dark theme" type="radio" name="blog-theme" id="dark">
