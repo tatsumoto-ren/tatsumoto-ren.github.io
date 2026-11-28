@@ -1,7 +1,7 @@
 ---
 title: "Содержание"
 date: 1616375454
-updated: "27 November 2026"
+updated: "28 November 2026"
 ---
 
 * [Предисловие](foreword.html)
@@ -13,7 +13,7 @@ updated: "27 November 2026"
   * [Как избегать плохих советов](bad-advice.html)
   * [Усвоение и изучение](acquisition-vs-learning.html)
   * [Массовая иммерсия](mass-immersion.html)
-  * [Интервальное повторение](spaced-repetition.html)
+  * [Интервальные повторения](spaced-repetition.html)
   * [Как работает Anki](how-anki-works.html)
 * Настройка
   * [Японская локаль](japanese-locale.html)

@@ -1,232 +1,194 @@
 ---
-title: "Spaced repetition"
+title: "Интервальные повторения"
 date: 1655007397
 tags: ["guide"]
 position: [9]
-updated: "26 October 2026"
+updated: "28 November 2026"
 ---
 
-<div class="translation-note">
-
-**Примечание:** Обратите внимание, что эта статья ещё не переведена полностью.
-Если вы хотите помочь, [присоединяйтесь к нашему сообществу](join-our-community.html)
-и [создайте pull request на GitHub](https://github.com/tatsumoto-ren/tatsumoto-ren.github.io).
-
-</div>
-
-To study efficiently
-and help you keep track of the learning process
-one of the first things you're going to want to do is
-obtain a spaced repetition system.
-In this article let's cover the theory behind spaced repetition,
-why you need it
-and what system to use.
+Чтобы заниматься эффективно и следить за ходом обучения,
+стоит для начала обзавестись системой интервальных повторений (spaced repetition system, SRS).
+В этой статье разберём, на чём основаны интервальные повторения (spaced repetition),
+зачем они нужны и какую систему выбрать.
 
 ****
 
-## What's spaced repetition
+## Что такое интервальные повторения?
 
-> When you have memorized something,
-> you need to review that material,
-> otherwise you will forget it.
+> Если вы что-то запомнили, этот материал нужно повторять, иначе вы его забудете.
 
-Spaced repetition is a memorization technique
-where you review learned information at gradually increasing time intervals.
-Any learned material gets forgotten over time,
-but when we review something right before we forget it,
-we can extend how long we know it for.
+Интервальные повторения представляют собой способ запоминания,
+при котором вы повторяете выученное через постепенно увеличивающиеся интервалы.
+Любой выученный материал со временем забывается.
+Но если повторить его прямо перед тем, как вы его забудете, он дольше останется в памяти.
 
-<p align="center"><img alt="srs intervals" src="../blog/img/srs-intervals.webp"></p>
-<p align="center"><i>An example of progressing intervals.</i></p>
+<p align="center"><img alt="Интервалы между повторениями" src="../blog/img/srs-intervals.webp"></p>
+<p align="center"><i>Пример того, как растут интервалы.</i></p>
 
-In order to get the best results,
-the intervals between revisions of the same piece of information gradually increase.
-When you first learn something, the memory of it is weak.
-If you don't review the information soon, you are likely to forget it.
-To keep remembering it, you need to review it very frequently.
-If you continue reviewing, over time the memory grows stronger.
-The stronger the memory is, the less often you need to review it.
-You are keeping the old information in memory
-while spending less and less time maintaining it.
+Для наилучшего результата интервалы между повторениями одного и того же материала
+постепенно увеличивают.
+Когда вы только что что-то выучили, оно ещё слабо держится в памяти.
+Если не повторить материал в ближайшее время, вы, скорее всего, его забудете.
+Чтобы его не забыть, поначалу нужно повторять его очень часто.
+Если продолжать повторять, со временем вы будете помнить материал всё лучше.
+Чем прочнее он закрепился в памяти, тем реже его нужно повторять.
+Так вы помните то, что выучили раньше, и тратите на повторение всё меньше времени.
 
-SRS is short for "spaced repetition system".
-A spaced repetition system is a program
-that automates spaced repetition
-helping you retain large quantities of information long-term.
+Сокращение SRS обозначает систему интервальных повторений.
+Это программа, которая автоматизирует интервальные повторения
+и помогает надолго запоминать большие объёмы информации.
 
-When using an SRS you create electronic flashcards.
-Flashcards test you on information contained in them,
-forcing you to actively recall what you've memorized.
-The system shows you a flashcard before you forget it,
-so you can maintain and strengthen your memories.
+В SRS вы создаёте электронные карточки.
+Карточки проверяют, помните ли вы записанную в них информацию, заставляя вас активно её вспоминать.
+Система показывает карточку до того, как вы забудете её содержание,
+чтобы вы могли сохранить и закрепить выученное.
 
-## The forgetting curve
+## Кривая забывания
 
-Hermann Ebbinghaus discovered the forgetting curve back in nineteenth century.
-The forgetting curve shows how information or knowledge stored within the brain is lost over time
-if the individual makes no attempt to retain it.
+Герман Эббингауз открыл кривую забывания (forgetting curve) ещё в XIX веке.
+Она показывает, как со временем теряется информация, хранящаяся в памяти,
+если человек не пытается её удержать.
 
-<p align="center"><img alt="srs intervals" src="../blog/img/forgetting-curve.webp"></p>
-<p align="center"><i>Forgetting curve.</i></p>
+<p align="center"><img alt="Кривая забывания" src="../blog/img/forgetting-curve.webp"></p>
+<p align="center"><i>Кривая забывания.</i></p>
 
-Memory gradually declines with the passage of time.
-The curve shows that we eventually forget whatever we don't review.
-If we actively practice recalling it,
-the rate at which the memory declines slows down.
+Со временем выученное постепенно стирается из памяти.
+Кривая показывает, что в конце концов мы забываем всё, что не повторяем.
+Если мы упражняемся в том, чтобы активно вспоминать материал, забывание замедляется.
 
-In order to overcome the forgetting curve
-and retain a learned word in your long-term memory,
-it needs to be reviewed occasionally.
-Ideally, the most optimal time to review something is right before you forget it.
-The memory becomes stronger with each review.
-By spacing out sessions over time we create room for new information.
+Чтобы противостоять забыванию и сохранить выученное слово в долговременной памяти,
+его нужно время от времени повторять.
+В идеале повторять материал лучше прямо перед тем, как вы его забудете.
+С каждым повторением он прочнее закрепляется в памяти.
+Распределяя повторения во времени, мы освобождаем место для новой информации.
 
-This idea is similar to building a muscle.
-If you practice lifting weights, and the weights are too heavy,
-you won't be able to practice at all.
-If they're too easy, you won't gain anything.
-When practicing recall,
-if you review learned information too late,
-you find that you have forgotten it,
-and you have to learn it again.
-If you review too early,
-the information is too easy and doesn't leave any impression on the brain.
-The SRS algorithm tries to schedule recall sessions
-so that the difficulty is just about right.
+Это похоже на тренировку мышц.
+Если вес слишком большой, тренироваться вообще не получится.
+Если вес слишком маленький, пользы от тренировки не будет.
+Так же и с повторением: если взяться за выученный материал слишком поздно,
+окажется, что вы его уже забыли и придётся учить заново.
+Если повторить его слишком рано, вспомнить его будет слишком легко,
+и повторение не оставит следа в памяти.
+Алгоритм SRS подбирает время повторения так, чтобы вспоминать было в меру трудно.
 
-## Retention rate
+## Доля правильных ответов
 
-There's no way to completely eliminate forgetting.
-Instead, an SRS helps you forget less or *forget strategically*.
-SRS is set to promise you a certain retention rate.
-Your retention rate refers to the percentage of cards
-that you successfully remember when reviewing.
-With some SRS you directly input the desired retention rate,
-and the system is trying to deliver the results.
-With other SRS you can't control the retention rate you want,
-but you can influence it by changing other settings,
-like the multiplier of intervals between repetitions.
+Полностью избавиться от забывания невозможно.
+Вместо этого SRS помогает забывать меньше или *забывать стратегически*.
+SRS настраивают на определённую долю правильных ответов (retention rate).
+Это процент карточек, ответы на которые вы вспоминаете при повторении.
+В некоторых системах вы прямо задаёте желаемую долю правильных ответов,
+и программа старается её обеспечить.
+В других системах задать её напрямую нельзя, но можно повлиять на неё другими настройками,
+например множителем интервалов между повторениями.
 
-If your retention rate is 90%,
-on every review session you forget 10% of the flashcards that come up for review.
-Every forgotten piece should be relearned.
+Если доля правильных ответов составляет 90%, при каждом повторении колоды вы не вспомните ответы
+на 10% показанных карточек.
+Всё забытое нужно выучить заново.
 
-Chasing 100% retention turns out to be impossible in practice.
-You're good as long as you review your flashcards every day and relearn forgotten material.
-Essentially if you want to ensure you never forget something,
-you have to review it *every minute*,
-which requires unlimited time.
+На практике добиться 100% правильных ответов не получается.
+Достаточно каждый день повторять карточки и заново учить забытое.
+Чтобы наверняка ничего не забыть, по сути, пришлось бы повторять материал *каждую минуту*,
+а на это нужно неограниченное время.
 
-## SRS applications
+## Программы интервальных повторений
 
-Currently, there are many SRS applications available.
+Сейчас доступно много программ интервальных повторений.
 
 ### Anki
 
-[Anki](https://wiki.archlinux.org/title/Anki) is a Spaced Repetition System, an SRS.
-Anki was created by Damien Elmes in 2006.
-It's cross-platform, rich with features,
-and supports [add-ons](https://ankiweb.net/shared/addons/), written in Python.
-The catalog of add-ons is massive.
-There are many add-ons that greatly aid language study, including a few of my own.
-Because of the add-ons it's in my opinion really the only SRS application worth taking seriously.
+[Anki](https://wiki.archlinux.org/title/Anki) представляет собой систему интервальных повторений.
+Дэмиен Элмс создал Anki в 2006 году.
+Программа работает на разных платформах, в ней много функций,
+и она поддерживает [дополнения](https://ankiweb.net/shared/addons/), написанные на Python.
+Каталог дополнений огромен.
+Многие из них здорово помогают в изучении языков, в том числе несколько моих.
+Именно благодаря дополнениям Anki, на мой взгляд, единственная SRS,
+которую стоит воспринимать всерьёз.
 
-What's most important, Anki is
-[libre software](https://www.gnu.org/philosophy/free-sw.html)
-that respects the users'
-[freedom](https://web.archive.org/web/20250717095705if_/https://igwiki.lyci.de/wiki/Freedom)
-and community.
+Самое важное, что Anki относится к [свободному ПО](https://www.gnu.org/philosophy/free-sw.html)
+и уважает [свободу](https://web.archive.org/web/20250717095705if_/https://igwiki.lyci.de/wiki/Freedom)
+своих пользователей и их сообщество.
 
-Today Anki is considerably worse than it was back in 2006, or even in 2017.
-It's noticeably slower, clunkier, harder to use, easier to break, etc.
-But I still think it's worth using for all the benefits it gives,
-and if you take into account that it practically has no competitors.
-With the help of add-ons we are able to fix some common problems of Anki
-and make the app more user-friendly.
+Сегодня Anki заметно хуже, чем в 2006 или даже в 2017 году.
+Программа ощутимо медленнее и неповоротливее, пользоваться ею труднее, сломать её проще, и так далее.
+Но я всё равно считаю, что ею стоит пользоваться: пользы от неё много,
+да и конкурентов у неё практически нет.
+Дополнения позволяют исправить некоторые распространённые проблемы Anki и сделать её удобнее.
 
-There are many reasons to hate Anki.
-In fact, each new version adds a few more reasons.
-Some people refuse to put up with the new "features" of Anki
-and the constant flood of changes for the sake of making changes.
-They keep using an older version, like `2.1.35`.
-This choice means missing out on new add-ons and suffering from old bugs.
-Other people choose to upgrade and witness the rush towards decay Anki is at right now.
+Есть немало причин ненавидеть Anki.
+Каждая новая версия, по сути, добавляет ещё несколько.
+Некоторые не готовы мириться с новыми «функциями» Anki и бесконечными изменениями ради изменений.
+Они продолжают пользоваться старой версией, например `2.1.35`.
+Так они остаются без новых дополнений и продолжают сталкиваться со старыми ошибками.
+Другие предпочитают обновляться и наблюдают, как Anki стремительно катится под откос.
 
-The gradual downfall only affects the desktop version.
-[AnkiDroid](https://github.com/ankidroid/Anki-Android),
-the Android application,
-is developed by a separate group of people
-and is completely fine as of now.
+Постепенный упадок затронул только версию для компьютеров.
+[AnkiDroid](https://github.com/ankidroid/Anki-Android), приложение для Android,
+разрабатывает отдельная команда, и с ним пока всё в порядке.
 
 ### Mnemosyne
 
-[Mnemosyne](https://wiki.archlinux.org/title/Mnemosyne)
-is another flashcard program that uses a spaced repetition algorithm.
+[Mnemosyne](https://wiki.archlinux.org/title/Mnemosyne) представляет собой ещё одну программу
+для работы с карточками, в которой используется алгоритм интервальных повторений.
 
-> Mnemosyne aims to be a user-friendly flash card program,
-> with a clean, deceptively simple interface
-> that does not require you to wrap your head around complicated concepts
-> before you can start using it.
+> Mnemosyne задумывалась как удобная программа для работы с карточками.
+> У неё лаконичный, обманчиво простой интерфейс.
+> Чтобы начать пользоваться программой, не нужно разбираться в сложных понятиях.
 
-Mnemosyne can import Anki decks.
-Anki has a Mnemosyne `.db` file importer.
-With the mutual support you should be able to migrate back and forth if you want.
+Mnemosyne умеет импортировать колоды Anki.
+Anki умеет импортировать файлы Mnemosyne в формате `.db`.
+Благодаря этому при желании можно переходить с одной программы на другую и обратно.
 
 ### Supermemo
 
-[Supermemo](https://wikipedia.org/wiki/SuperMemo?lang=en)
-is a [proprietary malware](https://www.gnu.org/proprietary/proprietary.html) program.
-You can't use Supermemo on GNU/Linux and Android.
+[Supermemo](https://wikipedia.org/wiki/SuperMemo?lang=en) относится к
+[несвободным вредоносным программам](https://www.gnu.org/proprietary/proprietary.html).
+SuperMemo нельзя использовать на GNU/Linux, и программа не уважает свободу пользователя.
+Поэтому для тех, кто занимается по методу AJATT, она бесполезна.
 
-The algorithm Anki uses is actually based on an older version of Supermemo.
+Алгоритм Anki, который иногда называют SM2, на самом деле основан на более ранней версии Supermemo.
 
-## Alternative to the SRS
+## Чем заменить SRS
 
-If you had the misfortune of visiting some language learning forums that shall not be named,
-you may have encountered an opinion that using an SRS is not necessary to learn a foreign language.
-Strictly speaking, it's true of course.
-The central part of AJATT is immersion.
-The SRS doesn't play a crucial role in the learning process,
-it is often called "a supplement".
-Many people have become fluent without using spaced repetition.
+Если вам не повезло заглянуть на некоторые форумы об изучении языков, которые мы не будем называть,
+вы могли встретить мнение, что для изучения иностранного языка SRS не нужна.
+Строго говоря, это, конечно, правда.
+В основе AJATT лежит иммерсия.
+SRS не играет решающей роли в обучении.
+Её часто называют «дополнением».
+Многие научились свободно владеть языком и без интервальных повторений.
 
-One alternative to using spaced repetition is
-randomly coming across the same word multiple times.
-If you're taking an immersion-based approach to language learning,
-eventually you will see the word enough times to *acquire it*.
-Another alternative is keeping a notepad with a list of words you've looked up.
-The list has to be reviewed at times, but unlike the SRS the process is not automated.
+Вместо интервальных повторений можно полагаться на случайные встречи с одним и тем же словом.
+Если вы осваиваете язык с помощью иммерсии, рано или поздно вы встретите слово достаточно раз,
+чтобы его *усвоить*.
+Другой вариант состоит в том, чтобы записывать в блокнот слова, которые вы искали в словаре.
+Слова из списка нужно время от времени повторять вручную, в отличие от повторения в SRS.
 
-A major problem that happens when learning languages is that
-a learner is liable to forget a word over and over until the word is seen many times.
-The SRS takes care of that constant "leaking bucket" problem
-where you only remember things learned recently.
-With the SRS you are sure you don't slide down,
-you are only moving forward.
+При изучении языка часто возникает серьёзная проблема:
+слово легко забыть снова и снова, пока оно не встретится много раз.
+SRS решает эту постоянную проблему «дырявого ведра», когда в памяти остаётся лишь недавно выученное.
+С SRS вы не откатываетесь назад, а только движетесь вперёд.
 
-Anki is popular among people learning Japanese,
-and apparently Chinese,
-but it's not that popular among learners of other languages.
-The reason Anki is popular is most likely that
-Japanese learners have to memorize how to read words written in kanji.
-I've been using Anki for many years,
-and I notice that most of the time when I fail a card
-it is because I don't remember the reading,
-not because I don't remember the meaning.
-People learning other languages don't have to deal with kanji,
-so it is easier for them to get to fluency without using the SRS.
+Anki популярна среди людей, изучающих японский и, по-видимому, китайский,
+но среди тех, кто изучает другие языки, она не так популярна.
+Скорее всего, дело в том, что при изучении японского нужно запоминать,
+как читаются слова, записанные кандзи.
+Я пользуюсь Anki уже много лет и замечаю, что чаще всего не могу ответить на карточку
+потому, что не помню чтение, а не значение.
+Тем, кто учит другие языки, не приходится разбираться с кандзи,
+поэтому им проще достичь свободного владения языком без SRS.
 
-We recommend that people following the AJATT method use spaced repetition.
-For the majority of people the benefits are limitless.
-SRS applications help to learn vocabulary faster,
-overcome forgetting,
-close the gap between you and native speakers.
-But if using the SRS reduces your motivation or enjoyment,
-it may be in your best interest to forgo using any SRS
-and instead focus on the core of the method, getting input.
+Мы рекомендуем тем, кто занимается по методу AJATT, пользоваться интервальными повторениями.
+Для большинства людей польза от него безгранична.
+Программы интервальных повторений помогают быстрее учить слова, справляться с забыванием
+и сокращать разрыв между вами и носителями языка.
+Но если из-за SRS у вас пропадает мотивация или занятия приносят меньше удовольствия,
+возможно, лучше совсем отказаться от неё и сосредоточиться на главном в методе,
+то есть на восприятии речи и текста (input).
 
-## The chosen SRS
+## Какой SRS я пользуюсь
 
-Anki still remains my SRS of choice.
-I use it every day for language learning and to study other subjects.
-In later chapters we'll discuss how to install and set it up.
+Я по-прежнему предпочитаю Anki.
+Я пользуюсь ею каждый день, чтобы учить языки и заниматься другими предметами.
+В следующих главах мы разберём, как её установить и настроить.
