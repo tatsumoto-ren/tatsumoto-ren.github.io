@@ -3,7 +3,7 @@ title: "Spaced repetition"
 date: 1655007397
 tags: ["guide"]
 position: [9]
-updated: "26 October 2026"
+updated: "28 November 2026"
 ---
 
 To study efficiently
@@ -168,9 +168,11 @@ With the mutual support you should be able to migrate back and forth if you want
 
 [Supermemo](https://wikipedia.org/wiki/SuperMemo?lang=en)
 is a [proprietary malware](https://www.gnu.org/proprietary/proprietary.html) program.
-You can't use Supermemo on GNU/Linux and Android.
+You cannot use SuperMemo on GNU/Linux,
+and it does not respect the user's freedom,
+which makes it useless for AJATTers.
 
-The algorithm Anki uses is actually based on an older version of Supermemo.
+The algorithm Anki uses, sometimes called "SM2", is actually based on an older version of Supermemo.
 
 ## Alternative to the SRS
 
