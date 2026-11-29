@@ -1,8 +1,9 @@
 ---
-title: How Anki works
+title: "How Anki works"
 date: 1655135740
-tags: ['anki', 'guide']
+tags: ["anki", "guide"]
 position: [0, 10]
+updated: "29 November 2026"
 ---
 
 Since in this guide we are going to use Anki to study our target language,
@@ -96,5 +97,5 @@ It enables you to study at home from a PC and outside from a phone, for example.
 
 To have a better understanding of Anki
 I advise you to read
-[Getting Started](https://docs.ankiweb.net/getting-started.html)
+[Getting Started](https://docs.ankiweb.net/manual/getting-started)
 part of the Anki manual.

@@ -91,4 +91,4 @@ New interval = Old interval * Ease factor * Interval modifier
 Например, дома вы можете заниматься за компьютером, а вне дома пользоваться телефоном.
 
 Чтобы лучше разобраться в Anki, советую прочитать раздел
-[Getting Started](https://docs.ankiweb.net/getting-started.html) в руководстве пользователя.
+[Getting Started](https://docs.ankiweb.net/manual/getting-started) в руководстве пользователя.

@@ -3,7 +3,7 @@ title: "Setting up Anki"
 date: 1609127492
 tags: ["anki", "guide"]
 position: [-9999, 13]
-updated: "23 November 2026"
+updated: "29 November 2026"
 ---
 
 [Anki](https://wiki.archlinux.org/title/Anki)
@@ -21,7 +21,7 @@ Depending on how you use it,
 you can either greatly decrease your time spent studying
 or make using Anki a living hell for yourself.
 If you find yourself confused about how Anki works,
-it is recommended that you read the [Anki manual](https://docs.ankiweb.net/).
+it is recommended that you read the [Anki manual](https://docs.ankiweb.net/manual/intro).
 However, because it's highly detailed and technical,
 the bulk of this article will focus on explaining the most useful Anki settings
 to help you get things up and running as quickly as possible.
@@ -142,7 +142,7 @@ In this case, head to [apps.ankiweb.net](https://apps.ankiweb.net/) and read the
 ### Troubleshooting
 
 * If you're still unable to install or run Anki, refer to
-  [Anki Manual](https://docs.ankiweb.net/platform/linux/installing.html)
+  [Anki Manual](https://docs.ankiweb.net/manual/platform/linux/installing)
   and
   [Anki Betas guide](https://betas.ankiweb.net/).
 * Some people report that they see a black screen on startup,
@@ -289,7 +289,7 @@ This tab should be removed from Anki completely.
   **Note:** This option has been [moved](#display-order) in newer versions.
 * **Anki 2021 scheduler.**
   This is a
-  [new scheduler](https://faqs.ankiweb.net/the-2021-scheduler.html)
+  [new scheduler](https://docs.ankiweb.net/faqs/the-2021-scheduler)
   that comes with Anki 2.1.45+.
   If your version of Anki doesn't show this option, it has been already enabled by default.
   Otherwise, make sure to enable it.
@@ -754,7 +754,7 @@ If you are studying certain
 <abbr title="traditional kanji used in Japan before 1946">旧字体</abbr>
 characters,
 you may have noticed that when you put them in Anki,
-they are [automatically converted](https://docs.ankiweb.net/editing.html?highlight=norma#unicode-normalization)
+they are [automatically converted](https://docs.ankiweb.net/manual/editing#unicode-normalization)
 to their
 <abbr title="simplified form of kanji used in Japan since 1946">新字体</abbr>
 versions.

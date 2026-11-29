@@ -1,8 +1,9 @@
 ---
-title: Useful Anki add-ons for Japanese
+title: "Useful Anki add-ons for Japanese"
 date: 1609282554
-tags: ['anki', 'guide']
+tags: ["anki", "guide"]
 position: [0, 14]
+updated: "29 November 2026"
 ---
 
 In this article I want to talk about Anki add-ons I recommend using when studying Japanese.
@@ -82,7 +83,7 @@ and punish yourself if you won't be able to fulfill it.
 <p align="center"><img alt="heatmap-screenshot" class="shadow" src="img/review-heatmap.png"></p>
 <p align="center"><i>Maintaining long streaks is very easy.</i></p>
 
-### [Speed Focus Mode](https://docs.ankiweb.net/deck-options.html#auto-advance)
+### [Speed Focus Mode](https://docs.ankiweb.net/manual/deck-options#auto-advance)
 
 It is not uncommon for people to spend more time than necessary on their reviews.
 It is likely that they get stuck on some material for too long,
