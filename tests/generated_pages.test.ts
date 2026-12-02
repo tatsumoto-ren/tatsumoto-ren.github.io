@@ -47,6 +47,18 @@ function assertGeneratedTagsLabel(): void {
 
 describe("generated pages", (): void => {
     test.each([
+        ["blog/search.html", "Switch language", "search.html", "../ru/search.html"],
+        ["ru/learning-kanji.html", "Сменить язык", "../blog/learning-kanji.html", "learning-kanji.html"],
+    ])("connects the localized sidebar switch on %s", (page, label, english, russian): void => {
+        const doc = loadGeneratedPage(page).window.document;
+        const select = doc.querySelector<HTMLSelectElement>(".sidebar_header #dark + select.lang-switch");
+        expect(select?.nextElementSibling?.id).toBe("sidebar-go-top");
+        expect(select?.getAttribute("aria-label")).toBe(label);
+        expect(select?.hasAttribute("data-default-language")).toBe(false);
+        expect(Array.from(select!.options, option => option.value)).toEqual(["", english, russian]);
+        expect(doc.querySelector('script[src="../res/lang-redirect.js"]')).not.toBeNull();
+    });
+    test.each([
         ["blog/search.html", "../index.html", "Home", "Go home"],
         ["ru/search.html", "../ru.html", "Домой", "На главную"],
     ])("keeps the sidebar home icon localized on %s", (page, href, label, title): void => {
