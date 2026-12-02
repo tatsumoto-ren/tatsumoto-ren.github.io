@@ -144,7 +144,7 @@
     }
 
     /**
-     * Navigate after a visitor explicitly selects another landing-page language.
+     * Navigate to the selected language on a landing page or blog page.
      * @param {Event} event — select element change event.
      * @returns {void}
      */
@@ -153,10 +153,13 @@
         if (!(select instanceof HTMLSelectElement) || !select.value) {
             return;
         }
+        const target = select.value;
+        // Back can restore this exact control. Let the reader choose the same language again.
+        select.value = "";
         rememberLanguageChoice();
         // Manual choices retain history so Back returns to the previous language.
         // Navigate to the bare configured URL rather than carrying unrelated URL state.
-        location.href = select.value;
+        location.href = target;
     }
 
     /**
