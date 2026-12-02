@@ -21,6 +21,7 @@
     <!-- scripts -->
     <script defer src="../blog/res/blog.js"></script>
     <script defer src="../blog/res/search.js"></script>
+    <script defer src="../res/lang-redirect.js"></script>
 
     <!-- links -->
     <link rel="canonical" href="https://ajatt.top/ru/what-operating-system-do-you-use.html">
@@ -29,7 +30,6 @@
     <link rel="stylesheet" href="../blog/res/blog.css" type="text/css">
 </head>
 <body>
-    <input type="checkbox" id="menu-btn">
     <header>
         <a href="index.html" class="logo">
             <img alt="達元" src="../img/logo.webp">
@@ -49,6 +49,7 @@
         <a class="nav_search_button" title="Поиск" href="search.html">
             <div class="nav_search_button_icon">Поиск</div>
         </a>
+        <input type="checkbox" id="menu-btn" aria-label="Меню" aria-controls="sidebar">
         <label class="menu-btn" for="menu-btn" title="Меню"><span class="menu-icon hamburger"></span></label>
     </header>
     <div id="sidebar">
@@ -57,6 +58,11 @@
             <input title="Light theme" type="radio" name="blog-theme" id="light" checked>
             <input title="Pink theme" type="radio" name="blog-theme" id="pink">
             <input title="Dark theme" type="radio" name="blog-theme" id="dark">
+            <select class="lang-switch" aria-label="Сменить язык">
+                <option value="" disabled selected hidden>🌐</option>
+                <option value="../blog/what-operating-system-do-you-use.html" data-prefers-language="en" lang="en">English</option>
+                <option value="what-operating-system-do-you-use.html" data-prefers-language="ru" lang="ru">Русский</option>
+            </select>
             <a class="menu-btn" href="#" id="sidebar-go-top" title="Наверх"><span class="menu-icon up-arrow">Вверх</span></a>
             <label class="menu-btn" for="menu-btn" title="Закрыть"><span class="menu-icon close-btn">Закрыть</span></label>
         </form>

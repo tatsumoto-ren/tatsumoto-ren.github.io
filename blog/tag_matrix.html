@@ -21,6 +21,7 @@
     <!-- scripts -->
     <script defer src="res/blog.js"></script>
     <script defer src="res/search.js"></script>
+    <script defer src="../res/lang-redirect.js"></script>
 
     <!-- links -->
     <link rel="canonical" href="https://ajatt.top/blog/tag_matrix.html">
@@ -29,7 +30,6 @@
     <link rel="stylesheet" href="res/blog.css" type="text/css">
 </head>
 <body>
-    <input type="checkbox" id="menu-btn">
     <header>
         <a href="index.html" class="logo">
             <img alt="達元" src="../img/logo.webp">
@@ -49,6 +49,7 @@
         <a class="nav_search_button" title="Search" href="search.html">
             <div class="nav_search_button_icon">Search</div>
         </a>
+        <input type="checkbox" id="menu-btn" aria-label="Menu" aria-controls="sidebar">
         <label class="menu-btn" for="menu-btn" title="Menu"><span class="menu-icon hamburger"></span></label>
     </header>
     <div id="sidebar">
@@ -57,6 +58,11 @@
             <input title="Light theme" type="radio" name="blog-theme" id="light" checked>
             <input title="Pink theme" type="radio" name="blog-theme" id="pink">
             <input title="Dark theme" type="radio" name="blog-theme" id="dark">
+            <select class="lang-switch" aria-label="Switch language">
+                <option value="" disabled selected hidden>🌐</option>
+                <option value="tag_matrix.html" data-prefers-language="en" lang="en">English</option>
+                <option value="../ru/tag_matrix.html" data-prefers-language="ru" lang="ru">Русский</option>
+            </select>
             <a class="menu-btn" href="#" id="sidebar-go-top" title="Go to top"><span class="menu-icon up-arrow">Up</span></a>
             <label class="menu-btn" for="menu-btn" title="Close"><span class="menu-icon close-btn">Close</span></label>
         </form>
