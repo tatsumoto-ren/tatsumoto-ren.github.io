@@ -1079,10 +1079,25 @@ body:has(input#menu-btn:checked) {
 
 /* Opened sidebar */
 
-input#menu-btn:checked ~ #sidebar {
-    right: 0px;
-    visibility: visible;
-    box-shadow: var(--main-shadow), var(--overlay-shadow-on);
+header:has(#menu-btn:checked) {
+    & :is(a, button) {
+        /* Keep the header visible. Browsers supporting interactivity also skip these controls when tabbing. */
+        pointer-events: none;
+        interactivity: inert;
+    }
+
+    & ~ :is(#divbodyholder, footer) {
+        /* While the sidebar is open, pressing Tab skips links and controls in the article and footer. */
+        interactivity: inert;
+    }
+
+    & ~ #sidebar {
+        /* Make the controls tabbable as soon as the checkbox opens, even while the panel is sliding in. */
+        transition-property: right, box-shadow;
+        right: 0px;
+        visibility: visible;
+        box-shadow: var(--main-shadow), var(--overlay-shadow-on);
+    }
 }
 
 /* Inside sidebar */
