@@ -934,61 +934,57 @@ input#menu-btn {
 
     /* Size the click target independently of the glyph inside it. */
     min-inline-size: var(--header-height);
+
+    /* Icon rules */
+    & > .menu-icon {
+        background-color: currentColor;
+        display: block;
+        width: var(--menu-icon-slice-width);
+        height: var(--menu-icon-slice-height);
+        position: relative;
+        font-size: 0px;
+    }
+    & > .menu-icon::before,
+    & > .menu-icon::after {
+        content: "";
+        display: block;
+        background-color: inherit;
+        position: absolute;
+        width: 100%;
+        height: 100%;
+    }
+
+    /* Hamburger */
+    & > .hamburger,
+    & > .hamburger::before,
+    & > .hamburger::after {
+        transition: all 0.2s ease-out;
+    }
+    & > .hamburger::before {
+        top: 5px;
+    }
+    & > .hamburger::after {
+        top: -5px;
+    }
 }
 
-.menu-btn > .menu-icon {
-    background-color: currentColor;
-    display: block;
-    width: var(--menu-icon-slice-width);
-    height: var(--menu-icon-slice-height);
-    position: relative;
-    font-size: 0px;
-}
+/* Checking the menu checkbox turns the hamburger into a close icon.
+   The corresponding checkbox has id = "menu-btn". */
 
-.menu-btn > .menu-icon::before,
-.menu-btn > .menu-icon::after {
-    content: "";
-    display: block;
-    background-color: inherit;
-    position: absolute;
-    width: 100%;
-    height: 100%;
-}
-
-/* Hamburger */
-
-.menu-btn > .hamburger,
-.menu-btn > .hamburger::before,
-.menu-btn > .hamburger::after {
-    transition: all 0.2s ease-out;
-}
-
-.menu-btn > .hamburger::before {
-    top: 5px;
-}
-
-.menu-btn > .hamburger::after {
-    top: -5px;
-}
-
-/* Hamburger checked */
-
-input#menu-btn:checked ~ header label.menu-btn {
+#menu-btn:checked ~ .menu-btn {
     background-color: var(--header-item-focused-background-color);
-}
 
-input#menu-btn:checked ~ header .hamburger {
-    background-color: transparent;
-}
-
-input#menu-btn:checked ~ header .hamburger::before {
-    rotate: -45deg;
-    top: 0;
-}
-
-input#menu-btn:checked ~ header .hamburger::after {
-    rotate: 45deg;
-    top: 0;
+    & > .hamburger {
+        background-color: transparent;
+    }
+    & > .hamburger::before {
+        rotate: -45deg;
+        top: 0;
+    }
+    & > .hamburger::after {
+        rotate: 45deg;
+        top: 0;
+    }
 }
 
 body:has(input#menu-btn:checked) {
