@@ -1150,13 +1150,16 @@ input#menu-btn:checked ~ #sidebar {
     top: 0;
     z-index: 1;
     font-size: 18px;
-    height: var(--header-height);
 }
 
 #sidebar .sidebar_header > *,
 #sidebar .sidebar_header > *:visited {
+    /* Count controls here, not on the row: https://developer.mozilla.org/en-US/docs/Web/CSS/sibling-count */
+    --control-width: min(var(--header-height), calc(var(--sidebar-width) / sibling-count()));
+
     user-select: none;
-    min-width: var(--header-height);
+    min-inline-size: var(--control-width);
+    min-block-size: var(--header-height);
     line-height: var(--header-height);
     text-align: center;
     cursor: pointer;
