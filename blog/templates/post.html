@@ -6,7 +6,7 @@
 {% block content %}
     <!-- entry begin -->
     <article timestamp="{{ ctx.post.metadata.date | timestamp_int }}">
-        <h1 class="title"><a class="ablack" href="{{ ctx.post.html_file_path.name }}">{{ ctx.post.metadata.title }}</a></h1>
+        <h1 class="title"><a class="ablack" href="{{ ctx.post.html_file_path | as_rel_url }}">{{ ctx.post.metadata.title }}</a></h1>
         <div class="subtitle">{{ ctx.post.metadata.date | date_allposts_post }}{% if ctx.post.metadata.updated %} ({{ tr("updated") }} {{ ctx.post.metadata.updated | date_allposts_post }}){% endif %} &mdash; {{ ctx.post.metadata.author }}</div>
         <!-- text begin -->
         {{ ctx.post.html_content_with_anchors|safe }}
@@ -15,7 +15,7 @@
         <div class="blog_tags_list">
         <span class="blog_tags_text_before">{{ tr("Tags") }}:</span>
         {% for tag in ctx.post.metadata.tags %}
-            <a href="{{ cfg.blog.prefix_tags }}{{ tag }}.html">{{tag}}</a>
+            <a href="{{ cfg.blog.tag_page_path(tag) | as_rel_url }}">{{tag}}</a>
         {% endfor %}
         </div>
         {% endif %}
@@ -27,10 +27,10 @@
     {% if ctx.prev_page or ctx.next_page %}
     <div class="toc_navigation">
         {% if ctx.prev_page %}
-        <a href="{{ ctx.prev_page.path }}" title="{{ ctx.prev_page.name }}" class="md-button prev">{{ tr("Previous") }}</a>
+        <a href="{{ ctx.prev_page.path | in_blog | as_rel_url }}" title="{{ ctx.prev_page.name }}" class="md-button prev">{{ tr("Previous") }}</a>
         {% endif %}
         {% if ctx.next_page %}
-        <a href="{{ ctx.next_page.path }}" title="{{ ctx.next_page.name }}" class="md-button next">{{ tr("Next") }}</a>
+        <a href="{{ ctx.next_page.path | in_blog | as_rel_url }}" title="{{ ctx.next_page.name }}" class="md-button next">{{ tr("Next") }}</a>
         {% endif %}
     </div>
     {% endif %}
