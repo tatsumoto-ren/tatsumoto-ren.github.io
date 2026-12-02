@@ -1164,12 +1164,17 @@ input#menu-btn:checked ~ #sidebar {
     transition:
         background-color 0.1s,
         color 0.1s;
+
+    &:is(:hover, :active) {
+        background-color: var(--sidebar-item-background-color-hover, #3f3f3f);
+    }
+
+    &:is(:hover, :active):not(.lang-switch) {
+        /* Language selector has an SVG icon. The text stays transparent. */
+        color: var(--sidebar-important-link-color-hover, #f1f1f1);
+    }
 }
 
-#sidebar .sidebar_header > :is(:hover, :active) {
-    background-color: var(--sidebar-item-background-color-hover, #3f3f3f);
-    color: var(--sidebar-important-link-color-hover, #f1f1f1);
-}
 
 /* Theme selector */
 
