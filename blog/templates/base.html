@@ -67,7 +67,7 @@
             <select class="lang-switch" aria-label="{{ tr('Switch language') }}">
                 <option value="" disabled selected hidden>🌐</option>
                 {% for option in ctx.language_options %}
-                <option value="{{ option.html_file_path | as_rel_url }}" data-prefers-language="{{ option.code }}">{{ option.label }}</option>
+                <option value="{{ option.html_file_path | as_rel_url }}" data-prefers-language="{{ option.code }}" lang="{{ option.code }}">{{ option.label }}</option>
                 {% endfor %}
             </select>
             {% endif %}
