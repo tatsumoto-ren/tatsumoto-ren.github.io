@@ -926,7 +926,7 @@ input#menu-btn {
 }
 
 .menu-btn {
-    /* Label*/
+    /* Shared layout for menu controls and sidebar links. */
     user-select: none;
     display: grid;
     place-items: center;
