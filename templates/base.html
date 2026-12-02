@@ -20,18 +20,18 @@
 
     <!-- scripts -->
     {% for js_file in cfg.blog.landing.js_include %}
-    <script defer src="{{ js_file | as_rel }}"></script>
+    <script defer src="{{ js_file | as_rel_url }}"></script>
     {% endfor %}
 
     <!-- CSS -->
     {% for css_file in cfg.blog.landing.css_include %}
-    <link rel="stylesheet" href="{{ css_file | as_rel }}" type="text/css">
+    <link rel="stylesheet" href="{{ css_file | as_rel_url }}" type="text/css">
     {% endfor %}
 
     <!-- links -->
     <link rel="canonical" href="{{ ctx.request_path }}">
-    <link rel="icon" type="{{ cfg.site.favicon_path | mime_type }}" href="{{ cfg.site.favicon_path | as_rel }}">
-    <link rel="alternate" type="application/rss+xml" title="{{ tr("Subscribe to this page...") }}" href="{{ ctx.blog_feed_path | as_rel }}">
+    <link rel="icon" type="{{ cfg.site.favicon_path | mime_type }}" href="{{ cfg.site.favicon_path | as_rel_url }}">
+    <link rel="alternate" type="application/rss+xml" title="{{ tr("Subscribe to this page...") }}" href="{{ ctx.blog_feed_path | as_rel_url }}">
 </head>
 <body>
     {% block body %}{% endblock %}

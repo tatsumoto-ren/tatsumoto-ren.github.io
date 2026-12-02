@@ -17,7 +17,7 @@
     <tbody>
 {% for tag in ctx.tags %}
         <tr>
-            <td><a href="{{ tag.tag_page_path | as_rel }}">{{ tag.tag_name }}</a></td>
+            <td><a href="{{ tag.tag_page_path | as_rel_url }}">{{ tag.tag_name }}</a></td>
             <td>{{ tag.posts_count }}</td>
         </tr>
 {% endfor %}
@@ -25,5 +25,5 @@
 </table>
 </div>
 {% endif %}
-<div id="all_posts"><a href="{{ ctx.blog_index_path | as_rel }}">{{ tr("Back to the index page") }}</a></div>
+<div id="all_posts"><a href="{{ ctx.blog_index_path | as_rel_url }}">{{ tr("Back to the index page") }}</a></div>
 {% endblock %}

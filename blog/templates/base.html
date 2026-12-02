@@ -21,44 +21,44 @@
 
     <!-- scripts -->
     {% for js_file in cfg.blog.js_include %}
-    <script defer src="{{ js_file | as_rel }}"></script>
+    <script defer src="{{ js_file | as_rel_url }}"></script>
     {% endfor %}
 
     <!-- links -->
     <link rel="canonical" href="{{ ctx.request_path }}">
-    <link rel="icon" type="{{ cfg.site.favicon_path | mime_type }}" href="{{ cfg.site.favicon_path | as_rel }}">
-    <link rel="alternate" type="application/rss+xml" title="{{ tr("Subscribe to this page...") }}" href="{{ ctx.blog_feed_path | as_rel }}">
+    <link rel="icon" type="{{ cfg.site.favicon_path | mime_type }}" href="{{ cfg.site.favicon_path | as_rel_url }}">
+    <link rel="alternate" type="application/rss+xml" title="{{ tr("Subscribe to this page...") }}" href="{{ ctx.blog_feed_path | as_rel_url }}">
     {% for css_file in cfg.blog.css_include %}
-    <link rel="stylesheet" href="{{ css_file | as_rel }}" type="text/css">
+    <link rel="stylesheet" href="{{ css_file | as_rel_url }}" type="text/css">
     {% endfor %}
 </head>
 <body>
     {% block header %}
     <input type="checkbox" id="menu-btn">
     <header>
-        <a href="{{ ctx.blog_index_path | as_rel }}" class="logo">
-            <img alt="達元" src="{{ cfg.site.favicon_path | as_rel }}">
+        <a href="{{ ctx.blog_index_path | as_rel_url }}" class="logo">
+            <img alt="達元" src="{{ cfg.site.favicon_path | as_rel_url }}">
             <span>{{ cfg.blog.global_short_title }}</span>
         </a>
         <nav>
             <!-- Only visible on desktop -->
-            <a href="{{ 'table-of-contents.html' | in_blog | as_rel }}" class="guide_link">{{ tr("Guide") }}</a>
-            <a href="{{ 'our-immersion-learning-toolset.html' | in_blog | as_rel }}">{{ tr("Tools") }}</a>
-            <a href="{{ 'resources.html' | in_blog | as_rel }}">{{ tr("Resources") }}</a>
-            <a href="{{ 'ankidrone-decks.html' | in_blog | as_rel }}">{{ tr("Decks") }}</a>
-            <a href="{{ 'tag_dictionaries.html' | in_blog | as_rel }}">{{ tr("Dictionaries") }}</a>
-            <a href="{{ 'tag_faq.html' | in_blog | as_rel }}">{{ tr("FAQ") }}</a>
-            <a href="{{ 'donating-to-tatsumoto.html' | in_blog | as_rel }}">{{ tr("Donate") }}</a>
-            <a href="{{ 'join-our-community.html' | in_blog | as_rel }}" class="important">{{ tr("Join chat") }}</a>
+            <a href="{{ 'table-of-contents.html' | in_blog | as_rel_url }}" class="guide_link">{{ tr("Guide") }}</a>
+            <a href="{{ 'our-immersion-learning-toolset.html' | in_blog | as_rel_url }}">{{ tr("Tools") }}</a>
+            <a href="{{ 'resources.html' | in_blog | as_rel_url }}">{{ tr("Resources") }}</a>
+            <a href="{{ 'ankidrone-decks.html' | in_blog | as_rel_url }}">{{ tr("Decks") }}</a>
+            <a href="{{ 'tag_dictionaries.html' | in_blog | as_rel_url }}">{{ tr("Dictionaries") }}</a>
+            <a href="{{ 'tag_faq.html' | in_blog | as_rel_url }}">{{ tr("FAQ") }}</a>
+            <a href="{{ 'donating-to-tatsumoto.html' | in_blog | as_rel_url }}">{{ tr("Donate") }}</a>
+            <a href="{{ 'join-our-community.html' | in_blog | as_rel_url }}" class="important">{{ tr("Join chat") }}</a>
         </nav>
-        <a class="nav_search_button" title="{{ tr("Search") }}" href="{{ ctx.search_page_path | as_rel }}">
+        <a class="nav_search_button" title="{{ tr("Search") }}" href="{{ ctx.search_page_path | as_rel_url }}">
             <div class="nav_search_button_icon">{{ tr("Search") }}</div>
         </a>
         <label class="menu-btn" for="menu-btn" title="{{ tr("Menu") }}"><span class="menu-icon hamburger"></span></label>
     </header>
     <div id="sidebar">
         <form action="" name="sidebar_header" class="sidebar_header">
-            <a class="menu-btn home-btn" href="{{ ctx.blog_landing_path | as_rel }}" title="{{ tr("Go home") }}"><span class="menu-icon home-icon">{{ tr("Home") }}</span></a>
+            <a class="menu-btn home-btn" href="{{ ctx.blog_landing_path | as_rel_url }}" title="{{ tr("Go home") }}"><span class="menu-icon home-icon">{{ tr("Home") }}</span></a>
             <input title="Light theme" type="radio" name="blog-theme" id="light" checked>
             <input title="Pink theme" type="radio" name="blog-theme" id="pink">
             <input title="Dark theme" type="radio" name="blog-theme" id="dark">
@@ -66,14 +66,14 @@
             <label class="menu-btn" for="menu-btn" title="{{ tr("Close") }}"><span class="menu-icon close-btn">{{ tr("Close") }}</span></label>
         </form>
         <div class="important-links on-mobile">
-            <a href="{{ 'table-of-contents.html' | in_blog | as_rel }}">{{ tr("Guide") }}</a>
-            <a href="{{ 'our-immersion-learning-toolset.html' | in_blog | as_rel }}">{{ tr("Tools") }}</a>
-            <a href="{{ 'resources.html' | in_blog | as_rel }}">{{ tr("Resources") }}</a>
-            <a href="{{ 'ankidrone-decks.html' | in_blog | as_rel }}">{{ tr("Decks") }}</a>
-            <a href="{{ 'tag_dictionaries.html' | in_blog | as_rel }}">{{ tr("Dictionaries") }}</a>
-            <a href="{{ 'tag_faq.html' | in_blog | as_rel }}">{{ tr("FAQ") }}</a>
-            <a href="{{ ctx.tags_index_path | as_rel }}">{{ tr("Tags") }}</a>
-            <a href="{{ ctx.search_page_path | as_rel }}">{{ tr("Search") }}</a>
+            <a href="{{ 'table-of-contents.html' | in_blog | as_rel_url }}">{{ tr("Guide") }}</a>
+            <a href="{{ 'our-immersion-learning-toolset.html' | in_blog | as_rel_url }}">{{ tr("Tools") }}</a>
+            <a href="{{ 'resources.html' | in_blog | as_rel_url }}">{{ tr("Resources") }}</a>
+            <a href="{{ 'ankidrone-decks.html' | in_blog | as_rel_url }}">{{ tr("Decks") }}</a>
+            <a href="{{ 'tag_dictionaries.html' | in_blog | as_rel_url }}">{{ tr("Dictionaries") }}</a>
+            <a href="{{ 'tag_faq.html' | in_blog | as_rel_url }}">{{ tr("FAQ") }}</a>
+            <a href="{{ ctx.tags_index_path | as_rel_url }}">{{ tr("Tags") }}</a>
+            <a href="{{ ctx.search_page_path | as_rel_url }}">{{ tr("Search") }}</a>
         </div>
         <hr>
         {% if ctx.sidebar_links is defined and ctx.sidebar_links %}
@@ -83,8 +83,8 @@
         <hr>
         {% endif %}
         <div class="important-links">
-            <a href="{{ 'donating-to-tatsumoto.html' | in_blog | as_rel }}">{{ tr("Donate") }}</a>
-            <a href="{{ 'join-our-community.html' | in_blog | as_rel }}">{{ tr("Join chat") }}</a>
+            <a href="{{ 'donating-to-tatsumoto.html' | in_blog | as_rel_url }}">{{ tr("Donate") }}</a>
+            <a href="{{ 'join-our-community.html' | in_blog | as_rel_url }}">{{ tr("Join chat") }}</a>
         </div>
     </div>
     {% endblock %}
@@ -106,29 +106,29 @@
             <div>
                 <h3>{{ tr("Learn Japanese") }}</h3>
                 <ul>
-                    <li><a href="{{ 'table-of-contents.html' | in_blog | as_rel }}">{{ tr("Table of Contents") }}</a></li>
-                    <li><a href="{{ 'our-immersion-learning-toolset.html' | in_blog | as_rel }}">{{ tr("Tools") }}</a></li>
-                    <li><a href="{{ 'resources.html' | in_blog | as_rel }}">{{ tr("Resources") }}</a></li>
-                    <li><a href="{{ 'tag_faq.html' | in_blog | as_rel }}">{{ tr("FAQ") }}</a></li>
-                    <li><a href="{{ ctx.tags_index_path | as_rel }}">{{ tr("All tags") }}</a></li>
+                    <li><a href="{{ 'table-of-contents.html' | in_blog | as_rel_url }}">{{ tr("Table of Contents") }}</a></li>
+                    <li><a href="{{ 'our-immersion-learning-toolset.html' | in_blog | as_rel_url }}">{{ tr("Tools") }}</a></li>
+                    <li><a href="{{ 'resources.html' | in_blog | as_rel_url }}">{{ tr("Resources") }}</a></li>
+                    <li><a href="{{ 'tag_faq.html' | in_blog | as_rel_url }}">{{ tr("FAQ") }}</a></li>
+                    <li><a href="{{ ctx.tags_index_path | as_rel_url }}">{{ tr("All tags") }}</a></li>
                 </ul>
             </div>
             <div>
                 <h3>{{ tr("Anki") }}</h3>
                 <ul>
-                    <li><a href="{{ 'setting-up-anki.html' | in_blog | as_rel }}">{{ tr("Setup") }}</a></li>
-                    <li><a href="{{ 'how-to-review.html' | in_blog | as_rel }}">{{ tr("How to study") }}</a></li>
-                    <li><a href="{{ 'ankidrone-decks.html' | in_blog | as_rel }}">{{ tr("Decks") }}</a></li>
-                    <li><a href="{{ 'useful-anki-add-ons-for-japanese.html' | in_blog | as_rel }}">{{ tr("Add-ons") }}</a></li>
+                    <li><a href="{{ 'setting-up-anki.html' | in_blog | as_rel_url }}">{{ tr("Setup") }}</a></li>
+                    <li><a href="{{ 'how-to-review.html' | in_blog | as_rel_url }}">{{ tr("How to study") }}</a></li>
+                    <li><a href="{{ 'ankidrone-decks.html' | in_blog | as_rel_url }}">{{ tr("Decks") }}</a></li>
+                    <li><a href="{{ 'useful-anki-add-ons-for-japanese.html' | in_blog | as_rel_url }}">{{ tr("Add-ons") }}</a></li>
                 </ul>
             </div>
             <div>
                 <h3>{{ tr("Software") }}</h3>
                 <ul>
-                    <li><a href="{{ 'setting-up-qolibri.html' | in_blog | as_rel }}">Qolibri</a></li>
-                    <li><a href="{{ 'setting-up-goldendict.html' | in_blog | as_rel }}">GoldenDict-NG</a></li>
-                    <li><a href="{{ 'tag_rikaitan.html' | in_blog | as_rel }}">Rikaitan</a></li>
-                    <li><a href="{{ 'tag_mpv.html' | in_blog | as_rel }}">MPV</a></li>
+                    <li><a href="{{ 'setting-up-qolibri.html' | in_blog | as_rel_url }}">Qolibri</a></li>
+                    <li><a href="{{ 'setting-up-goldendict.html' | in_blog | as_rel_url }}">GoldenDict-NG</a></li>
+                    <li><a href="{{ 'tag_rikaitan.html' | in_blog | as_rel_url }}">Rikaitan</a></li>
+                    <li><a href="{{ 'tag_mpv.html' | in_blog | as_rel_url }}">MPV</a></li>
                     <li><a href="https://github.com/search?q=topic%3Ampv+org%3AAjatt-Tools+fork%3Atrue&type=repositories">{{ tr("MPV scripts") }}</a></li>
                     <li><a href="https://github.com/tatsumoto-ren/dotfiles">{{ tr("My dotfiles") }}</a></li>
                 </ul>
@@ -136,8 +136,8 @@
             <div>
                 <h3>{{ tr("Get in touch") }}</h3>
                 <ul>
-                    <li><a href="{{ ctx.blog_feed_path | as_rel }}">{{ tr("RSS") }}</a></li>
-                    <li><a href="{{ 'join-our-community.html' | in_blog | as_rel }}">{{ tr("Our community") }}</a></li>
+                    <li><a href="{{ ctx.blog_feed_path | as_rel_url }}">{{ tr("RSS") }}</a></li>
+                    <li><a href="{{ 'join-our-community.html' | in_blog | as_rel_url }}">{{ tr("Our community") }}</a></li>
                     <li><a href="https://t.me/ajatt_tools">{{ tr("Telegram") }}</a></li>
                     <li><a href="https://freesoftwareextremist.com/tatsumoto?tab=statuses">{{ tr("Pleroma") }}</a></li>
                     <li><a href="https://github.com/Ajatt-Tools">{{ tr("GitHub") }}</a></li>
@@ -149,7 +149,7 @@
             <div>
                 <h3>{{ tr("Support us") }}</h3>
                 <p>{{ tr("AJATT is a reader-funded site. Consider donating if you found the site useful.") }}</p>
-                <p><a class="md-button donations" href="{{ 'donating-to-tatsumoto.html' | in_blog | as_rel }}">{{ tr("Donate") }}</a></p>
+                <p><a class="md-button donations" href="{{ 'donating-to-tatsumoto.html' | in_blog | as_rel_url }}">{{ tr("Donate") }}</a></p>
             </div>
         </div>
         <div class="footer-bottom">
