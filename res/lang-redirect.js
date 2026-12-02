@@ -178,7 +178,10 @@
             return;
         }
         registerLanguageSwitch(langSelectorElement);
-        redirectToPreferredLanguage(langSelectorElement);
+        // Only landing pages opt into automatic redirects. Opening an article keeps its language.
+        if (langSelectorElement.dataset.defaultLanguage) {
+            redirectToPreferredLanguage(langSelectorElement);
+        }
     }
 
     document.addEventListener("DOMContentLoaded", init, false);
