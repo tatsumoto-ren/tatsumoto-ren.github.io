@@ -1188,7 +1188,14 @@ input#menu-btn:checked ~ #sidebar {
     padding: 0;
     margin: 0;
     color: transparent;
-    background: transparent url("../../img/switch-lang.svg") center / var(--menu-icon-slice-width) no-repeat;
+
+    /* Define background image. */
+    background-color: transparent;
+    background-image: url("../../img/switch-lang.svg");
+    background-size: 50% 50%;
+    background-repeat: no-repeat;
+    background-position: center;
+
     /* Reserve spare width for Home, even when the select contains a long language label. */
     max-inline-size: var(--control-width);
 
