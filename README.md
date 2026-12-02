@@ -17,6 +17,8 @@ Here you'll find everything you need to know about learning Japanese.
 You can also browse the guide's
 [Russian table of contents](https://ajatt.top/ru/table-of-contents.html).
 
+Use the language switch in the sidebar to open the corresponding page in English or Russian.
+
 ## Contributing
 
 When proposing changes to the site's contents,
