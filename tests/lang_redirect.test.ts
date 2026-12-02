@@ -302,19 +302,33 @@ describe("language redirect DOM startup", (): void => {
     });
 });
 
+/** A restored article must offer the same language choice after Back. */
+function assertRepeatArticleChoice(pageLanguage: string, browserLanguage: string, target: string): void {
+    const execution = automaticRedirect({
+        pageLanguage,
+        browserLanguage,
+        defaultLanguage: null,
+        languageOptions: [
+            { language: pageLanguage, url: "search.html" },
+            { language: browserLanguage, url: target },
+        ],
+    });
+    expect(execution.replacedUrls).toEqual([]);
+    expect(execution.operations).toEqual([]);
+    for (let visit = 0; visit < 2; visit++) {
+        expect(execution.selector.value).toBe("");
+        execution.selector.value = target;
+        execution.selector.dispatchChange();
+        expect(execution.location.href).toBe(target);
+    }
+    expect(execution.operations).toEqual(["store:lang-chosen=1", "store:lang-chosen=1"]);
+}
+
 describe("manual language selection", (): void => {
     test.each([
         ["en", "ru", "../ru/search.html"],
         ["ru", "en", "../blog/search.html"],
-    ])("keeps %s articles open until the reader chooses %s", (pageLanguage, browserLanguage, target): void => {
-        const execution = automaticRedirect({ pageLanguage, browserLanguage, defaultLanguage: null });
-        expect(execution.replacedUrls).toEqual([]);
-        expect(execution.operations).toEqual([]);
-        execution.selector.value = target;
-        execution.selector.dispatchChange();
-        expect(execution.location.href).toBe(target);
-        expect(execution.operations).toEqual(["store:lang-chosen=1"]);
-    });
+    ])("keeps %s articles open until the reader chooses %s", assertRepeatArticleChoice);
     test("stores the choice and assigns the exact bare URL without replacement", (): void => {
         const execution = automaticRedirect({ browserLanguage: "en-US" });
         execution.selector.value = "ru.html";
