@@ -34,7 +34,6 @@
 </head>
 <body>
     {% block header %}
-    <input type="checkbox" id="menu-btn">
     <header>
         <a href="{{ ctx.blog_index_path | as_rel_url }}" class="logo">
             <img alt="達元" src="{{ cfg.site.favicon_path | as_rel_url }}">
@@ -54,6 +53,7 @@
         <a class="nav_search_button" title="{{ tr("Search") }}" href="{{ ctx.search_page_path | as_rel_url }}">
             <div class="nav_search_button_icon">{{ tr("Search") }}</div>
         </a>
+        <input type="checkbox" id="menu-btn" aria-label="{{ tr('Menu') }}" aria-controls="sidebar">
         <label class="menu-btn" for="menu-btn" title="{{ tr("Menu") }}"><span class="menu-icon hamburger"></span></label>
     </header>
     <div id="sidebar">
