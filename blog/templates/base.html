@@ -62,6 +62,15 @@
             <input title="Light theme" type="radio" name="blog-theme" id="light" checked>
             <input title="Pink theme" type="radio" name="blog-theme" id="pink">
             <input title="Dark theme" type="radio" name="blog-theme" id="dark">
+            {# One option is the current language. Show the switch only when there is an alternative. #}
+            {% if ctx.language_options | length > 1 %}
+            <select class="lang-switch" aria-label="{{ tr('Switch language') }}">
+                <option value="" disabled selected hidden>🌐</option>
+                {% for option in ctx.language_options %}
+                <option value="{{ option.html_file_path | as_rel_url }}" data-prefers-language="{{ option.code }}">{{ option.label }}</option>
+                {% endfor %}
+            </select>
+            {% endif %}
             <a class="menu-btn" href="#" id="sidebar-go-top" title="{{ tr("Go to top") }}"><span class="menu-icon up-arrow">{{ tr("Up") }}</span></a>
             <label class="menu-btn" for="menu-btn" title="{{ tr("Close") }}"><span class="menu-icon close-btn">{{ tr("Close") }}</span></label>
         </form>
