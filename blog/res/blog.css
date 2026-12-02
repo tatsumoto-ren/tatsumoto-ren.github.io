@@ -968,6 +968,15 @@ input#menu-btn {
     }
 }
 
+/* When the user presses the Tab key to reach the hidden menu checkbox, the Menu label gets an outline.
+   Pressing Space opens or closes the sidebar. While the checkbox has focus and the sidebar is open,
+   the Close label gets an outline too. */
+#menu-btn:focus-visible ~ .menu-btn,
+header:has(#menu-btn:checked:focus-visible) ~ #sidebar .menu-btn[for="menu-btn"] {
+    outline: 2px solid currentColor;
+    outline-offset: -3px;
+}
+
 /* Checking the menu checkbox turns the hamburger into a close icon.
    The corresponding checkbox has id = "menu-btn". */
 
