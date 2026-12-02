@@ -316,6 +316,7 @@ function assertRepeatArticleChoice(pageLanguage: string, browserLanguage: string
     expect(execution.replacedUrls).toEqual([]);
     expect(execution.operations).toEqual([]);
     for (let visit = 0; visit < 2; visit++) {
+        execution.location.href = "search.html";
         expect(execution.selector.value).toBe("");
         execution.selector.value = target;
         execution.selector.dispatchChange();
