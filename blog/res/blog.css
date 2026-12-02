@@ -918,9 +918,11 @@ main table {
 /* Menu button */
 
 input#menu-btn {
-    /* Hide checkbox, the input tag.
-       The user clicks on the label instead. */
-    display: none;
+    /* The label is the visible control. Keep the checkbox reachable with Tab and Space without JavaScript. */
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
 }
 
 .menu-btn {
