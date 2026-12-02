@@ -617,11 +617,14 @@ footer {
     cursor: pointer;
     color: transparent;
 
+    /* Define background image. */
     background-color: transparent;
     background-image: url("../img/switch-lang.svg");
     background-size: 50% 50%;
     background-repeat: no-repeat;
     background-position: center;
+
+    /* Drop shadow and transition it on hover. */
     filter: var(--header-button-shadow);
     transition: filter 0.2s;
 
