@@ -1177,7 +1177,7 @@ header:has(#menu-btn:checked) {
 #sidebar .sidebar_header > *,
 #sidebar .sidebar_header > *:visited {
     /* Count controls here, not on the row: https://developer.mozilla.org/en-US/docs/Web/CSS/sibling-count */
-    --control-width: min(var(--header-height), calc(var(--sidebar-width) / sibling-count()));
+    --control-width: min(var(--header-height), calc(100% / sibling-count()));
 
     user-select: none;
     min-inline-size: var(--control-width);
