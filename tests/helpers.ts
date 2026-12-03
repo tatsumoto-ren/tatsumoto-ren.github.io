@@ -5,7 +5,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 
-import { JSDOM, type DOMWindow } from "jsdom";
+import { JSDOM, type ConstructorOptions, type DOMWindow } from "jsdom";
 import { onTestFinished, vi } from "vitest";
 
 export type LoadedScript = Readonly<{
@@ -103,11 +103,12 @@ export function closeDomAfterTest(dom: JSDOM): JSDOM {
 /**
  * Load one generated HTML page into an automatically closed DOM.
  * @param relativePath - Generated page path relative to the repository root.
+ * @param options - JSDOM settings for the page, such as its URL and script execution mode.
  * @returns Parsed generated-page DOM registered for test teardown.
  */
-export function loadGeneratedPage(relativePath: string): JSDOM {
+export function loadGeneratedPage(relativePath: string, options?: ConstructorOptions): JSDOM {
     const filePath = path.join(import.meta.dirname, "..", relativePath);
-    return closeDomAfterTest(new JSDOM(fs.readFileSync(filePath, "utf8")));
+    return closeDomAfterTest(new JSDOM(fs.readFileSync(filePath, "utf8"), options));
 }
 
 /**
