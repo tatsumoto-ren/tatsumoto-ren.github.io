@@ -284,6 +284,16 @@
         document.querySelectorAll(".no-js-msg").forEach(el => el.remove());
     }
 
+    /** Dismiss the open sidebar when a click lands outside its controls. */
+    function close_sidebar_on_outside_click() {
+        // The open sidebar makes the article inert, so an outside click can land on the body itself.
+        document.addEventListener("click", event => {
+            if ($("menu-btn").checked && event.target instanceof Element && !event.target.closest("header, #sidebar")) {
+                close_sidebar();
+            }
+        });
+    }
+
     /* Entry point */
 
     document.addEventListener(
@@ -295,7 +305,7 @@
             open_all_external_links_in_a_new_tab();
             document.querySelectorAll("main pre").forEach(pre => pre.append(create_code_select_button(pre)));
             ReorderTags.init();
-            $("divbody")?.addEventListener("click", close_sidebar);
+            close_sidebar_on_outside_click();
             $("sidebar")
                 ?.querySelectorAll(".page-contents a")
                 .forEach(anchor => anchor.addEventListener("click", close_sidebar));
