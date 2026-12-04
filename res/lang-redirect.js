@@ -94,9 +94,16 @@
      * @returns {string|undefined} supported language code, if one is available.
      */
     function preferredLanguageCode(browserLanguage, availableLanguages, defaultLanguage) {
-        return [browserLanguage, browserLanguage.split("-", 1)[0], defaultLanguage].find(language => {
-            return availableLanguages.has(language);
-        });
+        // For zh-Hant-TW, prefer zh-Hant before falling back to zh.
+        const subtags = browserLanguage.split("-");
+        while (subtags.length) {
+            const candidate = subtags.join("-");
+            if (availableLanguages.has(candidate)) {
+                return candidate;
+            }
+            subtags.pop();
+        }
+        return availableLanguages.has(defaultLanguage) ? defaultLanguage : undefined;
     }
 
     /**
