@@ -395,6 +395,19 @@ describe("automatic language choice", (): void => {
             expectedOperations: [],
         },
         {
+            description: "an intermediate script tag wins over a competing primary language",
+            options: {
+                browserLanguage: "zh-Hant-TW",
+                languageOptions: [
+                    ...defaultLanguageOptions,
+                    { language: "zh", url: "zh.html" },
+                    { language: "zh-Hant", url: "traditional.html" },
+                ],
+            },
+            expectedUrl: "traditional.html",
+            expectedOperations: ["store:lang-chosen=1", "replace:traditional.html"],
+        },
+        {
             description: "an exact locale wins over a competing base locale",
             options: {
                 browserLanguage: "pt-BR",
