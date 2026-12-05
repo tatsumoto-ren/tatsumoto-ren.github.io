@@ -50,9 +50,11 @@
             <a href="{{ 'donating-to-tatsumoto.html' | in_blog | as_rel_url }}">{{ tr("Donate") }}</a>
             <a href="{{ 'join-our-community.html' | in_blog | as_rel_url }}" class="important">{{ tr("Join chat") }}</a>
         </nav>
+        {% if cfg.blog.generate_search %}
         <a class="nav_search_button" title="{{ tr("Search") }}" href="{{ ctx.search_page_path | as_rel_url }}">
             <div class="nav_search_button_icon">{{ tr("Search") }}</div>
         </a>
+        {% endif %}
         <input type="checkbox" id="menu-btn" aria-label="{{ tr('Menu') }}" aria-controls="sidebar">
         <label class="menu-btn" for="menu-btn" title="{{ tr("Menu") }}"><span class="menu-icon hamburger"></span></label>
     </header>
@@ -82,7 +84,9 @@
             <a href="{{ 'tag_dictionaries.html' | in_blog | as_rel_url }}">{{ tr("Dictionaries") }}</a>
             <a href="{{ 'tag_faq.html' | in_blog | as_rel_url }}">{{ tr("FAQ") }}</a>
             <a href="{{ ctx.tags_index_path | as_rel_url }}">{{ tr("Tags") }}</a>
+            {% if cfg.blog.generate_search %}
             <a href="{{ ctx.search_page_path | as_rel_url }}">{{ tr("Search") }}</a>
+            {% endif %}
         </div>
         <hr>
         {% if ctx.sidebar_links is defined and ctx.sidebar_links %}
