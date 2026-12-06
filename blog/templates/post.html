@@ -22,16 +22,3 @@
     </article>
     <!-- entry end -->
 {% endblock %}
-
-{% block after_main %}
-    {% if ctx.prev_page or ctx.next_page %}
-    <div class="toc_navigation">
-        {% if ctx.prev_page %}
-        <a href="{{ ctx.prev_page.path }}" title="{{ ctx.prev_page.name }}" class="md-button prev">{{ tr("Previous") }}</a>
-        {% endif %}
-        {% if ctx.next_page %}
-        <a href="{{ ctx.next_page.path }}" title="{{ ctx.next_page.name }}" class="md-button next">{{ tr("Next") }}</a>
-        {% endif %}
-    </div>
-    {% endif %}
-{% endblock %}
