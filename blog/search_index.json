@@ -6824,7 +6824,7 @@
     "tags":[
       "guide"
     ],
-    "body":"Main article: Learning kana in two days Kakugo. A kana training app. Kana recognition Anki deck. Kana production Anki Deck. Real kana. Train kana recognition online.",
+    "body":"Main article: Learning kana in two days Kakugo. A kana training app. The simplest way to get started. Kana recognition Anki deck. Recommended. Kana production Anki Deck. Recommended, and teaches handwriting. Other Real kana. Train kana recognition online. Warning: requires JavaScript to work. Has paid features. Hiragana Drill. A free, no-signup, privacy-friendly browser tool covering for Hiragana and Katakana Practice. Warning: requires JavaScript to work. Has paid features.",
     "url":"resources.html#kana",
     "parent":"Resources"
   },
@@ -9923,14 +9923,14 @@
     "date":"2020-12-13"
   },
   {
-    "title":"Downloads",
+    "title":"Epistularum's collection",
     "tags":[
       "dictionaries",
       "mdx",
       "guide"
     ],
-    "body":"Epistularum made a collection of MDX dictionaries for GoldenDict. Download links Large version (66 GiB) Magnet. Torrent file. This torrent doesn't contain JMdict (Japanese to English dictionary). You can get JMdict separately here. To reduce the size, you can exclude optional directories, such as: 11 他言語 (other languages). 13 書道 (calligraphy). Small version (19 GiB) Magnet. Torrent file. Note: you need a torrent client to download Torrent files. Other sources A collection of dictionaries is stored in Freemdict Cloud. It has a wider range of bilingual dictionaries. A Dictionary of Japanese Grammar Japanese Wikipedia",
-    "url":"mdx-dictionaries.html#downloads",
+    "body":"Epistularum made a collection of MDX dictionaries for GoldenDict.",
+    "url":"mdx-dictionaries.html#epistularums-collection",
     "parent":"MDX dictionaries"
   },
   {
@@ -9940,7 +9940,7 @@
       "mdx",
       "guide"
     ],
-    "body":"Magnet. Torrent file. This torrent doesn't contain JMdict (Japanese to English dictionary). You can get JMdict separately here. To reduce the size, you can exclude optional directories, such as: 11 他言語 (other languages). 13 書道 (calligraphy).",
+    "body":"Magnet. Torrent file. This torrent doesn't contain JMdict (Japanese to English dictionary). You can get JMdict separately from Freemdict cloud or from the small version below. To reduce the size, you can exclude optional directories, such as: 11 他言語 (other languages). 13 書道 (calligraphy).",
     "url":"mdx-dictionaries.html#large-version-66-gib",
     "parent":"MDX dictionaries"
   },
@@ -9951,8 +9951,19 @@
       "mdx",
       "guide"
     ],
-    "body":"Magnet. Torrent file.",
+    "body":"Magnet. Torrent file. Note: you need a torrent client to download Torrent files.",
     "url":"mdx-dictionaries.html#small-version-19-gib",
+    "parent":"MDX dictionaries"
+  },
+  {
+    "title":"Other sources",
+    "tags":[
+      "dictionaries",
+      "mdx",
+      "guide"
+    ],
+    "body":"A collection of dictionaries is stored in Freemdict Cloud. It has a wider range of bilingual dictionaries. English dictionairies. Oxford, Cambridge, Longman / Pearson, Merriam-Webster, Collins, Macmillan, Dictionary.com, and more, for GoldenDict in mdx/mdd format. Handy if you are learning English. Search \"mdict | goldendict\" on Rutracker. A Dictionary of Japanese Grammar Japanese Wikipedia",
+    "url":"mdx-dictionaries.html#other-sources",
     "parent":"MDX dictionaries"
   },
   {
