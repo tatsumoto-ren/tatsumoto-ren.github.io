@@ -1,35 +1,32 @@
 ---
-title: Should I watch with Japanese subtitles while going through the kanji phase?
+title: "Стоит ли смотреть с японскими субтитрами, пока я изучаю кандзи?"
 date: 1676545527
-tags: ['faq', 'guide']
+tags: ["faq", "guide"]
 position: [0, 66]
+updated: "06 December 2026"
 ---
 
-<div class="translation-note">
+Неплохая идея смотреть с японскими субтитрами,
+пока вы проходите [этап изучения кандзи](learning-kanji.html) (kanji phase) по методу JP1K или изучаете кандзи по отдельности.
+Это может повысить мотивацию и ускорить освоение языка,
+ведь так вы сможете применить то, что узнали о кандзи,
+за пределами привычных карточек в [системе интервальных повторений](spaced-repetition.html) (spaced repetition system, SRS).
 
-**Примечание:** Обратите внимание, что эта статья ещё не переведена полностью.
-Если вы хотите помочь, [присоединяйтесь к нашему сообществу](join-our-community.html)
-и [создайте pull request на GitHub](https://github.com/tatsumoto-ren/tatsumoto-ren.github.io).
+И всё же,
+на мой взгляд, [стоит соблюдать меру](is-it-harmful-to-always-have-tl-subtitles-on.html),
+если вы смотрите с японскими субтитрами на начальном этапе.
+Не стоит отводить на такой просмотр бо́льшую часть времени иммерсии (immersion),
+ведь сейчас важнее всего научиться понимать речь на слух.
+Просмотр с субтитрами
+[ближе к чтению](is-watching-anime-with-jp-subtitles-considered-as-reading.html), чем к слушанию,
+а [преждевременное чтение](why-does-premature-reading-cripple-phonetic-awareness.html) (premature reading)
+мешает научиться различать звуки и понимать устную речь.
+Так что лучше не увлекаться субтитрами
+и отводить на них, скажем, меньше трети времени активной иммерсии (active immersion).
 
-</div>
+Субтитры могут помочь на любом этапе освоения японского,
+но важно также много смотреть без них.
+Можно смотреть и с субтитрами,
+если вы при этом регулярно тренируете понимание на слух.
 
-It is not a bad idea to watch with Japanese subtitles
-while progressing through the [kanji phase](learning-kanji.html) (JP1K or isolated kanji).
-Doing so can improve motivation and further increase your learning rate
-as it provides opportunities to practice the knowledge gained from studying kanji
-in a different context than [SRS](spaced-repetition.html) cards.
-
-However,
-I think one [must be careful](is-it-harmful-to-always-have-tl-subtitles-on.html)
-when watching with Japanese subtitles as a beginner.
-It should not constitute the majority of your immersion,
-as the focus should be on building listening skills.
-Watching with subtitles is more akin to reading than listening,
-and premature reading negatively affects one's ability to perceive sounds and understand spoken language.
-So you have to be really moderate about it,
-maybe keep it to less than one third of all your active immersion.
-
-Subtitles can be of help no matter what stage in the process of learning Japanese you are at,
-but it is also important to spend a lot of time without them.
-Watching with subtitles is acceptable
-as long as you regularly train your listening ability as well.
+См. также: [Вредно ли всё время смотреть с субтитрами на изучаемом языке?](is-it-harmful-to-always-have-tl-subtitles-on.html)
