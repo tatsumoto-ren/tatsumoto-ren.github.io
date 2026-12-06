@@ -1,52 +1,46 @@
 ---
-title: Is it a good idea to read mostly manga in the beginning?
+title: "Стоит ли на первых порах читать в основном мангу?"
 date: 1691441806
-tags: ['faq', 'guide']
+tags: ["faq", "guide"]
 position: [0, 67]
+updated: "06 December 2026"
 ---
 
-<div class="translation-note">
+Иммерсия (immersion) остаётся иммерсией.
+Почти всегда лучше выбирать материалы, созданные носителями языка для носителей,
+чем [материалы для тех, кто изучает язык](what-do-you-think-about-graded-readers.html).
+У чтения манги есть свои недостатки,
+но они не так уж существенны.
+И всё же на начальном этапе
+я бы уделял больше времени аниме, а манге отвёл бы второстепенную роль.
 
-**Примечание:** Обратите внимание, что эта статья ещё не переведена полностью.
-Если вы хотите помочь, [присоединяйтесь к нашему сообществу](join-our-community.html)
-и [создайте pull request на GitHub](https://github.com/tatsumoto-ren/tatsumoto-ren.github.io).
+Во-первых,
+у манги, в отличие от аниме, нет озвучки.
+Поэтому
+при чтении легко споткнуться о слово, если вы не знаете, как его произнести
+и какой у него [питч-акцент](japanese-pitch-accents.html) (pitch accent).
+Если вы прочитаете слово неправильно,
+такое произношение может незаметно войти в привычку.
 
-</div>
+Поскольку чтение манги считается иммерсией через чтение (reading immersion),
+важно
+[соблюдать баланс между чтением и слушанием](introduction-to-learning-japanese.html#kak-raspredelit-vremia-zaniatii).
+Только слушание даёт вам возможность познакомиться с живой речью носителей,
+привыкнуть к звукам языка
+и научиться понимать сказанное без текстовых подсказок.
 
-Immersion is immersion.
-Consuming any native content is almost always the best strategy
-(unlike [non-native content](what-do-you-think-about-graded-readers.html)).
-There are some pitfalls associated with reading manga,
-but they're not too significant.
-Still, I would rather immerse in anime as a beginner,
-with manga taking a secondary role.
+Не всегда удаётся найти сканы в высоком разрешении.
+Разбирать текст на изображениях низкого разрешения бывает утомительно,
+особенно если шрифт мелкий или вам встречаются сложные кандзи с большим количеством черт.
 
-Firstly,
-it's important to note that manga is not voiced, unlike anime.
-Consequently,
-often when reading you may get lost
-because you won't know how to say certain words correctly and with the right
-[pitch accent](japanese-pitch-accents.html).
-If you read something incorrectly, you may accidentally create a bad habit.
-
-Since reading manga is reading immersion,
-it is crucial to balance reading with listening.
-Only through listening we can get exposure to native speech,
-get used to the sounds of the language
-and learn to understand speech without relying on textual cues.
-
-You may not have access to high resolution scans.
-Reading text on low-resolution images can be frustrating,
-particularly when dealing with small text and complex kanji containing many strokes.
-
-Lastly,
-setting up a sentence mining workflow for manga
-requires more steps compared to anime.
-You need to learn how to use <abbr title="Optical character recognition">OCR software</abbr>,
-and how to connect it with Japanese dictionaries and Anki,
-which may be tedious for some people.
-OCR software often makes mistakes when recognizing text from images,
-and it can hinder your ability to quickly look up words.
-In contrast,
-when reading books or watching anime with TL subtitles
-you don't have to rely on OCR.
+Наконец,
+чтобы [наладить майнинг предложений из манги](mining-from-manga.html) (sentence mining),
+нужно больше шагов, чем в случае с аниме.
+Вам придётся научиться пользоваться <abbr title="Оптическое распознавание символов">программой OCR</abbr>
+и разобраться, как связать её с японскими словарями и Anki,
+а для некоторых это довольно утомительно.
+Программы OCR часто ошибаются при распознавании текста на изображениях,
+из-за чего на поиск слов в словаре может уходить больше времени.
+Для сравнения:
+когда вы читаете книги или смотрите аниме с субтитрами на изучаемом языке,
+OCR вам не нужен.
