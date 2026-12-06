@@ -1,67 +1,63 @@
 ---
-title: Is it harmful to always have TL subtitles on?
+title: "Вредно ли всё время смотреть с субтитрами на изучаемом языке?"
 date: 1671698711
-tags: ['faq', 'guide']
+tags: ["faq", "guide"]
 position: [-9987, 65]
+updated: "06 December 2026"
 ---
 
-<div class="translation-note">
+Просмотр с субтитрами
+[считается чтением](is-watching-anime-with-jp-subtitles-considered-as-reading.html).
+Если субтитры включены постоянно,
+у вас остаётся меньше времени,
+а то и вовсе не остаётся времени
+на то, чтобы учиться понимать изучаемый язык (target language, TL) на слух.
+Если вы ещё не владеете языком свободно
+и читаете больше, чем слушаете,
+то вскоре будете понимать письменную речь лучше, чем устную.
+С другой стороны,
+субтитры на изучаемом языке могут помочь вам быстрее его усвоить.
 
-**Примечание:** Обратите внимание, что эта статья ещё не переведена полностью.
-Если вы хотите помочь, [присоединяйтесь к нашему сообществу](join-our-community.html)
-и [создайте pull request на GitHub](https://github.com/tatsumoto-ren/tatsumoto-ren.github.io).
+Если вам важно хорошо произносить слова и уверенно понимать речь на слух,
+смотрите без субтитров (raw) и включайте их только тогда, когда слышите незнакомое слово.
+Если для вас главное, чтобы произношение было как у носителя,
+стоит также сократить время на чтение и усваивать язык исключительно через слушание.
+Если произношение не так для вас важно,
+можно разделить фильмы, дорамы, аниме и всё остальное, что вы смотрите, на две группы:
+одни смотреть без субтитров, другие с субтитрами,
+чтобы часть времени по-прежнему уходила именно на слушание.
+А если произношение вас вообще не волнует,
+например потому, что вы учите язык только ради книг или сериалов с субтитрами,
+то субтитры можно оставлять включёнными постоянно.
 
-</div>
+Важно и то, сколько времени вы уделяете [пассивной иммерсии](passive-immersion.html) (passive immersion).
+Вы можете позволить себе больше смотреть с субтитрами,
+если много слушаете в фоновом режиме.
 
-Watching with subs is a
-[reading activity](is-watching-anime-with-jp-subtitles-considered-as-reading.html).
-If you have subtitles on all the time,
-you have less,
-maybe even no time to practice listening to the target language.
-If you're not fluent yet,
-and you practice reading more than listening,
-your listening ability starts lagging behind your reading ability.
-On the other hand,
-having target language subtitles on is going to help you learn a lot more quickly.
+Если к тому времени, когда вы уже будете свободно владеть языком, понимание на слух всё ещё будет отставать,
+наверстать упущенное будет труднее, чем если бы вы с самого начала много слушали.
+Впрочем, сам принцип довольно прост.
+Чтобы лучше понимать речь на слух,
+достаточно в течение некоторого времени много слушать.
 
-If developing good accent and listening ability is important for you,
-always watch raw and turn the subs on only when you hear an unknown word.
-If getting a native-like accent is a priority,
-you should also cut down on any reading practice and learn entirely through listening.
-If you're not that concerned about it,
-you could keep two types of TV shows,
-one for watching raw and one for watching with subs
-so that you still have some dedicated time to learn through listening.
-And if you don't care about accent at all,
-maybe if you're learning your TL only to be able to read TL books or watch TV shows with subs,
-then it's okay to have them on all the time.
+По своему опыту знаю:
+если поначалу мало слушать, впоследствии вам может быть очень трудно говорить.
+Прежде чем я начал усваивать английский через иммерсию,
+я несколько лет ничего не слушал на английском в исполнении носителей,
+а в школе меня заставляли говорить раньше, чем я был к этому готов (premature output).
+Когда я начал заниматься иммерсией, мне довольно быстро удалось улучшить понимание на слух.
+Теперь я понимаю всё, что слышу по-английски,
+кроме, пожалуй, речи с некоторыми особенно сильными акцентами.
+Но когда я сам говорю, то не всегда знаю, как правильно произнести слово,
+и часто запинаюсь, пытаясь вспомнить или угадать произношение.
+С японским у меня такой проблемы нет,
+потому что я с самого начала уделял много времени слушанию.
 
-The amount of [passive immersion](passive-immersion.html) you're doing also plays a role.
-You can allow yourself to watch more content with subs
-if you listen a lot in the background.
-
-If your listening ability is underdeveloped by the time you reach fluency,
-catching up will take more effort than if you listen a lot from the beginning.
-But the process is pretty intuitive,
-to develop your listening ability all you have to do is
-listen a lot over a period of time.
-
-In my experience neglecting listening as a beginner can be crippling for your speaking.
-Before I started learning English through immersion,
-I had spent several years not listening to any native English content
-and being forced to prematurely output at school.
-I was able to improve my listening relatively quickly after starting to immerse.
-Today I can understand everything I hear in English, maybe except some strong accents.
-However, when I speak, I don't know how to pronounce words correctly,
-and often I'm lost trying to recall or guess the right pronunciation.
-I don't have the same experience in Japanese
-because I took a listening-heavy approach from the start.
-
-Lastly,
-I notice that it's hard to let go of TL subtitles if you already have them downloaded.
-A solution is to decide what shows you watch raw and what shows you watch with subs.
-If you watch something raw, don't download subtitles at all.
-I also recommend watching ongoings.
-When you watch an ongoing anime, you download a new episode every week.
-Because the episode is still new, there are no subtitles for it yet.
-Your only option is to watch raw.
+И последнее:
+я заметил, что трудно отказаться от субтитров на изучаемом языке, если вы их уже скачали.
+Можно заранее решить, какие сериалы вы будете смотреть без субтитров, а какие с ними.
+Если собираетесь смотреть что-то без субтитров, вообще их не скачивайте.
+Я также рекомендую смотреть [сериалы, которые сейчас выходят](https://myanimelist.net/anime/season) (ongoing).
+Когда вы смотрите такое аниме, вы каждую неделю скачиваете по новой серии.
+Серия только что вышла, и субтитров к ней ещё нет.
+Остаётся смотреть без них.
