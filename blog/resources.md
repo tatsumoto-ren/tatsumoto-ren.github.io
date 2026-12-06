@@ -3,7 +3,7 @@ title: "Resources"
 date: 1621275994
 tags: ["guide"]
 position: [71]
-updated: "25 November 2026"
+updated: "06 December 2026"
 ---
 
 This is the [AJATT](whats-ajatt.html) Resources List.
@@ -41,10 +41,23 @@ and [Blocking mode](https://github.com/gorhill/uBlock/wiki/Blocking-mode).
 
 * [Kakugo](https://www.f-droid.org/en/packages/org.kaqui/).
   A kana training app.
+  The simplest way to get started.
 * [Kana recognition Anki deck](https://ankiweb.net/shared/info/839782116).
+  Recommended.
 * [Kana production Anki Deck](https://ankiweb.net/shared/info/1312311543).
+  Recommended, and teaches handwriting.
+
+<details>
+<summary>Other</summary>
+
 * [Real kana](https://realkana.com/).
   Train kana recognition online.
+  **Warning**: requires JavaScript to work. Has paid features.
+* [Hiragana Drill](https://hiraganadrill.site/).
+  A free, no-signup, privacy-friendly browser tool covering for Hiragana and Katakana Practice.
+  **Warning**: requires JavaScript to work. Has paid features.
+
+</details>
 
 ### Kanji
 
