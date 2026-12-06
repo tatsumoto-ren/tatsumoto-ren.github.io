@@ -1,67 +1,61 @@
 ---
-title: Is watching anime with JP subtitles considered as reading?
+title: "Считается ли просмотр аниме с японскими субтитрами чтением?"
 date: 1730520137
-tags: ['faq', 'guide']
+tags: ["faq", "guide"]
 position: [0, 62]
+updated: "06 December 2026"
 ---
 
-<div class="translation-note">
+Да, считается.
+Просмотр аниме с
+[японскими субтитрами](mining-from-movies-and-tv-shows.html#obtain-subtitles)
+считается иммерсией через чтение (reading immersion),
+потому что, когда вы читаете субтитры, у вас в голове звучит внутренний голос,
+который соперничает за ваше внимание с речью персонажей.
+Из-за этого
+вы не можете полностью сосредоточиться на речи носителей.
+Вместо этого
+ваше внимание занимает проговаривание субтитров про себя (subvocalization).
 
-**Примечание:** Обратите внимание, что эта статья ещё не переведена полностью.
-Если вы хотите помочь, [присоединяйтесь к нашему сообществу](join-our-community.html)
-и [создайте pull request на GitHub](https://github.com/tatsumoto-ren/tatsumoto-ren.github.io).
+Если вы смотрели аниме с английскими субтитрами ещё до того, как начали учить японский,
+то, скорее всего, уже провели тысячи часов, слушая речь носителей японского.
+Но
+если бы субтитры не мешали вам учиться понимать речь на слух,
+вы бы уже освоили японский.
+Вот почему мы относим просмотр с субтитрами к иммерсии через чтение.
+Когда вы читаете субтитры,
+то проговариваете их про себя, и ваш внутренний голос заглушает речь персонажей.
+В результате
+вы усваиваете язык, на котором написаны субтитры,
+а не тот, на котором говорят персонажи.
+В данном случае
+это английский, язык любительских субтитров (fansubs).
 
-</div>
+Японские субтитры помогают замечать и усваивать больше слов при просмотре аниме,
+но ваше понимание на слух начнёт
+[отставать от навыка чтения](is-it-harmful-to-always-have-tl-subtitles-on.html).
+Если слишком полагаться на субтитры, к ним легко привыкнуть,
+и тогда будет труднее перейти к слушанию без опоры на текст.
+Если вы долго смотрели аниме с японскими субтитрами
+и мало слушали без них,
+вас ждёт разочарование, когда вы решите смотреть аниме без субтитров (raw).
+Можно научиться лучше понимать речь на слух, разом отказавшись от субтитров
+и начав много смотреть аниме без них,
+но поначалу будет трудно.
+Лучше
+[учиться понимать речь на слух](how-do-you-recommend-starting-on-listening-practice.html),
+пока вы ещё только начинаете осваивать язык.
+Поэтому
+в AJATT мы рекомендуем с самого начала отдавать предпочтение слушанию, чтобы избежать этой проблемы.
 
-Yes, it is.
-Watching anime with
-[Japanese subtitles](mining-from-movies-and-tv-shows.html#obtain-subtitles)
-counts as reading immersion
-because reading the subtitles creates an inner voice
-that competes with the spoken language that you're listening to.
-As a result,
-you are not fully paying attention to the native speech.
-Instead,
-you focus on your internal subvocalization while reading the subtitles.
+Если субтитры вам не нужны, мы рекомендуем их отключить.
+Если они всё-таки нужны,
+включайте их только тогда, когда чего-то не понимаете.
+Когда субтитры всё время на экране, они мешают слушать:
+вы невольно читаете их, даже если не собирались этого делать.
+На них [трудно совсем не обращать внимания](en-and-ja-subs-at-the-same-time.html).
 
-If you watched anime with English subtitles before starting to learn Japanese,
-you've likely spent thousands of hours listening to native Japanese.
-However,
-if reading subtitles did not interfere with your listening practice,
-you would have already learned the language.
-This is why we say that watching with subtitles counts as reading immersion.
-When you read subtitles,
-your own subvocalization interferes with and overshadows the audio.
-Consequently,
-you end up learning the language of the subtitles
-rather than the language of the audio.
-In this case, the language of the English fansubs.
-
-Watching anime with Japanese subtitles can help you notice and learn more words,
-but it will cause your listening skills to
-[lag behind](is-it-harmful-to-always-have-tl-subtitles-on.html).
-Relying too heavily on subtitles can create a crutch,
-making it difficult to transition to listening without any text support.
-If you've spent a long time watching anime with Japanese subtitles
-and neglected listening practice,
-you will be frustrated when you decide to turn off the subs and watch raw anime.
-While you can improve your listening skills by going cold turkey
-and immersing with a lot of raw anime,
-it will be challenging at first.
-It's better to
-[train your listening ability](how-do-you-recommend-starting-on-listening-practice.html)
-while you're still a beginner.
-Therefore,
-AJATT recommends prioritizing listening to avoid this issue.
-
-We recommend disabling subtitles if you don't need them.
-For those who need them,
-enable them only when you don't understand something.
-Keeping them visible creates a hindrance,
-and you can't help but read the subs even if it's unintentional.
-It's [difficult to ignore](en-and-ja-subs-at-the-same-time.html) them completely.
-
-So,
-regardless of your current skill level,
-when we [divide our study time](how-should-i-divide-my-study-time.html),
-watching something with TL subs counts toward your reading time.
+Итак,
+каким бы ни был ваш уровень владения языком,
+когда вы [распределяете время занятий](how-should-i-divide-my-study-time.html),
+просмотр с субтитрами на изучаемом языке (target language, TL) входит во время, отведённое на чтение.
