@@ -1,99 +1,92 @@
 ---
-title: Japanese locale
+title: "Японская локаль"
 date: 1657735823
-tags: ['guide']
+tags: ["guide"]
 position: [11]
+updated: "06 December 2026"
 ---
 
-<div class="translation-note">
-
-**Примечание:** Обратите внимание, что эта статья ещё не переведена полностью.
-Если вы хотите помочь, [присоединяйтесь к нашему сообществу](join-our-community.html)
-и [создайте pull request на GitHub](https://github.com/tatsumoto-ren/tatsumoto-ren.github.io).
-
-</div>
-
-A [Locale](https://wiki.archlinux.org/title/Locale)
-is a set of information that most programs use
-for determining country and language specific settings.
-Since you're learning Japanese,
-generate and enable the Japanese locale on your system.
+[Локаль](https://wiki.archlinux.org/title/Locale) (locale)
+содержит данные, по которым большинство программ
+выбирает настройки для конкретной страны и языка.
+Поскольку вы изучаете японский,
+сгенерируйте и включите японскую локаль в своей системе.
 
 ****
 
-## Importance
+## Зачем настраивать локаль
 
-Setting up locale is a prerequisite to:
+Локаль нужно настроить, чтобы:
 
-* [Typing in Japanese](how-to-type-in-japanese.html).
-* Installing and displaying [Japanese fonts](japanese-fonts.html).
+* [печатать по-японски](how-to-type-in-japanese.html);
+* установить [японские шрифты](japanese-fonts.html), чтобы текст на японском отображался правильно.
 
-Thus, this article comes first.
+Поэтому эта статья идёт первой.
 
-The instructions are intended for systemd.
-If you happen to have a different init system,
-you may have to perform different commands or edit different files.
-Consult [Gentoo Wiki](https://wiki.gentoo.org/wiki/Localization/Guide) or a similar resource.
+Инструкция рассчитана на systemd.
+Если вы используете другую систему инициализации (init system),
+возможно, вам придётся выполнить другие команды или изменить другие файлы.
+Обратитесь к [Gentoo Wiki](https://wiki.gentoo.org/wiki/Localization/Guide) или аналогичному ресурсу.
 
-## Instructions
+## Как настроить системную локаль
 
-Uncomment the languages you use in `/etc/locale.gen`
-by removing the `#`s from their corresponding lines.
-If the file is empty, you have to add the languages yourself.
-At least English and Japanese should be enabled.
-See the example below.
+В файле `/etc/locale.gen` раскомментируйте строки для языков, которыми вы пользуетесь:
+удалите знак `#` в начале каждой из этих строк.
+Если файл пуст, добавьте строки для нужных языков самостоятельно.
+Включите как минимум английский и японский.
+Вот как это выглядит:
 
 ```
 en_US.UTF-8 UTF-8
 ja_JP.UTF-8 UTF-8
 ```
 
-Don't forget to enable other languages you want to use.
+Не забудьте включить и другие языки, которыми собираетесь пользоваться.
 
-Then save the file and regenerate the locale.
+Затем сохраните файл и заново сгенерируйте локали.
 
 ```
 $ sudo locale-gen
 ```
 
-Finally, edit `/etc/locale.conf` and set the system locale.
-It doesn't have to be set to Japanese.
+Наконец, укажите системную локаль в файле `/etc/locale.conf`.
+Необязательно выбирать японскую.
 
 ```
 LANG=en_US.UTF-8
 ```
 
-If you set your system locale to Japanese, the system logs will also be in Japanese.
-This is not convenient because sometimes we need to search the web for a system error, for example.
-For such searches, English works best.
-If you want to set your computer to Japanese,
-do it for a local user instead of the whole system.
+Если выбрать японскую системную локаль, сообщения в системных журналах тоже будут на японском.
+Это неудобно, когда, например, нужно найти в интернете информацию о системной ошибке.
+Искать по тексту ошибки лучше всего на английском.
+Если вы хотите пользоваться компьютером на японском,
+измените язык только для своей учётной записи, а не для всей системы.
 
-## Change local language
+## Как изменить язык для одного пользователя
 
-**Note:** This step is for people who know at least some Japanese and can read it.
+**Примечание:** этот шаг для тех, кто уже немного знает японский и умеет на нём читать.
 
-Create or edit `~/.config/locale.conf`.
+Откройте файл `~/.config/locale.conf` для редактирования или создайте его, если он ещё не существует.
 
 ```
 LANG=ja_JP.UTF-8
 ```
 
-Set `LANG` for your shell as well,
-by [editing environment variables](how-do-i-change-an-environment-variable.html).
-Add the following line:
+Задайте `LANG` и для своей командной оболочки,
+изменив её [переменные окружения](how-do-i-change-an-environment-variable.html).
+Добавьте следующую строку:
 
 ```
 export LANG=ja_JP.UTF-8
 ```
 
-If you are using a desktop environment, such as `GNOME` or `KDE`,
-its language settings may be overriding the settings in `locale.conf`.
-You have to change language via the GUI menus.
+Если вы используете среду рабочего стола (desktop environment), например `GNOME` или `KDE`,
+она может брать язык из своих настроек, а не из `locale.conf`.
+Тогда выберите нужный язык в меню настроек (GUI).
 
-## See also
+## См. также
 
-Since this is a very low-level topic,
-the steps for your system may differ.
-On this page I mentioned what I did for my system running vanilla Arch Linux.
-Read Arch Wiki and Gentoo Wiki for further explanations.
+Поскольку речь идёт о низкоуровневых настройках,
+в вашей системе порядок действий может отличаться.
+Здесь я описал, как настраивал локаль у себя в обычном Arch Linux.
+Подробнее об этом можно прочитать в ArchWiki и Gentoo Wiki.
