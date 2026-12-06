@@ -1,35 +1,33 @@
 ---
-title: Given that reading can harm pronunciation, when is the ideal time to become an avid reader?
+title: "Если чтение может навредить произношению, когда лучше начинать много читать?"
 date: 1672179059
-tags: ['faq', 'guide']
+tags: ["faq", "guide"]
 position: [-9945, 70]
+updated: "06 December 2026"
 ---
 
-<div class="translation-note">
+На мой взгляд, если вы хотите, чтобы ваше произношение было как у носителя языка,
+лучше начинать читать как можно позже.
+Чем позже вы начнёте читать,
+тем больше выиграете в произношении, но тем медленнее будете продвигаться и осваивать письменность.
+Если вам важно хорошее произношение,
+я рекомендую начинать читать романы примерно через год.
+Если ждать дольше, дополнительная польза, скорее всего, будет всё меньше,
+но можно подождать, если вы не любите читать
+или действительно стремитесь к идеальному произношению.
 
-**Примечание:** Обратите внимание, что эта статья ещё не переведена полностью.
-Если вы хотите помочь, [присоединяйтесь к нашему сообществу](join-our-community.html)
-и [создайте pull request на GitHub](https://github.com/tatsumoto-ren/tatsumoto-ren.github.io).
+Для некоторых произношение не так важно,
+и в таком случае можно с самого начала сосредоточиться на чтении.
+Конечно,
+новичку будет трудно читать романы,
+если до этого он мало времени уделял иммерсии (immersion).
 
-</div>
-
-I find that for people who want to have a native accent
-ideally it should be as late as possible.
-Depending on when you start reading,
-you trade faster progress and literacy for better pronunciation.
-If you want to have a good accent,
-I recommend getting into reading novels after about a year.
-Waiting longer is likely to give diminishing returns,
-but go for it if you don't like reading,
-or if you strive for perfect pronunciation.
-
-Some people don't really care about their pronunciation
-in which case they might focus on reading right from the beginning.
-Of course reading novels will be difficult for beginners
-unless they immerse a lot before they become readers.
-
-And of course you can improve your pronunciation later.
-To do that you'll have to go through a period where
-you focus on listening instead of reading,
-deliberately practice your pronunciation by doing imitation excercies,
-etc.
+Разумеется,
+поработать над произношением можно и позже.
+Для этого
+вам на какое-то время придётся изменить распорядок:
+больше слушать и меньше читать.
+Кроме того, нужно отдельно тренировать произношение с помощью **упражнений на подражание** (imitation exercises).
+Выберите фразу из записи речи носителя и внимательно послушайте, как он её произносит.
+Затем запишите ту же фразу в своём исполнении, стараясь повторить звуки, ритм и питч-акцент (pitch accent).
+Прослушайте обе записи одну за другой и постарайтесь уловить различия.
