@@ -1,42 +1,40 @@
 ---
-title: Thoughts on reading before listening?
+title: "Что вы думаете о том, чтобы начать с чтения, а не со слушания?"
 date: 1666824716
-tags: ['faq', 'guide']
+tags: ["faq", "guide"]
 position: [-9947, 61]
+updated: "06 December 2026"
 ---
 
-<div class="translation-note">
+Чтение даёт очень многое, но оно [может вам навредить](early-output-or-reading-ahead-of-listening.html),
+если вы пока плохо различаете звуки языка на слух.
+Если бы я начинал сейчас,
+то в первый год свёл бы чтение к минимуму.
 
-**Примечание:** Обратите внимание, что эта статья ещё не переведена полностью.
-Если вы хотите помочь, [присоединяйтесь к нашему сообществу](join-our-community.html)
-и [создайте pull request на GitHub](https://github.com/tatsumoto-ren/tatsumoto-ren.github.io).
+В этом руководстве
+мы стараемся соблюдать баланс между слушанием и чтением,
+чтобы вы могли быстрее продвигаться в языке не в ущерб пониманию речи на слух.
+В первый год мы рекомендуем **избегать чтения**,
+чтобы дать себе время научиться хорошо понимать речь на слух.
+В этот период
+активная иммерсия (active immersion) состоит в основном из просмотра аниме, дорам, фильмов и тому подобного.
+Из просмотренных видео можно извлечь звуковые дорожки
+и слушать их снова во время [пассивной иммерсии](passive-listening.html) (passive immersion),
+чтобы проводить за слушанием как можно больше времени.
 
-</div>
+Чтобы пополнять словарный запас, всё же нужно немного читать.
+Мы пользуемся субтитрами на изучаемом языке (target-language subtitles), чтобы искать незнакомые слова в словаре,
+но большую часть времени при просмотре субтитры лучше держать выключенными или скрытыми.
+Для запоминания слов мы также используем текстовые карточки (text-based flashcards),
+поскольку карточки со звуком на лицевой стороне (audio-based flashcards)
+[не очень хорошо подходят](discussing-various-card-templates.html#audio-based-cards) для этой цели.
+Если слушать речь на изучаемом языке как можно больше,
+в идеале **всё время**,
+можно свести к минимуму вред от преждевременного чтения (premature reading).
 
-Reading is very powerful, but it [harms you](early-output-or-reading-ahead-of-listening.html)
-if you don't have enough phonetic awareness.
-If I were starting today, I would keep reading at a minimum for the first year.
-
-In this guide we try to balance listening and reading
-to accelerate progress
-without sacrificing listening abilities too much.
-It is recommended to **avoid reading** for the first year
-in order to allow listening abilities to mature.
-Therefore, active immersion mainly consists of watching anime, dramas, movies, etc.
-Afterwards audio tracks are extracted from the video files
-and reused for [passive immersion](passive-listening.html).
-
-A limited amount of reading is necessary to grow one's vocabulary.
-Target language subtitles are used to look up unknown words,
-but are best kept disabled, hidden for the most part of the playback.
-Text-based flashcards are used to aid in memorization
-since audio-based flashcards don't work very well.
-By listening to the language as much as possible, preferably **all the time**,
-the adverse effects of premature reading are minimized.
-
-What's more,
-by reading subtitles and reviewing text-based flashcards in the SRS
-one can learn kanji
-and prime themselves for reading real texts later on.
-In Japanese literacy is impossible without knowing kanji,
-and we have to address that.
+Кроме того,
+чтение субтитров и повторение текстовых карточек в системе интервальных повторений (spaced repetition system, SRS)
+помогают освоить кандзи и подготовиться к чтению настоящих текстов.
+По-японски
+невозможно научиться читать и писать без знания кандзи,
+и это нужно учитывать.
