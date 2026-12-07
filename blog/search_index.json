@@ -4109,24 +4109,6 @@
     "parent":"Why should I avoid Discord, Reddit, 4chan, etc.?"
   },
   {
-    "title":"Is the technique of \"laddering\" helpful when learning a new language?",
-    "tags":[
-      "faq"
-    ],
-    "body":"Laddering is when you learn a new language by using resources in the previous language you have studied. For example, when you use your second language (L2) to learn your third language (L3) instead of using your native language to learn any new language. Khatz talked about laddering on the old AJATT site. That's how I learned Japanese. I exclusively used resources in my L2 (English). If you have learned English as a foreign language, and you want to learn Japanese, you should definitely use English resources to do that. English has many good resources for learning languages. I wouldn't recommend using your L2 just because it's your L2. Use the language that has the best resources. Usually, but not necessarily, it's the closest language to your target language (TL). For example, you can use Korean resources to learn Japanese or Russian resources to learn Ukrainian, assuming you know those languages of course. The idea is that the closer a language is to the target language, the more accurate it can be at describing the target language. Another point is that if you keep using L2 resources for the sake of laddering, it will slow you down. The best way to learn any language is by using resources made in the language itself. Go monolingual as soon as possible by switching to resources and dictionaries made for native speakers of the target language. Until you go monolingual, when looking up a word, reading bilingual definitions in several languages will give you a much better understanding than reading a dictionary in just one language because in each language there will be a slightly different translation of the word. When you fuse all the angles together, you get a more comprehensive view of the word. Laddering is often presented as a tool for maintaining your L2, but it does a very poor job of doing so. The only time you are going to be contacting your L2 is when you look up a word, and when you read a grammar guide. When you're learning a language through input, all your time is spent immersing, you're not spending that much time with the base language. After you go monolingual, you completely stop getting exposure to the L2. To summarize, when applied literally, laddering is rarely helpful unless your L2 is closer to your L3 than your native language. It is more helpful to use all your languages to find the best resources.",
-    "url":"what-is-your-opinion-on-laddering.html",
-    "date":"2022-10-26"
-  },
-  {
-    "title":"What Japanese documentaries do you recommend?",
-    "tags":[
-      "faq"
-    ],
-    "body":"See Documentaries.",
-    "url":"what-japanese-documentaries-do-you-recommend.html",
-    "date":"2022-10-26"
-  },
-  {
     "title":"What do you think of \"animecards\" (high quality vocab cards)?",
     "tags":[
       "faq"
@@ -4181,6 +4163,15 @@
     "date":"2022-10-26"
   },
   {
+    "title":"What is the カ゚ symbol I see in dictionaries?",
+    "tags":[
+      "faq"
+    ],
+    "body":"See this page. This is called 鼻濁音.",
+    "url":"what-is-the-gna-symbol-i-see-in-dictionaries.html",
+    "date":"2022-10-26"
+  },
+  {
     "title":"What is the minimum to maintain fluency?",
     "tags":[
       "faq"
@@ -4190,12 +4181,21 @@
     "date":"2022-10-26"
   },
   {
-    "title":"What is the カ゚ symbol I see in dictionaries?",
+    "title":"Is the technique of \"laddering\" helpful when learning a new language?",
     "tags":[
       "faq"
     ],
-    "body":"See this page. This is called 鼻濁音.",
-    "url":"what-is-the-gna-symbol-i-see-in-dictionaries.html",
+    "body":"Laddering is when you learn a new language by using resources in the previous language you have studied. For example, when you use your second language (L2) to learn your third language (L3) instead of using your native language to learn any new language. Khatz talked about laddering on the old AJATT site. That's how I learned Japanese. I exclusively used resources in my L2 (English). If you have learned English as a foreign language, and you want to learn Japanese, you should definitely use English resources to do that. English has many good resources for learning languages. I wouldn't recommend using your L2 just because it's your L2. Use the language that has the best resources. Usually, but not necessarily, it's the closest language to your target language (TL). For example, you can use Korean resources to learn Japanese or Russian resources to learn Ukrainian, assuming you know those languages of course. The idea is that the closer a language is to the target language, the more accurate it can be at describing the target language. Another point is that if you keep using L2 resources for the sake of laddering, it will slow you down. The best way to learn any language is by using resources made in the language itself. Go monolingual as soon as possible by switching to resources and dictionaries made for native speakers of the target language. Until you go monolingual, when looking up a word, reading bilingual definitions in several languages will give you a much better understanding than reading a dictionary in just one language because in each language there will be a slightly different translation of the word. When you fuse all the angles together, you get a more comprehensive view of the word. Laddering is often presented as a tool for maintaining your L2, but it does a very poor job of doing so. The only time you are going to be contacting your L2 is when you look up a word, and when you read a grammar guide. When you're learning a language through input, all your time is spent immersing, you're not spending that much time with the base language. After you go monolingual, you completely stop getting exposure to the L2. To summarize, when applied literally, laddering is rarely helpful unless your L2 is closer to your L3 than your native language. It is more helpful to use all your languages to find the best resources.",
+    "url":"what-is-your-opinion-on-laddering.html",
+    "date":"2022-10-26"
+  },
+  {
+    "title":"What Japanese documentaries do you recommend?",
+    "tags":[
+      "faq"
+    ],
+    "body":"See Documentaries.",
+    "url":"what-japanese-documentaries-do-you-recommend.html",
     "date":"2022-10-26"
   },
   {
@@ -4224,6 +4224,15 @@
     ],
     "body":"Fluency is when you understand at least 98% of your immersion. For example, a typical episode of anime contains 300-400 lines of dialogue. If you watch the episode and encounter only 7-8 or less unknown words, you can call yourself fluent. Your level of comprehension depends on the domain of interest. If you are not a mathematician, watching a lecture on mathematics may result in a lower percentage of understanding of the material, until you learn what you don't know. But, if you have a near-perfect comprehension of everyday speech, anime and dramas, comic books, then that is considered fluent. In other words, fluency means being comfortable living your life completely immersed in another language.",
     "url":"whats-fluency.html",
+    "date":"2022-10-26"
+  },
+  {
+    "title":"What are your current thoughts on removing cards once they pass a certain interval?",
+    "tags":[
+      "faq"
+    ],
+    "body":"The idea of removing (or suspending) cards once they reach a certain interval is harmful, especially if the interval is relatively short. Once you delete a card, you can't be sure that you will be able retrieve the information when you need it. I would speculate that this idea was born in an attempt to lower the review load caused by using sentence cards. Sentence cards take longer to review compared to other card types. In order to lower review load people suspend older cards and only spend time on relatively young cards. Instead of sentence cards I recommend using targeted sentence cards because they allow you to take shortcuts and review faster. It's alright to suspend or delete cards once they reach obscene intervals like 10-15 years. To find such cards, you can open the Anki Browser and type prop:ivl>3650. The number 3650 corresponds to card's interval in days. For more details see Card retirement. Several Anki add-ons have been created to retire old cards automatically. They interfere with Anki's scheduler and have been reported corrupting users' Anki profiles.",
+    "url":"thoughts-on-removing-cards-once-they-pass-a-certain-interval.html",
     "date":"2022-10-26"
   },
   {
@@ -4270,15 +4279,6 @@
     ],
     "body":"TL,DR: Instead of Wanikani do this. WaniKani is inspired by Remembering the Kanji. Similarly to RTK, in WaniKani kanji are presented in an efficient order, and mnemonics are employed to aid memorization. The pros end here. Let's list the cons. The mnemonics are pre-made. WaniKani doesn't let you write your own stories. Other systems like KanjiDamage use prebuilt mnemonics as well, but while you're going through a KanjiDamage deck, you can change them to your own personal, vivid mnemonics if the ones given to you are not sticking or you simply don't like the stories. RTK encourages you to create your own mnemonics. Personal mnemonic visualizations tend to improve learning and recall compared to premade ones. It forces you to use it's personal built-in SRS. The fact that you can't use Anki with WaniKani is a huge downside. Note that on the Internet you can find third-party Anki decks ripped from WaniKani. If you want to try WaniKani, download them instead of using the site and paying for it. They should be easy to found on AnkiWeb or other places. It's a paid service. It costs money. It also means that if you want to keep reviewing so that you don't forget what you've already learned then you have to keep paying which is pretty lame. Learning Japanese from the zero to fluency without spending any money is the main idea that stands at the core of our method and this site. I cannot approve of things that contradict it. It makes you learn isolated kanji readings and vocab out of context. Learning a bunch of similar information at the same time out of context is a recipe for memory interference. WaniKani users end up being unable to read kanji with multiple readings. On top of that, this sort of knowledge is impractical because in Japanese kanji are always used to write words. You either know in advance how to read an entire word or you can never guess with 100% certainty based on readings learned out of context. If you decide to learn kanji out of context, it is more efficient to create a mental dictionary entry for each character by only learning its meaning so that extensive knowledge of readings and meanings can then be easily gained intuitively through context. WaniKani's built-in SRS never has you write out kanji from memory, it only has you recall the meaning given the kanji. Anki lets you easily create production cards to train writing out kanji if you wish to do so. You are forced to go through WaniKani at a snail's pace. Apparently if you learn as fast as the WaniKani system lets you it will take you around 18 months to get through the most common 2,000 kanji. On the other hand, it takes less than 3 months to get through KanjiDamage or Remembering The Kanji. Isolated kanji study is outdated. Today there's the JP1K method which is built around the idea of learning Japanese words from the beginning. When studying kanji out of context you have to learn English keywords, and that's never going to be as efficient as learning words.",
     "url":"what-are-the-downsides-of-using-wanikani.html",
-    "date":"2022-10-26"
-  },
-  {
-    "title":"What are your current thoughts on removing cards once they pass a certain interval?",
-    "tags":[
-      "faq"
-    ],
-    "body":"The idea of removing (or suspending) cards once they reach a certain interval is harmful, especially if the interval is relatively short. Once you delete a card, you can't be sure that you will be able retrieve the information when you need it. I would speculate that this idea was born in an attempt to lower the review load caused by using sentence cards. Sentence cards take longer to review compared to other card types. In order to lower review load people suspend older cards and only spend time on relatively young cards. Instead of sentence cards I recommend using targeted sentence cards because they allow you to take shortcuts and review faster. It's alright to suspend or delete cards once they reach obscene intervals like 10-15 years. To find such cards, you can open the Anki Browser and type prop:ivl>3650. The number 3650 corresponds to card's interval in days. For more details see Card retirement. Several Anki add-ons have been created to retire old cards automatically. They interfere with Anki's scheduler and have been reported corrupting users' Anki profiles.",
-    "url":"thoughts-on-removing-cards-once-they-pass-a-certain-interval.html",
     "date":"2022-10-26"
   },
   {
