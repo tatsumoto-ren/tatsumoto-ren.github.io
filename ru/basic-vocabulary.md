@@ -1,8 +1,9 @@
 ---
-title: Basic Vocabulary
+title: "Basic Vocabulary"
 date: 1612117335
-tags: [guide, vocab]
+tags: ["guide", "vocab"]
 position: [28, 0]
+updated: "08 December 2026"
 ---
 
 <div class="translation-note">
@@ -228,7 +229,7 @@ the number of **sentences you understood** divided by the **total number of sent
 
 You should!
 No premade deck can replace mining your own sentences.
-In fact, the [example mining deck](setting-up-anki.html#import-an-example-mining-deck)
+In fact, the [example mining deck](setting-up-anki.html#import-obraztsa-kolody-dlia-maininga)
 introduced earlier contains a few dozen example targeted sentence cards
 to show you how your deck should look like.
 

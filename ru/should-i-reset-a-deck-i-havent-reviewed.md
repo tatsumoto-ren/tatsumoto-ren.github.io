@@ -1,7 +1,8 @@
 ---
-title: I have a deck I haven't reviewed for a whole year. Should I reset it?
+title: "I have a deck I haven't reviewed for a whole year. Should I reset it?"
 date: 1683469270
-tags: ['faq']
+tags: ["faq"]
+updated: "08 December 2026"
 ---
 
 <div class="translation-note">
@@ -22,7 +23,7 @@ Instead, I suggest reviewing the overdue cards.
 If you select the deck and review the overdue cards,
 the cards you still remember will increase their intervals significantly,
 while the forgotten cards will not lose their intervals completely,
-as long as you have [new interval](setting-up-anki.html#new-interval) set to a value greater than `0`.
+as long as you have [new interval](setting-up-anki.html#novyi-interval) set to a value greater than `0`.
 In the end, this approach will require you to review fewer cards than if you started from scratch.
 
 By contrast,

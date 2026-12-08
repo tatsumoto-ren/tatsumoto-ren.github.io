@@ -1,8 +1,9 @@
 ---
-title: When and how to go about dropping the SRS?
+title: "When and how to go about dropping the SRS?"
 date: 1666824719
-tags: ['faq', 'anki']
+tags: ["faq", "anki"]
 position: -9927
+updated: "08 December 2026"
 ---
 
 <div class="translation-note">
@@ -43,4 +44,4 @@ where your vocabulary is large enough that
 it becomes challenging to find unknown words.
 Reaching this point helps you naturally reduce the number of new cards you add per day.
 You can also reduce the number of new cards you learn each day to a certain number
-[in Anki's settings](setting-up-anki.html#new-cards-day).
+[in Anki's settings](setting-up-anki.html#novykh-kartochek-v-den-new-cards-day).

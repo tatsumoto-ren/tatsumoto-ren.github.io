@@ -3,7 +3,7 @@ title: "Writing Japanese"
 date: 1615918788
 tags: ["guide"]
 position: [60]
-updated: "05 July 2026"
+updated: "08 December 2026"
 ---
 
 <div class="translation-note">
@@ -125,7 +125,7 @@ Making mnemonics might be helpful but is totally optional.
 Feel free to use this note type for your own sentence cards.
 
 <p align="center">
-<a class="download_button" href="setting-up-anki.html#import-an-example-mining-deck">Download</a>
+<a class="download_button" href="setting-up-anki.html#import-obraztsa-kolody-dlia-maininga">Download</a>
 </p>
 
 As with kana cards, if you could produce a word
@@ -159,7 +159,7 @@ is:review "note:Japanese sentences" card:Recognition VocabKanji:*鬱*
 ```
 
 This search query assumes you're using our
-[Japanese sentences Note Type](setting-up-anki.html#import-an-example-mining-deck).
+[Japanese sentences Note Type](setting-up-anki.html#import-obraztsa-kolody-dlia-maininga).
 If not, replace `note:NoteTypeName` with your Note Type
 and `VocabKanji:*kanji*` with the name of your Vocabulary field.
 `is:review` means that you're searching for cards that have graduated before.

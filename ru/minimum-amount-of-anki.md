@@ -1,8 +1,9 @@
 ---
-title: Is there a "bare minimum" amount of Anki you would recommend to people who hate Anki?
+title: "Is there a \"bare minimum\" amount of Anki you would recommend to people who hate Anki?"
 date: 1670027798
-tags: ['faq', 'anki']
+tags: ["faq", "anki"]
 position: -9970
+updated: "08 December 2026"
 ---
 
 <div class="translation-note">
@@ -39,10 +40,10 @@ On this site you can find my recommended settings.
 
 * Reduce the penalty for failing cards.
   By default, if you fail a card, its interval gets reset after you relearn it.
-  If you set [New Interval](setting-up-anki.html#new-interval) to 50% instead,
+  If you set [New Interval](setting-up-anki.html#novyi-interval) to 50% instead,
   failing a card won't be that big of a deal.
-* Change [Starting ease](setting-up-anki.html#starting-ease)
-  and [Interval modifier](setting-up-anki.html#interval-modifier)
+* Change [Starting ease](setting-up-anki.html#nachalnaia-liogkost-starting-ease)
+  and [Interval modifier](setting-up-anki.html#modifikator-intervala)
   in order to fix Ease factors and prevent them from reducing after a lapse.
 * Don't do too many new cards a day.
   Often people learn a gorillion cards a day,

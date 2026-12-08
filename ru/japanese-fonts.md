@@ -1,8 +1,9 @@
 ---
-title: Japanese fonts
+title: "Japanese fonts"
 date: 1624216840
-tags: [guide]
+tags: ["guide"]
 position: [16]
+updated: "08 December 2026"
 ---
 
 <div class="translation-note">
@@ -257,7 +258,7 @@ It is to let you have the same fonts on all your devices
 without the need to install them on each device separately.
 
 The
-[recommended example deck](setting-up-anki.html#import-an-example-mining-deck)
+[recommended example deck](setting-up-anki.html#import-obraztsa-kolody-dlia-maininga)
 comes with built-in Japanese fonts, no additional action is needed.
 If you wish to use a different deck, follow the steps below.
 

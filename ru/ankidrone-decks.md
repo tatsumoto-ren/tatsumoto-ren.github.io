@@ -1,8 +1,9 @@
 ---
-title: Ankidrone Anki Decks
+title: "Ankidrone Anki Decks"
 date: 1723505098
-filename: ankidrone-decks
-tags: ['decks']
+filename: "ankidrone-decks"
+tags: ["decks"]
+updated: "08 December 2026"
 ---
 
 <div class="translation-note">
@@ -49,7 +50,7 @@ filling it with sentences you encounter while immersing in Japanese.
 This process is known as [sentence mining](sentence-mining.html).
 To start your mining deck
 and understand the desired card format,
-download [the examples](setting-up-anki.html#import-an-example-mining-deck).
+download [the examples](setting-up-anki.html#import-obraztsa-kolody-dlia-maininga).
 
 ## Vocabulary
 

@@ -4761,7 +4761,7 @@
       "anki",
       "guide"
     ],
-    "body":"В этом руководстве мы будем пользоваться Anki, чтобы запоминать материал на изучаемом языке (target language). Разберёмся, как работает программа. Занятия в Anki состоят из трёх частей: Создание заметок (notes). Изучение новых карточек (cards). Повторение ранее изученных карточек. В Anki важно различать заметки и карточки. Вы создаёте заметки, но изучаете карточки. Заметка объединяет несколько полей со связанной информацией. Например, в заметке для японского слова можно отвести отдельные поля под само слово, его чтение и определение. Карточка состоит из вопроса и ответа. Когда вы создаёте заметку, Anki автоматически формирует из её полей одну или несколько карточек. Шаблон карточки (card template) определяет, как она выглядит, какие поля на ней видны и как они расположены. У каждой карточки две стороны. На лицевой стороне вы видите вопрос, а на обратной можете проверить ответ. При изучении языка на лицевую сторону обычно помещают иностранное слово, фразу или предложение. На обратной стороне указывают значение. Новыми в Anki считаются карточки, к изучению которых вы ещё не приступили. Карточка может оставаться новой сколько угодно. Вы сами выбираете, сколько новых карточек изучать в день. Когда вы заканчиваете изучать карточку, она выходит из этапа изучения (graduates) и становится карточкой для повторения (review card). Через некоторое время её нужно будет повторить. И при изучении новых карточек, и при повторении знакомых вы проверяете себя: Anki показывает вам лицевую сторону карточки. Вы пытаетесь вспомнить ответ, а затем открываете обратную сторону. Вы сверяете свой ответ с тем, что написано на карточке. По запросу Anki вы отмечаете, удалось ли вам вспомнить ответ. По вашей оценке Anki рассчитывает, когда снова показать карточку. Разберёмся, как Anki назначает сроки повторения. Сначала вы создаёте заметку, и Anki формирует карточку. Когда вы её изучите, Anki назначит начальный интервал до повторения. По умолчанию он равен одному дню. Когда интервал закончится, наступит срок повторения. Если вы отметите в Anki, что вспомнили ответ, повторение будет считаться успешным. Каждый раз, когда вы успешно отвечаете после окончания интервала, следующий интервал увеличивается. В классическом алгоритме Anki интервал растёт так: New interval = Old interval * Ease factor * Interval modifier Ease factor (коэффициент лёгкости) у каждой карточки свой. По умолчанию он равен 2,5. Interval modifier (модификатор интервала) действует на всю колоду или сразу на несколько колод. По умолчанию он равен 1. Чтобы получить новый интервал (New interval), предыдущий интервал (Old interval) умножают на оба коэффициента. Если при каждом повторении одной и той же карточки вы выбираете «Хорошо», интервал растёт примерно так: 1 день, 3 дня, 8 дней, 20 дней и так далее. В настройках можно изменить модификатор интервала, начальный коэффициент лёгкости, начальный интервал и другие параметры. Если вы забыли ответ, карточка попадает в очередь повторного изучения (relearn queue). Когда вы выучите её заново, интервал уменьшится или сбросится в зависимости от настроек. Каждый день Anki формирует очередь карточек для повторения. В неё попадают все карточки, срок повторения которых наступает сегодня или уже прошёл. Важно повторять карточки вовремя, иначе вы забудете выученное. Как видите, этот алгоритм не пытается предсказать или угадать, когда вы забудете ответ. Он просто раз за разом умножает интервал карточки. Алгоритм прост, но работает хорошо. Встроенный сервис Anki позволяет синхронизировать карточки между устройствами. Например, дома вы можете заниматься за компьютером, а вне дома пользоваться телефоном. Чтобы лучше разобраться в Anki, советую прочитать раздел Getting Started в руководстве пользователя.",
+    "body":"В этом руководстве мы будем пользоваться Anki, чтобы запоминать материал на изучаемом языке (target language). Разберёмся, как работает программа. Занятия в Anki состоят из трёх частей: Создание записей (notes). Изучение новых карточек (cards). Повторение ранее изученных карточек. В Anki важно различать записи и карточки. Вы создаёте записи, но изучаете карточки. Запись объединяет несколько полей со связанной информацией. Например, в записи для японского слова можно отвести отдельные поля под само слово, его чтение и определение. Карточка состоит из вопроса и ответа. Когда вы создаёте запись, Anki автоматически формирует из её полей одну или несколько карточек. Шаблон карточки (card template) определяет, как она выглядит, какие поля на ней видны и как они расположены. У каждой карточки две стороны. На лицевой стороне вы видите вопрос, а на обратной можете проверить ответ. При изучении языка на лицевую сторону обычно помещают иностранное слово, фразу или предложение. На обратной стороне указывают значение. Новыми в Anki считаются карточки, к изучению которых вы ещё не приступили. Карточка может оставаться новой сколько угодно. Вы сами выбираете, сколько новых карточек изучать в день. Когда вы заканчиваете изучать карточку, она выходит из этапа изучения (graduates) и переходит в категорию «Повторяемые» (review card). Через некоторое время её нужно будет повторить. И при изучении новых карточек, и при повторении знакомых вы проверяете себя: Anki показывает вам лицевую сторону карточки. Вы пытаетесь вспомнить ответ, а затем открываете обратную сторону. Вы сверяете свой ответ с тем, что написано на карточке. По запросу Anki вы отмечаете, удалось ли вам вспомнить ответ. По вашей оценке Anki рассчитывает, когда снова показать карточку. Разберёмся, как Anki назначает сроки повторения. Сначала вы создаёте запись, и Anki формирует карточку. Когда вы её изучите, Anki назначит начальный интервал до повторения. По умолчанию он равен одному дню. Когда интервал закончится, наступит срок повторения. Если вы отметите в Anki, что вспомнили ответ, повторение будет считаться успешным. Каждый раз, когда вы успешно отвечаете после окончания интервала, следующий интервал увеличивается. В классическом алгоритме Anki интервал растёт так: New interval = Old interval * Ease factor * Interval modifier У каждой карточки свой множитель лёгкости (Ease factor). По умолчанию он равен 2,5. «Модификатор интервала» (Interval modifier) действует на всю колоду или сразу на несколько колод. По умолчанию он равен 1. Чтобы получить новый интервал (New interval), предыдущий интервал (Old interval) умножают на оба коэффициента. Если при каждом повторении одной и той же карточки вы выбираете «Хорошо» (Good), интервал растёт примерно так: 1 день, 3 дня, 8 дней, 20 дней и так далее. В параметрах колоды можно изменить модификатор интервала, «Начальную лёгкость» (Starting ease), «Интервал перевода» (Graduating interval) и другие параметры. Если вы забыли ответ, карточка попадает в очередь переучиваемых карточек (relearn queue). Когда вы выучите её заново, интервал уменьшится или сбросится в зависимости от настроек. Каждый день Anki формирует очередь карточек для повторения. В неё попадают все карточки, срок повторения которых наступает сегодня или уже прошёл. Важно повторять карточки вовремя, иначе вы забудете выученное. Как видите, этот алгоритм не пытается предсказать или угадать, когда вы забудете ответ. Он просто раз за разом умножает интервал карточки. Алгоритм прост, но работает хорошо. Встроенный сервис Anki позволяет синхронизировать карточки между устройствами. Например, дома вы можете заниматься за компьютером, а вне дома пользоваться телефоном. Чтобы лучше разобраться в Anki, советую прочитать раздел Getting Started в руководстве пользователя.",
     "url":"how-anki-works.html",
     "date":"2022-06-13"
   },
@@ -9560,274 +9560,284 @@
     "parent":"Useful Anki add-ons for Japanese"
   },
   {
-    "title":"Setting up Anki",
+    "title":"Настройка Anki",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"Примечание: Обратите внимание, что эта статья ещё не переведена полностью. Если вы хотите помочь, присоединяйтесь к нашему сообществу и создайте pull request на GitHub. Anki is a Spaced repetition system (SRS), a program which allows you to create, manage and review flashcards. Many language learners find Anki useful to quickly memorize (front-load) core vocabulary of their target language (TL), as well as help them remember new material later. One of the downsides of Anki is that it can be a little difficult to learn how to use. Depending on how you use it, you can either greatly decrease your time spent studying or make using Anki a living hell for yourself. If you find yourself confused about how Anki works, it is recommended that you read the Anki manual. However, because it's highly detailed and technical, the bulk of this article will focus on explaining the most useful Anki settings to help you get things up and running as quickly as possible.",
+    "body":"Anki относится к системам интервальных повторений (spaced repetition system, SRS). В этой программе можно создавать, упорядочивать и повторять карточки (flashcards). Многим Anki помогает за короткое время заранее выучить (front-load) базовую лексику изучаемого языка (target language, TL), а в дальнейшем запоминать новый материал. У Anki есть недостаток: освоить её бывает немного трудно. В зависимости от того, как вы ею пользуетесь, можно либо заметно сократить время занятий, либо превратить работу с Anki в сущий ад. Если вы не понимаете, как устроена программа, советую прочитать руководство Anki. Но руководство подробное и в нём много технических деталей, поэтому большую часть статьи я посвящу самым полезным настройкам Anki, чтобы вы могли как можно скорее приступить к делу.",
     "url":"setting-up-anki.html",
     "date":"2020-12-28"
   },
   {
-    "title":"Installation",
+    "title":"Установка",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"There are several ways to install Anki. Using your distribution's package manager (pacman, apt, dnf, etc.). Using pipx, a software installer for Python programs. By downloading a release from the official website. The first method guarantees that you'll have the right dependencies installed, but you may get an old version of Anki. Distro maintainers are not very good at keeping Anki up-to-date, although on rolling release GNU distributions this is not as noticeable. The second method guarantees that you get the latest version, but you need to make sure you have all the dependencies installed. And the third method is for operating systems that don't have package managers. Please don't install Anki via FlatPak, Snap packages or other non-native package managers. People have been reporting various problems connected to these installation methods. If you are running Wayland, please upgrade to X11 (XLibre) to avoid possible issues.",
-    "url":"setting-up-anki.html#installation",
-    "parent":"Setting up Anki"
+    "body":"Установить Anki можно несколькими способами: Через менеджер пакетов (package manager) вашего дистрибутива, например pacman, apt или dnf. Через pipx, утилиту для установки программ на Python. Скачав программу с официального сайта. При первом способе все нужные зависимости установятся автоматически, но вам может достаться старая версия Anki. В дистрибутивах Anki не всегда вовремя обновляют, хотя в дистрибутивах GNU с непрерывным выпуском обновлений (rolling release) это не так заметно. Второй способ позволяет установить последнюю версию, но вам придётся самостоятельно проверить, все ли зависимости установлены. Третий способ подходит для операционных систем без менеджера пакетов. Пожалуйста, не устанавливайте Anki через Flatpak, Snap или другие менеджеры пакетов, не являющиеся штатными для дистрибутива. Пользователи сообщали о различных проблемах при таком способе установки. Если вы используете Wayland, перейдите на X11 (XLibre), чтобы избежать возможных проблем.",
+    "url":"setting-up-anki.html#ustanovka",
+    "parent":"Настройка Anki"
   },
   {
-    "title":"Using your package manager",
+    "title":"Через менеджер пакетов",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"On Arch Linux and other pacman-based distributions Anki is available in the official repositories. Install Anki with sudo pacman -S anki as any other package. If you're not an Arch Linux user, I'm sure you'll find Anki in repositories of your distribution. To find Anki for your OS you can use pkgs.org. Note: pkgs.org requires JS to be enabled. Ubuntu users can use the App Center to install Anki. However, be aware that under the hood it installs a Snap package. In addition, your collection will be stored in ~/snap/anki-desktop/ instead of the usual ~/.local/share/Anki2. Debian users and users of other stable distros should note that outdated versions of Anki work poorly with most add-ons, especially new ones. Use a version released at least 6 months ago or newer.",
-    "url":"setting-up-anki.html#using-your-package-manager",
-    "parent":"Setting up Anki"
+    "body":"В Arch Linux и других дистрибутивах с pacman Anki есть в официальных репозиториях. Установите её как обычный пакет командой sudo pacman -S anki. Если вы пользуетесь не Arch Linux, думаю, Anki найдётся и в репозиториях вашего дистрибутива. Найти пакет для вашей ОС можно на pkgs.org. Примечание: для работы pkgs.org нужно включить JavaScript. В Ubuntu можно установить Anki через App Center. Учтите, что на самом деле он устанавливает Snap-пакет. Кроме того, ваша коллекция будет храниться в ~/snap/anki-desktop/, а не в обычном каталоге ~/.local/share/Anki2. Если вы пользуетесь Debian или другим стабильным дистрибутивом, имейте в виду: устаревшие версии Anki плохо работают с большинством дополнений, особенно новых. Используйте версию, вышедшую полгода назад, или более свежую.",
+    "url":"setting-up-anki.html#cherez-menedzher-paketov",
+    "parent":"Настройка Anki"
   },
   {
-    "title":"Using pipx",
+    "title":"Через pipx",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"The latest version can be installed with the aqt package. $ pipx install \"aqt[qt6]\" Notes pipx places executable files in ~/.local/bin/ by default. Don't forget to add this directory to the PATH. To run Anki, type anki in the terminal and press Enter. However, having a desktop entry is more convenient. Download this file and save it in ~/.local/share/applications. If after installing Anki with pipx Fcitx doesn't work, add export QT_PLUGIN_PATH=/usr/lib/qt/plugins to the list of environment variables. Anki depends on mpv to play audio. You have to install it separately with pacman or another package manager. You may have to install PyQt5 (PyQt6) as well. Anki 2.1.50 and later additionally requires installing PyQtWebEngine and PyQt5-stubs (PyQt6-stubs) from PyPI. PyQt5 (PyQt6) and PyQtWebEngine can be also obtained from the official Arch Linux repositories. You can tell pipx to install a specific version. This is handy when the latest version malfunctions. pipx install \"aqt==2.1.60\" There are two versions, depending on which GUI toolkit is used, Qt6 and Qt5. You can change the toolkit like this: $ pipx install 'aqt[qt5]' $ pipx install 'aqt[qt6]' Normally, this is not needed.",
-    "url":"setting-up-anki.html#using-pipx",
-    "parent":"Setting up Anki"
+    "body":"Последнюю версию можно установить с помощью пакета aqt. $ pipx install aqt Примечания По умолчанию pipx помещает исполняемые файлы в ~/.local/bin/. Не забудьте добавить этот каталог в PATH. Чтобы запустить Anki, наберите anki в терминале и нажмите Enter. Однако пользоваться ярлыком в меню приложений удобнее. Скачайте этот файл и сохраните его в ~/.local/share/applications. Если после установки Anki через pipx Fcitx не работает, добавьте export QT_PLUGIN_PATH=/usr/lib/qt/plugins в список переменных окружения. Для воспроизведения звука Anki нужен mpv. Его нужно установить отдельно через pacman или другой менеджер пакетов. Для aqt 26.9.5 pipx автоматически устанавливает PyQt6 и PyQt6-WebEngine. Если указать aqt[qt], будут установлены конкретные версии этих пакетов. Для установки Anki это необязательно. Пакеты с описаниями типов PyQt (type stubs) не указаны среди зависимостей, необходимых для работы программы. Если Anki установилась, но не запускается в GNU+Linux, возможно, для Qt или WebEngine не хватает системной библиотеки. Сверьте ошибку при запуске с разделом Missing Libraries в руководстве Anki. Установите недостающую библиотеку через менеджер пакетов вашего дистрибутива. По умолчанию пакеты Python, установленные средствами дистрибутива, недоступны в окружении pipx. Чтобы Anki могла использовать эти пакеты, установите её командой pipx install --system-site-packages aqt. В pipx можно указать, какую именно версию установить. Это удобно, если последняя версия работает со сбоями. В aqt 2.1.60 модули Qt для Python и WebEngine были необязательными зависимостями. Чтобы установить и то и другое для этой версии, укажите qt6: pipx install \"aqt[qt6]==2.1.60\"",
+    "url":"setting-up-anki.html#cherez-pipx",
+    "parent":"Настройка Anki"
   },
   {
-    "title":"From the official website",
+    "title":"С официального сайта",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"If your operating system has a package manager, like most GNU+Linux distros, it is not recommended to install directly from the official website, since a package manager can automate downloading, installing, uninstalling and updating. But some operating systems, especially Windows-like OSes such as ReactOS, don't have this feature. In this case, head to apps.ankiweb.net and read the instructions there.",
-    "url":"setting-up-anki.html#from-the-official-website",
-    "parent":"Setting up Anki"
+    "body":"Если в вашей операционной системе есть менеджер пакетов, как в большинстве дистрибутивов GNU+Linux, устанавливать Anki напрямую с официального сайта не рекомендуется, поскольку менеджер пакетов автоматизирует скачивание, установку, удаление и обновление. Но в некоторых операционных системах, особенно похожих на Windows, таких как ReactOS, этой возможности нет. В таком случае откройте apps.ankiweb.net и прочитайте инструкции на сайте.",
+    "url":"setting-up-anki.html#s-ofitsialnogo-saita",
+    "parent":"Настройка Anki"
   },
   {
-    "title":"Troubleshooting",
+    "title":"Если возникли проблемы",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"If you're still unable to install or run Anki, refer to Anki Manual and Anki Betas guide. Some people report that they see a black screen on startup, and that you should run Anki with the no sandbox parameter: anki --no-sandbox to avoid it.",
-    "url":"setting-up-anki.html#troubleshooting",
-    "parent":"Setting up Anki"
+    "body":"Если установить или запустить Anki так и не удалось, обратитесь к руководству Anki и руководству по бета-версиям Anki. Некоторые пользователи сообщают, что при запуске видят чёрный экран. По их словам, этого можно избежать, запустив Anki без песочницы: anki --no-sandbox.",
+    "url":"setting-up-anki.html#esli-voznikli-problemy",
+    "parent":"Настройка Anki"
   },
   {
-    "title":"Sync your mobile device",
+    "title":"Синхронизация устройств",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"By signing up for AnkiWeb you can keep your cards synchronized across multiple machines. You can also sync between devices. Install AnkiDroid on your Android device and sync your collection. This will allow you to review your flashcards when you're outside and don't have access to your computer. I prefer downloading the latest alpha from GitHub because the releases on F-Droid tend to be slow. To sync your collection on desktop, press Y or click \"Sync\" on the toolbar.",
-    "url":"setting-up-anki.html#sync-your-mobile-device",
-    "parent":"Setting up Anki"
+    "body":"Если вы зарегистрируетесь в AnkiWeb, то сможете синхронизировать карточки между несколькими устройствами, например между компьютером, телефоном и планшетом. Чтобы синхронизировать коллекцию на компьютере, нажмите Y или кнопку «Синхронизация» (Sync) на панели инструментов.",
+    "url":"setting-up-anki.html#sinkhronizatsiia-ustroistv",
+    "parent":"Настройка Anki"
   },
   {
-    "title":"Import an example mining deck",
+    "title":"Anki для Android",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"After you install Anki, you need to set up a Note Type to keep your flashcards formatted as you like. Anki comes with a few basic Note Types, but they aren't suited for learning Japanese. Because making your own Note Type is a tedious process consisting of essentially adding the fields you need and copy-pasting HTML and CSS, I recommend you to import a pre-made mining deck. A sample mining deck can be found here: AnkiWeb Mirror",
-    "url":"setting-up-anki.html#import-an-example-mining-deck",
-    "parent":"Setting up Anki"
+    "body":"Установите AnkiDroid на своё устройство с Android и синхронизируйте коллекцию. Так вы сможете повторять карточки вне дома, когда компьютера нет под рукой. Я предпочитаю скачивать последнюю альфа-версию AnkiDroid с GitHub потому что в F-Droid новые версии обычно появляются позже.",
+    "url":"setting-up-anki.html#anki-dlia-android",
+    "parent":"Настройка Anki"
   },
   {
-    "title":"Japanese language support",
+    "title":"Импорт образца колоды для майнинга",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"Press \"Tools\" > \"Add-ons\" > \"Get Add-ons\" to download and install the AJT Japanese add-on. Then restart. The add-on is bundled with Mecab, so you don't need to install any additional dependencies.",
-    "url":"setting-up-anki.html#japanese-language-support",
-    "parent":"Setting up Anki"
+    "body":"После установки Anki нужно настроить тип записи (Note Type), чтобы карточки выглядели так, как вам удобно. В Anki есть несколько базовых типов записей, но они не подходят для изучения японского. Создавать собственный тип записи утомительно: приходится добавлять нужные поля и копировать код HTML и CSS. Поэтому я рекомендую импортировать готовую колоду для майнинга (mining deck). Образец колоды можно скачать здесь: AnkiWeb Зеркало",
+    "url":"setting-up-anki.html#import-obraztsa-kolody-dlia-maininga",
+    "parent":"Настройка Anki"
   },
   {
-    "title":"Anki settings",
+    "title":"Поддержка японского языка",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"In Anki you can learn languages, biology, math, physics, etc., and Anki isn't optimized for any of them in particular. To optimize Anki for language learning I recommend the following settings.",
-    "url":"setting-up-anki.html#anki-settings",
-    "parent":"Setting up Anki"
+    "body":"Откройте «Инструменты» (Tools) > «Дополнения» (Add-ons) > «Загрузить дополнения...» (Get Add-ons...), чтобы скачать и установить дополнение AJT Japanese для работы с японским языком. Затем перезапустите Anki. В комплект дополнения входит Mecab, поэтому отдельно устанавливать зависимости не нужно.",
+    "url":"setting-up-anki.html#podderzhka-iaponskogo-iazyka",
+    "parent":"Настройка Anki"
   },
   {
-    "title":"Preferences",
+    "title":"Настройки Anki",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"Preferences control behavior of your Anki collection. They apply to all decks. You can access preferences by going to Tools > Preferences… on Anki’s main window.",
-    "url":"setting-up-anki.html#preferences",
-    "parent":"Setting up Anki"
+    "body":"С помощью Anki можно изучать языки, биологию, математику, физику и многое другое, но сама программа не настроена специально ни для одного из этих предметов. Чтобы настроить Anki для изучения языков, я рекомендую следующие параметры.",
+    "url":"setting-up-anki.html#nastroiki-anki",
+    "parent":"Настройка Anki"
   },
   {
-    "title":"Appearance",
+    "title":"Общие настройки",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"Video driver Vulkan is supposed to be the latest and greatest thing out there. If you encounter visual glitches, set this to OpenGL or Software. Style Enabling Native styles allows the user to apply their preferred kvantum theme and disables the childish Apple-esque theme that is set by default. Minimalist mode Newer versions of Anki come with an absolutely horrendous UI. The minimalist mode was added after a widespread backlash from the users. Enable it to debloat the UI.",
-    "url":"setting-up-anki.html#appearance",
-    "parent":"Setting up Anki"
+    "body":"Параметры в окне «Настройки…» (Preferences) определяют, как Anki работает с вашей коллекцией. Они действуют для всех колод. Чтобы открыть это окно, выберите «Инструменты» > «Настройки…» в главном окне Anki.",
+    "url":"setting-up-anki.html#obshchie-nastroiki",
+    "parent":"Настройка Anki"
   },
   {
-    "title":"Review",
+    "title":"Внешний вид (Appearance)",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"Learn ahead limit I recommend keeping the value close to the default of 20 minutes. Mine is 35 minutes. When you finish your daily reviews and new cards, Anki will start ignoring intervals of cards in the learning queue less than this value and will start showing the cards to you right away. This is good for cards with small intervals because it lets you finish your reps without breaking the flow and waiting for your cards to become ready to be reviewed. But if you set the Learn ahead limit too high, cards with longer learning steps will be shown to you too early. Keeping the value on the lower side enforces the wait time of your steps. If you set this to 0, Anki will always wait the full delay, so it's not optimal either. Show play buttons on cards with audio When learning a foreign language, adding audio files to your flashcards is essential for learning accurate pronunciations. Spacebar (or Enter) also answers card I recommend disabling this checkbox. It is possible to accidentally press Space twice when grading. It's also confusing when one key serves two different purposes at the same time.",
-    "url":"setting-up-anki.html#review",
-    "parent":"Setting up Anki"
+    "body":"Видеодрайвер (Video driver) Vulkan считается самым современным и продвинутым вариантом. Если заметите ошибки при отрисовке, выберите «OpenGL» или «Программный (медленнее)» (Software). Стиль (Style) Стиль Native позволяет выбрать любимую тему kvantum и отключает заданную по умолчанию ребяческую тему в духе Apple. Минималистичный (Minimalist mode) У новых версий Anki совершенно ужасный интерфейс (UI). Минималистичный режим добавили после того, как пользователи массово выразили недовольство. Включите его, чтобы убрать из интерфейса лишнее.",
+    "url":"setting-up-anki.html#vneshnii-vid-appearance",
+    "parent":"Настройка Anki"
   },
   {
-    "title":"Editing",
+    "title":"Учёба (Review)",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"Paste clipboard images as PNG Disable. PNG images take more disk space than WebP or Avif images. To paste images as WebP, install this addon.",
-    "url":"setting-up-anki.html#editing",
-    "parent":"Setting up Anki"
+    "body":"Лимит опережения (Learn ahead limit) Рекомендую оставить значение близким к исходным 20 минутам. У меня стоит 35 минут. Когда вы закончите с повторениями и новыми карточками на сегодня, Anki начнёт игнорировать интервалы карточек в очереди изучения (learning queue), если до следующего показа осталось меньше указанного времени, и будет показывать их сразу. При коротких интервалах это удобно: можно закончить повторения, не прерываясь в ожидании, когда снова придёт срок отвечать. Но если задать слишком большой лимит опережения, карточки с длинными шагами изучения будут появляться слишком рано. При небольшом значении паузы между шагами будут ближе к тем, что вы задали. Если поставить 0, Anki всегда будет выжидать весь интервал, что тоже не очень удобно. Показывать кнопки управления на карточках с аудио (Show play buttons on cards with audio) При изучении иностранного языка важно добавлять на карточки аудиозаписи, чтобы запоминать правильное произношение. Пробел или Enter для ответа на вопрос (Spacebar (or enter) also answers card) Рекомендую снять этот флажок. При оценке ответа легко случайно нажать Space дважды. К тому же сбивает с толку, когда одна клавиша выполняет две разные задачи.",
+    "url":"setting-up-anki.html#uchioba-review",
+    "parent":"Настройка Anki"
   },
   {
-    "title":"Syncing",
+    "title":"Редактирование (Editing)",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"Here you need to ensure that your profile is synced with AnkiWeb. Log in and enable synchronize audio and images.",
-    "url":"setting-up-anki.html#syncing",
-    "parent":"Setting up Anki"
+    "body":"Вставлять изображения из буфера как PNG (Paste clipboard images as PNG) Отключите эту настройку. Изображения в формате PNG занимают больше места на диске, чем WebP или Avif. Чтобы вставлять изображения в формате WebP, установите это дополнение.",
+    "url":"setting-up-anki.html#redaktirovanie-editing",
+    "parent":"Настройка Anki"
   },
   {
-    "title":"Third-party services",
+    "title":"Сеть (Syncing)",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"Ignore this tab because it suggests using non-free network services. This tab should be removed from Anki completely.",
-    "url":"setting-up-anki.html#third-party-services",
-    "parent":"Setting up Anki"
+    "body":"Здесь проверьте, что ваш профиль синхронизируется с AnkiWeb. Войдите в свою учётную запись и включите «Синхронизировать аудио и изображения» (Synchronize audio and images too).",
+    "url":"setting-up-anki.html#set-syncing",
+    "parent":"Настройка Anki"
   },
   {
-    "title":"Other",
+    "title":"Сторонние сервисы (Third-party services)",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"Deprecated Show new cards after reviews. You always want to finish your reviews first, and you don't want new cards to slow you down. You can choose Show new cards before reviews if you are consistent and feel confident that you will never have a backlog of Anki reviews. Mixing is probably the worst way and will confuse you when a new card pops up after a streak of mature cards. Note: This option has been moved in newer versions. Anki 2021 scheduler. This is a new scheduler that comes with Anki 2.1.45+. If your version of Anki doesn't show this option, it has been already enabled by default. Otherwise, make sure to enable it. Preferences.",
-    "url":"setting-up-anki.html#other",
-    "parent":"Setting up Anki"
+    "body":"Пропустите эту вкладку: она предлагает пользоваться несвободными сетевыми сервисами. Эту вкладку стоило бы вообще убрать из Anki.",
+    "url":"setting-up-anki.html#storonnie-servisy-third-party-services",
+    "parent":"Настройка Anki"
   },
   {
-    "title":"Options Groups",
+    "title":"Прочее",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"Each deck has an Options Group attached to it. Options Groups define deck-specific settings. Every deck can have different settings depending on its Options Group. The sub-deck options will override the parent deck options. Click Deck > Options to access Options Groups settings. You can hit Manage to create additional options groups. Warning: If you're running Anki 2.1.45+, you will be presented with a new \"Options Groups\" settings dialog. As usual, Anki developers are making the app worse with each release. The new UI is bloated and is built with HTML and JavaScript instead of native widgets as before. If you want to bring up the old version of the dialog, click \"Deck Options\" while holding Shift. Consider creating separate Options Groups for each type of material you learn. You can assign each Options group to multiple decks. This is useful for making small adjustments to individual decks based on the cards the decks store. New menu The new Options Groups settings menu can be seen on Anki starting from 2.1.45. The options are described later in this article. Settings. Below are the options I recommended using.",
-    "url":"setting-up-anki.html#options-groups",
-    "parent":"Setting up Anki"
+    "body":"Устаревшие настройки Показывать новые карточки после повторений (Show new cards after reviews). Лучше сначала закончить все повторения, чтобы новые карточки вас не задерживали. Можно выбрать «Показывать новые карточки перед повторениями» (Show new cards before reviews), если вы занимаетесь регулярно и уверены, что просроченные карточки у вас не накопятся. Вперемешку, пожалуй, хуже всего: легко растеряться, когда после нескольких закреплённых карточек (mature cards) подряд вдруг появляется новая. Примечание: в новых версиях этот параметр перенесли. Планировщик Anki 2021 (Anki 2021 scheduler). В версии 2.1.45 флажок называется V3 scheduler (beta), а в 2.1.60 он подписан «Планировщик V3». Это новый планировщик, который входит в Anki начиная с версии 2.1.45. Если в вашей версии Anki такого параметра нет, планировщик уже включён по умолчанию. Если параметр есть, обязательно включите его. Общие настройки.",
+    "url":"setting-up-anki.html#prochee",
+    "parent":"Настройка Anki"
   },
   {
-    "title":"Daily limits",
+    "title":"Наборы настроек",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"Daily limits. New cards/day In general, this option controls how many cards you learn each day, but you can always learn more if you want. The default value of 20 cards is very reasonable and manageable for most users. However, if you feel overwhelmed by the amount of reviews you have to do, lower it to about 10 new cards a day. Doing more cards is also possible if you can keep up with the review load, but generally in the AJATT community it is advised to learn no more than 30 new cards a day. I keep my setting at 0. This is because I use Learn Now Button to manually pick and learn cards from my Sentence Bank. For me personally it's better than having Anki decide for me. Maximum reviews/day This value sets an arbitrary cap on the amount of reviews you can do each day. If the cap is low, your due cards won't magically disappear after you've done with the reviews. Instead, they will form a backlog of likely forgotten cards. Because you want to review all your due cards every day, set this at a high value like 9999.",
-    "url":"setting-up-anki.html#daily-limits",
-    "parent":"Setting up Anki"
+    "body":"За каждой колодой закреплён набор настроек (Options group). В старом окне версии 2.1.45 он называется «Конфигурация», в новом интерфейсе используется термин «Предустановка» (Preset). В наборе задают параметры для конкретных колод. У колод могут быть разные настройки в зависимости от выбранного набора. Для вложенной колоды её собственные настройки важнее настроек родительской. Чтобы открыть параметры, выберите колоду (Deck) и нажмите «Параметры» (Options). В старом окне кнопка «Править...» (Manage...) позволяет создать ещё один набор. В версии 2.1.45 эта кнопка называется «Управлять...». Внимание: если у вас Anki версии 2.1.45 или новее, вы увидите новое окно параметров колоды. Как обычно, разработчики Anki с каждым выпуском делают программу хуже. Новый интерфейс перегружен и построен на HTML и JavaScript, тогда как раньше в нём использовались штатные элементы управления Qt (native widgets). Чтобы открыть старое окно, нажмите «Параметры колоды» (Deck Options), удерживая Shift. Имеет смысл завести отдельный набор настроек для каждого вида материала, который вы изучаете. Один набор можно назначить нескольким колодам. Так удобно немного менять настройки отдельных колод в зависимости от того, какие в них карточки. Новое меню Новое меню параметров колоды появилось в Anki 2.1.45. Ниже мы разберём доступные параметры. Настройки. Вот какие настройки я рекомендую.",
+    "url":"setting-up-anki.html#nabory-nastroek",
+    "parent":"Настройка Anki"
   },
   {
-    "title":"New cards",
+    "title":"Ежедневный лимит (Daily Limits)",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"New cards. New cards — new UI. Learning steps This is the number of times you have to answer good on the card before it graduates. Pressing Again on a new card resets the learning steps. I recommend beginners to stick to the default learning steps of 1 10. When you get more familiar with Anki, you can add your custom steps and experiment with them. But don't overdo it. Too many steps will make you spend too much time in Anki for no substantial gain in retention. The learn ahead option set in the previous section will make sure that you won't be shown cards with large steps too early. You can experiment with so-called micro steps if you see that remembering new cards is more difficult than you thought. This means specifying an interval in seconds instead of minutes. For the new settings menu you just type 30s for 30 seconds. For the old menu you need to specify a decimal like this: 0.5. Graduating interval Every new card eventually passes its final learning step and graduates, becoming a review card. This parameter sets the first interval that a card gets after it graduates. 1 day means that you'll have to review the card the next day.",
-    "url":"setting-up-anki.html#new-cards",
-    "parent":"Setting up Anki"
+    "body":"Ежедневный лимит. Новых карточек в день (New cards/day) В общих чертах этот параметр определяет, сколько новых карточек вы изучаете за день, но при желании вы всегда можете изучить больше. Значение по умолчанию, 20 карточек, вполне разумно и по силам большинству. Однако если вы чувствуете, что не справляетесь с количеством повторений, уменьшите лимит примерно до 10 новых карточек в день. Если вы успеваете повторять все карточки, можно брать и больше, но обычно в сообществе AJATT рекомендуют изучать не больше 30 новых карточек в день. У меня здесь стоит 0. Дело в том, что я пользуюсь дополнением Learn Now Button, чтобы вручную выбирать карточки из своего банка предложений (sentence bank) и изучать их. Мне так удобнее, чем поручать выбор Anki. Максимум повторяемых в день (Maximum reviews/day) Здесь вы сами задаёте верхний предел количества повторений в день. Если лимит низкий, остальные карточки, которые пора повторить, никуда не исчезнут по окончании повторений. Они накопятся, и к тому времени вы, скорее всего, забудете ответы. Чтобы каждый день повторять все карточки, срок которых подошёл, поставьте большое число, например 9999.",
+    "url":"setting-up-anki.html#ezhednevnyi-limit-daily-limits",
+    "parent":"Настройка Anki"
   },
   {
-    "title":"Reviews",
+    "title":"Новые карточки (New Cards)",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"Reviews. Most settings that were here have been moved to Advanced due to an unfortunate UI update.",
-    "url":"setting-up-anki.html#reviews",
-    "parent":"Setting up Anki"
+    "body":"Новые карточки. Новые карточки в новом интерфейсе. Шаги изучаемых (Learning steps) От числа шагов зависит, сколько раз нужно ответить «Хорошо» (Good), чтобы карточка вышла из этапа изучения (graduates). Если нажать «Снова» (Again) на новой карточке, её изучение начнётся с первого шага. Новичкам я советую оставить шаги по умолчанию: 1 10. Когда вы освоитесь в Anki, можно будет добавить собственные шаги и поэкспериментировать с ними. Но не переусердствуйте. Если шагов слишком много, вы потратите на Anki лишнее время, а запоминать заметно лучше не станете. Лимит опережения из предыдущего раздела нужен для того, чтобы карточки с длинными шагами не появлялись слишком рано. Можно попробовать так называемые микрошаги, если новые карточки запоминаются труднее, чем вы ожидали. Для этого задайте интервал в секундах, а не в минутах. В новом меню настроек для интервала в 30 секунд достаточно ввести 30s. В старом меню нужно указать долю минуты: 0.5. Интервал перевода (Graduating interval) Со временем каждая новая карточка проходит последний шаг изучения и переходит в категорию «Повторяемые» (review card). Этот параметр задаёт первый интервал после завершения изучения. Значение 1 день означает, что повторить карточку нужно будет завтра.",
+    "url":"setting-up-anki.html#novye-kartochki-new-cards",
+    "parent":"Настройка Anki"
   },
   {
-    "title":"Lapses",
+    "title":"Повторено (Reviews)",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"Lapses. Lapses — new UI. Steps (in minutes) Works similar to the setting in the New Cards tab, except it’s for cards you've pressed “Again” on. It affects how well you will relearn your lapsed cards. Beginners should set one learning step and observe their experience. The default of 10 minutes is okay, but I prefer a slightly bigger one. Later you can experiment with more learning steps. Leech threshold and Leech action Leeches are cards that you keep on forgetting and relearning over and over. Keep the leech threshold low (4-6 lapses) and suspend the cards when they become leeches. You have to properly deal with leeches instead of letting them rotate in your deck and slow you down. Possible ways to deal with leeches will be explained in How to review.",
-    "url":"setting-up-anki.html#lapses",
-    "parent":"Setting up Anki"
+    "body":"Вкладка повторений в старом интерфейсе («Повторение» в версии 2.1.45). После неудачного обновления интерфейса большинство настроек отсюда переехало в раздел «Дополнительные».",
+    "url":"setting-up-anki.html#povtoreno-reviews",
+    "parent":"Настройка Anki"
   },
   {
-    "title":"Display order",
+    "title":"Забыто (Lapses)",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"Here most settings are not that significant. They control how cards are ordered when you review them. Feel free to experiment for yourself. Display order — new UI. New/review order New/review order appears to be the new equivalent of the Show new cards after reviews setting that was formerly under Preferences. To maintain the same behavior, set it to \"Show after reviews\". You always want to finish your reviews first before learning new cards. New cards may slow you down and prevent you from finishing your reviews. If you have New cards/day set to 0, this setting should have no effect. Review sort order In newer versions of Anki (24.11+) descending retrievability is recommended. But this option is not for everybody because it will always try to show easy cards first. According to Dae, Decks can be sorted by descending retrievability. Simulations have shown this is a better choice when you have a backlog, and this sort order is likely to become the default in the future.",
-    "url":"setting-up-anki.html#display-order",
-    "parent":"Setting up Anki"
+    "body":"Параметры забытых карточек («Забытые» в версии 2.1.45). Забытые карточки в новом интерфейсе. Шаги (в минутах) (Steps (in minutes)) Параметр работает так же, как шаги на вкладке «Новые карточки», но относится к карточкам, на которых вы нажали «Снова». От него зависит, насколько хорошо вы заново выучите забытые карточки. Для начала задайте один шаг и посмотрите, подходит ли он вам. Значение по умолчанию, 10 минут, вполне подойдёт, но я предпочитаю чуть более длинный интервал. Позже можно попробовать добавить ещё несколько шагов. Порог для приставучих и что делать с приставучими Приставучими (leeches) называют карточки, которые вы снова и снова забываете и учите заново. Для «Порог для приставучих» (Leech threshold) задайте от 4 до 6 забываний, а для «Что делать с приставучими» (Leech action) выберите «Исключить карточку» (Suspend Card). С такими карточками нужно разбираться, иначе они будут раз за разом попадаться в колоде и отнимать ваше время. О том, как с ними справиться, читайте в статье «Повторение карточек Anki».",
+    "url":"setting-up-anki.html#zabyto-lapses",
+    "parent":"Настройка Anki"
   },
   {
-    "title":"Advanced",
+    "title":"Порядок показа",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"FSRS FSRS is a new scheduler that replaces the default one (named SM2). For some reason the setting is located in \"Options Groups\", but it applies to the entire Collection (profile). Leave it disabled. FSRS isn't mature enough to say it's better than the default scheduler. Update: FSRS appears to be a dead end. The best solution would be to deprecate it and invent a completely new scheduling algorithm. I don't think FSRS will ever be \"ready\". Even its creators have admitted it. One community member tried FSRS and reported: I tried FSRS once. After about six months it finally optimized to roughly match the early learning intervals I was already using with SM2, and they were actually slightly shorter, so it was more work. To get there I had to endure its dumb default behavior: 1d → 8d → \"you got it wrong\" rescheduling, or on some older cards it did 18d → 7 months(!), and then of course I didn't remember it when it came back. It was a massive waste of time. Even after six months, FSRS had worse \"ease hell\" than SM2. It fell into a weird loop of 5d → 5d → 5d intervals repeatedly, and sometimes the next interval was shorter than the previous one (e.g., 15d → 11d), even though I'd just recalled it after 15 days. That was supposedly the \"lots of data, well optimized\" endpoint, and I gave up because it was wasting so much time. Maximum interval Intervals of your cards can never increase beyond this limit. I advise setting it as big as possible. The default is 36500 days, which is equal to 100 years. However, you can decrease this to a smaller number if you want to ensure long-term retention. Starting ease Every card has a property called Ease factor. Over time the Ease factor can change and cause negative side effects. Set the Starting Ease to 131% to avoid the side effects. More about it later. Easy bonus and Hard interval Extra multipliers that are applied to a review card's interval when you rate it \"Easy\" or \"Hard\". Ignore these settings as you should never use the \"Hard\" and \"Easy\" buttons and don't need to introduce additional variables in the grading process. Hard and Easy buttons. The \"Hard\" and \"Easy\" buttons have counter-intuitive effects on Anki's algorithm, which causes long-term problems with Ease of your cards. Note: AJT Flexible Grading can hide unwanted buttons. It is covered in greater detail later. An alternative way to make \"Hard\", \"Good\" and \"Easy\" buttons behave the same would be using the V3 scheduler's custom scheduling mechanism. Interval modifier A multiplier that is applied to a review interval when answering Again. When you answer Good on a card, its interval is recalculated. New interval = current interval * Card's ease * Interval Modifier By default, new interval is 2.5 * last interval. At its default value of 100%, Interval Modifier does nothing. However, this is not what you want because you've just lowered Starting Ease to 131% in a previous setting. To restore the balance bump Interval Modifier up to 192%. 1.92 * 1.31 is roughly equal to 2.5. Later after you've used Anki for a couple of months and have had high retention rate, you can increase the value further and do fewer reviews. If you forget too many cards, it is recommended to lower it a bit. New interval You often still somewhat remember a word in Japanese even if you fail the card. A different context or another word, or studying it on a different day may jog your memory. Thus, we don't need to fully penalize a fail here. For example, if you use a new interval of 50%, when you lapse a card and relearn it, the interval won't be reset back to 1 day. It will be half of the previous interval. The recommended range in the AJATT community is between 50 and 75%. For a word cards deck you may set it to about 30-40% because word cards are noticeably harder than sentence cards. I explain differences between card templates later.",
-    "url":"setting-up-anki.html#advanced",
-    "parent":"Setting up Anki"
+    "body":"Большинство настроек в этом разделе не так уж важны. Они определяют, в какой последовательности вы увидите карточки при повторении. Попробуйте разные варианты и выберите тот, который вам удобнее. Порядок показа (Display order) в новом интерфейсе. Порядок новых (к повторяемым) (New/review order) Судя по всему, этот параметр заменил настройку «Показывать новые карточки после повторений», которая раньше находилась в общих настройках. Чтобы сохранить прежний порядок, выберите «Показывать после повторяемых» (Show after reviews). Лучше всегда заканчивать повторения, прежде чем браться за новые карточки. Новые карточки могут вас задержать, и вы не успеете закончить повторения. Если вы установили лимит новых карточек в день равным 0, этот параметр не должен ни на что влиять. Порядок повторяемых (Review sort order) В новых версиях Anki (начиная с 24.11) рекомендуется вариант «По убыванию вспоминаемости» (Descending retrievability). Но этот вариант подойдёт не всем, поскольку Anki будет стараться в первую очередь показывать лёгкие карточки. Вот что пишет Dae: Карточки в колодах можно сортировать по убыванию вероятности вспомнить ответ. Моделирование показало, что этот вариант лучше, когда у вас накопились просроченные карточки, и, вероятно, в будущем такая сортировка станет стандартной.",
+    "url":"setting-up-anki.html#poriadok-pokaza",
+    "parent":"Настройка Anki"
   },
   {
-    "title":"Synchronizing large collections",
+    "title":"Дополнительные (Advanced)",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"Don't sync your collection with AnkiWeb if you store large files in it or if you are a heavy user of subs2srs. subs2srs decks take a lot of disk space. Use a different Anki profile to store them. The extra profile should not be synced. To make multiple profiles, press \"File\" > \"Switch profile\". Alternatively, use a personal Anki sync server. anki-sync-server is a sync server for Anki which you can sync against instead of AnkiWeb.",
-    "url":"setting-up-anki.html#synchronizing-large-collections",
-    "parent":"Setting up Anki"
+    "body":"FSRS FSRS представляет собой новый планировщик, который заменяет стандартный (SM2). По какой-то причине этот параметр находится в окне параметров колоды, хотя действует на всю коллекцию (профиль). Оставьте его выключенным. FSRS ещё недостаточно зрел, чтобы можно было назвать его лучше стандартного планировщика. Обновление: похоже, FSRS зашёл в тупик. Лучше всего было бы отказаться от него и разработать совершенно новый алгоритм планирования. Не думаю, что FSRS когда-нибудь будет «готов». Даже его создатели это признали. Один из участников сообщества попробовал FSRS и поделился впечатлениями: Как-то раз я попробовал FSRS. Примерно через полгода он наконец подобрал начальные интервалы примерно такой же длины, какие у меня уже стояли в SM2. Даже чуть короче, так что повторений стало больше. До этого приходилось терпеть его дурацкое расписание по умолчанию: 1 день → 8 дней → «неверный ответ» и пересчёт интервала. А на некоторых старых карточках после 18 дней он ставил 7 месяцев (!), и, конечно, когда карточка появлялась снова, я уже не помнил ответ. Я зря потратил уйму времени. Даже через полгода «ад лёгкости» (ease hell) в FSRS был хуже, чем в SM2. Алгоритм застревал в странном цикле: 5 дней → 5 дней → 5 дней, и так раз за разом. А иногда следующий интервал оказывался короче предыдущего, например 11 дней после 15, хотя я только что вспомнил ответ после 15 дней. Это якобы и был итог оптимизации «на большом объёме данных». Я махнул на это рукой, потому что тратил слишком много времени. Максимальный интервал (Maximum interval) Интервалы ваших карточек не могут превышать этот предел. Советую выставить как можно большее значение. По умолчанию это 36500 дней, то есть 100 лет. Но можно уменьшить это число, если вам важно надёжнее закрепить материал в долговременной памяти. Начальная лёгкость (Starting ease) У каждой карточки есть свой множитель лёгкости (Ease factor). Со временем он может меняться, что приводит к нежелательным последствиям. Чтобы их избежать, задайте для параметра «Начальная лёгкость» значение 131%. Подробнее об этом ниже. Множитель для «Легко» (Easy bonus) и интервал для «Трудно» (Hard interval) Это дополнительные множители, на которые умножается интервал карточки для повторения, если вы нажмёте «Легко» (Easy) или «Трудно» (Hard). Пропустите эти настройки: кнопками «Трудно» и «Легко» вообще не стоит пользоваться, а вводить дополнительные переменные при оценке ответов незачем. Кнопки «Трудно» и «Легко». Кнопки «Трудно» и «Легко» влияют на алгоритм Anki совсем не так, как можно было бы ожидать, и со временем это создаёт проблемы с множителем лёгкости карточек. Примечание: AJT Flexible Grading позволяет скрыть ненужные кнопки. Позже мы разберём это дополнение подробнее. Есть и другой способ сделать так, чтобы кнопки «Трудно», «Хорошо» и «Легко» работали одинаково: задать свои правила для планировщика V3. Модификатор интервала Это множитель, который применяется к интервалу повторения при ответе «Снова». Если вы отвечаете «Хорошо», интервал карточки пересчитывается: New interval = current interval * Card's ease * Interval Modifier По умолчанию новый интервал равен 2.5 * last interval, то есть в 2,5 раза длиннее предыдущего. При стандартном значении 100% модификатор интервала (Interval Modifier) ни на что не влияет. Однако нам это не подходит, потому что выше мы уменьшили начальную лёгкость до 131%. Чтобы сохранить прежнюю скорость роста интервалов, увеличьте модификатор до 192%. Произведение 1.92 * 1.31 примерно равно 2.5. Если через пару месяцев работы с Anki у вас будет высокая доля правильных ответов (retention rate), можно ещё увеличить модификатор, чтобы реже повторять карточки. Если же вы забываете слишком много карточек, рекомендуется его немного уменьшить. Новый интервал Даже если вы не смогли ответить на карточку, японское слово часто всё ещё отчасти вам знакомо. Вы можете вспомнить его в другом контексте, встретив другое слово или вернувшись к нему в другой день. Поэтому здесь не нужен полный штраф за забытый ответ. Например, если вы зададите новый интервал (New interval) в 50%, то после того, как забудете карточку и выучите её заново, интервал не сбросится до одного дня. Он составит половину предыдущего интервала. В сообществе AJATT рекомендуют значения от 50 до 75%. Для колоды карточек со словами (word cards) можно поставить около 30–40%, поскольку такие карточки заметно сложнее карточек с предложениями (sentence cards). О различиях между шаблонами карточек (card templates) я расскажу позже.",
+    "url":"setting-up-anki.html#dopolnitelnye-advanced",
+    "parent":"Настройка Anki"
   },
   {
-    "title":"Ease Hell",
+    "title":"Синхронизация больших коллекций",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"Ease Hell is when Anki gradually lowers Ease factors of your flashcards, assuming they are more difficult than they actually are. A card with a low Ease factor has to be reviewed more often. As a result, you are forced to review too many cards each day. Anki decreases the Ease factor of a card every time you fail it or answer \"Hard\". This leads to intervals growing slower, and eventually most of your cards end up having a low Ease factor. This is when you are in Ease Hell. Similarly, pressing \"Easy\" causes the Ease to increase. The intervals of such cards grow faster than normal, which leads to forgetting in the future. Side effects of each answer button: Again - Ease decreases by 20%. Hard - Ease decreases by 15%. Good - No side effect. Easy - Ease increases by 15%. The reason I recommend never pressing \"Hard\" and \"Easy\" is to avoid the side effects. But this still leaves the problem with the \"Again\" button unsolved. The lowest possible Starting Ease in Anki is 131%. By setting Starting Ease to the lowest possible value while simultaneously increasing Interval Modifier you make sure Ease factors of your cards can't decrease anymore, essentially fixing the issue. There's a legitimate possibility that some cards in your collection are more difficult than the others. To account for that fact I recommend having a low Leech threshold. The hard cards are going to be suspended sooner. Once a card becomes a leech, you should investigate why it happened. Open the Anki Browser and type tag:leech to display your leeches. If you've been using Anki for a while before reading this page then you'll need to update your collection to reset the Ease factor of the older cards. To update older cards, use the ResetEase add-on. More about the Ease Hell: Guide to Anki Intervals and Learning Steps The Ease Factor Problem Ease Hell in Anki",
-    "url":"setting-up-anki.html#ease-hell",
-    "parent":"Setting up Anki"
+    "body":"Не синхронизируйте коллекцию с AnkiWeb, если храните в ней большие файлы или много пользуетесь subs2srs. Колоды subs2srs занимают много места на диске. Храните их в отдельном профиле Anki. Этот профиль синхронизировать не нужно. Чтобы создать несколько профилей, откройте «Файл» (File) > «Сменить профиль» (Switch Profile). Другой вариант: используйте собственный сервер синхронизации Anki. anki-sync-server позволяет синхронизировать коллекцию со своим сервером вместо AnkiWeb.",
+    "url":"setting-up-anki.html#sinkhronizatsiia-bolshikh-kollektsii",
+    "parent":"Настройка Anki"
   },
   {
-    "title":"GTK theme",
+    "title":"Ад лёгкости",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"Anki uses the Qt toolkit. If you're not running Plasma (or possibly another Qt-based desktop environment) Qt applications won't be styled according to the GTK theme you may have selected. There are multiple ways to tell Anki to use your GTK theme. But before you proceed, go to \"Preferences\" > \"Appearance\" and make sure that \"Style\" is set to \"Native\".",
-    "url":"setting-up-anki.html#gtk-theme",
-    "parent":"Setting up Anki"
+    "body":"В «ад лёгкости» вы попадаете, когда Anki постепенно снижает множители лёгкости ваших карточек, считая их более сложными, чем они есть на самом деле. Карточку с низким коэффициентом приходится повторять чаще. В результате каждый день вам приходится повторять слишком много карточек. Anki уменьшает множитель лёгкости каждый раз, когда вы забываете ответ или нажимаете «Трудно». Из-за этого интервалы растут медленнее, и со временем у большинства карточек множитель оказывается низким. Это и есть ад лёгкости. Аналогично кнопка «Легко» повышает множитель лёгкости. Интервалы таких карточек растут быстрее обычного, поэтому в дальнейшем вы будете забывать ответы. Вот как кнопки оценки ответа влияют на множитель лёгкости: «Снова»: множитель уменьшается на 20 процентных пунктов. «Трудно»: множитель уменьшается на 15 процентных пунктов. «Хорошо»: множитель не меняется. «Легко»: множитель увеличивается на 15 процентных пунктов. Именно из-за этих побочных эффектов я советую никогда не нажимать «Трудно» и «Легко». Но проблема с кнопкой «Снова» всё равно остаётся. Минимальный начальный множитель лёгкости, который можно задать в Anki, равен 131%. Если задать минимальный начальный множитель лёгкости и одновременно увеличить модификатор интервала, множители лёгкости карточек больше не смогут уменьшаться, что, по сути, решает проблему. Вполне возможно, что некоторые карточки в вашей коллекции действительно сложнее других. Чтобы это учесть, рекомендую задать небольшое значение для параметра «Порог для приставучих». Так сложные карточки будут приостанавливаться раньше. Когда карточка помечена как приставучая, разберитесь, почему это произошло. Нажмите «Список» (Browse) и введите tag:leech, чтобы увидеть свои приставучие карточки. Если вы уже пользовались Anki до того, как прочитали эту статью, вам нужно обновить коллекцию, чтобы сбросить множитель лёгкости у старых карточек. Для этого воспользуйтесь дополнением ResetEase. Подробнее об аде лёгкости: Руководство по интервалам и шагам изучения в Anki Проблема множителя лёгкости Ад лёгкости в Anki",
+    "url":"setting-up-anki.html#ad-liogkosti",
+    "parent":"Настройка Anki"
+  },
+  {
+    "title":"Тема GTK",
+    "tags":[
+      "anki",
+      "guide"
+    ],
+    "body":"Интерфейс Anki построен на библиотеке Qt для создания графических приложений. Если вы не пользуетесь Plasma (или другой средой рабочего стола на базе Qt, где это тоже может работать), оформление приложений Qt не будет соответствовать выбранной вами теме GTK. Есть несколько способов применить вашу тему GTK в Anki. Но прежде чем продолжать, откройте «Настройки…» > «Внешний вид» и убедитесь, что для параметра «Стиль» выбрано Native.",
+    "url":"setting-up-anki.html#tema-gtk",
+    "parent":"Настройка Anki"
   },
   {
     "title":"qt5-styleplugins",
@@ -9835,9 +9845,9 @@
       "anki",
       "guide"
     ],
-    "body":"If your version of Anki uses Qt5, install qt5-styleplugins. If your version of Anki uses Qt6, install qt6gtk2. Set the following environment variable: export QT_QPA_PLATFORMTHEME=gtk2 Then re-login or reboot.",
+    "body":"Если ваша версия Anki использует Qt5, установите qt5-styleplugins. Если ваша версия Anki использует Qt6, установите qt6gtk2. Задайте следующую переменную окружения: export QT_QPA_PLATFORMTHEME=gtk2 Затем выйдите из сеанса и войдите снова или перезагрузите компьютер.",
     "url":"setting-up-anki.html#qt5-styleplugins",
-    "parent":"Setting up Anki"
+    "parent":"Настройка Anki"
   },
   {
     "title":"kvantum",
@@ -9845,39 +9855,39 @@
       "anki",
       "guide"
     ],
-    "body":"Install the requirements: kvantum, qt5ct, qt6ct. $ sudo pacman -S kvantum qt5ct qt6ct Launch kvantummanager, select \"Change/Delete Theme\" and select your theme from the combo box. Press \"Use this theme\", then \"Quit\". Open qt5ct, then qt6ct. Select kvantum as theme engine. Apply changes. Set the following environment variable: If your version of Anki uses Qt6: export QT_QPA_PLATFORMTHEME=qt6ct If your version of Anki uses Qt5: export QT_QPA_PLATFORMTHEME=qt5ct Then re-login or reboot. This method consistently works if Anki uses Qt5. Currently, there are problems with Qt6. To work around it, install the Qt5 version of Anki (and/or uninstall PyQt6-* packages with pip if they were installed) and instead of setting the environment variable system-wide, set it locally. It can be achieved by launching Anki like this: QT_QPA_PLATFORMTHEME=qt5ct anki To make the setting persist, in the .desktop file (see pipx install notes) change Exec= to: Exec=env QT_QPA_PLATFORMTHEME=qt5ct anki %f",
+    "body":"Установите нужные пакеты: kvantum, qt5ct, qt6ct. $ sudo pacman -S kvantum qt5ct qt6ct Запустите kvantummanager, выберите «Change/Delete Theme» и укажите нужную тему в выпадающем списке. Нажмите «Use this theme», затем «Quit». Откройте qt5ct, затем qt6ct. Выберите kvantum в качестве движка оформления. Примените изменения. Задайте следующую переменную окружения: Если ваша версия Anki использует Qt6: export QT_QPA_PLATFORMTHEME=qt6ct Если ваша версия Anki использует Qt5: export QT_QPA_PLATFORMTHEME=qt5ct Затем выйдите из сеанса и войдите снова или перезагрузите компьютер. Этот способ надёжно работает, если Anki использует Qt5. С Qt6 пока есть проблемы. Чтобы их обойти, установите версию Anki с Qt5 и/или удалите через pip пакеты PyQt6-*, если они установлены, а переменную окружения задайте не для всей системы, а только для Anki. Для этого запустите программу так: QT_QPA_PLATFORMTHEME=qt5ct anki Чтобы настройка сохранилась, в файле .desktop (см. примечания об установке через pipx) замените строку Exec= на такую: Exec=env QT_QPA_PLATFORMTHEME=qt5ct anki %f",
     "url":"setting-up-anki.html#kvantum",
-    "parent":"Setting up Anki"
+    "parent":"Настройка Anki"
   },
   {
-    "title":"Trying different versions",
+    "title":"Как попробовать разные версии",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"If you want to install and test multiple versions of Anki at the same time, use the following functions. Add them to your ~/.bashrc or ~/.zshrc. Install a specific version. For example, run anki_test_install 2.1.45 to install Anki 2.1.45. anki_test_install() { local -r version=${1:?No version provided.} local -r dir=~/.local/share/anki_builds/\"anki_$version\" ( mkdir -p -- \"$dir\" && cd -- \"$dir\" || exit python -m venv --system-site-packages pyenv ./pyenv/bin/pip3 install --upgrade pip ./pyenv/bin/pip3 install --upgrade --pre \"aqt==$version\" ) } Run a specific version. This script uses dmenu to ask what version you want to run. anki_test_run() { local -r dir=~/.local/share/anki_builds if [[ $* ]]; then local -r choice=$* else local -r choice=$(find \"$dir\" -mindepth 1 -maxdepth 1 -type d -printf '%f\\n' | dmenu) fi if [[ -n $choice ]]; then (cd -- \"$dir/$choice\" && ./pyenv/bin/anki) fi } These functions are available on my GitHub.",
-    "url":"setting-up-anki.html#trying-different-versions",
-    "parent":"Setting up Anki"
+    "body":"Если вы хотите установить несколько версий Anki одновременно и попробовать каждую, воспользуйтесь следующими функциями. Добавьте их в файл ~/.bashrc или ~/.zshrc. Первая функция устанавливает указанную версию. Например, выполните anki_test_install 2.1.45, чтобы установить Anki 2.1.45. anki_test_install() { local -r version=${1:?No version provided.} local -r dir=~/.local/share/anki_builds/\"anki_$version\" ( mkdir -p -- \"$dir\" && cd -- \"$dir\" || exit python -m venv --system-site-packages pyenv ./pyenv/bin/pip3 install --upgrade pip ./pyenv/bin/pip3 install --upgrade --pre \"aqt==$version\" ) } Вторая функция запускает выбранную версию. Этот скрипт предлагает выбрать версию для запуска через dmenu. anki_test_run() { local -r dir=~/.local/share/anki_builds if [[ $* ]]; then local -r choice=$* else local -r choice=$(find \"$dir\" -mindepth 1 -maxdepth 1 -type d -printf '%f\\n' | dmenu) fi if [[ -n $choice ]]; then (cd -- \"$dir/$choice\" && ./pyenv/bin/anki) fi } Обе функции доступны в моём репозитории на GitHub.",
+    "url":"setting-up-anki.html#kak-poprobovat-raznye-versii",
+    "parent":"Настройка Anki"
   },
   {
-    "title":"Unicode normalization",
+    "title":"Нормализация Unicode",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"If you are studying certain 旧字体 characters, you may have noticed that when you put them in Anki, they are automatically converted to their 新字体 versions. For example, you make a card with 「禎」, and when you open the card again, the kanji is replaced with 「禎」. If you are studying 旧字体 characters, including certain 人名用漢字, and wish to prevent them from being converted into modern equivalents, open the debug console by pressing Ctrl+Shift+; and paste the following. Press Ctrl+Enter to apply. mw.col.conf[\"normalize_note_text\"] = False This setting should be applied to each collection (Anki profile) individually. Read this Anki forum post for reference.",
-    "url":"setting-up-anki.html#unicode-normalization",
-    "parent":"Setting up Anki"
+    "body":"Если вы изучаете некоторые знаки 旧字体 и добавляете их на карточки, то, возможно, замечали, что в Anki они автоматически преобразуются в свои 新字体, то есть современные варианты. Например, вы создаёте карточку со знаком 「禎」, а когда снова открываете карточку, вместо него видите 「禎」. Если вы изучаете знаки 旧字体, в том числе некоторые 人名用漢字, и не хотите, чтобы они заменялись современными эквивалентами, откройте консоль отладки сочетанием Ctrl+Shift+; и вставьте следующий код. Чтобы применить настройку, нажмите Ctrl+Enter. mw.col.conf[\"normalize_note_text\"] = False Эту настройку нужно применить отдельно к каждой коллекции (профилю Anki). Подробнее об этом можно прочитать в сообщении на форуме Anki.",
+    "url":"setting-up-anki.html#normalizatsiia-unicode",
+    "parent":"Настройка Anki"
   },
   {
-    "title":"Note Types for Anki",
+    "title":"Типы записей для Anki",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"The AJATT community has developed a variety of note types to use in Anki for different purposes, including language learning. We store all of our note types in one Git repository for convenience. You can find the repository on GitHub.",
-    "url":"setting-up-anki.html#note-types-for-anki",
-    "parent":"Setting up Anki"
+    "body":"Сообщество AJATT разработало для Anki различные типы записей для разных задач, в том числе для изучения языков. Для удобства мы храним все свои типы записей в одном репозитории Git. Репозиторий доступен на GitHub.",
+    "url":"setting-up-anki.html#tipy-zapisei-dlia-anki",
+    "parent":"Настройка Anki"
   },
   {
     "title":"EPWING dictionaries",

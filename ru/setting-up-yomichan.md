@@ -3,7 +3,7 @@ title: "Setting up Rikaitan"
 date: 1619220247
 tags: ["guide", "dictionaries", "rikaitan"]
 position: [33, 0, 0]
-updated: "16 August 2026"
+updated: "08 December 2026"
 ---
 
 <div class="translation-note">
@@ -181,7 +181,7 @@ to select the Note Type for your mining deck.
 The settings below are for the
 [Japanese sentences](https://github.com/Ajatt-Tools/AnkiNoteTypes/tree/main/templates/Japanese%20sentences)
 Note Type.
-You can install it by importing [this example deck](setting-up-anki.html#import-an-example-mining-deck).
+You can install it by importing [this example deck](setting-up-anki.html#import-obraztsa-kolody-dlia-maininga).
 
 We have a
 [repository](https://github.com/Ajatt-Tools/AnkiNoteTypes)

@@ -4,7 +4,7 @@ date: 1681292213
 tags: ["guide", "anki"]
 position: [42, 0]
 filename: "anki-japanese-support"
-updated: "05 July 2026"
+updated: "08 December 2026"
 ---
 
 <div class="translation-note">
@@ -254,7 +254,7 @@ for each word you can get up to 3 different readings.
 Normally,
 when there's more than one reading,
 they stack on top of each other.
-[Import the example mining deck](setting-up-anki.html#import-an-example-mining-deck)
+[Import the example mining deck](setting-up-anki.html#import-obraztsa-kolody-dlia-maininga)
 to ensure that furigana is displayed correctly.
 
 As a workaround you can change "Reading separator" to `<br>`

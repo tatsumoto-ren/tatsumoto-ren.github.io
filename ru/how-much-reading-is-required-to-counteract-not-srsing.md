@@ -1,8 +1,9 @@
 ---
-title: How much reading is required to counteract not SRSing?
+title: "How much reading is required to counteract not SRSing?"
 date: 1675584475
-tags: ['faq', 'anki']
+tags: ["faq", "anki"]
 position: -9873
+updated: "08 December 2026"
 ---
 
 <div class="translation-note">
@@ -85,7 +86,7 @@ When you have a variety of different topics in your SRS,
 it becomes harder to quit it.
 
 If you have too many due cards each day,
-consider [optimizing your settings](setting-up-anki.html#options-groups)
+consider [optimizing your settings](setting-up-anki.html#nabory-nastroek)
 and [retiring mature cards](how-to-review.html#card-retirement).
 You could even delete some decks that you're sure you don't need anymore,
 though I'm not a fan of deleting entire decks.

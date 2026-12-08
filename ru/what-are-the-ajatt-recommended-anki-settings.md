@@ -1,8 +1,9 @@
 ---
-title: What are the AJATT recommended Anki settings?
+title: "What are the AJATT recommended Anki settings?"
 date: 1666824717
-tags: ['faq', 'anki']
+tags: ["faq", "anki"]
 position: -9969
+updated: "08 December 2026"
 ---
 
 <div class="translation-note">
@@ -13,5 +14,5 @@ position: -9969
 
 </div>
 
-[This page](setting-up-anki.html#anki-settings)
+[This page](setting-up-anki.html#nastroiki-anki)
 has all the recommended Anki settings laid out for you.

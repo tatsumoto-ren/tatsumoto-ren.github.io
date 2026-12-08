@@ -3,7 +3,7 @@ title: "Useful Anki add-ons for Japanese"
 date: 1609282554
 tags: ["anki", "guide"]
 position: [0, 14]
-updated: "29 November 2026"
+updated: "08 December 2026"
 ---
 
 <div class="translation-note">
@@ -121,7 +121,7 @@ which is a good practice.
 ### [Reset Card Scheduling](https://ankiweb.net/shared/info/1021636467)
 
 This add-on turns selected cards back into new cards and erases any recorded lapse and repetition counts.
-It is very handy for dealing with [leeches](setting-up-anki.html#lapses)
+It is very handy for dealing with [leeches](setting-up-anki.html#zabyto-lapses)
 because you can reset a card and then change its contents
 to make sure that you won't forget it anymore, and then learn it again.
 
@@ -317,7 +317,7 @@ and automatically reload the preview.
 
 Adds more info to the "Stats" window.
 Depending on the value of your True Retention for the past month you can adjust your
-[Interval Modifier](setting-up-anki.html#reviews). Aim at around 75-90%.
+[Interval Modifier](setting-up-anki.html#povtoreno-reviews). Aim at around 75-90%.
 If you remember your cards too well it's worth increasing your `IM`
 and studying more cards a day or spending more time immersing.
 
@@ -350,7 +350,7 @@ If you want to add stroke diagrams to your cards,
 use the `KanjiStrokeOrders` font instead.
 The font can be stored in your `collection.media` folder
 and used to display kanji on your writing cards.
-It comes with the [example mining deck](setting-up-anki.html#import-an-example-mining-deck)
+It comes with the [example mining deck](setting-up-anki.html#import-obraztsa-kolody-dlia-maininga)
 or can be downloaded separately from [here](https://disk.yandex.com/d/cj0hetiqGjhDiA/Stroke%20order).
 
 <p align="center"><img alt="writing-card" class="shadow" src="../blog/img/mpvacious-writing-card.png"></p>

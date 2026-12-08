@@ -1,8 +1,9 @@
 ---
-title: Discussing various card templates
+title: "Discussing various card templates"
 date: 1610646660
-tags: [guide, anki]
+tags: ["guide", "anki"]
 position: [15, 0]
+updated: "08 December 2026"
 ---
 
 <div class="translation-note">
@@ -382,7 +383,7 @@ This concept is called "one target sentences"
 and is [discussed later](one-target-sentences.html) on this site.
 
 To download a deck with example Targeted Sentence Cards,
-follow [this link](setting-up-anki.html#import-an-example-mining-deck).
+follow [this link](setting-up-anki.html#import-obraztsa-kolody-dlia-maininga).
 
 ### Make Rikaitan highlight the target word for you
 

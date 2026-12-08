@@ -1,8 +1,9 @@
 ---
-title: When do I make a card, and when do I just keep going?
+title: "When do I make a card, and when do I just keep going?"
 date: 1666824719
-tags: ['faq']
+tags: ["faq"]
 position: -9929
+updated: "08 December 2026"
 ---
 
 <div class="translation-note">
@@ -19,7 +20,7 @@ When you find a new word,
 without a card you can't be sure that you won't forget it the second you close a dictionary.
 
 If you create a card, it doesn't mean you have to learn it.
-I have [new cards per day set to 0](setting-up-anki.html#new-cards-day)
+I have [new cards per day set to 0](setting-up-anki.html#novykh-kartochek-v-den-new-cards-day)
 and learn the cards I select manually from my sentence bank.
 Whether to learn the mined card depends on your current level.
 Beginners should focus on learning common words.

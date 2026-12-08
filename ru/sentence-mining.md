@@ -1,8 +1,9 @@
 ---
-title: Sentence mining
+title: "Sentence mining"
 date: 1638303348
-tags: [guide]
+tags: ["guide"]
 position: [39]
+updated: "08 December 2026"
 ---
 
 <div class="translation-note">
@@ -216,7 +217,7 @@ Refer to [Discussing various card templates](discussing-various-card-templates.h
 to get an idea of what to put on your cards
 and how they should look.
 If you're using the card template
-[introduced in the beginning](setting-up-anki.html#import-an-example-mining-deck) of this guide,
+[introduced in the beginning](setting-up-anki.html#import-obraztsa-kolody-dlia-maininga) of this guide,
 you don't have to set up everything yourself.
 If you wish to make your own card template, follow these rules.
 
@@ -257,7 +258,7 @@ There are many tools available to streamline adding audio and images to your car
 They are linked on the [Resources](resources.html#programmy) page.
 
 <p align="center"><img src="../blog/img/example-tsc.webp"></p>
-<p align="center"><i><a target="_blank" href="setting-up-anki.html#import-an-example-mining-deck">Recommended card format</a>.</i></p>
+<p align="center"><i><a target="_blank" href="setting-up-anki.html#import-obraztsa-kolody-dlia-maininga">Recommended card format</a>.</i></p>
 
 ## Grammar
 
@@ -325,11 +326,11 @@ or stopping learning new cards entirely for a while.
 If you have headroom, raise the number of new cards.
 
 You can get away with more new cards if you raise your
-[Interval Modifier](setting-up-anki.html#interval-modifier),
+[Interval Modifier](setting-up-anki.html#modifikator-intervala),
 but expect your retention to drop.
 
 Don't cap reviews by lowering the
-[Maximum reviews/day](setting-up-anki.html#maximum-reviews-day)
+[Maximum reviews/day](setting-up-anki.html#maksimum-povtoriaemykh-v-den-maximum-reviews-day)
 setting to make room for more new cards.
 It only *hides* due cards from you.
 Not completing reviews on schedule creates a backlog.

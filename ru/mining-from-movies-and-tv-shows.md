@@ -1,8 +1,9 @@
 ---
-title: Mining from movies and TV-shows
+title: "Mining from movies and TV-shows"
 date: 1622909216
-tags: [guide, mpv]
+tags: ["guide", "mpv"]
 position: [43, 0]
+updated: "08 December 2026"
 ---
 
 <div class="translation-note">
@@ -317,7 +318,7 @@ Download the
 [example config file](https://github.com/Ajatt-Tools/mpvacious/blob/master/mpvacious/config/default_config.conf)
 and save it to `~/.config/mpv/script-opts/subs2srs.conf`.
 If you use the Note Type from the
-[recommended mining deck](setting-up-anki.html#import-an-example-mining-deck),
+[recommended mining deck](setting-up-anki.html#import-obraztsa-kolody-dlia-maininga),
 you don't need to change any settings at all.
 If you don't, make sure to adjust at least the following variables:
 * `sentence_field`

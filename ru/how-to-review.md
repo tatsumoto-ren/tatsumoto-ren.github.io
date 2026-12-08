@@ -1,8 +1,9 @@
 ---
-title: How to review
+title: "How to review"
 date: 1626142570
-tags: [anki, guide]
+tags: ["anki", "guide"]
 position: [0, 40]
+updated: "08 December 2026"
 ---
 
 <div class="translation-note">
@@ -23,7 +24,7 @@ this article may still help you.
 ## Anki settings
 
 Make sure you've applied the settings from the
-[Setting up Anki](setting-up-anki.html#anki-settings)
+[Setting up Anki](setting-up-anki.html#nastroiki-anki)
 article.
 Below is a quick overview.
 
@@ -212,7 +213,7 @@ The recommended retention is 75%-90%.
 If you see that your retention stays out of these boundaries,
 act accordingly.
 Decrease your
-[Interval Modifier](setting-up-anki.html#interval-modifier)
+[Interval Modifier](setting-up-anki.html#modifikator-intervala)
 if your retention is too low, increase if it's high.
 
 If your retention is below 70%, that's a call to action.
@@ -341,7 +342,7 @@ See [Daily amount of cards](sentence-mining.html#daily-amount-of-cards).
 
 *Leeches* are cards that you keep **forgetting** and **relearning** over and over.
 Anki has a setting that controls how many times you can fail a card before it becomes a leech,
-called [Leech threshold](setting-up-anki.html#lapses).
+called [Leech threshold](setting-up-anki.html#zabyto-lapses).
 It's important to note that
 this setting doesn't refer to the number of times you simply press "Again" on a card,
 but rather the number of times you fail a card that has previously graduated to the review queue.
@@ -358,7 +359,7 @@ and slow down your progress.
 When Anki marks a card as a "leech",
 the card receives a "leech" tag.
 You can later find leeches by opening the Anki Browser and typing `tag:leech` in the search field.
-If ["Leech Action"](setting-up-anki.html#leech-threshold-and-leech-action) is set to "Suspend card",
+If ["Leech Action"](setting-up-anki.html#porog-dlia-pristavuchikh-i-chto-delat-s-pristavuchimi) is set to "Suspend card",
 the card won't come up for review anymore.
 It's important to quickly pull leeches out of rotation by suspending them
 so that they don't waste your review time.

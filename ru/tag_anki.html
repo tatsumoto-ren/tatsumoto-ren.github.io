@@ -80,7 +80,7 @@
         <div class="page-contents">
             <ol>
     <li>
-        <a href="#setting-up-anki">Setting up Anki</a>
+        <a href="#nastroika-anki">Настройка Anki</a>
     </li>
     <li>
         <a href="#what-time-of-day-should-i-do-anki">What time of day should I do Anki?</a>
@@ -158,31 +158,26 @@
 <!-- content begin -->
 
 <article timestamp="1609127492" position="-9999">
-    <h1 class="title" id="setting-up-anki"><a class="anchor" href="#setting-up-anki" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a><a class="ablack" href="setting-up-anki.html">Setting up Anki</a></h1>
+    <h1 class="title" id="nastroika-anki"><a class="anchor" href="#nastroika-anki" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a><a class="ablack" href="setting-up-anki.html">Настройка Anki</a></h1>
     <div class="subtitle">28 декабря 2020 &mdash; Тацумото Рен</div>
     <!-- text begin -->
-        <div class="translation-note">
-<p><strong>Примечание:</strong> Обратите внимание, что эта статья ещё не переведена полностью.
-Если вы хотите помочь, <a href="join-our-community.html">присоединяйтесь к нашему сообществу</a>
-и <a href="https://github.com/tatsumoto-ren/tatsumoto-ren.github.io" target="_blank" rel="noopener noreferrer nofollow">создайте pull request на GitHub</a>.</p>
-</div>
-<p><a href="https://wiki.archlinux.org/title/Anki" target="_blank" rel="noopener noreferrer nofollow">Anki</a>
-is a
-<a href="https://wikipedia.org/wiki/Spaced_repetition?lang=en" target="_blank" rel="noopener noreferrer nofollow">Spaced repetition</a>
-system (SRS), a program which allows you to create, manage and review
-<a href="https://wikipedia.org/wiki/Flashcard?lang=en" target="_blank" rel="noopener noreferrer nofollow">flashcards</a>.</p>
-<p>Many language learners find Anki useful to quickly memorize (front-load)
-core vocabulary of their target language (TL),
-as well as help them remember new material later.</p>
-<p>One of the downsides of Anki is that it can be <em>a little</em> difficult to learn how to use.
-Depending on how you use it,
-you can either greatly decrease your time spent studying
-or make using Anki a living hell for yourself.
-If you find yourself confused about how Anki works,
-it is recommended that you read the <a href="https://docs.ankiweb.net/manual/intro" target="_blank" rel="noopener noreferrer nofollow">Anki manual</a>.
-However, because it's highly detailed and technical,
-the bulk of this article will focus on explaining the most useful Anki settings
-to help you get things up and running as quickly as possible.</p>
+        <p><a href="https://wiki.archlinux.org/title/Anki" target="_blank" rel="noopener noreferrer nofollow">Anki</a>
+относится к системам
+<a href="https://wikipedia.org/wiki/Spaced_repetition?lang=en" target="_blank" rel="noopener noreferrer nofollow">интервальных повторений</a>
+(spaced repetition system, SRS). В этой программе можно создавать, упорядочивать и повторять
+<a href="https://wikipedia.org/wiki/Flashcard?lang=en" target="_blank" rel="noopener noreferrer nofollow">карточки</a> (flashcards).</p>
+<p>Многим Anki помогает за короткое время заранее выучить (front-load)
+базовую лексику изучаемого языка (target language, TL),
+а в дальнейшем запоминать новый материал.</p>
+<p>У Anki есть недостаток: освоить её бывает <em>немного</em> трудно.
+В зависимости от того, как вы ею пользуетесь,
+можно либо заметно сократить время занятий,
+либо превратить работу с Anki в сущий ад.
+Если вы не понимаете, как устроена программа,
+советую прочитать <a href="https://docs.ankiweb.net/manual/intro" target="_blank" rel="noopener noreferrer nofollow">руководство Anki</a>.
+Но руководство подробное и в нём много технических деталей,
+поэтому большую часть статьи я посвящу самым полезным настройкам Anki,
+чтобы вы могли как можно скорее приступить к делу.</p>
 
         <p class="readmore"><a href="setting-up-anki.html">Читать дальше...</a></p>
     <!-- text end -->
@@ -240,10 +235,10 @@ On this site you can find my recommended settings.</p>
 <ul>
 <li>Reduce the penalty for failing cards.
 By default, if you fail a card, its interval gets reset after you relearn it.
-If you set <a href="setting-up-anki.html#new-interval">New Interval</a> to 50% instead,
+If you set <a href="setting-up-anki.html#novyi-interval">New Interval</a> to 50% instead,
 failing a card won't be that big of a deal.</li>
-<li>Change <a href="setting-up-anki.html#starting-ease">Starting ease</a>
-and <a href="setting-up-anki.html#interval-modifier">Interval modifier</a>
+<li>Change <a href="setting-up-anki.html#nachalnaia-liogkost-starting-ease">Starting ease</a>
+and <a href="setting-up-anki.html#modifikator-intervala">Interval modifier</a>
 in order to fix Ease factors and prevent them from reducing after a lapse.</li>
 <li>Don't do too many new cards a day.
 Often people learn a gorillion cards a day,
@@ -267,7 +262,7 @@ you should be fine.</p>
 Если вы хотите помочь, <a href="join-our-community.html">присоединяйтесь к нашему сообществу</a>
 и <a href="https://github.com/tatsumoto-ren/tatsumoto-ren.github.io" target="_blank" rel="noopener noreferrer nofollow">создайте pull request на GitHub</a>.</p>
 </div>
-<p><a href="setting-up-anki.html#anki-settings">This page</a>
+<p><a href="setting-up-anki.html#nastroiki-anki">This page</a>
 has all the recommended Anki settings laid out for you.</p>
 
     <!-- text end -->
@@ -370,7 +365,7 @@ where your vocabulary is large enough that
 it becomes challenging to find unknown words.
 Reaching this point helps you naturally reduce the number of new cards you add per day.
 You can also reduce the number of new cards you learn each day to a certain number
-<a href="setting-up-anki.html#new-cards-day">in Anki's settings</a>.</p>
+<a href="setting-up-anki.html#novykh-kartochek-v-den-new-cards-day">in Anki's settings</a>.</p>
 
     <!-- text end -->
 </article>
@@ -465,7 +460,7 @@ You start SRSing your exams, for example.
 When you have a variety of different topics in your SRS,
 it becomes harder to quit it.</p>
 <p>If you have too many due cards each day,
-consider <a href="setting-up-anki.html#options-groups">optimizing your settings</a>
+consider <a href="setting-up-anki.html#nabory-nastroek">optimizing your settings</a>
 and <a href="how-to-review.html#card-retirement">retiring mature cards</a>.
 You could even delete some decks that you're sure you don't need anymore,
 though I'm not a fan of deleting entire decks.</p>
