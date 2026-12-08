@@ -3,7 +3,7 @@ title: "Setting up Anki"
 date: 1609127492
 tags: ["anki", "guide"]
 position: [-9999, 13]
-updated: "29 November 2026"
+updated: "08 December 2026"
 ---
 
 [Anki](https://wiki.archlinux.org/title/Anki)
@@ -50,7 +50,7 @@ Please don't install Anki via [FlatPak](https://flatkill.org/),
 Snap packages or other non-native package managers.
 People have been reporting various problems connected to these installation methods.
 
-If you are running Wayland,
+If you are running [Wayland](https://gist.github.com/probonopd/9feb7c20257af5dd915e3a9f2d1f2277),
 please upgrade to X11 ([XLibre](https://wiki.archlinux.org/title/XLibre))
 to avoid possible issues.
 
@@ -62,7 +62,7 @@ to avoid possible issues.
 * If you're not an Arch Linux user,
   I'm sure you'll find Anki in repositories of your distribution.
   To find Anki for your OS you can use [pkgs.org](https://pkgs.org/search/?q=Anki).
-  Note: `pkgs.org` requires JS to be enabled.
+  Note: `pkgs.org` requires JavaScript to be enabled.
 * [Ubuntu](https://ubuntu.com/) users can use the *App Center* to install Anki.
   However, be aware that under the hood it installs a Snap package.
   In addition, your collection will be stored in `~/snap/anki-desktop/`
@@ -76,7 +76,7 @@ to avoid possible issues.
 The latest version can be installed with the [aqt](https://pypi.org/project/aqt/) package.
 
 ```
-$ pipx install "aqt[qt6]"
+$ pipx install aqt
 ```
 
 <details>
@@ -99,33 +99,23 @@ $ pipx install "aqt[qt6]"
   to the list of [environment variables](how-do-i-change-an-environment-variable.html).
 * Anki depends on [mpv](https://mpv.io/) to play audio.
   You have to install it separately with `pacman` or another package manager.
-* You may have to install [PyQt5](https://pypi.org/project/PyQt5/) (PyQt6) as well.
-* Anki `2.1.50` and later additionally requires
-  installing
-  [PyQtWebEngine](https://pypi.org/project/PyQtWebEngine/)
-  and
-  [PyQt5-stubs](https://pypi.org/project/PyQt5-stubs/) (PyQt6-stubs)
-  from PyPI.
-* `PyQt5` (PyQt6) and `PyQtWebEngine` can be also obtained from the official Arch Linux repositories.
+* With [aqt 26.9.5](https://pypi.org/pypi/aqt/26.9.5/json), `pipx` installs PyQt6 and PyQt6-WebEngine automatically.
+  The optional `qt` extra pins their versions. You don't need it to install Anki.
+  The package does not list PyQt type stubs as runtime dependencies.
+* If Anki installs but won't start on GNU+Linux, Qt or WebEngine may be missing a system library.
+  Check the startup error against the Anki manual's [Missing Libraries](https://docs.ankiweb.net/manual/platform/linux/missing-libraries) page.
+  Use your distribution's package manager to install the missing library.
+  By default, Python packages installed by your distribution are not visible inside the `pipx` environment.
+  To make those packages available to Anki, use `pipx install --system-site-packages aqt`.
 
 You can tell `pipx` to install a specific version.
 This is handy when the latest version malfunctions.
+In [aqt 2.1.60](https://pypi.org/pypi/aqt/2.1.60/json), the Qt bindings and WebEngine were optional dependencies.
+For that version, request the `qt6` extra to install both:
 
 ```
-pipx install "aqt==2.1.60"
+pipx install "aqt[qt6]==2.1.60"
 ```
-
-There are two versions,
-depending on which GUI toolkit is used,
-`Qt6` and `Qt5`.
-You can change the toolkit like this:
-
-```
-$ pipx install 'aqt[qt5]'
-$ pipx install 'aqt[qt6]'
-```
-
-Normally, this is not needed.
 
 </details>
 

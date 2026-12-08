@@ -290,7 +290,7 @@
     <!-- entry begin -->
     <article timestamp="1609127492">
         <h1 class="title"><a class="ablack" href="setting-up-anki.html">Setting up Anki</a></h1>
-        <div class="subtitle">December 28, 2020 (updated November 29, 2026) &mdash; Tatsumoto Ren</div>
+        <div class="subtitle">December 28, 2020 (updated December 08, 2026) &mdash; Tatsumoto Ren</div>
         <!-- text begin -->
         <p><a href="https://wiki.archlinux.org/title/Anki" target="_blank" rel="noopener noreferrer nofollow">Anki</a>
 is a
@@ -328,7 +328,7 @@ And the third method is for operating systems that don't have package managers.<
 <p>Please don't install Anki via <a href="https://flatkill.org/" target="_blank" rel="noopener noreferrer nofollow">FlatPak</a>,
 Snap packages or other non-native package managers.
 People have been reporting various problems connected to these installation methods.</p>
-<p>If you are running Wayland,
+<p>If you are running <a href="https://gist.github.com/probonopd/9feb7c20257af5dd915e3a9f2d1f2277" target="_blank" rel="noopener noreferrer nofollow">Wayland</a>,
 please upgrade to X11 (<a href="https://wiki.archlinux.org/title/XLibre" target="_blank" rel="noopener noreferrer nofollow">XLibre</a>)
 to avoid possible issues.</p>
 <h3 id="using-your-package-manager"><a class="anchor" href="#using-your-package-manager" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Using your package manager</h3>
@@ -339,7 +339,7 @@ Install Anki with <code>sudo pacman -S anki</code> as any other package.</li>
 <li>If you're not an Arch Linux user,
 I'm sure you'll find Anki in repositories of your distribution.
 To find Anki for your OS you can use <a href="https://pkgs.org/search/?q=Anki" target="_blank" rel="noopener noreferrer nofollow">pkgs.org</a>.
-Note: <code>pkgs.org</code> requires JS to be enabled.</li>
+Note: <code>pkgs.org</code> requires JavaScript to be enabled.</li>
 <li><a href="https://ubuntu.com/" target="_blank" rel="noopener noreferrer nofollow">Ubuntu</a> users can use the <em>App Center</em> to install Anki.
 However, be aware that under the hood it installs a Snap package.
 In addition, your collection will be stored in <code>~/snap/anki-desktop/</code>
@@ -350,7 +350,7 @@ Use a version released at least 6 months ago or newer.</li>
 </ul>
 <h3 id="using-pipx"><a class="anchor" href="#using-pipx" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Using pipx</h3>
 <p>The latest version can be installed with the <a href="https://pypi.org/project/aqt/" target="_blank" rel="noopener noreferrer nofollow">aqt</a> package.</p>
-<div class="pre-wrap"><pre><code>$ pipx install &quot;aqt[qt6]&quot;
+<div class="pre-wrap"><pre><code>$ pipx install aqt
 </code></pre></div>
 <details>
 <summary>Notes</summary>
@@ -372,27 +372,21 @@ add <code>export QT_PLUGIN_PATH=/usr/lib/qt/plugins</code>
 to the list of <a href="how-do-i-change-an-environment-variable.html">environment variables</a>.</li>
 <li>Anki depends on <a href="https://mpv.io/" target="_blank" rel="noopener noreferrer nofollow">mpv</a> to play audio.
 You have to install it separately with <code>pacman</code> or another package manager.</li>
-<li>You may have to install <a href="https://pypi.org/project/PyQt5/" target="_blank" rel="noopener noreferrer nofollow">PyQt5</a> (PyQt6) as well.</li>
-<li>Anki <code>2.1.50</code> and later additionally requires
-installing
-<a href="https://pypi.org/project/PyQtWebEngine/" target="_blank" rel="noopener noreferrer nofollow">PyQtWebEngine</a>
-and
-<a href="https://pypi.org/project/PyQt5-stubs/" target="_blank" rel="noopener noreferrer nofollow">PyQt5-stubs</a> (PyQt6-stubs)
-from PyPI.</li>
-<li><code>PyQt5</code> (PyQt6) and <code>PyQtWebEngine</code> can be also obtained from the official Arch Linux repositories.</li>
+<li>With <a href="https://pypi.org/pypi/aqt/26.9.5/json" target="_blank" rel="noopener noreferrer nofollow">aqt 26.9.5</a>, <code>pipx</code> installs PyQt6 and PyQt6-WebEngine automatically.
+The optional <code>qt</code> extra pins their versions. You don't need it to install Anki.
+The package does not list PyQt type stubs as runtime dependencies.</li>
+<li>If Anki installs but won't start on GNU+Linux, Qt or WebEngine may be missing a system library.
+Check the startup error against the Anki manual's <a href="https://docs.ankiweb.net/manual/platform/linux/missing-libraries" target="_blank" rel="noopener noreferrer nofollow">Missing Libraries</a> page.
+Use your distribution's package manager to install the missing library.
+By default, Python packages installed by your distribution are not visible inside the <code>pipx</code> environment.
+To make those packages available to Anki, use <code>pipx install --system-site-packages aqt</code>.</li>
 </ul>
 <p>You can tell <code>pipx</code> to install a specific version.
-This is handy when the latest version malfunctions.</p>
-<div class="pre-wrap"><pre><code>pipx install &quot;aqt==2.1.60&quot;
+This is handy when the latest version malfunctions.
+In <a href="https://pypi.org/pypi/aqt/2.1.60/json" target="_blank" rel="noopener noreferrer nofollow">aqt 2.1.60</a>, the Qt bindings and WebEngine were optional dependencies.
+For that version, request the <code>qt6</code> extra to install both:</p>
+<div class="pre-wrap"><pre><code>pipx install &quot;aqt[qt6]==2.1.60&quot;
 </code></pre></div>
-<p>There are two versions,
-depending on which GUI toolkit is used,
-<code>Qt6</code> and <code>Qt5</code>.
-You can change the toolkit like this:</p>
-<div class="pre-wrap"><pre><code>$ pipx install 'aqt[qt5]'
-$ pipx install 'aqt[qt6]'
-</code></pre></div>
-<p>Normally, this is not needed.</p>
 </details>
 <h3 id="from-the-official-website"><a class="anchor" href="#from-the-official-website" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>From the official website</h3>
 <p>If your operating system has a package manager, like most GNU+Linux distros,
