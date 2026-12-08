@@ -5209,104 +5209,104 @@
     "parent":"Understanding monolingual definitions"
   },
   {
-    "title":"How to type in Japanese",
+    "title":"Как печатать по-японски",
     "tags":[
       "guide",
       "ime"
     ],
-    "body":"Примечание: Обратите внимание, что эта статья ещё не переведена полностью. Если вы хотите помочь, присоединяйтесь к нашему сообществу и создайте pull request на GitHub. Ever wondered how Japanese people type? No one knows the answer. Some people say that they use huge keyboards with hundreds of keys like on the picture. Luckily for us, we don't have to imitate Japanese people and buy a keyboard like that. There are programs called Input Method Editors (IMEs) that help us do the same thing on a regular computer keyboard. With an IME you type Latin letters and the software automatically converts them to Japanese characters. Typing words in a dictionary, searching the web or talking to people who pretend to be Japanese on the Internet all require being able to input Japanese characters. If you're serious about learning Japanese, you need to learn how to do it.",
+    "body":"Вы когда-нибудь задумывались, как японцы печатают? Никто не знает ответа. Говорят, они пользуются огромными клавиатурами с сотнями клавиш, как на картинке. К счастью, нам не придётся брать с японцев пример и покупать такую клавиатуру. Существуют программы под названием редакторы методов ввода (Input Method Editors, IME), которые позволяют делать то же самое на обычной компьютерной клавиатуре. Вы печатаете латинскими буквами, а IME автоматически преобразует их в японские знаки. Чтобы искать слова в словаре, вводить запросы в поисковик или общаться в интернете с людьми, которые выдают себя за японцев, нужно уметь печатать по-японски. Если вы всерьёз взялись за японский, этому придётся научиться.",
     "url":"how-to-type-in-japanese.html",
     "date":"2021-12-28"
   },
   {
-    "title":"Japanese input",
+    "title":"Ввод японского текста",
     "tags":[
       "guide",
       "ime"
     ],
-    "body":"In Introduction I briefly mentioned what writing systems Japanese has. Typing in Japanese requires you to be at least somewhat familiar with hiragana, katakana, and kanji. The writing systems are covered in their own articles. For now you need to understand that due to complexity of these writing systems they can't be typed directly. In order to type in Japanese, you need to install a number of programs on your computer.",
-    "url":"how-to-type-in-japanese.html#japanese-input",
-    "parent":"How to type in Japanese"
+    "body":"Во введении я вкратце рассказал, какие системы письменности используются в японском языке. Чтобы печатать по-японски, нужно хотя бы немного знать хирагану, катакану и кандзи. Им посвящены отдельные статьи. Пока достаточно понимать, что из-за сложности японской письменности напрямую набирать её знаки не получится. Чтобы печатать по-японски, нужно установить на компьютер несколько программ.",
+    "url":"how-to-type-in-japanese.html#vvod-iaponskogo-teksta",
+    "parent":"Как печатать по-японски"
   },
   {
-    "title":"How an IME works",
+    "title":"Как работает IME",
     "tags":[
       "guide",
       "ime"
     ],
-    "body":"On a PC, the process is as follows. You type a Japanese word in roman letters. For example, hiiragi. ひいらぎ appears on the screen as the IME immediately converts what you type to kana. To convert ひいらぎ to 柊, the word's kanji form, you need to press Space and select from a number of choices. Or you can leave the word as is by pressing Enter. Japanese people themselves type with romaji when using a computer keyboard. Often in Japanese, a single word can be spelled multiple ways, and different words can be read the same. For example, しんちょう could be written as 慎重, or as 身長. This is why you may be given multiple options to choose from when you press Space. Let's walk through how to install a Japanese keyboard in GNU+Linux. There are actually two components you have to install to set everything up. One is called an Input Method Framework (IMF) and the other one is called an Input Method Editor (IME). An IMF is a program that allows the user to switch between different IMEs, whilst the IMEs are responsible for converting Latin characters to Japanese. You can have several IMEs installed and running at the same time, but you can only run one IMF at a time.",
-    "url":"how-to-type-in-japanese.html#how-an-ime-works",
-    "parent":"How to type in Japanese"
+    "body":"На компьютере это выглядит так: Вы набираете японское слово латиницей, например hiiragi. На экране появляется ひいらぎ: IME сразу преобразует набранный текст в кану. Чтобы вместо ひいらぎ получить 柊, то есть записать слово с помощью кандзи, нажмите пробел и выберите нужный вариант из предложенных. Если хотите оставить слово как есть, нажмите Enter. Сами японцы тоже пользуются ромадзи, когда печатают на компьютерной клавиатуре. В японском языке нередко бывает так, что одно слово можно записать несколькими способами, а разные слова читаются одинаково. Например, しんちょう можно записать и как 慎重, и как 身長. Поэтому при нажатии пробела вам могут предложить несколько вариантов на выбор. Разберёмся, как настроить японскую клавиатуру в GNU+Linux. Для этого нужно установить два компонента. Один называется платформой методов ввода (Input Method Framework, IMF), а другой представляет собой уже знакомый вам редактор методов ввода (IME). Платформа (IMF) позволяет переключаться между разными IME, а сами редакторы (IME) преобразуют латиницу в японские знаки. Можно одновременно установить и запустить несколько IME, но одновременно работать может только одна IMF.",
+    "url":"how-to-type-in-japanese.html#kak-rabotaet-ime",
+    "parent":"Как печатать по-японски"
   },
   {
-    "title":"Locale",
+    "title":"Локаль",
     "tags":[
       "guide",
       "ime"
     ],
-    "body":"It is possible that your computer would not let you input Japanese unless your locale is correct. Set it up following the instructions here.",
-    "url":"how-to-type-in-japanese.html#locale",
-    "parent":"How to type in Japanese"
+    "body":"Возможно, печатать по-японски на вашем компьютере не получится, пока вы не настроите локаль. Для этого воспользуйтесь инструкцией по настройке японской локали.",
+    "url":"how-to-type-in-japanese.html#lokal",
+    "parent":"Как печатать по-японски"
   },
   {
-    "title":"Input method framework",
+    "title":"Платформа методов ввода",
     "tags":[
       "guide",
       "ime"
     ],
-    "body":"In this tutorial, I'm going to explain how to use Fcitx5 [ˈfaɪtɪks], but other frameworks are also available. Other IMFs IBus is preinstalled in GTK-based environments like GNOME. If you're using GNOME, chances are that you don't have to configure anything at all. Just go to the Settings and enable Japanese input. Because I've had problems getting IBus to work with i3wm, I don't recommend it. This is what you need to do. Install Fcitx. Enable Fcitx to run on start up. Install an IME. Configure everything. To install Fcitx, run the following command. sudo pacman -S fcitx5-im fcitx5-qt is needed to use Qt6 applications (like Anki 2.1.50 and later) with Fcitx. If you're not running an Arch-based distro, find the appropriate packages in the repositories. Next on the list, you need to enable autostart. Assuming you're starting X11 (XLibre) using startx/xinit like a Chad, the best way to achieve it is to modify ~/.xinitrc, adding the following lines. export GTK_IM_MODULE=fcitx export QT_IM_MODULE=fcitx export XMODIFIERS=@im=fcitx fcitx5 -dr & I've also noticed it's better to put fcitx5 -dr & in ~/.config/i3/config (if you use i3wm) instead of X11 startup files, because unlike fcitx4, fcitx5 can fail to initialize properly if started before a window manager. Note that the xinitrc file may be located anywhere on your computer, depending on how you set up your dotfiles. If you have an xprofile file, and you source it on start up, it is also possible to put the commands there. It doesn't really matter which file you put the commands in as long as it is sourced on startup. If you previously used localectl, setxkbmap, or X configuration files for setting a keyboard layout, edit or remove those settings because key bindings set via X11 will interfere with Fcitx. You need to disable the key bindings you plan to use in Fcitx. For example, to disable the config file created by localectl, run: sudo mv /etc/X11/xorg.conf.d/00-keyboard.conf{,.old} Also, check other config files located in /etc/X11/ or /etc/X11/xorg.conf.d. If you have setxkbmap commands in your xinitrc, edit them as well. Note: You can look at the contents of my xinitrc file here. I run this script on startup to automatically start Fcitx when I log in.",
-    "url":"how-to-type-in-japanese.html#input-method-framework",
-    "parent":"How to type in Japanese"
+    "body":"В этой статье я покажу, как пользоваться Fcitx5 [ˈfaɪtɪks], но есть и другие платформы. Другие платформы методов ввода IBus предустановлен в средах рабочего стола (desktop environments) на базе GTK, таких как GNOME. Если вы пользуетесь GNOME, скорее всего, вам вообще ничего не придётся настраивать. Достаточно открыть настройки и включить японский ввод. У меня возникали проблемы с запуском IBus в i3wm, поэтому я его не рекомендую. Вот что нужно сделать: Установите Fcitx. Включите автозапуск Fcitx. Установите IME. Настройте установленные программы. Чтобы установить Fcitx на Arch Linux и других системах с pacman, выполните команду: sudo pacman -S fcitx5-im Пакет fcitx5-qt нужен для работы Fcitx в приложениях на Qt6, например в Anki версии 2.1.50 и новее. Если ваш дистрибутив не основан на Arch, найдите соответствующие пакеты в его репозиториях. Следующий шаг: включите автозапуск. Если вы запускаете X11 (XLibre) через startx/xinit как настоящий Чад (Chad), проще всего добавить в ~/.xinitrc следующие строки: export GTK_IM_MODULE=fcitx export QT_IM_MODULE=fcitx export XMODIFIERS=@im=fcitx fcitx5 -dr & Я также заметил, что в i3wm команду fcitx5 -dr & лучше поместить в ~/.config/i3/config, а не в файлы запуска X11, потому что, в отличие от fcitx4, fcitx5 может не запуститься как следует, если запустить его раньше оконного менеджера. Обратите внимание: файл xinitrc может находиться где угодно в зависимости от того, как вы храните свои dotfiles. Если у вас есть файл xprofile и вы подключаете (source) его при запуске, команды можно поместить и туда. Неважно, какой файл вы выберете, главное, чтобы оболочка подключала его при запуске. Если раньше вы использовали localectl, setxkbmap или файлы конфигурации X для настройки раскладки клавиатуры, измените или удалите эти настройки: сочетания клавиш, заданные в X11, будут мешать работе Fcitx. Отключите в X11 те сочетания клавиш, которые собираетесь использовать в Fcitx. Например, чтобы отключить файл конфигурации, созданный localectl, выполните команду: sudo mv /etc/X11/xorg.conf.d/00-keyboard.conf{,.old} Заодно проверьте остальные файлы конфигурации в /etc/X11/ и /etc/X11/xorg.conf.d. Если в вашем xinitrc есть команды setxkbmap, отредактируйте и их. Примечание: содержимое моего файла xinitrc можно посмотреть здесь. Я запускаю этот скрипт при входе в систему, чтобы Fcitx запускался автоматически.",
+    "url":"how-to-type-in-japanese.html#platforma-metodov-vvoda",
+    "parent":"Как печатать по-японски"
   },
   {
-    "title":"Fcitx5 and Kitty",
+    "title":"Fcitx5 и Kitty",
     "tags":[
       "guide",
       "ime"
     ],
-    "body":"By default, kitty does not work with fcitx. To fix that, add this to your xprofile or xinitrc. Source. export GLFW_IM_MODULE=ibus",
-    "url":"how-to-type-in-japanese.html#fcitx5-and-kitty",
-    "parent":"How to type in Japanese"
+    "body":"По умолчанию kitty не работает с Fcitx. Чтобы это исправить, добавьте в xprofile или xinitrc следующую строку. Источник. export GLFW_IM_MODULE=ibus",
+    "url":"how-to-type-in-japanese.html#fcitx5-i-kitty",
+    "parent":"Как печатать по-японски"
   },
   {
-    "title":"Input method editor",
+    "title":"Редактор методов ввода",
     "tags":[
       "guide",
       "ime"
     ],
-    "body":"Note: A Wiki page with all input methods. I recommend either KKC or Mozc. KKC is not as feature-rich as Mozc, but it offers a more plug-and-play experience. Install fcitx5-kkc. $ sudo pacman -S fcitx5-kkc Although Mozc originates from Google Japanese Input, it is free/libre. Install fcitx5-mozc. $ sudo pacman -S fcitx5-mozc",
-    "url":"how-to-type-in-japanese.html#input-method-editor",
-    "parent":"How to type in Japanese"
+    "body":"Примечание: список всех методов ввода в вики Fcitx. Я рекомендую KKC или Mozc. У KKC меньше возможностей, чем у Mozc, зато им проще пользоваться сразу после установки. Установите fcitx5-kkc. $ sudo pacman -S fcitx5-kkc Хотя Mozc основан на Google Japanese Input, это свободная программа. Установите fcitx5-mozc. $ sudo pacman -S fcitx5-mozc",
+    "url":"how-to-type-in-japanese.html#redaktor-metodov-vvoda",
+    "parent":"Как печатать по-японски"
   },
   {
-    "title":"Configuration",
+    "title":"Настройка",
     "tags":[
       "guide",
       "ime"
     ],
-    "body":"To configure Fcitx, run fcitx5-configtool. You can also launch it from an application launcher like Rofi. To add input methods, type their names into the \"Search input method\" box. Input methods usually do not need extra configuration. If you want to explore their settings, open the method's menu by clicking the icon that looks like ☰ (horizontal lines). Fcitx settings. By default, you switch between IMEs with Ctrl+Space. I prefer an add-on called Input method selector instead. In the config tool, remove the default Trigger hotkey. Then go to \"Addon\" > \"Input method selector\", press \"Configure\" and set Trigger Key. I use Super+Space. Enable Input method selector. Alternatively, edit ~/.config/fcitx5/conf/imselector.conf and set: [TriggerKey] 0=Super+space Now, when you press Super+Space, a menu will appear where you can choose an input method. Input method selector.",
-    "url":"how-to-type-in-japanese.html#configuration",
-    "parent":"How to type in Japanese"
+    "body":"Чтобы настроить Fcitx, запустите fcitx5-configtool. Его также можно открыть через меню запуска приложений, например через Rofi. Чтобы добавить методы ввода, введите их названия в поле «Search input method». Обычно методы ввода не требуют дополнительной настройки. Если вы хотите посмотреть, какие настройки доступны, откройте меню метода ввода, нажав на значок ☰ с горизонтальными полосками. Настройки Fcitx. По умолчанию для переключения между IME используется сочетание Ctrl+Space. Я предпочитаю выбирать метод ввода с помощью дополнения Input method selector. В настройках уберите стандартное сочетание клавиш для Trigger. Затем откройте «Addon» > «Input method selector», нажмите «Configure» и задайте сочетание для Trigger Key. Я использую Super+Space. Включение Input method selector. Можно также открыть файл ~/.config/fcitx5/conf/imselector.conf и указать в нём: [TriggerKey] 0=Super+space Теперь при нажатии Super+Space появится меню, в котором можно выбрать метод ввода. Меню Input method selector.",
+    "url":"how-to-type-in-japanese.html#nastroika",
+    "parent":"Как печатать по-японски"
   },
   {
-    "title":"Usage",
+    "title":"Как пользоваться IME",
     "tags":[
       "guide",
       "ime"
     ],
-    "body":"Using an IME usually means typing what you want, then pressing Space to convert it. Every IME wants you to suffer, so usage differs slightly between them. Don't expect the same keyboard shortcuts across IMEs. Some shortcuts may be missing entirely. To enable Japanese input in Fcitx, press Super+Space and select it (Kana-kanji, Mozc, etc.). Or click the Fcitx icon in the taskbar and choose a Japanese input method. The Kana-kanji keyboard layout has multiple input modes: あ ア ｱ A Ａ. To cycle between Latin input modes, press Alt+L. There are two Direct (Latin) input modes: Half-width (English) and the full-width (Ｅｎｇｌｉｓｈ). Direct Input types letters exactly as they appear on your keyboard, like an English layout. To cycle between Japanese input modes, press Alt+K. There are three Japanese input modes: Hiragana (ひらがな), katakana (カタカナ), and half-width katakana (ｶﾀｶﾅ). Hiragana mode activates the input method editor (IME) as you type and attempts to interpret your input as Japanese. Fcitx can remember the input mode you were using, either per-app or per-window. Configure this in fcitx-configtool > \"Global Config\" > \"Share State Among Window\".",
-    "url":"how-to-type-in-japanese.html#usage",
-    "parent":"How to type in Japanese"
+    "body":"Обычно вы просто набираете нужное слово, а затем нажимаете Space, чтобы преобразовать его. Каждый IME хочет, чтобы вы помучились, поэтому все они работают немного по-разному. Не рассчитывайте, что сочетания клавиш везде будут одинаковыми. Некоторых сочетаний может вообще не быть. Чтобы печатать по-японски в Fcitx, нажмите Super+Space и выберите нужный метод ввода (Kana-kanji, Mozc и т. д.). Можно также нажать на значок Fcitx на панели задач и выбрать японский метод ввода. В раскладке Kana-kanji есть несколько режимов ввода: あ ア ｱ A Ａ. Чтобы переключаться между режимами ввода латиницы, нажимайте Alt+L. Есть два режима прямого ввода латиницей (Direct Input): символы половинной ширины (English, half-width) и полной ширины (Ｅｎｇｌｉｓｈ, full-width). При прямом вводе на экране появляются те буквы, которые вы нажимаете, как в английской раскладке. Чтобы переключаться между режимами японского ввода, нажимайте Alt+K. Таких режимов три: хирагана (ひらがな), катакана (カタカナ) и катакана половинной ширины (ｶﾀｶﾅ). В режиме хираганы редактор методов ввода включается, как только вы начинаете печатать, и пытается распознать набранное как японский текст. Fcitx может запоминать режим ввода отдельно для каждого приложения или для каждого окна. Этот параметр находится в fcitx-configtool > «Global Config» > «Share State Among Window».",
+    "url":"how-to-type-in-japanese.html#kak-polzovatsia-ime",
+    "parent":"Как печатать по-японски"
   },
   {
-    "title":"Tips",
+    "title":"Полезные сочетания клавиш",
     "tags":[
       "guide",
       "ime"
     ],
-    "body":"Typing with Alt pressed down forces Latin input. When in Hiragana mode, pressing Alt+` switches to Latin mode. KKC: Alt+K toggles between hiragana and katakana (and their half-width forms). KKC: Alt+L cycles between full-width and half-width Latin letters. Finish and commit edit: Enter. Discard current edit: Esc. Convert, or press again to select a different candidate: Space. Autocomplete: Tab. Navigate candidates: Up and Down, or number keys for quick selection. Convert to hiragana: F6. Convert to katakana: F7. Convert to half-width katakana: F8. Convert to full-width romaji: F9. Convert to romaji: F10 Undo last edit: Ctrl+Z. How to type X?",
-    "url":"how-to-type-in-japanese.html#tips",
-    "parent":"How to type in Japanese"
+    "body":"Если удерживать Alt во время набора, текст вводится латиницей. В режиме хираганы сочетание Alt+` переключает ввод на латиницу. В KKC сочетание Alt+K переключает между хираганой и катаканой (включая варианты половинной ширины). В KKC сочетание Alt+L переключает между латинскими буквами полной и половинной ширины. Завершить ввод и подтвердить набранное: Enter. Отменить текущий ввод: Esc. Преобразовать текст или при повторном нажатии выбрать другой вариант: Space. Автодополнение: Tab. Перейти к другому варианту: Up или Down. Для быстрого выбора нажмите цифру. Преобразовать в хирагану: F6. Преобразовать в катакану: F7. Преобразовать в катакану половинной ширины: F8. Преобразовать в ромадзи полной ширины: F9. Преобразовать в ромадзи: F10. Отменить последнюю правку: Ctrl+Z. Как набрать тот или иной символ?",
+    "url":"how-to-type-in-japanese.html#poleznye-sochetaniia-klavish",
+    "parent":"Как печатать по-японски"
   },
   {
     "title":"Android",
@@ -5314,9 +5314,9 @@
       "guide",
       "ime"
     ],
-    "body":"On Android, you'll need to download a Japanese keyboard. To do this, use the F-Droid catalog. Mozc for Android. Note: Please read our recommendations about using an Android device. Be careful with programs not listed on F-Droid. They may contain proprietary blobs or malicious functionality that typically prevents submission to F-Droid. Available Japanese input apps: Urik. Privacy-focused Android keyboard with swipe typing, custom layouts, and password manager support. F-Droid. スミレ 日本語キーボード. Sumire is a privacy-first Japanese keyboard for simple, fast typing. F-Droid. Fcitx5. Supports Japanese input via the Anthy Plugin. Gboard. Google's proprietary app Gboard is malware. If you still choose it, block the app's internet access to limit telemetry. Install it using Aurora Store. Other FOSS keyboards have open issues requesting a Japanese layout: Helium FlorisBoard Once you've installed an input method, launch the app and follow the instructions to set it up. Most Japanese people prefer a 12-key layout. Here's what the keyboard looks like. In this layout, you tap and flick toward the character you want. Once you get used to it, it's much faster than the QWERTY layout because typing words requires fewer total keystrokes. Japanese keyboard. To type the small っ character, select つ, then tap on the 大⇔小 button and pull up. In order to type brackets, simply swipe left and right on the や key. By default, if you simply pressed the あ button twice, you would end up with い instead of ああ. This happens because the two inputs register as toggling. Instead you need to press あ, then the right arrow (>), then あ again. If you don't like the 12 keys keyboard layout, you can switch to the QWERTY layout in settings.",
+    "body":"На Android вам понадобится скачать японскую клавиатуру. Для этого воспользуйтесь каталогом F-Droid. Mozc для Android. Примечание: прочитайте наши рекомендации по использованию устройств на Android. Будьте осторожны с программами, которых нет в F-Droid. В них могут быть несвободные бинарные компоненты или вредоносные функции, из-за которых программы обычно не принимают в F-Droid. Приложения для японского ввода: Urik. Клавиатура для Android с упором на конфиденциальность, поддержкой ввода жестами, собственных раскладок и менеджеров паролей. F-Droid. スミレ 日本語キーボード. Sumire позволяет быстро и без лишних усилий печатать по-японски и заботится о вашей конфиденциальности. F-Droid. Fcitx5. Поддерживает японский ввод с помощью дополнение Anthy. Gboard. Несвободное приложение Google Gboard относится к вредоносному ПО. Если вы всё же выбрали его, запретите приложению доступ в интернет, чтобы ограничить сбор телеметрии. Установить его можно через Aurora Store. Для других свободных клавиатур тоже есть открытые запросы на добавление японской раскладки: Helium FlorisBoard После установки метода ввода откройте приложение и следуйте инструкциям по настройке. Большинство японцев предпочитают раскладку с 12 клавишами (12-key layout). Вот как выглядит такая клавиатура. В этой раскладке вы касаетесь клавиши и проводите пальцем в сторону нужного знака. Когда вы привыкнете, то сможете печатать гораздо быстрее, чем на QWERTY, потому что для набора слов потребуется меньше нажатий. Японская клавиатура. Чтобы набрать маленькую っ, выберите つ, затем коснитесь кнопки 大⇔小 и проведите пальцем вверх. Чтобы набрать скобки, проведите пальцем влево или вправо по клавише や. По умолчанию, если просто дважды нажать клавишу あ, получится い вместо ああ. При втором нажатии клавиатура переключается на следующий знак. Чтобы получилось ああ, нажмите あ, затем стрелку вправо (>), а потом ещё раз あ. Если вам не нравится раскладка с 12 клавишами, в настройках можно выбрать QWERTY.",
     "url":"how-to-type-in-japanese.html#android",
-    "parent":"How to type in Japanese"
+    "parent":"Как печатать по-японски"
   },
   {
     "title":"JLPT Tango N2 Anki deck",
