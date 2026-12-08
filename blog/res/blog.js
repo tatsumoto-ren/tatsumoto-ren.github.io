@@ -39,12 +39,14 @@
         return anchor.host && anchor.host !== window.location.host;
     };
 
-    const copy_to_clipboard = str => {
-        if (navigator && navigator.clipboard && navigator.clipboard.writeText) {
-            return navigator.clipboard.writeText(str);
-        } else {
-            return Promise.reject("The Clipboard API is not available.");
-        }
+    /**
+     * @param {string} str - Rendered code from the clicked block.
+     * @returns {Promise<void>} Rejects even if clipboard access throws before writeText returns a promise.
+     */
+    const copy_to_clipboard = async str => {
+        const clipboard = navigator.clipboard;
+        if (!clipboard?.writeText) throw new Error("The Clipboard API is not available.");
+        return clipboard.writeText(str);
     };
 
     const select_text = text_node => {
