@@ -54,9 +54,11 @@
         sel.addRange(range);
     };
 
-    /** Create a copy button whose feedback belongs to the most recent click on this code block. */
+    // All copy buttons share the document selection. A late denial must not select an older block.
+    let latestCopyClick = 0;
+
+    /** Create a copy button with its own feedback timer. */
     const create_code_select_button = text_node => {
-        let latestClick = 0;
         let feedbackTimer;
         return Object.assign(document.createElement("button"), {
             type: "button",
@@ -64,7 +66,7 @@
             title: "Copy to clipboard",
             onclick: async click => {
                 const button = click.currentTarget;
-                const thisClick = ++latestClick;
+                const thisClick = ++latestCopyClick;
                 clearTimeout(feedbackTimer);
                 button.removeAttribute("status");
                 const status = await copy_to_clipboard(text_node.innerText).then(
@@ -72,7 +74,7 @@
                     () => "selected",
                 );
                 // Clipboard requests can finish in a different order than the clicks.
-                if (thisClick !== latestClick) return;
+                if (thisClick !== latestCopyClick) return;
                 if (status === "selected") select_text(text_node);
                 button.setAttribute("status", status);
                 feedbackTimer = setTimeout(() => button.removeAttribute("status"), 800);
