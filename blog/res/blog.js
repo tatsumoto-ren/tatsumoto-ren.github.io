@@ -256,20 +256,40 @@
 
     const ThemePicker = Object.freeze({
         key: "blog-theme",
+        /** @returns {string|null} The saved theme, or null if storage is unavailable or empty. */
+        readPreference() {
+            try {
+                return localStorage.getItem(this.key);
+            } catch (error) {
+                console.log("Could not read the saved theme. Using light for this visit.", error);
+                return null;
+            }
+        },
+        /** @param {string} theme - The active theme to remember if storage allows writes. */
+        savePreference(theme) {
+            try {
+                localStorage.setItem(this.key, theme);
+            } catch (error) {
+                console.log("Could not save the selected theme. It still applies for this visit.", error);
+            }
+        },
+        /** Register handlers that apply the theme even when the browser cannot save it. */
         set_onclick_handlers() {
             document.querySelectorAll(`input[name="${this.key}"]`).forEach(input_element => {
                 input_element.addEventListener("click", () => {
-                    localStorage.setItem(this.key, input_element.id);
                     // fallback for no :has() support
                     document.documentElement.className = input_element.id;
+                    this.savePreference(input_element.id);
                 });
             });
         },
+        /** Restore the saved theme, defaulting to light. */
         restore_theme_on_load() {
-            const user_selected_theme = localStorage.getItem(this.key) || "light";
+            const user_selected_theme = this.readPreference() || "light";
             document.querySelector(`input[name="${this.key}"]#${user_selected_theme}`).checked = true;
             document.documentElement.className = user_selected_theme;
         },
+        /** Initialize the theme controls on blog pages. */
         init() {
             this.restore_theme_on_load();
             this.set_onclick_handlers();
