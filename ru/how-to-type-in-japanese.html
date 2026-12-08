@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
     <!-- title -->
-    <title>How to type in Japanese | All Japanese All The Time | AJATT</title>
+    <title>Как печатать по-японски | All Japanese All The Time | AJATT</title>
 
     <!-- meta -->
     <meta charset="UTF-8">
@@ -12,7 +12,7 @@
     <meta name="keywords" content="руководство по изучению японского языка, путь к овладению японским, AJATT, All Japanese All The Time">
 
     <!-- properties -->
-    <meta property="og:title" content="How to type in Japanese | All Japanese All The Time | AJATT">
+    <meta property="og:title" content="Как печатать по-японски | All Japanese All The Time | AJATT">
     <meta property="og:site_name" content="All Japanese All The Time | AJATT">
     <meta property="og:url" content="https://ajatt.top/ru/how-to-type-in-japanese.html">
     <meta property="og:description" content="Руководство по изучению японского языка. Самый быстрый способ достичь уровня носителя в иностранном языке.">
@@ -80,31 +80,31 @@
         <div class="page-contents">
             <ol>
     <li>
-        <a href="#japanese-input">Japanese input</a>
+        <a href="#vvod-iaponskogo-teksta">Ввод японского текста</a>
     </li>
     <li>
-        <a href="#how-an-ime-works">How an IME works</a>
+        <a href="#kak-rabotaet-ime">Как работает IME</a>
     </li>
     <li>
-        <a href="#locale">Locale</a>
+        <a href="#lokal">Локаль</a>
     </li>
     <li>
-        <a href="#input-method-framework">Input method framework</a>
+        <a href="#platforma-metodov-vvoda">Платформа методов ввода</a>
     </li>
     <li>
-        <a href="#fcitx5-and-kitty">Fcitx5 and Kitty</a>
+        <a href="#fcitx5-i-kitty">Fcitx5 и Kitty</a>
     </li>
     <li>
-        <a href="#input-method-editor">Input method editor</a>
+        <a href="#redaktor-metodov-vvoda">Редактор методов ввода</a>
     </li>
     <li>
-        <a href="#configuration">Configuration</a>
+        <a href="#nastroika">Настройка</a>
     </li>
     <li>
-        <a href="#usage">Usage</a>
+        <a href="#kak-polzovatsia-ime">Как пользоваться IME</a>
     </li>
     <li>
-        <a href="#tips">Tips</a>
+        <a href="#poleznye-sochetaniia-klavish">Полезные сочетания клавиш</a>
     </li>
     <li>
         <a href="#android">Android</a>
@@ -124,273 +124,268 @@
             <main>
     <!-- entry begin -->
     <article timestamp="1640684087">
-        <h1 class="title"><a class="ablack" href="how-to-type-in-japanese.html">How to type in Japanese</a></h1>
-        <div class="subtitle">28 декабря 2021 &mdash; Тацумото Рен</div>
+        <h1 class="title"><a class="ablack" href="how-to-type-in-japanese.html">Как печатать по-японски</a></h1>
+        <div class="subtitle">28 декабря 2021 (обновлено 8 декабря 2026) &mdash; Тацумото Рен</div>
         <!-- text begin -->
-        <div class="translation-note">
-<p><strong>Примечание:</strong> Обратите внимание, что эта статья ещё не переведена полностью.
-Если вы хотите помочь, <a href="join-our-community.html">присоединяйтесь к нашему сообществу</a>
-и <a href="https://github.com/tatsumoto-ren/tatsumoto-ren.github.io" target="_blank" rel="noopener noreferrer nofollow">создайте pull request на GitHub</a>.</p>
-</div>
-<p align="center">
-<img alt="Japanese keyboard" src="../blog/img/keyboard.webp" style="width: 400px;">
+        <p align="center">
+<img alt="Японская клавиатура" src="../blog/img/keyboard.webp" style="width: 400px;">
 </p>
-<p>Ever wondered how Japanese people type?
-No one knows the answer.
-Some people say that they use huge keyboards with hundreds of keys like on the picture.
-Luckily for us, we don't have to imitate Japanese people and buy a keyboard like that.
-There are programs called <strong>Input Method Editors</strong> (IMEs)
-that help us do the same thing on a regular computer keyboard.
-With an IME you type Latin letters
-and the software automatically converts them to Japanese characters.</p>
-<p>Typing words in a dictionary,
-searching the web
-or talking to people who pretend to be Japanese on the Internet
-all require being able to input Japanese characters.
-If you're serious about learning Japanese,
-you need to learn how to do it.</p>
+<p>Вы когда-нибудь задумывались, как японцы печатают?
+Никто не знает ответа.
+Говорят, они пользуются огромными клавиатурами с сотнями клавиш, как на картинке.
+К счастью, нам не придётся брать с японцев пример и покупать такую клавиатуру.
+Существуют программы под названием <strong>редакторы методов ввода</strong> (Input Method Editors, IME),
+которые позволяют делать то же самое на обычной компьютерной клавиатуре.
+Вы печатаете латинскими буквами,
+а IME автоматически преобразует их в японские знаки.</p>
+<p>Чтобы искать слова в словаре,
+вводить запросы в поисковик
+или общаться в интернете с людьми, которые выдают себя за японцев,
+нужно уметь печатать по-японски.
+Если вы всерьёз взялись за японский,
+этому придётся научиться.</p>
 <hr />
-<h2 id="japanese-input"><a class="anchor" href="#japanese-input" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Japanese input</h2>
-<p>In <a href="introduction-to-learning-japanese.html#sistemy-pismennosti">Introduction</a>
-I briefly mentioned what writing systems Japanese has.
-Typing in Japanese requires you to be at least somewhat familiar with hiragana, katakana, and kanji.
-The writing systems are covered in their own articles.
-For now you need to understand that
-due to complexity of these writing systems they can't be typed directly.
-In order to type in Japanese, you need to install a number of programs on your computer.</p>
-<h2 id="how-an-ime-works"><a class="anchor" href="#how-an-ime-works" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>How an IME works</h2>
-<p>On a PC, the process is as follows.</p>
+<h2 id="vvod-iaponskogo-teksta"><a class="anchor" href="#vvod-iaponskogo-teksta" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Ввод японского текста</h2>
+<p>Во <a href="introduction-to-learning-japanese.html#sistemy-pismennosti">введении</a>
+я вкратце рассказал, какие системы письменности используются в японском языке.
+Чтобы печатать по-японски, нужно хотя бы немного знать хирагану, катакану и кандзи.
+Им посвящены отдельные статьи.
+Пока достаточно понимать,
+что из-за сложности японской письменности напрямую набирать её знаки не получится.
+Чтобы печатать по-японски, нужно установить на компьютер несколько программ.</p>
+<h2 id="kak-rabotaet-ime"><a class="anchor" href="#kak-rabotaet-ime" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Как работает IME</h2>
+<p>На компьютере это выглядит так:</p>
 <ol>
-<li>You type a Japanese word in roman letters. For example, <code>hiiragi</code>.</li>
-<li><code>ひいらぎ</code> appears on the screen as the IME immediately converts what you type to kana.</li>
-<li>To convert <code>ひいらぎ</code> to <code>柊</code>, the word's kanji form,
-you need to press Space and select from a number of choices.
-Or you can leave the word as is by pressing Enter.</li>
+<li>Вы набираете японское слово латиницей, например <code>hiiragi</code>.</li>
+<li>На экране появляется <code>ひいらぎ</code>: IME сразу преобразует набранный текст в кану.</li>
+<li>Чтобы вместо <code>ひいらぎ</code> получить <code>柊</code>, то есть записать слово с помощью кандзи,
+нажмите пробел и выберите нужный вариант из предложенных.
+Если хотите оставить слово как есть, нажмите Enter.</li>
 </ol>
-<p>Japanese people themselves type with
-<abbr title="A representation of Japanese in Latin script.">romaji</abbr>
-when using a computer keyboard.</p>
-<p>Often in Japanese,
-a single word can be spelled multiple ways,
-and different words can be read the same.
-For example, <code>しんちょう</code> could be written as <code>慎重</code>, or as <code>身長</code>.
-This is why you may be given multiple options to choose from when you press Space.</p>
-<p>Let's walk through how to install a Japanese keyboard in GNU+Linux.
-There are actually two components you have to install to set everything up.
-One is called an Input Method Framework (IMF)
-and the other one is called an Input Method Editor (IME).
-An IMF is a program that allows the user to switch between different IMEs,
-whilst the IMEs are responsible for converting Latin characters to Japanese.
-You can have several IMEs installed and running at the same time,
-but you can only run one IMF at a time.</p>
-<h2 id="locale"><a class="anchor" href="#locale" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Locale</h2>
-<p>It is possible that your computer would not let you input Japanese
-unless your locale is correct.
-Set it up following the instructions <a href="japanese-locale.html">here</a>.</p>
-<h2 id="input-method-framework"><a class="anchor" href="#input-method-framework" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Input method framework</h2>
-<p>In this tutorial, I'm going to explain how to use
+<p>Сами японцы тоже пользуются
+<abbr title="Запись японского языка латинскими буквами.">ромадзи</abbr>,
+когда печатают на компьютерной клавиатуре.</p>
+<p>В японском языке нередко бывает так,
+что одно слово можно записать несколькими способами,
+а разные слова читаются одинаково.
+Например, <code>しんちょう</code> можно записать и как <code>慎重</code>, и как <code>身長</code>.
+Поэтому при нажатии пробела вам могут предложить несколько вариантов на выбор.</p>
+<p>Разберёмся, как настроить японскую клавиатуру в GNU+Linux.
+Для этого нужно установить два компонента.
+Один называется платформой методов ввода (Input Method Framework, IMF),
+а другой представляет собой уже знакомый вам редактор методов ввода (IME).
+Платформа (IMF) позволяет переключаться между разными IME,
+а сами редакторы (IME) преобразуют латиницу в японские знаки.
+Можно одновременно установить и запустить несколько IME,
+но одновременно работать может только одна IMF.</p>
+<h2 id="lokal"><a class="anchor" href="#lokal" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Локаль</h2>
+<p>Возможно, печатать по-японски на вашем компьютере не получится,
+пока вы не настроите локаль.
+Для этого воспользуйтесь <a href="japanese-locale.html">инструкцией по настройке японской локали</a>.</p>
+<h2 id="platforma-metodov-vvoda"><a class="anchor" href="#platforma-metodov-vvoda" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Платформа методов ввода</h2>
+<p>В этой статье я покажу, как пользоваться
 <a href="https://wiki.archlinux.org/title/Fcitx5" target="_blank" rel="noopener noreferrer nofollow">Fcitx5</a> [ˈfaɪtɪks],
-but other frameworks are also available.</p>
+но есть и другие платформы.</p>
 <details>
-<summary>Other IMFs</summary>
-<p><a href="https://wiki.archlinux.org/title/IBus" target="_blank" rel="noopener noreferrer nofollow">IBus</a> is preinstalled in GTK-based environments like GNOME.
-If you're using GNOME, chances are that you don't have to configure anything at all.
-Just go to the Settings and enable Japanese input.
-Because I've had problems getting IBus to work with i3wm, I don't recommend it.</p>
+<summary>Другие платформы методов ввода</summary>
+<p><a href="https://wiki.archlinux.org/title/IBus" target="_blank" rel="noopener noreferrer nofollow">IBus</a> предустановлен в средах рабочего стола (desktop environments) на базе GTK, таких как GNOME.
+Если вы пользуетесь GNOME, скорее всего, вам вообще ничего не придётся настраивать.
+Достаточно открыть настройки и включить японский ввод.
+У меня возникали проблемы с запуском IBus в i3wm, поэтому я его не рекомендую.</p>
 </details>
-<p>This is what you need to do.</p>
+<p>Вот что нужно сделать:</p>
 <ol>
-<li>Install Fcitx.</li>
-<li>Enable Fcitx to run on start up.</li>
-<li>Install an IME.</li>
-<li>Configure everything.</li>
+<li>Установите Fcitx.</li>
+<li>Включите автозапуск Fcitx.</li>
+<li>Установите IME.</li>
+<li>Настройте установленные программы.</li>
 </ol>
-<p>To install <code>Fcitx</code>, run the following command.</p>
+<p>Чтобы установить <code>Fcitx</code> на Arch Linux и других системах с pacman, выполните команду:</p>
 <div class="pre-wrap"><pre><code>sudo pacman -S fcitx5-im
 </code></pre></div>
 <ul>
-<li><code>fcitx5-qt</code> is needed to use Qt6 applications (like Anki 2.1.50 and later) with Fcitx.</li>
-<li>If you're not running an Arch-based distro, find the appropriate packages in the repositories.</li>
+<li>Пакет <code>fcitx5-qt</code> нужен для работы Fcitx в приложениях на Qt6, например в Anki версии 2.1.50 и новее.</li>
+<li>Если ваш дистрибутив не основан на Arch, найдите соответствующие пакеты в его репозиториях.</li>
 </ul>
-<p>Next on the list, you need to enable autostart.
-Assuming you're starting X11 (<a href="https://wiki.archlinux.org/title/XLibre" target="_blank" rel="noopener noreferrer nofollow">XLibre</a>) using
+<p>Следующий шаг: включите автозапуск.
+Если вы запускаете X11 (<a href="https://wiki.archlinux.org/title/XLibre" target="_blank" rel="noopener noreferrer nofollow">XLibre</a>) через
 <a href="https://wiki.archlinux.org/title/Xinit" target="_blank" rel="noopener noreferrer nofollow">startx/xinit</a>
-like a Chad, the best way to achieve it is to modify <code>~/.xinitrc</code>, adding the following lines.</p>
+как настоящий Чад (Chad), проще всего добавить в <code>~/.xinitrc</code> следующие строки:</p>
 <div class="pre-wrap"><pre><code>export GTK_IM_MODULE=fcitx
 export QT_IM_MODULE=fcitx
 export XMODIFIERS=@im=fcitx
 fcitx5 -dr &amp;
 </code></pre></div>
-<p>I've also noticed it's better to put <code>fcitx5 -dr &amp;</code> in <code>~/.config/i3/config</code> (if you use i3wm)
-instead of X11 startup files, because unlike fcitx4,
-fcitx5 can fail to initialize properly if started before a window manager.</p>
-<p>Note that the
+<p>Я также заметил, что в i3wm команду <code>fcitx5 -dr &amp;</code> лучше поместить в <code>~/.config/i3/config</code>,
+а не в файлы запуска X11, потому что, в отличие от fcitx4,
+fcitx5 может не запуститься как следует, если запустить его раньше оконного менеджера.</p>
+<p>Обратите внимание: файл
 <a href="https://wiki.archlinux.org/title/Xinit#xinitrc" target="_blank" rel="noopener noreferrer nofollow">xinitrc</a>
-file may be located anywhere on your computer, depending on how you set up your
+может находиться где угодно в зависимости от того, как вы храните свои
 <a href="https://wiki.archlinux.org/title/Dotfiles" target="_blank" rel="noopener noreferrer nofollow">dotfiles</a>.
-If you have an
-<a href="https://wiki.archlinux.org/title/Xprofile" target="_blank" rel="noopener noreferrer nofollow">xprofile</a> file,
-and you source it on start up,
-it is also possible to put the commands there.
-It doesn't really matter which file you put the commands in as long as it is sourced on startup.</p>
-<p>If you previously used <code>localectl</code>, <code>setxkbmap</code>, or X configuration files for
-<a href="https://wiki.archlinux.org/title/Xorg/Keyboard_configuration#Setting_keyboard_layout" target="_blank" rel="noopener noreferrer nofollow">setting a keyboard layout</a>,
-edit or remove those settings because key bindings set via X11 will interfere with Fcitx.
-You need to disable the key bindings you plan to use in Fcitx.
-For example, to disable the config file created by <code>localectl</code>, run:</p>
+Если у вас есть
+файл <a href="https://wiki.archlinux.org/title/Xprofile" target="_blank" rel="noopener noreferrer nofollow">xprofile</a>
+и вы подключаете (source) его при запуске,
+команды можно поместить и туда.
+Неважно, какой файл вы выберете, главное, чтобы оболочка подключала его при запуске.</p>
+<p>Если раньше вы использовали <code>localectl</code>, <code>setxkbmap</code> или файлы конфигурации X для
+<a href="https://wiki.archlinux.org/title/Xorg/Keyboard_configuration#Setting_keyboard_layout" target="_blank" rel="noopener noreferrer nofollow">настройки раскладки клавиатуры</a>,
+измените или удалите эти настройки: сочетания клавиш, заданные в X11, будут мешать работе Fcitx.
+Отключите в X11 те сочетания клавиш, которые собираетесь использовать в Fcitx.
+Например, чтобы отключить файл конфигурации, созданный <code>localectl</code>, выполните команду:</p>
 <div class="pre-wrap"><pre><code>sudo mv /etc/X11/xorg.conf.d/00-keyboard.conf{,.old}
 </code></pre></div>
-<p>Also,
-check other config files located in <code>/etc/X11/</code> or <code>/etc/X11/xorg.conf.d</code>.
-If you have <code>setxkbmap</code> commands in your <code>xinitrc</code>, edit them as well.</p>
-<p><span class="article-note">Note</span>: You can look at the contents of my <code>xinitrc</code> file
-<a href="https://github.com/tatsumoto-ren/dotfiles/blob/main/.config/x11/xinitrc" target="_blank" rel="noopener noreferrer nofollow">here</a>.
-I run <a href="https://github.com/tatsumoto-ren/dotfiles/blob/main/.config/x11/keyboard_layouts" target="_blank" rel="noopener noreferrer nofollow">this script</a>
-on startup to automatically start Fcitx when I log in.</p>
-<h2 id="fcitx5-and-kitty"><a class="anchor" href="#fcitx5-and-kitty" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Fcitx5 and Kitty</h2>
-<p>By default, <a href="https://wiki.archlinux.org/title/Kitty" target="_blank" rel="noopener noreferrer nofollow">kitty</a> does not work with fcitx. To fix that, add this to your xprofile or xinitrc.
-<a href="https://github.com/kovidgoyal/kitty/issues/469#issuecomment-778814173" target="_blank" rel="noopener noreferrer nofollow">Source</a>.</p>
+<p>Заодно
+проверьте остальные файлы конфигурации в <code>/etc/X11/</code> и <code>/etc/X11/xorg.conf.d</code>.
+Если в вашем <code>xinitrc</code> есть команды <code>setxkbmap</code>, отредактируйте и их.</p>
+<p><strong>Примечание:</strong> содержимое моего файла <code>xinitrc</code> можно посмотреть
+<a href="https://github.com/tatsumoto-ren/dotfiles/blob/main/.config/x11/xinitrc" target="_blank" rel="noopener noreferrer nofollow">здесь</a>.
+Я запускаю <a href="https://github.com/tatsumoto-ren/dotfiles/blob/main/.config/x11/keyboard_layouts" target="_blank" rel="noopener noreferrer nofollow">этот скрипт</a>
+при входе в систему, чтобы Fcitx запускался автоматически.</p>
+<h2 id="fcitx5-i-kitty"><a class="anchor" href="#fcitx5-i-kitty" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Fcitx5 и Kitty</h2>
+<p>По умолчанию <a href="https://wiki.archlinux.org/title/Kitty" target="_blank" rel="noopener noreferrer nofollow">kitty</a> не работает с Fcitx. Чтобы это исправить, добавьте в <code>xprofile</code> или <code>xinitrc</code> следующую строку.
+<a href="https://github.com/kovidgoyal/kitty/issues/469#issuecomment-778814173" target="_blank" rel="noopener noreferrer nofollow">Источник</a>.</p>
 <div class="pre-wrap"><pre><code>export GLFW_IM_MODULE=ibus
 </code></pre></div>
-<h2 id="input-method-editor"><a class="anchor" href="#input-method-editor" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Input method editor</h2>
-<p><span class="article-note">Note</span>: <a href="https://fcitx-im.org/wiki/Special:MyLanguage/Input_method_engines#Japanese" target="_blank" rel="noopener noreferrer nofollow">A Wiki page with all input methods</a>.</p>
-<p>I recommend either KKC or Mozc.</p>
-<p>KKC is not as feature-rich as Mozc,
-but it offers a more plug-and-play experience.</p>
-<p>Install <a href="https://archlinux.org/packages/?name=fcitx5-kkc" target="_blank" rel="noopener noreferrer nofollow">fcitx5-kkc</a>.</p>
+<h2 id="redaktor-metodov-vvoda"><a class="anchor" href="#redaktor-metodov-vvoda" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Редактор методов ввода</h2>
+<p><strong>Примечание:</strong> <a href="https://fcitx-im.org/wiki/Special:MyLanguage/Input_method_engines#Japanese" target="_blank" rel="noopener noreferrer nofollow">список всех методов ввода в вики Fcitx</a>.</p>
+<p>Я рекомендую KKC или Mozc.</p>
+<p>У KKC меньше возможностей, чем у Mozc,
+зато им проще пользоваться сразу после установки.</p>
+<p>Установите <a href="https://archlinux.org/packages/?name=fcitx5-kkc" target="_blank" rel="noopener noreferrer nofollow">fcitx5-kkc</a>.</p>
 <div class="pre-wrap"><pre><code>$ sudo pacman -S fcitx5-kkc
 </code></pre></div>
-<p>Although Mozc originates from Google Japanese Input, it is free/libre.</p>
-<p>Install <a href="https://archlinux.org/packages/?name=fcitx5-mozc" target="_blank" rel="noopener noreferrer nofollow">fcitx5-mozc</a>.</p>
+<p>Хотя Mozc основан на Google Japanese Input, это свободная программа.</p>
+<p>Установите <a href="https://archlinux.org/packages/?name=fcitx5-mozc" target="_blank" rel="noopener noreferrer nofollow">fcitx5-mozc</a>.</p>
 <div class="pre-wrap"><pre><code>$ sudo pacman -S fcitx5-mozc
 </code></pre></div>
-<h2 id="configuration"><a class="anchor" href="#configuration" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Configuration</h2>
-<p>To configure Fcitx, run <code>fcitx5-configtool</code>.
-You can also launch it from an application launcher like
+<h2 id="nastroika"><a class="anchor" href="#nastroika" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Настройка</h2>
+<p>Чтобы настроить Fcitx, запустите <code>fcitx5-configtool</code>.
+Его также можно открыть через меню запуска приложений, например через
 <a href="https://wiki.archlinux.org/title/Rofi" target="_blank" rel="noopener noreferrer nofollow">Rofi</a>.</p>
-<p>To add input methods,
-type their names into the &quot;Search input method&quot; box.
-Input methods usually do not need extra configuration.
-If you want to explore their settings,
-open the method's menu by clicking the icon that looks like <kbd>☰</kbd> (horizontal lines).</p>
-<p align="center"><img src="../blog/img/fcitx-configure-input-methods.webp" alt="input methods"></p>
-<p align="center"><i>Fcitx settings.</i></p>
-<p>By default,
-you switch between IMEs with <kbd>Ctrl</kbd>+<kbd>Space</kbd>.
-I prefer an add-on called <strong>Input method selector</strong> instead.
-In the config tool, remove the default Trigger hotkey.
-Then go to &quot;Addon&quot; &gt; &quot;Input method selector&quot;, press &quot;Configure&quot; and set Trigger Key.
-I use <kbd>Super</kbd>+<kbd>Space</kbd>.</p>
-<p align="center"><img src="../blog/img/fcitx-configure-im-selector.webp" alt="input methods"></p>
-<p align="center"><i>Enable Input method selector.</i></p>
-<p>Alternatively, edit <code>~/.config/fcitx5/conf/imselector.conf</code> and set:</p>
+<p>Чтобы добавить методы ввода,
+введите их названия в поле «Search input method».
+Обычно методы ввода не требуют дополнительной настройки.
+Если вы хотите посмотреть, какие настройки доступны,
+откройте меню метода ввода, нажав на значок <kbd>☰</kbd> с горизонтальными полосками.</p>
+<p align="center"><img src="../blog/img/fcitx-configure-input-methods.webp" alt="Методы ввода в настройках Fcitx"></p>
+<p align="center"><i>Настройки Fcitx.</i></p>
+<p>По умолчанию
+для переключения между IME используется сочетание <kbd>Ctrl</kbd>+<kbd>Space</kbd>.
+Я предпочитаю выбирать метод ввода с помощью дополнения <strong>Input method selector</strong>.
+В настройках уберите стандартное сочетание клавиш для Trigger.
+Затем откройте «Addon» &gt; «Input method selector», нажмите «Configure» и задайте сочетание для Trigger Key.
+Я использую <kbd>Super</kbd>+<kbd>Space</kbd>.</p>
+<p align="center"><img src="../blog/img/fcitx-configure-im-selector.webp" alt="Настройка выбора метода ввода"></p>
+<p align="center"><i>Включение Input method selector.</i></p>
+<p>Можно также открыть файл <code>~/.config/fcitx5/conf/imselector.conf</code> и указать в нём:</p>
 <div class="pre-wrap"><pre><code>[TriggerKey]
 0=Super+space
 </code></pre></div>
-<p>Now, when you press <kbd>Super</kbd>+<kbd>Space</kbd>,
-a menu will appear where you can choose an input method.</p>
-<p align="center"><img src="../blog/img/fcitx-im-selector.webp" alt="input methods"></p>
-<p align="center"><i>Input method selector.</i></p>
-<h2 id="usage"><a class="anchor" href="#usage" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Usage</h2>
-<p>Using an IME usually means typing what you want,
-then pressing <kbd>Space</kbd> to convert it.
-Every IME wants you to suffer,
-so usage differs slightly between them.
-Don't expect the same keyboard shortcuts across IMEs.
-Some shortcuts may be missing entirely.</p>
-<p>To enable Japanese input in Fcitx,
-press <kbd>Super</kbd>+<kbd>Space</kbd> and select it (Kana-kanji, Mozc, etc.).
-Or click the Fcitx icon in the taskbar and choose a Japanese input method.</p>
-<p>The Kana-kanji keyboard layout has multiple input modes: <code>あ ア ｱ A Ａ</code>.</p>
-<p>To cycle between Latin input modes, press <kbd>Alt</kbd>+<kbd>L</kbd>.
-There are two Direct (Latin) input modes:
-Half-width (<code>English</code>) and the full-width (<code>Ｅｎｇｌｉｓｈ</code>).
-Direct Input types letters exactly as they appear on your keyboard, like an English layout.</p>
-<p>To cycle between Japanese input modes, press <kbd>Alt</kbd>+<kbd>K</kbd>.
-There are three Japanese input modes:
-Hiragana (<code>ひらがな</code>), katakana (<code>カタカナ</code>), and half-width katakana (<code>ｶﾀｶﾅ</code>).
-Hiragana mode activates the input method editor (IME) as you type
-and attempts to interpret your input as Japanese.</p>
-<p>Fcitx can remember the input mode you were using, either <em>per-app</em> or <em>per-window</em>.
-Configure this in <code>fcitx-configtool</code> &gt; &quot;Global Config&quot; &gt; &quot;Share State Among Window&quot;.</p>
-<h2 id="tips"><a class="anchor" href="#tips" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Tips</h2>
+<p>Теперь при нажатии <kbd>Super</kbd>+<kbd>Space</kbd>
+появится меню, в котором можно выбрать метод ввода.</p>
+<p align="center"><img src="../blog/img/fcitx-im-selector.webp" alt="Меню выбора метода ввода"></p>
+<p align="center"><i>Меню Input method selector.</i></p>
+<h2 id="kak-polzovatsia-ime"><a class="anchor" href="#kak-polzovatsia-ime" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Как пользоваться IME</h2>
+<p>Обычно вы просто набираете нужное слово,
+а затем нажимаете <kbd>Space</kbd>, чтобы преобразовать его.
+Каждый IME хочет, чтобы вы помучились,
+поэтому все они работают немного по-разному.
+Не рассчитывайте, что сочетания клавиш везде будут одинаковыми.
+Некоторых сочетаний может вообще не быть.</p>
+<p>Чтобы печатать по-японски в Fcitx,
+нажмите <kbd>Super</kbd>+<kbd>Space</kbd> и выберите нужный метод ввода (Kana-kanji, Mozc и т. д.).
+Можно также нажать на значок Fcitx на панели задач и выбрать японский метод ввода.</p>
+<p>В раскладке Kana-kanji есть несколько режимов ввода: <code>あ ア ｱ A Ａ</code>.</p>
+<p>Чтобы переключаться между режимами ввода латиницы, нажимайте <kbd>Alt</kbd>+<kbd>L</kbd>.
+Есть два режима прямого ввода латиницей (Direct Input):
+символы половинной ширины (<code>English</code>, half-width) и полной ширины (<code>Ｅｎｇｌｉｓｈ</code>, full-width).
+При прямом вводе на экране появляются те буквы, которые вы нажимаете, как в английской раскладке.</p>
+<p>Чтобы переключаться между режимами японского ввода, нажимайте <kbd>Alt</kbd>+<kbd>K</kbd>.
+Таких режимов три:
+хирагана (<code>ひらがな</code>), катакана (<code>カタカナ</code>) и катакана половинной ширины (<code>ｶﾀｶﾅ</code>).
+В режиме хираганы редактор методов ввода включается, как только вы начинаете печатать,
+и пытается распознать набранное как японский текст.</p>
+<p>Fcitx может запоминать режим ввода отдельно <em>для каждого приложения</em> или <em>для каждого окна</em>.
+Этот параметр находится в <code>fcitx-configtool</code> &gt; «Global Config» &gt; «Share State Among Window».</p>
+<h2 id="poleznye-sochetaniia-klavish"><a class="anchor" href="#poleznye-sochetaniia-klavish" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Полезные сочетания клавиш</h2>
 <ul>
-<li>Typing with <kbd>Alt</kbd> pressed down forces Latin input.</li>
-<li>When in Hiragana mode,
-pressing <kbd>Alt</kbd>+<kbd>`</kbd> switches to Latin mode.</li>
-<li>KKC: <kbd>Alt</kbd>+<kbd>K</kbd> toggles between hiragana and katakana
-(and their half-width forms).</li>
-<li>KKC: <kbd>Alt</kbd>+<kbd>L</kbd> cycles between full-width and half-width Latin letters.</li>
-<li>Finish and commit edit: <kbd>Enter</kbd>.</li>
-<li>Discard current edit: <kbd>Esc</kbd>.</li>
-<li>Convert, or press again to select a different candidate: <kbd>Space</kbd>.</li>
-<li>Autocomplete: <kbd>Tab</kbd>.</li>
-<li>Navigate candidates: <kbd>Up</kbd> and <kbd>Down</kbd>, or number keys for quick selection.</li>
-<li>Convert to hiragana: <kbd>F6</kbd>.</li>
-<li>Convert to katakana: <kbd>F7</kbd>.</li>
-<li>Convert to half-width katakana: <kbd>F8</kbd>.</li>
-<li>Convert to full-width romaji: <kbd>F9</kbd>.</li>
-<li>Convert to romaji: <kbd>F10</kbd></li>
-<li>Undo last edit: <kbd>Ctrl</kbd>+<kbd>Z</kbd>.</li>
-<li><a href="how-to-type-x-with-fcitx.html">How to type X</a>?</li>
+<li>Если удерживать <kbd>Alt</kbd> во время набора, текст вводится латиницей.</li>
+<li>В режиме хираганы
+сочетание <kbd>Alt</kbd>+<kbd>`</kbd> переключает ввод на латиницу.</li>
+<li>В KKC сочетание <kbd>Alt</kbd>+<kbd>K</kbd> переключает между хираганой и катаканой
+(включая варианты половинной ширины).</li>
+<li>В KKC сочетание <kbd>Alt</kbd>+<kbd>L</kbd> переключает между латинскими буквами полной и половинной ширины.</li>
+<li>Завершить ввод и подтвердить набранное: <kbd>Enter</kbd>.</li>
+<li>Отменить текущий ввод: <kbd>Esc</kbd>.</li>
+<li>Преобразовать текст или при повторном нажатии выбрать другой вариант: <kbd>Space</kbd>.</li>
+<li>Автодополнение: <kbd>Tab</kbd>.</li>
+<li>Перейти к другому варианту: <kbd>Up</kbd> или <kbd>Down</kbd>. Для быстрого выбора нажмите цифру.</li>
+<li>Преобразовать в хирагану: <kbd>F6</kbd>.</li>
+<li>Преобразовать в катакану: <kbd>F7</kbd>.</li>
+<li>Преобразовать в катакану половинной ширины: <kbd>F8</kbd>.</li>
+<li>Преобразовать в ромадзи полной ширины: <kbd>F9</kbd>.</li>
+<li>Преобразовать в ромадзи: <kbd>F10</kbd>.</li>
+<li>Отменить последнюю правку: <kbd>Ctrl</kbd>+<kbd>Z</kbd>.</li>
+<li><a href="how-to-type-x-with-fcitx.html">Как набрать тот или иной символ?</a></li>
 </ul>
 <h2 id="android"><a class="anchor" href="#android" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Android</h2>
-<p>On Android,
-you'll need to download a Japanese keyboard.
-To do this, use
-the <a href="https://f-droid.org/" target="_blank" rel="noopener noreferrer nofollow">F-Droid</a> catalog.</p>
-<p align="center"><img src="../blog/img/f-droid-mozc.webp" alt="input methods" style="width: 400px;"></p>
-<p align="center"><i>Mozc for Android.</i></p>
-<p><span class="article-note">Note</span>: Please read <a href="our-immersion-learning-toolset.html#android">our recommendations</a>
-about using an Android device.
-Be careful with programs not listed on F-Droid.
-They may contain proprietary blobs or malicious functionality
-that typically prevents submission to F-Droid.</p>
-<p>Available Japanese input apps:</p>
+<p>На Android
+вам понадобится скачать японскую клавиатуру.
+Для этого воспользуйтесь
+каталогом <a href="https://f-droid.org/" target="_blank" rel="noopener noreferrer nofollow">F-Droid</a>.</p>
+<p align="center"><img src="../blog/img/f-droid-mozc.webp" alt="Mozc для Android" style="width: 400px;"></p>
+<p align="center"><i>Mozc для Android.</i></p>
+<p><strong>Примечание:</strong> прочитайте <a href="our-immersion-learning-toolset.html#android">наши рекомендации</a>
+по использованию устройств на Android.
+Будьте осторожны с программами, которых нет в F-Droid.
+В них могут быть несвободные бинарные компоненты или вредоносные функции,
+из-за которых программы обычно не принимают в F-Droid.</p>
+<p>Приложения для японского ввода:</p>
 <ul>
 <li><a href="https://github.com/urikdev/Urik" target="_blank" rel="noopener noreferrer nofollow">Urik</a>.
-Privacy-focused Android keyboard with swipe typing, custom layouts, and password manager support.
+Клавиатура для Android с упором на конфиденциальность, поддержкой ввода жестами, собственных раскладок и менеджеров паролей.
 <a href="https://f-droid.org/packages/com.urik.keyboard/" target="_blank" rel="noopener noreferrer nofollow">F-Droid</a>.</li>
 <li><a href="https://github.com/KazumaProject/JapaneseKeyboard/" target="_blank" rel="noopener noreferrer nofollow">スミレ 日本語キーボード</a>.
-Sumire is a privacy-first Japanese keyboard for simple, fast typing.
+Sumire позволяет быстро и без лишних усилий печатать по-японски и заботится о вашей конфиденциальности.
 <a href="https://f-droid.org/packages/com.kazumaproject.markdownhelperkeyboard.lite.fdroid/" target="_blank" rel="noopener noreferrer nofollow">F-Droid</a>.</li>
 <li><a href="https://f-droid.org/packages/org.fcitx.fcitx5.android/" target="_blank" rel="noopener noreferrer nofollow">Fcitx5</a>.
-Supports Japanese input via
-the <a href="https://f-droid.org/packages/org.fcitx.fcitx5.android.plugin.anthy" target="_blank" rel="noopener noreferrer nofollow">Anthy Plugin</a>.</li>
+Поддерживает японский ввод с помощью
+<a href="https://f-droid.org/packages/org.fcitx.fcitx5.android.plugin.anthy" target="_blank" rel="noopener noreferrer nofollow">дополнение Anthy</a>.</li>
 <li>Gboard.
-Google's proprietary app <strong>Gboard</strong> is <a href="https://www.gnu.org/proprietary/proprietary.html" target="_blank" rel="noopener noreferrer nofollow">malware</a>.
-If you still choose it,
-<strong>block</strong> the app's internet access to limit telemetry.
-Install it using
+Несвободное приложение Google <strong>Gboard</strong> относится к <a href="https://www.gnu.org/proprietary/proprietary.html" target="_blank" rel="noopener noreferrer nofollow">вредоносному ПО</a>.
+Если вы всё же выбрали его,
+<strong>запретите</strong> приложению доступ в интернет, чтобы ограничить сбор телеметрии.
+Установить его можно через
 <a href="https://f-droid.org/en/packages/com.aurora.store/" target="_blank" rel="noopener noreferrer nofollow">Aurora Store</a>.</li>
 </ul>
-<p>Other FOSS keyboards have open issues requesting a Japanese layout:</p>
+<p>Для других свободных клавиатур тоже есть открытые запросы на добавление японской раскладки:</p>
 <ul>
 <li><a href="https://github.com/Helium314/HeliBoard/issues/639" target="_blank" rel="noopener noreferrer nofollow">Helium</a></li>
 <li><a href="https://github.com/florisboard/florisboard/issues/2290" target="_blank" rel="noopener noreferrer nofollow">FlorisBoard</a></li>
 </ul>
-<p>Once you've installed an input method,
-launch the app and follow the instructions to set it up.</p>
-<p>Most Japanese people prefer a <strong>12-key layout</strong>.
-Here's what the keyboard looks like.
-In this layout,
-you tap and flick toward the character you want.
-Once you get used to it,
-it's much faster than the QWERTY layout
-because typing words requires fewer total keystrokes.</p>
-<p align="center"><img src="../blog/img/f-droid-mozc-keyboard.webp" alt="input methods" style="width: 400px;"></p>
-<p align="center"><i>Japanese keyboard.</i></p>
+<p>После установки метода ввода
+откройте приложение и следуйте инструкциям по настройке.</p>
+<p>Большинство японцев предпочитают <strong>раскладку с 12 клавишами</strong> (12-key layout).
+Вот как выглядит такая клавиатура.
+В этой раскладке вы
+касаетесь клавиши и проводите пальцем в сторону нужного знака.
+Когда вы привыкнете,
+то сможете печатать гораздо быстрее, чем на QWERTY,
+потому что для набора слов потребуется меньше нажатий.</p>
+<p align="center"><img src="../blog/img/f-droid-mozc-keyboard.webp" alt="Японская клавиатура с 12 клавишами" style="width: 400px;"></p>
+<p align="center"><i>Японская клавиатура.</i></p>
 <ul>
-<li>To type the small <code>っ</code> character, select <code>つ</code>, then tap on the <code>大⇔小</code> button and pull up.</li>
-<li>In order to type brackets, simply swipe left and right on the <code>や</code> key.</li>
-<li>By default,
-if you simply pressed the <code>あ</code> button twice,
-you would end up with <code>い</code> instead of <code>ああ</code>.
-This happens because the two inputs register as toggling.
-Instead you need to press <code>あ</code>, then the right arrow (<code>&gt;</code>), then <code>あ</code> again.</li>
+<li>Чтобы набрать маленькую <code>っ</code>, выберите <code>つ</code>, затем коснитесь кнопки <code>大⇔小</code> и проведите пальцем вверх.</li>
+<li>Чтобы набрать скобки, проведите пальцем влево или вправо по клавише <code>や</code>.</li>
+<li>По умолчанию,
+если просто дважды нажать клавишу <code>あ</code>,
+получится <code>い</code> вместо <code>ああ</code>.
+При втором нажатии клавиатура переключается на следующий знак.
+Чтобы получилось <code>ああ</code>, нажмите <code>あ</code>, затем стрелку вправо (<code>&gt;</code>), а потом ещё раз <code>あ</code>.</li>
 </ul>
-<p>If you don't like the 12 keys keyboard layout,
-you can switch to the QWERTY layout in settings.</p>
+<p>Если вам не нравится раскладка с 12 клавишами,
+в настройках можно выбрать QWERTY.</p>
 
         <!-- text end -->
         <div class="blog_tags_list">
