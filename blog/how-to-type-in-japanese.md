@@ -1,8 +1,9 @@
 ---
-title: How to type in Japanese
+title: "How to type in Japanese"
 date: 1640684087
-tags: [guide, ime]
+tags: ["guide", "ime"]
 position: [12, 0]
+updated: "08 December 2026"
 ---
 
 <p align="center">
@@ -96,7 +97,7 @@ This is what you need to do.
 3) Install an IME.
 4) Configure everything.
 
-To install `Fcitx`, run the following command.
+To install `Fcitx` on Arch Linux or other distros with pacman, run the following command.
 
 ```
 sudo pacman -S fcitx5-im
