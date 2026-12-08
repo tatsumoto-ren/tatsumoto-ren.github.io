@@ -5,6 +5,21 @@ import { expect, test, vi } from "vitest";
 
 import { evaluateBrowserScript, loadGeneratedPage, loadScript } from "./helpers.ts";
 
+test.each(["unknown-theme", "[", "menu-btn"])("falls back to light for an unsupported saved theme %j", async saved => {
+    const { window } = loadGeneratedPage("blog/search.html", {
+        runScripts: "outside-only",
+        url: "http://localhost/blog/search.html",
+    });
+    window.localStorage.setItem("blog-theme", saved);
+    const doc = window.document;
+    const pre = doc.createElement("pre");
+    doc.querySelector("main")!.append(pre);
+    await evaluateBrowserScript(window, loadScript("blog/res/blog.js"));
+    expect(doc.documentElement.className).toBe("light");
+    expect(doc.querySelector<HTMLInputElement>('input[name="blog-theme"]:checked')?.id).toBe("light");
+    expect(pre.querySelector("button.code_select_button")).not.toBeNull();
+});
+
 /** Seed a saved preference before applying the browser's storage restrictions. */
 function configureStorage(window: import("jsdom").DOMWindow, access: string): Storage {
     const storage = window.localStorage;
