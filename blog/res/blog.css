@@ -122,7 +122,7 @@
     --table-header-color: var(--background-secondary-color);
     --article-background: #fff9f3cc;
 
-    --link: #d47999;
+    --link: #943954;
     --link-visited: var(--link);
     --link-black: #973f22;
     --link-black-hover: #cf572f;
@@ -131,10 +131,11 @@
     --code-inline-bg: #e6a2ba;
     --code-bg-color: #ffdeeb;
 
-    --sidebar-link-color: #f98e9a;
+    --sidebar-link-color: var(--link);
     --sidebar-background-color: #fff1ea;
-    --sidebar-link-color-hover: #d47999;
-    --sidebar-important-link-color-hover: #fff6f1;
+    /* Keep sidebar links readable against the patterned background and when hovered or focused. */
+    --sidebar-link-color-hover: #682237;
+    --sidebar-important-link-color-hover: var(--sidebar-link-color-hover);
     --sidebar-list-marker: var(--link);
     --sidebar-item-background-color-hover: #f59f92;
 
