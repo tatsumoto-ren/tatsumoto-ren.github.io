@@ -54,23 +54,28 @@
         sel.addRange(range);
     };
 
+    /** Create a copy button whose feedback belongs to the most recent click on this code block. */
     const create_code_select_button = text_node => {
+        let latestClick = 0;
+        let feedbackTimer;
         return Object.assign(document.createElement("button"), {
             type: "button",
             className: "code_select_button",
             title: "Copy to clipboard",
-            onclick: click => {
-                copy_to_clipboard(text_node.innerText)
-                    .then(() => {
-                        click.target.setAttribute("status", "copied");
-                    })
-                    .catch(() => {
-                        select_text(text_node);
-                        click.target.setAttribute("status", "selected");
-                    })
-                    .finally(() => {
-                        setTimeout(() => click.target.removeAttribute("status"), "800");
-                    });
+            onclick: async click => {
+                const button = click.currentTarget;
+                const thisClick = ++latestClick;
+                clearTimeout(feedbackTimer);
+                button.removeAttribute("status");
+                const status = await copy_to_clipboard(text_node.innerText).then(
+                    () => "copied",
+                    () => "selected",
+                );
+                // Clipboard requests can finish in a different order than the clicks.
+                if (thisClick !== latestClick) return;
+                if (status === "selected") select_text(text_node);
+                button.setAttribute("status", status);
+                feedbackTimer = setTimeout(() => button.removeAttribute("status"), 800);
             },
         });
     };
