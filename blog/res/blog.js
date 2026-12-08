@@ -285,9 +285,12 @@
         },
         /** Restore the saved theme, defaulting to light. */
         restore_theme_on_load() {
-            const user_selected_theme = this.readPreference() || "light";
-            document.querySelector(`input[name="${this.key}"]#${user_selected_theme}`).checked = true;
-            document.documentElement.className = user_selected_theme;
+            const savedTheme = this.readPreference();
+            const controls = document.querySelectorAll(`input[name="${this.key}"]`);
+            // A stale preference may no longer correspond to a theme control.
+            const selected = Array.from(controls).find(input => input.id === savedTheme) ?? $("light");
+            selected.checked = true;
+            document.documentElement.className = selected.id;
         },
         /** Initialize the theme controls on blog pages. */
         init() {
