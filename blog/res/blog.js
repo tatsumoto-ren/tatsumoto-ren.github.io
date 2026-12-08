@@ -58,14 +58,24 @@
 
     // All copy buttons share the document selection. A late denial must not select an older block.
     let latestCopyClick = 0;
+    const COPY_FEEDBACK_MS = 800;
 
-    /** Create a copy button with its own feedback timer. */
+    /**
+     * @param {HTMLPreElement} text_node - Code block to copy or select.
+     * @returns {HTMLButtonElement} A copy button with its own feedback timer.
+     */
     const create_code_select_button = text_node => {
         let feedbackTimer;
         return Object.assign(document.createElement("button"), {
             type: "button",
             className: "code_select_button",
             title: "Copy to clipboard",
+            /**
+             * Capture the button before awaiting the clipboard, while currentTarget is still available.
+             * Only the latest click on the page may select text, but each button clears its own feedback.
+             * @param {MouseEvent} click - Click on the copy button.
+             * @returns {Promise<void>}
+             */
             onclick: async click => {
                 const button = click.currentTarget;
                 const thisClick = ++latestCopyClick;
@@ -79,7 +89,7 @@
                 if (thisClick !== latestCopyClick) return;
                 if (status === "selected") select_text(text_node);
                 button.setAttribute("status", status);
-                feedbackTimer = setTimeout(() => button.removeAttribute("status"), 800);
+                feedbackTimer = setTimeout(() => button.removeAttribute("status"), COPY_FEEDBACK_MS);
             },
         });
     };
