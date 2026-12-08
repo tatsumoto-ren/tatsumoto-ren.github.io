@@ -58,7 +58,6 @@
         return Object.assign(document.createElement("button"), {
             type: "button",
             className: "code_select_button",
-            value: "select",
             title: "Copy to clipboard",
             onclick: click => {
                 copy_to_clipboard(text_node.innerText)
