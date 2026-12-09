@@ -35,6 +35,7 @@
         return existing_node.parentNode.insertBefore(new_node, existing_node.nextSibling);
     };
 
+    /** Return whether an anchor points to a different host. */
     const is_external = anchor => {
         return anchor.host && anchor.host !== window.location.host;
     };
@@ -314,10 +315,14 @@
         });
     }
 
+    /** Open external links in a new tab without changing existing targets on local links. */
     function open_all_external_links_in_a_new_tab() {
-        Array.from(document.getElementsByTagName("a"))
-            .filter(is_external)
-            .forEach(a => (a.target = "_blank"));
+        // Walk the anchors directly so a large catalog index needs no temporary link arrays.
+        for (const anchor of document.getElementsByTagName("a")) {
+            if (is_external(anchor)) {
+                anchor.target = "_blank";
+            }
+        }
     }
 
     function remove_no_js_elements() {
