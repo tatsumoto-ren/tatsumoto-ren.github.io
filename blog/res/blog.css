@@ -955,12 +955,7 @@ input#menu-btn {
         height: 100%;
     }
 
-    /* Hamburger */
-    & > .hamburger,
-    & > .hamburger::before,
-    & > .hamburger::after {
-        transition: all 0.2s ease-out;
-    }
+    /* Keep the hamburger static. The open sidebar covers it and has its own Close button. */
     & > .hamburger::before {
         top: 5px;
     }
@@ -978,23 +973,8 @@ header:has(#menu-btn:checked:focus-visible) ~ #sidebar .menu-btn[for="menu-btn"]
     outline-offset: -3px;
 }
 
-/* Checking the menu checkbox turns the hamburger into a close icon.
-   The corresponding checkbox has id = "menu-btn". */
-
 #menu-btn:checked ~ .menu-btn {
     background-color: var(--header-item-focused-background-color);
-
-    & > .hamburger {
-        background-color: transparent;
-    }
-    & > .hamburger::before {
-        rotate: -45deg;
-        top: 0;
-    }
-    & > .hamburger::after {
-        rotate: 45deg;
-        top: 0;
-    }
 }
 
 body:has(input#menu-btn:checked) {
