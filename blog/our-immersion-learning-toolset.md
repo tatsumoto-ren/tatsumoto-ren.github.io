@@ -177,7 +177,7 @@ and can especially help during and after the monolingual transition.
 GoldenDict can be enchanced by adding external programs as dictionaries
 and displaying their output in the search results.
 
-* [Dictionaries](yomichan-and-epwing-dictionaries.html#mdx)
+* [Dictionaries](mdx-dictionaries.html)
 * [External programs](https://github.com/Ajatt-Tools/gd-tools)
 
 ## [qolibri](https://aur.archlinux.org/packages/qolibri/)
@@ -190,7 +190,7 @@ being able to see one word described in multiple ways makes it easier
 to understand what it really means.
 
 * [Setup guide](setting-up-qolibri.html)
-* [Dictionaries](yomichan-and-epwing-dictionaries.html)
+* [Dictionaries](epwing-dictionaries.html)
 
 External resources:
 
@@ -210,7 +210,7 @@ Look up unknown words with the hover of a mouse
 and make Anki flashcards with a single click.
 
 * [Setting up Rikaitan](setting-up-yomichan.html)
-* [Dictionaries](yomichan-and-epwing-dictionaries.html)
+* [Dictionaries](rikaitan-dictionaries.html)
 
 ## [subs2srs](http://subs2srs.sourceforge.net/)
 
@@ -266,11 +266,6 @@ with no Google applications.
 [GrapheneOS](https://grapheneos.org/) is a popular choice, but requires a compatible phone.
 If aftermarket ROMs are not available for your device,
 you could at least obtain root access and get rid of Google Play and other Google applications.
-
-F-Droid [can be flashed](https://f-droid.org/en/packages/org.fdroid.fdroid.privileged.ota/)
-using TWRP (or other Android recovery)
-or installed as a [Magisk](https://github.com/topjohnwu/Magisk) module
-to allow for automatic background updates.
 
 Most Android devices can't be fully liberated
 because they depend on non-free drivers and firmware.
