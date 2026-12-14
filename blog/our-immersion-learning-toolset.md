@@ -3,7 +3,7 @@ title: "Our Immersion Learning Toolset"
 date: 1612374836
 tags: ["guide"]
 position: [41]
-updated: "26 October 2026"
+updated: "14 December 2026"
 ---
 
 <p align="center"><img alt="Ajatt-Tools" class="shadow" src="https://avatars.githubusercontent.com/u/69172625?s=200&v=4"></p>
@@ -290,7 +290,7 @@ Some people would like to completely reject mobile phones because they are surve
 * [Android - Privacy Guides](https://www.privacyguides.org/en/android/)
 * [Liberate your device - FSF](https://fsfe.org/activities/android/liberate.en.html)
 * [Android and Users' Freedom](https://www.gnu.org/philosophy/android-and-users-freedom.html)
-* [Recommended Apps from F-Droid - DivestOS](https://divestos.org/index.php?page=recommended_apps)
+* [Recommended Apps from F-Droid - DivestOS](https://divestos-archive.codeberg.page/page/recommended_apps.html)
 * [Neo Store](https://f-droid.org/packages/com.machiav3lli.fdroid/) is a more modern F-Droid client.
 * **[Android software for learning Japanese](resources.html#android-software)**
 
