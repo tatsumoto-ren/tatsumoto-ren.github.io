@@ -1,310 +1,297 @@
 ---
-title: "Our Immersion Learning Toolset"
+title: "Наш набор инструментов для иммерсии"
 date: 1612374836
 tags: ["guide"]
 position: [41]
-updated: "26 October 2026"
+updated: "14 December 2026"
 ---
-
-<div class="translation-note">
-
-**Примечание:** Обратите внимание, что эта статья ещё не переведена полностью.
-Если вы хотите помочь, [присоединяйтесь к нашему сообществу](join-our-community.html)
-и [создайте pull request на GitHub](https://github.com/tatsumoto-ren/tatsumoto-ren.github.io).
-
-</div>
 
 <p align="center"><img alt="Ajatt-Tools" class="shadow" src="https://avatars.githubusercontent.com/u/69172625?s=200&v=4"></p>
 
-At
+В рамках проекта
 [Ajatt Tools](https://github.com/Ajatt-Tools)
-we're designing tools to help you connect with another language.
-We hope that they and other
-[libre](https://www.gnu.org/philosophy/free-sw.html)
-projects developed by the community will help you in your language learning journey.
+мы разрабатываем инструменты, которые помогают вам приобщиться к другому языку.
+Надеемся, что наши инструменты и другие
+[свободные](https://www.gnu.org/philosophy/free-sw.html)
+проекты нашего сообщества помогут вам в изучении языка.
 
 ****
 
-## Overview
+## Обзор
 
-Technical instructions on this site target GNU/Linux users.
-That's what I use.
-But most of the software I list here is cross-platform.
-So if you're currently not using GNU/Linux, don't worry!
-You should be able to use the tools on any OS in the meantime
-while you're preparing to upgrade to the better system.
+Технические инструкции на этом сайте рассчитаны на пользователей GNU/Linux.
+Я и сам пользуюсь этой системой.
+Но большинство перечисленных здесь программ работает на разных платформах.
+Так что, если вы пока не пользуетесь GNU/Linux, не переживайте!
+Скорее всего, вы сможете пользоваться этими инструментами на любой ОС,
+пока готовитесь перейти на систему получше.
 
-## How we choose software
+## Как мы выбираем программы
 
 <img src="../blog/img/using-computer.webp" float="right">
 
-All software that we use and approve must
-[respect the users' freedom](https://www.gnu.org/philosophy/free-sw.html).
-The point of free software is that we have control of our software and our computing.
-A proprietary program doesn't qualify
-because there is no way to tell if it doesn't have hidden malicious functionalities.
-Often [it is the case](https://www.gnu.org/proprietary/proprietary.html).
-The good news is that
-the majority of language learning software that exist today is already free.
-So as far as language learning goes,
-feel lucky that you're learning Japanese because we have some killer tools and resources.
+Все программы, которыми мы пользуемся и которые одобряем, должны
+[уважать свободу пользователей](https://www.gnu.org/philosophy/free-sw.html).
+Смысл свободного ПО в том, что мы сами контролируем свои программы и то, что происходит на наших компьютерах.
+Проприетарные программы (proprietary software) нам не подходят,
+потому что невозможно убедиться, что в них нет скрытых вредоносных функций.
+А такие функции [встречаются часто](https://www.gnu.org/proprietary/proprietary.html).
+Хорошая новость в том,
+что большинство существующих сегодня программ для изучения языков уже свободны.
+Что же касается выбора языка,
+вам повезло, что вы учите японский: у нас есть отличные инструменты и ресурсы.
 
-To answer whether a particular piece of software supports the AJATT software philosophy,
-use this checklist.
+Чтобы выяснить, соответствует ли программа принципам AJATT в отношении ПО,
+сверьтесь с этим списком:
 
-- It is free/libre software that respects the user's freedom.
-- It has first-class support for GNU/Linux.
-  This is the system we all use, and we want all features available on it.
-- It is lightweight.
-  We prefer CLI and TUI interfaces, or native widgets like Qt or GTK at most.
-  Programs that demand too many system resources,
-  programs made with JavaScript or TypeScript, Electron,
-  or programs that run in a web browser do not qualify.
-- It works fully offline, with no Internet access required.
-  You should only need Internet access to download a copy of the program, and that's it.
-- No online accounts are needed.
-  No need to register on some platform.
-  Everything should be stored locally.
-- It does one thing, and does it well.
-  We avoid programs with a million features and prefer small programs that each do their own job.
+- Программа свободна и уважает свободу пользователя.
+- Она полноценно поддерживает GNU/Linux.
+  Мы все пользуемся этой системой и хотим, чтобы в ней были доступны все функции программы.
+- Программа нетребовательна к ресурсам.
+  Мы предпочитаем командную строку (CLI) и текстовый интерфейс (TUI), в крайнем случае допускаем штатные элементы управления Qt или GTK (native widgets).
+  Нам не подходят программы, которые потребляют слишком много системных ресурсов,
+  написаны на JavaScript или TypeScript, используют Electron
+  или работают в браузере.
+- Все функции программы работают без подключения к интернету.
+  Интернет должен понадобиться только для того, чтобы скачать программу, и всё.
+- Не нужны учётные записи в онлайн-сервисах.
+  Не нужно регистрироваться на какой-либо платформе.
+  Все данные должны храниться локально.
+- Программа решает одну задачу и справляется с ней хорошо.
+  Вместо программ с миллионом функций мы предпочитаем небольшие программы, каждая из которых делает своё дело.
 
-If the software does not support the AJATT philosophy, AJATTers will not use or recommend it.
+Если программа не соответствует принципам AJATT, сторонники метода не станут ею пользоваться или рекомендовать её.
 
-Moving on,
-let's dive into our immersion learning toolset!
+А теперь
+перейдём к нашему набору инструментов для изучения языков через иммерсию (immersion)!
 
 ## [GNU/Linux](https://www.gnu.org/gnu/about-gnu.html)
 
-> If in doubt: [Do I have to run GNU?](do-i-have-to-run-gnu.html)
+> Если сомневаетесь: [Обязательно ли пользоваться GNU?](do-i-have-to-run-gnu.html)
 
-GNU/Linux is a suitable replacement for
+GNU/Linux вполне может заменить
 [Windows](https://www.gnu.org/proprietary/malware-microsoft.html)
-or
+или
 [macOS](https://www.gnu.org/proprietary/malware-apple.html).
 
-I favor
-[Arch Linux](https://archlinux.org/) and distributions based on it,
-but any other distro is fine
-as long as it's not overly complicated or difficult to use as a daily driver.
-If you've ever used a Debian-based distro, you know how slow the package manager is.
-On the other hand, the package manager used in Arch-based distros
-is one of the fastest package managers out there.
+Я предпочитаю
+[Arch Linux](https://archlinux.org/) и дистрибутивы на его основе,
+но подойдёт и любой другой дистрибутив,
+если он не слишком сложен и им удобно пользоваться каждый день.
+Если вы когда-нибудь пользовались дистрибутивом на базе Debian, то знаете, как медленно работает его менеджер пакетов (package manager).
+А вот менеджер пакетов в дистрибутивах на базе Arch
+входит в число самых быстрых.
 
-**Possible options:**
+**Возможные варианты:**
 
 * [Arch Linux](https://archlinux.org/).
-  The default installation is very minimal,
-  installation steps have to be executed manually.
+  По умолчанию устанавливается только самый минимум,
+  все шаги установки нужно выполнить вручную.
 * [ArcoLinux](https://www.arcolinux.info/downloads/).
-  Arch Linux made easy and beautiful.
-  Whether you’re just starting with Arch Linux or have been using it for years,
-  there’s an option perfectly suited to your level of expertise and requirements.
-  ArcoLinux installs with a graphical installer (Calamares) with ease and comfort.
-  There are 3 major projects- Arconet(XFCE), Arcopro(bare arch-like install), Arcoplasma.
-  [Video](https://www.youtube.com/watch?list=PLlloYVGq5pS4_yK-607gnfynjoWoR8spq&v=qPiN2E0hCrk)
+  Простой и красивый вариант Arch Linux.
+  Знакомитесь ли вы с Arch Linux впервые или пользуетесь им уже много лет,
+  найдётся вариант, который подойдёт именно вам с учётом вашего опыта и требований.
+  Установить ArcoLinux легко и удобно благодаря графическому установщику Calamares.
+  Есть три основных проекта: Arconet (XFCE), Arcopro (минимальная установка, как в Arch) и Arcoplasma.
+  [Видео](https://www.youtube.com/watch?list=PLlloYVGq5pS4_yK-607gnfynjoWoR8spq&v=qPiN2E0hCrk)
 * [EndeavourOS](https://endeavouros.com/).
-  A successor of Antergos, a lightweight distro close to Arch Linux.
-  A really good, user-friendly starting distro.
-  [Video](https://redirect.invidious.io/watch?v=Bl1r6_L2eig).
+  Преемник Antergos, лёгкий дистрибутив, близкий к Arch Linux.
+  Отличный и удобный дистрибутив для начинающих.
+  [Видео](https://redirect.invidious.io/watch?v=Bl1r6_L2eig).
 * [Garuda Linux](https://garudalinux.org/).
-  A rolling release distro based on Arch Linux with Chaotic AUR enabled by default.
+  Дистрибутив на базе Arch Linux с непрерывным выпуском обновлений (rolling release) и включённым по умолчанию репозиторием Chaotic AUR.
 * [Manjaro](https://manjaro.org/).
-  Aims to be user-friendly and offers lots of goodies out of the box.
+  Разработчики стремятся сделать систему удобной. Много полезного доступно сразу после установки.
 * [Parabola](https://www.parabola.nu/).
-  A fully free/libre equivalent of Arch Linux.
+  Полностью свободный аналог Arch Linux.
 
-  Parabola doesn't ship proprietary firmware and uses the Linux-libre kernel.
-  Devices that require proprietary blobs will not function.
-  A lot of WiFi-cards on laptops are affected.
+  В Parabola нет проприетарных прошивок (firmware), а в качестве ядра используется Linux-libre.
+  Устройства, которым нужны несвободные двоичные компоненты (proprietary blobs), работать не будут.
+  Это касается многих адаптеров Wi-Fi в ноутбуках.
 
-  Software packages tend to be outdated, especially the kernel.
+  Версии пакетов часто устаревшие, особенно это касается ядра.
 * [Hyperbola](https://www.hyperbola.info/).
-  A distro that aims to be stable and secure, as well as fully free/libre.
+  Разработчики стремятся сделать дистрибутив стабильным, безопасным и полностью свободным.
 * [Artix](https://artixlinux.org/).
-  Arch Linux without systemd.
+  Arch Linux без systemd.
 
-**Alternatives suggested by our members:**
+**Другие варианты, которые предлагают участники нашего сообщества:**
 
 * [NixOS](https://nixos.org/)
 * [GuixSD](https://guix.gnu.org/)
 * [Gentoo](https://www.gentoo.org/)
 
-**Also read**: [Reviews of All Linux Distros](https://lukesmith.xyz/articles/reviews-of-all-linux-distros-that-matter/).
+**Читайте также:** [Обзоры всех дистрибутивов GNU/Linux](https://lukesmith.xyz/articles/reviews-of-all-linux-distros-that-matter/).
 
 ## [Anki](https://wiki.archlinux.org/title/Anki)
 
-Create, manage and review flashcards
-to remember the words, phrases, and grammar points
-you've studied.
+Создавайте, упорядочивайте и повторяйте карточки (flashcards),
+чтобы не забывать слова, выражения и грамматические конструкции,
+которые вы изучили.
 
-* [Setting up Anki](setting-up-anki.html)
-* [Japanese support for Anki](anki-japanese-support.html)
-* [Useful Anki add-ons](useful-anki-add-ons-for-japanese.html)
-* [Add-ons by Ajatt-Tools](https://ankiweb.net/shared/by-author/1344485230)
-* [Our collection of Note Types](https://github.com/Ajatt-Tools/AnkiNoteTypes)
+* [Настройка Anki](setting-up-anki.html)
+* [Поддержка японского языка в Anki](anki-japanese-support.html)
+* [Полезные дополнения Anki](useful-anki-add-ons-for-japanese.html) (add-ons)
+* [Дополнения от Ajatt-Tools](https://ankiweb.net/shared/by-author/1344485230)
+* [Наша коллекция типов записей](https://github.com/Ajatt-Tools/AnkiNoteTypes) (Note Types)
 
 ## [mpv](https://wiki.archlinux.org/title/Mpv)
 
-`mpv` is a video player with support for user-scripts.
+`mpv` представляет собой видеоплеер с поддержкой пользовательских скриптов (user scripts).
 
-* [Mining from movies and TV-shows](mining-from-movies-and-tv-shows.html)
-* [User Scripts by Ajatt-Tools](https://github.com/search?q=topic%3Ampv+org%3AAjatt-Tools+fork%3Atrue&type=repositories)
-* [User Scripts that users of mpv have published](https://github.com/mpv-player/mpv/wiki/User-Scripts)
+* [Как майнить из фильмов и сериалов](mining-from-movies-and-tv-shows.html)
+* [Скрипты от Ajatt-Tools](https://github.com/search?q=topic%3Ampv+org%3AAjatt-Tools+fork%3Atrue&type=repositories)
+* [Скрипты, опубликованные пользователями mpv](https://github.com/mpv-player/mpv/wiki/User-Scripts)
 
 ## [mpvacious](mining-from-movies-and-tv-shows.html#mpvacious)
 
-Make instant Anki cards from movies and TV shows.
+Мгновенно создавайте карточки Anki по фильмам и сериалам.
 
-* [Mpvacious GitHub](https://github.com/Ajatt-Tools/mpvacious)
-* [AUR package](https://aur.archlinux.org/packages/mpv-mpvacious/)
-* [Demo video](https://redirect.invidious.io/watch?v=vU85ramvyo4)
-* [Video tutorial](https://redirect.invidious.io/watch?v=tkFxnY0mehE)
+* [mpvacious на GitHub](https://github.com/Ajatt-Tools/mpvacious)
+* [Пакет в AUR](https://aur.archlinux.org/packages/mpv-mpvacious/)
+* [Видеодемонстрация](https://redirect.invidious.io/watch?v=vU85ramvyo4)
+* [Видеоруководство](https://redirect.invidious.io/watch?v=tkFxnY0mehE)
 
 ## [impd](https://github.com/Ajatt-Tools/impd)
 
-Passive listening is one of the key components of the AJATT method,
-so it is useful to make it as convenient as possible.
-`impd` is a small tool for managing background immersion.
-Create condensed audio,
-automatically add episodes of TV shows you've watched to your
+Пассивное слушание (passive listening) играет ключевую роль в методе AJATT,
+поэтому стоит сделать его как можно удобнее.
+`impd` помогает организовать фоновую иммерсию (background immersion).
+С помощью этой небольшой утилиты можно создавать аудиозаписи без пауз между репликами (condensed audio),
+автоматически добавлять просмотренные серии в плейлист
 [mpd](https://wiki.archlinux.org/title/Music_Player_Daemon)
-playlist,
-and archive audio that you've listened to enough times.
+и, когда вы уже достаточно раз прослушали запись,
+отправлять её в архив.
 
-* [AUR package](https://aur.archlinux.org/packages/impd-git/)
-* [Passive immersion guide](passive-listening.html)
+* [Пакет в AUR](https://aur.archlinux.org/packages/impd-git/)
+* [Руководство по пассивной иммерсии](passive-listening.html) (passive immersion)
 
 ## [GoldenDict](setting-up-goldendict.html)
 
-Goldendict is a libre dictionary program for GNU+Linux and other operating systems.
-It offers an easy-to-use interface and supports a variety of dictionary formats.
-It allows users to quickly look up words and phrases,
-create Anki flashcards,
-and can especially help during and after the monolingual transition.
+GoldenDict это свободная программа для работы со словарями в GNU+Linux и других операционных системах.
+У неё удобный интерфейс, и она поддерживает множество словарных форматов.
+С её помощью можно быстро находить слова и выражения в словарях
+и создавать карточки Anki.
+Особенно полезна она во время перехода на моноязычные словари (monolingual transition) и после него.
 
-GoldenDict can be enchanced by adding external programs as dictionaries
-and displaying their output in the search results.
+Возможности GoldenDict можно расширить, подключив внешние программы в качестве словарей
+и включив вывод их ответов в результаты поиска.
 
-* [Dictionaries](yomichan-and-epwing-dictionaries.html#mdx)
-* [External programs](https://github.com/Ajatt-Tools/gd-tools)
+* [Словари](mdx-dictionaries.html)
+* [Внешние программы](https://github.com/Ajatt-Tools/gd-tools)
 
 ## [qolibri](https://aur.archlinux.org/packages/qolibri/)
 
-A QT-based EPWING dictionary viewer.
-Qolibri lets you search multiple EPWING dictionaries at the same time,
-so for any word you look up you get a list of different definitions.
-Since using a Japanese to Japanese dictionary can be difficult for beginners
-being able to see one word described in multiple ways makes it easier
-to understand what it really means.
+Программа на Qt для просмотра словарей EPWING.
+Qolibri позволяет искать сразу в нескольких словарях EPWING,
+поэтому для каждого слова вы получаете целый список разных определений.
+Новичкам бывает трудно пользоваться японскими толковыми словарями,
+а когда одно и то же слово объясняют по-разному, легче
+понять, что оно на самом деле значит.
 
-* [Setup guide](setting-up-qolibri.html)
-* [Dictionaries](yomichan-and-epwing-dictionaries.html)
+* [Руководство по настройке](setting-up-qolibri.html)
+* [Словари](epwing-dictionaries.html)
 
-External resources:
+Сторонние ресурсы:
 
-* [In-Depth J-J Dictionary Walk through](https://redirect.invidious.io/watch?v=D-AfT8XW63w)
-* [Making Monolingual Sentence Cards in Real Time](https://redirect.invidious.io/watch?v=BzuLGmkihf4)
+* [Подробный разбор работы с японским толковым словарём](https://redirect.invidious.io/watch?v=D-AfT8XW63w)
+* [Создание моноязычных карточек с предложениями в реальном времени](https://redirect.invidious.io/watch?v=BzuLGmkihf4)
 
 ## [crqt-ng](https://gitlab.com/coolreader-ng/crqt-ng)
 
-A cross-platform open source e-book reader using crengine-ng.
+Кроссплатформенная читалка электронных книг с открытым исходным кодом на движке crengine-ng.
 
-* [Install from the AUR](https://aur.archlinux.org/packages?K=crqt-ng)
-* [Reading books](reading-books.html)
+* [Установка из AUR](https://aur.archlinux.org/packages?K=crqt-ng)
+* [Чтение книг](reading-books.html)
 
 ## [Rikaitan](setting-up-yomichan.html)
 
-Look up unknown words with the hover of a mouse
-and make Anki flashcards with a single click.
+Чтобы узнать значение незнакомого слова, наведите на него указатель мыши,
+а чтобы создать карточку Anki, достаточно одного щелчка.
 
-* [Setting up Rikaitan](setting-up-yomichan.html)
-* [Dictionaries](yomichan-and-epwing-dictionaries.html)
+* [Настройка Rikaitan](setting-up-yomichan.html)
+* [Словари](rikaitan-dictionaries.html)
 
 ## [subs2srs](http://subs2srs.sourceforge.net/)
 
-> Related: [Cross Profile Search And Import](cross-profile-search-and-import.html)
+> См. также: [Поиск и импорт из других профилей](cross-profile-search-and-import.html)
 
-A small utility that allows you to mass-generate Anki decks
-based on your favorite foreign language movies and TV shows
-to aid in the language learning process.
-For example, if you had a Japanese movie and the accompanying Japanese subtitle file,
-you could use subs2srs to automatically create an Anki deck with one card for each subtitle line,
-along with the corresponding audio and snapshot.
+Небольшая утилита для массового создания колод Anki
+по вашим любимым фильмам и сериалам на иностранном языке,
+которая помогает этот язык освоить.
+Например, если у вас есть японский фильм и файл с японскими субтитрами к нему,
+subs2srs может автоматически создать колоду Anki с отдельной карточкой для каждой строки субтитров,
+добавив к ней соответствующий звуковой фрагмент и кадр из фильма.
 
-* **[GTK4 port](https://aur.archlinux.org/packages/subs2srs-gui)**
-* [AUR package](https://aur.archlinux.org/packages?K=subs2srs)
+* **[Версия для GTK4](https://aur.archlinux.org/packages/subs2srs-gui)**
+* [Пакет в AUR](https://aur.archlinux.org/packages?K=subs2srs)
 * [FAQ](https://subs2srs.sourceforge.net/#faq)
 
-subs2srs opens up the possibility of making large amounts of high quality,
-original sentence cards extremely quickly.
-It also allows you to have native audio on all of your cards,
-which is extremely useful.
+С помощью subs2srs можно очень быстро создавать множество качественных
+карточек с оригинальными предложениями (sentence cards).
+Кроме того, на каждой карточке будет запись речи носителя,
+что очень полезно.
 
-The downside of subs2srs is that in order to use it, you need to acquire the
-file for the show/movie you want to use,
-along with a correctly timed subtitle file for that show/movie.
+Недостаток subs2srs в том, что для работы с ней нужно найти
+видеофайл нужного фильма или сериала,
+а также файл с точно синхронизированными субтитрами к нему.
 
 ## [mLearn](https://github.com/adrianvla/mLearn)
 
-An all-in-one immersion application for GNU/Linux and other operating systems.
-Watch videos with interactive subtitles, read manga and PDFs with built-in OCR,
-chat with an offline AI tutor, and create Anki-compatible flashcards in one click.
-The app passively tracks every word you encounter and builds a model of what you know.
-Works fully offline. No account needed.
+Универсальная программа для иммерсии в GNU/Linux и других операционных системах.
+Смотрите видео с интерактивными субтитрами, читайте мангу и PDF со встроенным распознаванием текста (OCR),
+общайтесь с ИИ-репетитором без интернета и создавайте совместимые с Anki карточки одним щелчком.
+Программа в фоновом режиме отслеживает все встреченные вами слова и строит модель ваших знаний.
+Все функции работают без интернета. Учётная запись не нужна.
 
 ## Android
 
 <img src="../blog/img/with-phone.webp" float="right">
 
-Having a mobile device is not strictly necessary for learning Japanese,
-but it can be handy.
-It can be used to review Anki flashcards when you're not home.
-You can use it for passive listening if you load it with
-[condensed audio](passive-listening.html#condensing-audio).
-Some people are even able to do active immersion on Android,
-though I think it's a torture with such a small screen.
+Для изучения японского необязательно иметь мобильное устройство,
+но оно может пригодиться.
+На нём можно повторять карточки Anki, когда вас нет дома.
+Можно использовать его и для пассивного слушания, если загрузить на него
+[аудиозаписи без пауз между репликами](passive-listening.html#condensing-audio) (condensed audio).
+Некоторым даже удаётся заниматься активной иммерсией (active immersion) на Android,
+хотя, по-моему, с таким маленьким экраном это просто пытка.
 
-Not all Android phones or tablets are safe to use out of the box.
-If you do own an Android device, be sure to install
+Не всеми телефонами и планшетами на Android безопасно пользоваться сразу после покупки.
+Если у вас есть устройство на Android, обязательно установите
 [F-Droid](https://f-droid.org/en/),
-which is an application catalog for libre programs.
-Liberate your device by flashing a new aftermarket
-<abbr title="a third-party operating system that replaces the factory-installed one">ROM</abbr>
-with no Google applications.
-[GrapheneOS](https://grapheneos.org/) is a popular choice, but requires a compatible phone.
-If aftermarket ROMs are not available for your device,
-you could at least obtain root access and get rid of Google Play and other Google applications.
+каталог свободных программ.
+Освободите своё устройство, установив вместо заводской прошивки стороннюю
+<abbr title="Операционная система от сторонних разработчиков, которая заменяет заводскую">прошивку</abbr> (ROM)
+без приложений Google.
+Популярный вариант, [GrapheneOS](https://grapheneos.org/), требует совместимого телефона.
+Если для вашего устройства нет сторонних прошивок,
+можно хотя бы получить права суперпользователя (root access) и удалить Google Play и другие приложения Google.
 
-F-Droid [can be flashed](https://f-droid.org/en/packages/org.fdroid.fdroid.privileged.ota/)
-using TWRP (or other Android recovery)
-or installed as a [Magisk](https://github.com/topjohnwu/Magisk) module
-to allow for automatic background updates.
+Большинство устройств на Android нельзя полностью освободить от несвободного ПО,
+потому что они зависят от несвободных драйверов и прошивок.
+Эти драйверы отвечают за работу Wi-Fi, Bluetooth, GPS, микрофона, камеры и других компонентов.
 
-Most Android devices can't be fully liberated
-because they depend on non-free drivers and firmware.
-These drivers control things like Wi-Fi, Bluetooth, GPS, microphone, camera.
+[Не покупайте устройства Apple](https://www.fsf.org/campaigns/apple):
+на них нельзя установить свободную ОС.
+Большинство колод Anki, ссылки на которые есть на этом сайте, содержат
+аудиозаписи в формате [ogg/opus](https://opus-codec.org/)
+и изображения в формате [webp](https://developers.google.com/speed/webp).
+Устройства Apple не поддерживают эти форматы.
 
-[Don't buy iThings](https://www.fsf.org/campaigns/apple),
-you can't install a free OS on them.
-Most Anki decks linked on this site come with
-[ogg/opus](https://opus-codec.org/) audio
-and [webp](https://developers.google.com/speed/webp) images.
-These formats are not supported on iThings.
+Некоторые хотели бы совсем отказаться от мобильных телефонов, потому что это средства слежки.
 
-Some people would like to completely reject mobile phones because they are surveillance tools.
+**Дополнительная информация:**
 
-**Further information**:
+* [Android на сайте Privacy Guides](https://www.privacyguides.org/en/android/)
+* [Освободите своё устройство (FSF)](https://fsfe.org/activities/android/liberate.en.html)
+* [Android и свобода пользователей](https://www.gnu.org/philosophy/android-and-users-freedom.html)
+* [Приложения из F-Droid, которые рекомендует DivestOS](https://divestos-archive.codeberg.page/page/recommended_apps.html)
+* [Neo Store](https://f-droid.org/packages/com.machiav3lli.fdroid/) представляет собой более современный клиент F-Droid.
+* **[Программы для изучения японского на Android](resources.html#programmy-dlia-android)**
 
-* [Android - Privacy Guides](https://www.privacyguides.org/en/android/)
-* [Liberate your device - FSF](https://fsfe.org/activities/android/liberate.en.html)
-* [Android and Users' Freedom](https://www.gnu.org/philosophy/android-and-users-freedom.html)
-* [Recommended Apps from F-Droid - DivestOS](https://divestos.org/index.php?page=recommended_apps)
-* [Neo Store](https://f-droid.org/packages/com.machiav3lli.fdroid/) is a more modern F-Droid client.
-* **[Android software for learning Japanese](resources.html#programmy-dlia-android)**
+**Рекомендуемые прошивки:**
 
-**ROM suggestions**:
-
-* [LineageOS](https://lineageos.org/), a custom ROM that supports many devices.
-* [/e/OS](https://e.foundation/) is a privacy-enabled ROM
-  with no Google apps or Google services accessing your personal data.
+* [LineageOS](https://lineageos.org/), сторонняя прошивка с поддержкой множества устройств.
+* [/e/OS](https://e.foundation/) заботится о вашей конфиденциальности:
+  в этой прошивке нет приложений и сервисов Google, которые получают доступ к вашим личным данным.
 * [GrapheneOS](https://grapheneos.org/).
