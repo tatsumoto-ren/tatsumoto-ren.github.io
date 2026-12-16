@@ -10011,14 +10011,14 @@
     "parent":"Rikaitan dictionaries"
   },
   {
-    "title":"Kaikki",
+    "title":"Wiktionary",
     "tags":[
       "dictionaries",
       "rikaitan",
       "guide"
     ],
-    "body":"kaikki-to-rikaitan is a catalog of dictionary files converted from wiktionary data from kaikki.org. Download links GitHub Releases. AWS Releases.",
-    "url":"rikaitan-dictionaries.html#kaikki",
+    "body":"Wiktionary to Rikaitan is a catalog of dictionary files converted from Wiktionary data from kaikki.org. Download: Releases.",
+    "url":"rikaitan-dictionaries.html#wiktionary",
     "parent":"Rikaitan dictionaries"
   },
   {

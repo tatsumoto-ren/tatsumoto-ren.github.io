@@ -102,19 +102,13 @@ Press "Import" to import a new dictionary.
 Each folder in the main archive contains a file called "README.md".
 Open it to see additional information about the dictionaries.
 
-## Kaikki
+## Wiktionary
 
-[kaikki-to-rikaitan](https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/README.md)
+[Wiktionary to Rikaitan](https://ajatt-tools.github.io/wiktionary-to-rikaitan)
 is a catalog of dictionary files converted from
-wiktionary data from [kaikki.org](https://kaikki.org/).
+Wiktionary data from [kaikki.org](https://kaikki.org/).
 
-<details open class="important_details">
-<summary>Download links</summary>
-
-* [GitHub Releases](https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md).
-* [AWS Releases](https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads_aws.md).
-
-</details>
+Download: [Releases](https://ajatt-tools.github.io/wiktionary-to-rikaitan/download/).
 
 ## Don't import all Rikaitan dictionaries
 
