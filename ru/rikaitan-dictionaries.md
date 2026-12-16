@@ -1,50 +1,43 @@
 ---
-title: Rikaitan dictionaries
+title: "Словари для Rikaitan"
 date: 1607878153
-tags: [dictionaries, rikaitan, guide]
+tags: ["dictionaries", "rikaitan", "guide"]
 position: [0, 0, 37]
+updated: "16 December 2026"
 ---
 
-<div class="translation-note">
-
-**Примечание:** Обратите внимание, что эта статья ещё не переведена полностью.
-Если вы хотите помочь, [присоединяйтесь к нашему сообществу](join-our-community.html)
-и [создайте pull request на GitHub](https://github.com/tatsumoto-ren/tatsumoto-ren.github.io).
-
-</div>
-
-This article provides download links for dictionary files for Rikaitan.
+В этой статье собраны ссылки для скачивания словарей для Rikaitan.
 [Rikaitan](setting-up-yomichan.html)
-is a browser extension with a pop-up dictionary that lets you look up
-unknown words by hovering your mouse.
-Follow [this setup guide](setting-up-yomichan.html) to install Rikaitan.
-To make Anki cards, don't forget to install
+это расширение для браузера со всплывающим словарём (pop-up dictionary).
+Чтобы узнать значение незнакомого слова, достаточно навести на него указатель мыши.
+Установите Rikaitan по [этой инструкции](setting-up-yomichan.html).
+Чтобы создавать карточки Anki, не забудьте установить
 [AnkiConnect](https://ankiweb.net/shared/info/2055492159).
 
 ****
 
-## Beginner dictionaries
+## Словари для начинающих
 
-For beginners,
-Rikaitan provides a set of basic bilingual dictionaries.
-Learners can use these for the first few months,
-then delete them after [going monolingual](going-monolingual.html) (covered later).
-To enable Rikaitan lookups, you must download and import at least one dictionary.
+Для начинающих
+в Rikaitan есть базовый набор двуязычных словарей (bilingual dictionaries).
+Первые несколько месяцев можно пользоваться ими,
+а после [перехода на моноязычные словари](going-monolingual.html) (going monolingual) удалить их. Об этом переходе мы поговорим позже.
+Чтобы в Rikaitan заработал поиск, нужно скачать и импортировать хотя бы один словарь.
 
 <details>
-<summary>Downloads</summary>
+<summary>Скачать словари</summary>
 
-- JMdict (English).
-  JMdict is the most common Japanese–English dictionary for beginners.
+- JMdict (английский).
+  JMdict это самый распространённый японско-английский словарь для начинающих.
   - [JMdict_english.zip](https://github.com/Ajatt-Tools/jmdict-rikaitan/releases/latest/download/JMdict_english.zip).
-    This is the JMdict but without example sentences.
+    Версия JMdict без примеров предложений.
   - [JMdict_english_with_examples.zip](https://github.com/Ajatt-Tools/jmdict-rikaitan/releases/latest/download/JMdict_english_with_examples.zip).
-    This is the version of JMdict with example sentences from the [Tatoeba Project](http://tatoeba.org/home).
-    Note that Tatoeba doesn't always have correct example sentences.
-- JMdict (Other Languages).
-  Non-English JMdict files have fewer entries than the English version.
-  Even if your native language is not English,
-  Consider importing English too for better coverage.
+    Версия JMdict с примерами предложений из [проекта Tatoeba](http://tatoeba.org/home).
+    Учтите, что в примерах из Tatoeba встречаются ошибки.
+- JMdict (другие языки).
+  В версиях JMdict на других языках меньше словарных статей, чем в английской.
+  Даже если английский для вас не родной язык,
+  стоит импортировать и английскую версию, чтобы находить больше слов.
   - [JMdict_dutch.zip](https://github.com/Ajatt-Tools/jmdict-rikaitan/releases/latest/download/JMdict_dutch.zip)
   - [JMdict_french.zip](https://github.com/Ajatt-Tools/jmdict-rikaitan/releases/latest/download/JMdict_french.zip)
   - [JMdict_german.zip](https://github.com/Ajatt-Tools/jmdict-rikaitan/releases/latest/download/JMdict_german.zip)
@@ -54,110 +47,104 @@ To enable Rikaitan lookups, you must download and import at least one dictionary
   - [JMdict_spanish.zip](https://github.com/Ajatt-Tools/jmdict-rikaitan/releases/latest/download/JMdict_spanish.zip)
   - [JMdict_swedish.zip](https://github.com/Ajatt-Tools/jmdict-rikaitan/releases/latest/download/JMdict_swedish.zip)
 - [JMdict_forms.zip](https://github.com/Ajatt-Tools/jmdict-rikaitan/releases/latest/download/JMdict_forms.zip).
-  This is a version of JMdict that includes only the alternate forms of each
-  entry. This is useful for conjugation lookup for those who do not wish to
-  have any dictionary definitons, and is unnecessary if you are using the
-  regular JMdict.
+  В этой версии JMdict для каждого слова приведены только
+  его альтернативные формы. Она пригодится для поиска форм спряжения, если вы не хотите
+  видеть словарные определения. Эта версия не нужна, если вы пользуетесь
+  обычным JMdict.
 - [JMnedict.zip](https://github.com/Ajatt-Tools/jmdict-rikaitan/releases/latest/download/JMnedict.zip).
-  JMnedict is a dictionary of Japanese names.
-  It tells you how to read names of people, places, etc.
+  JMnedict это словарь японских имён собственных.
+  В нём можно узнать, как читаются имена людей, географические названия и т. д.
 - KANJIDIC.
-  Kanjidic is a kanji dictionary.
+  KANJIDIC это словарь кандзи.
   - [KANJIDIC_english.zip](https://github.com/Ajatt-Tools/jmdict-rikaitan/releases/latest/download/KANJIDIC_english.zip)
   - [KANJIDIC_french.zip](https://github.com/Ajatt-Tools/jmdict-rikaitan/releases/latest/download/KANJIDIC_french.zip)
   - [KANJIDIC_portuguese.zip](https://github.com/Ajatt-Tools/jmdict-rikaitan/releases/latest/download/KANJIDIC_portuguese.zip)
   - [KANJIDIC_spanish.zip](https://github.com/Ajatt-Tools/jmdict-rikaitan/releases/latest/download/KANJIDIC_spanish.zip)
-- [Kanjium Pitch Accent dictionary](https://github.com/Ajatt-Tools/rikaitan/raw/dictionaries/kanjium_pitch_accents.zip).
-  Made from [Kanjium](https://github.com/mifunetoshiro/kanjium) data.
-- BCCWJ Frequency Dictionary
-  ([large](https://github.com/Ajatt-Tools/yomichan-bccwj-frequency-dictionary/releases/download/1.0.1/BCCWJ-LUW.zip),
-  [small](https://github.com/Ajatt-Tools/yomichan-bccwj-frequency-dictionary/releases/download/1.0.1/BCCWJ-SUW.zip)).
-  A frequency dictionary based on the Balanced Corpus of Contemporary Written Japanese.
+- [Словарь питч-акцента Kanjium](https://github.com/Ajatt-Tools/rikaitan/raw/dictionaries/kanjium_pitch_accents.zip) (pitch accent dictionary).
+  Составлен по данным [Kanjium](https://github.com/mifunetoshiro/kanjium).
+- Частотный словарь BCCWJ (frequency dictionary)
+  ([большая версия](https://github.com/Ajatt-Tools/yomichan-bccwj-frequency-dictionary/releases/download/1.0.1/BCCWJ-LUW.zip),
+  [малая версия](https://github.com/Ajatt-Tools/yomichan-bccwj-frequency-dictionary/releases/download/1.0.1/BCCWJ-SUW.zip)).
+  Составлен на основе сбалансированного корпуса современного письменного японского языка (Balanced Corpus of Contemporary Written Japanese).
 
 </details>
 
-## Mainline dictionaries
+## Основной набор словарей
 
-An archive with dictionaries for Rikaitan can be downloaded by following the link below.
+Архив со словарями для Rikaitan можно скачать по ссылке ниже.
 
 <details open class="important_details">
-<summary>Download links</summary>
+<summary>Ссылки для скачивания</summary>
 
-* [Download](https://disk.yandex.com/d/dmS_-JVE2fkMDQ).
-* [Mirror](https://t.me/ajatt_tools/115).
+* [Скачать](https://disk.yandex.com/d/dmS_-JVE2fkMDQ).
+* [Зеркало](https://t.me/ajatt_tools/115).
 
 </details>
 
 <details>
-<summary>Sources</summary>
+<summary>Источники</summary>
 
-The dictionaries were compiled from various places.
-Below is a list of public folders that were used.
+Словари собраны из разных источников.
+Вот список общедоступных папок, откуда их взяли:
 
-* [This Mega folder](https://mega.nz/folder/rIIHhAxb#d6GV9ZNTj9gUEaQtfGluqg)
-* [Shared by mattvsjapan](https://www.mediafire.com/file/o3b6jt999dtd9vc/Rikaitan_Dictionaries.zip/file)
+* [Папка на MEGA](https://mega.nz/folder/rIIHhAxb#d6GV9ZNTj9gUEaQtfGluqg)
+* [Словари, которыми поделился mattvsjapan](https://www.mediafire.com/file/o3b6jt999dtd9vc/Rikaitan_Dictionaries.zip/file)
 * [Shinmeikai5](https://mega.nz/file/A5cRxIpY#fcCGZyWX6cZoFYwKoKzbdHnxm_S86WM3PSbDA4ifKUM)
-* [Pitch Accent Dictionary](https://mega.nz/file/A5cRxIpY#fcCGZyWX6cZoFYwKoKzbdHnxm_S86WM3PSbDA4ifKUM)
+* [Словарь питч-акцента](https://mega.nz/file/A5cRxIpY#fcCGZyWX6cZoFYwKoKzbdHnxm_S86WM3PSbDA4ifKUM)
 
 </details>
 
-Go to Rikaitan settings and select the "Dictionaries" tab on the left side,
-then click the button "Configure installed and enabled dictionaries…".
-Press "Import" to import a new dictionary.
+Откройте настройки Rikaitan и выберите слева вкладку «Dictionaries»,
+затем нажмите кнопку «Configure installed and enabled dictionaries…».
+Чтобы импортировать новый словарь, нажмите «Import».
 
-## About
+## Сведения о словарях
 
-Each folder in the main archive contains a file called "README.md".
-Open it to see additional information about the dictionaries.
+В каждой папке основного архива есть файл `README.md`.
+Откройте его, чтобы узнать больше о словарях.
 
-## Kaikki
+## Викисловарь
 
-[kaikki-to-rikaitan](https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/README.md)
-is a catalog of dictionary files converted from
-wiktionary data from [kaikki.org](https://kaikki.org/).
+[Wiktionary to Rikaitan](https://ajatt-tools.github.io/wiktionary-to-rikaitan)
+это каталог словарей в формате Rikaitan, полученных путём преобразования
+данных Викисловаря с сайта [kaikki.org](https://kaikki.org/).
 
-<details open class="important_details">
-<summary>Download links</summary>
+Скачать словари можно [на странице выпусков](https://ajatt-tools.github.io/wiktionary-to-rikaitan/download/).
 
-* [GitHub Releases](https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md).
-* [AWS Releases](https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads_aws.md).
+## Не импортируйте все словари в Rikaitan
 
-</details>
+Вам понадобится несколько словарей, потому что в каждом японском толковом словаре есть пробелы.
+Некоторые слова встречаются только в отдельных словарях.
 
-## Don't import all Rikaitan dictionaries
+**Вот несколько примеров:**
+* `夢海鼠` есть только в `日本国語大辞典`.
+* `禿同` есть только в `実用日本語表現辞典`.
 
-You need multiple dictionaries because Japanese-Japanese dictionaries have gaps.
-Some words appear only in specific dictionaries.
+Вам может показаться, что в Rikaitan лучше пользоваться всеми словарями сразу,
+и вы решите загрузить их все,
+но я бы не советовал этого делать.
+Иногда слово, которое вы ищете,
+оказывается не первым в результатах поиска.
+Чтобы его найти, приходится прокручивать список вниз.
+А если вы импортировали много словарей,
+это быстро надоедает.
 
-**A few examples:**
-* `夢海鼠` is only in `日本国語大辞典`.
-* `禿同` is only in `実用日本語表現辞典`.
+Каждый установленный словарь увеличивает размер базы данных Rikaitan
+и может занять на диске ещё несколько гибибайт.
 
-Though you might think that using every dictionary in Rikaitan is a good idea
-and load up all of them,
-I would advise you not to do so.
-Sometimes the word that you're trying to look up
-isn't the one that comes up first in the dictionary.
-If you want to find it, you have to scroll down.
-And if you have many dictionaries imported,
-this is going to be pretty annoying.
+Поэтому я рекомендую
+держать в Rikaitan как можно меньше словарей,
+а слова, которые там не нашлись, искать в Qolibri или GoldenDict.
 
-Each installed dictionary enlarges Rikaitan's database
-and can add several GiB to disk usage.
+## Пользовательские стили CSS для изображений
 
-So I recommend you
-keep as few dictionaries in Rikaitan as possible
-and use Qolibri or GoldenDict for words you can't find.
-
-## Custom CSS for images
-
-If you want to use `デジタル大辞泉` or `旺文社国語辞典`,
-images may render incorrectly
-unless you append the following rules to your Popup CSS.
-If this happens, go to Rikaitan settings > "Appearance" > "Configure custom CSS...".
+Если вы хотите пользоваться словарями `デジタル大辞泉` или `旺文社国語辞典`,
+изображения могут отображаться неправильно,
+если не добавить следующие правила в конец стилей всплывающего окна (Popup CSS).
+В таком случае откройте настройки Rikaitan > «Appearance» > «Configure custom CSS...».
 
 <details>
-<summary>Popup CSS for images</summary>
+<summary>Стили CSS для изображений во всплывающем окне</summary>
 
 ```css
 .gloss-image-description {
@@ -193,18 +180,18 @@ img {
 
 </details>
 
-## Custom CSS for Kanji Dictionaries
+## Пользовательские стили CSS для словарей кандзи
 
-Rikaitan's kanji dictionary viewer contains a lot of redundant information,
-such as duplicated tags, stroke order diagrams, and empty table rows for each entry.
-To make the kanji entries more concise when using multiple kanji dictionaries,
-you can add some CSS rules.
+При просмотре словарей кандзи Rikaitan показывает много лишней информации:
+в каждой статье повторяются теги, схемы порядка написания черт и пустые строки таблиц.
+Чтобы статьи занимали меньше места при использовании нескольких словарей кандзи,
+можно добавить несколько правил CSS.
 
-In "Settings" > "Popup Appearance" > "Configure custom CSS..."
-paste the following CSS to condense displayed entries.
+Откройте «Settings» > «Popup Appearance» > «Configure custom CSS...»
+и вставьте следующий код CSS, чтобы статьи отображались компактнее.
 
 <details>
-<summary>CSS for kanji</summary>
+<summary>Стили CSS для кандзи</summary>
 
 ```css
 /* remove misc dict classifications/codepoints/stats */
