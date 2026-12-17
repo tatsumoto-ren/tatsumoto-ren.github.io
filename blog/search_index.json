@@ -2851,7 +2851,7 @@
     "tags":[
       "guide"
     ],
-    "body":"Most book readers listed on Arch Wiki suck ass. But some are okay. I have tried a lot, and for the most decent ones I have written short reviews. crqt-ng is what I use these days. It does a lot of things right. It runs natively, without nasty technologies like Electron, JavaScript, etc. It can display furigana correctly. You can set up Japanese fonts instead of Chinese fonts, which is important because Chinese kanji and Japanese kanji are printed differently. It doesn't lag. You have a continuous view mode. You can create bookmarks. Bookmarks can be easily accessed, you can have any number of them, and they are easy to spot visually. It can automatically send text to the system clipboard when you select it. This is extremely useful if you want to use crqt-ng alongside Rikaitan Search, Qolibri or GoldenDict. crqt-ng and Rikaitan Search, side by side in i3wm.",
+    "body":"Most book readers listed on Arch Wiki suck ass. But some are okay. crqt-ng is what typically use. crqt-ng and Rikaitan Search, side by side in i3wm. Note: for other book reader programs, see list of applicatons.",
     "url":"reading-books.html#book-reader-software",
     "parent":"Reading books"
   },
@@ -2869,7 +2869,7 @@
     "tags":[
       "guide"
     ],
-    "body":"This is a tip for people who aren't used to reading in a foreign language yet. Hearing the audio as you're reading helps comprehend what's going on and teaches you how the words you read should be pronounced. If a book is old, for example if it's something by 夏目漱石, audiobooks can be grabbed directly from YouTube. But to find audiobooks for most modern books you have to search on Torrent sites or elsewhere. Mpvacious can create Anki cards from audio files. Creating cards from audiobooks is similar to creating cards for movies and TV shows, except you have to set timings manually, and it won't create a picture because there is no video stream. If you have mpvacious installed, open an audio-book in mpv just by calling mpv /path/to/file. Each time you want to create a new card, press a to bring up the advanced menu, press s to set the start time, seek forward with arrow keys or the h and l keys to the end of the phrase, and press e to set the end time. Press n to create a card, or update an existing card by pressing m.",
+    "body":"This is a tip for people who aren't used to reading in a foreign language yet. Hearing the audio as you're reading helps comprehend what's going on and teaches you how the words you read should be pronounced. If a book is old, for example if it's something by 夏目漱石, audiobooks can be grabbed directly from YouTube. But to find audiobooks for most modern books you have to search on Torrent sites or elsewhere. Mpvacious can create Anki cards from audio files. Creating cards from audiobooks is similar to creating cards for movies and TV shows, except you have to set timings manually, and it won't create a picture because there is no video stream. If you have mpvacious installed, open an audio-book in mpv just by calling mpv /path/to/file. Each time you want to create a new card, press a to bring up the advanced menu, press s to set the start time, seek forward with arrow keys or the h and l keys to the end of the phrase, and press e to set the end time. Press n to create a card, or update an existing card by pressing m. Sometimes you can find torrents that include subtitle files with audiobooks, like this one. When you open an audiobook in mpv, the subtitle file should load automatically. You can listen to it and make cards just as you would for an anime episode.",
     "url":"reading-books.html#reading-alongside-an-audiobook",
     "parent":"Reading books"
   },
@@ -2887,8 +2887,71 @@
     "tags":[
       "guide"
     ],
-    "body":"There are dedicated mobile devices made specifically for reading books. My advice regarding them is the same as with Andriod: find a device that you can use without running any non-free software. Definitely don't buy Amazon Swindle. Often people want to read on an e-ink device. I have never owned one, but it would probably be nice to have! The main advantage is apparently that your eyes don't get tired as much compared to reading on a computer screen. One example of such a device is PineNote. KOreader is a book reader application designed for e-ink devices, and it supports installing dictionaries, which is great for language learners. Try it if you have an e-ink device.",
+    "body":"There are dedicated mobile devices made specifically for reading books. My advice regarding them is the same as with Andriod: find a device that you can use without running any non-free software. Definitely don't buy Amazon Swindle. Often people want to read on an e-ink device. I have never owned one. The main advantage is apparently that your eyes don't get tired as much compared to reading on a computer screen. One example of such a device is PineNote. KOreader is a book reader application designed for e-ink devices, and it supports installing dictionaries, which is great for language learners. Try it if you have an e-ink device.",
     "url":"reading-books.html#hand-held-book-readers",
+    "parent":"Reading books"
+  },
+  {
+    "title":"List of applications",
+    "tags":[
+      "guide"
+    ],
+    "body":"",
+    "url":"reading-books.html#list-of-applications",
+    "parent":"Reading books"
+  },
+  {
+    "title":"crqt-ng",
+    "tags":[
+      "guide"
+    ],
+    "body":"E-book reader. AUR package. crqt-ng does a lot of things right. It runs natively, without nasty technologies like Electron, JavaScript, etc. It can display furigana correctly. You can set up Japanese fonts instead of Chinese fonts, which is important because Chinese kanji and Japanese kanji are printed differently. It doesn't lag. You have a continuous view mode. You can create bookmarks. Bookmarks can be easily accessed, you can have any number of them, and they are easy to spot visually. It can automatically send text to the system clipboard when you select it. This is extremely useful if you want to use crqt-ng alongside Rikaitan Search, Qolibri or GoldenDict. After installation open Settings, go to \"Styles\" and set \"Default font\" to your Japanese font of choice to avoid Chinese fallbacks. Yu Mincho worked for me. Japanese Noto fonts did not, some text was still in Chinese. On the \"Page\" tab you can choose View Mode. I have it set to \"Scroll View\". On the \"Window\" tab you can tell the program to apply your kvantum theme. crqt-ng can automatically copy selected text to the clipboard, which is handy when using Rikaitan Search. To enable the feature, under the \"Window\" tab check \"automatically copy when selected.\" To add a bookmark, select some text and press Ctrl+B. To view saved bookmarks, press F6.",
+    "url":"reading-books.html#crqt-ng",
+    "parent":"Reading books"
+  },
+  {
+    "title":"Foliate",
+    "tags":[
+      "guide"
+    ],
+    "body":"A simple and modern eBook viewer. Arch Linux package. If you can't open books, run the chmod command from their issue tracker. In Preferences, set \"When a word is selected\" to \"Copy\" and \"When multiple words are selected\" to \"Copy\". This should be enough to comfortably use Foliate with Rikaitan Search. Change Layout to \"Scrolled\" in Advanced section of the menu to prevent lags and ensure a consistent layout. Use keyboard shortcuts, \"n\" to go to the next page and \"p\" to go to the previous page. To scroll without the mouse, press \"j\" and \"k\".",
+    "url":"reading-books.html#foliate",
+    "parent":"Reading books"
+  },
+  {
+    "title":"KOreader",
+    "tags":[
+      "guide"
+    ],
+    "body":"KOreader is a book reader application that was designed to be used on E-ink devices, but it can also be used on a PC. It properly displays furigana. The best way to install it is to use the appimage AUR package Alternatively, the koreader-bin AUR package can be used, but it may not work for everyone. This app supports StarDict dictionaries. You can download the dictionaries from here, or you can use your own dictionaries, converting them to the StarDict format with PyGlossary. The dictionaries should be placed in ~/.config/koreader/data/dict if you're on GNU/Linux. Refer to the Wiki for other platforms. Under \"Font\" check \"Enable system fonts\" (the checkbox is at the beginning of the font list) to have access to your Japanese fonts. Then in document settings set the font to Noto Serif CJK JP or a similar Japanese font. If you want to create Anki cards, install Anki plugin for KOreader.",
+    "url":"reading-books.html#koreader",
+    "parent":"Reading books"
+  },
+  {
+    "title":"Zathura",
+    "tags":[
+      "guide"
+    ],
+    "body":"A minimalistic document viewer. Doesn't display furigana correctly.",
+    "url":"reading-books.html#zathura",
+    "parent":"Reading books"
+  },
+  {
+    "title":"calibre",
+    "tags":[
+      "guide"
+    ],
+    "body":"Ebook management application. This program is primarily used to convert from various formats (including azw3) to epub. It's not very good as a reader app.",
+    "url":"reading-books.html#calibre",
+    "parent":"Reading books"
+  },
+  {
+    "title":"AJATT Reader",
+    "tags":[
+      "guide"
+    ],
+    "body":"A web-based book reader that supports Rikaitan. It requires keeping a web browser open, so I can't recommend it to everybody.",
+    "url":"reading-books.html#ajatt-reader",
     "parent":"Reading books"
   },
   {
@@ -7076,7 +7139,7 @@
     "tags":[
       "guide"
     ],
-    "body":"mecab. mecab-ipadic. IPA dictionary for MeCab. mecab-ipadic-neologd-git. Neologism dictionary for MeCab.",
+    "body":"mecab. shogo82148's mecab. Unofficial fork of taku910/mecab. mecab-ipadic. IPA dictionary for MeCab. mecab-ipadic-neologd-git. Neologism dictionary for MeCab.",
     "url":"resources.html#morphological-analysis",
     "parent":"Resources"
   },
@@ -7121,7 +7184,7 @@
     "tags":[
       "guide"
     ],
-    "body":"Main article Reading books crqt-ng. E-book reader. AUR package. After installation open Settings, go to \"Styles\" and set \"Default font\" to your Japanese font of choice to avoid Chinese fallbacks. Yu Mincho worked for me. Japanese Noto fonts did not, some text was still in Chinese. On the \"Page\" tab you can choose View Mode. I have it set to \"Scroll View\". On the \"Window\" tab you can tell the program to apply your kvantum theme. crqt-ng can automatically copy selected text to the clipboard, which is handy when using Rikaitan Search. To enable the feature, under the \"Window\" tab check \"automatically copy when selected.\" To add a bookmark, select some text and press Ctrl+B. To view saved bookmarks, press F6. Foliate. A simple and modern eBook viewer. Arch Linux package. If you can't open books, run the chmod command from their issue tracker. In Preferences, set \"When a word is selected\" to \"Copy\" and \"When multiple words are selected\" to \"Copy\". This should be enough to comfortably use Foliate with Rikaitan Search. Change Layout to \"Scrolled\" in Advanced section of the menu to prevent lags and ensure a consistent layout. Use keyboard shortcuts, \"n\" to go to the next page and \"p\" to go to the previous page. To scroll without the mouse, press \"j\" and \"k\". KOreader. KOreader is a book reader application that was designed to be used on E-ink devices, but it can also be used on a PC. It properly displays furigana. The best way to install it is to use the appimage AUR package Alternatively, the koreader-bin AUR package can be used, but it may not work for everyone. This app supports StarDict dictionaries. You can download the dictionaries from here, or you can use your own dictionaries, converting them to the StarDict format with PyGlossary. The dictionaries should be placed in ~/.config/koreader/data/dict if you're on GNU/Linux. Refer to the Wiki for other platforms. Under \"Font\" check \"Enable system fonts\" (the checkbox is at the beginning of the font list) to have access to your Japanese fonts. Then in document settings set the font to Noto Serif CJK JP or a similar Japanese font. If you want to create Anki cards, install Anki plugin for KOreader. Zathura. A minimalistic document viewer. Can be used to read novels. Doesn't display furigana correctly. calibre. Ebook management application. This program is primarily used to convert from various formats (including azw3) to epub. It's not very good as a reader app. AJATT Reader. A web-based book reader that supports Rikaitan. Not recommended because it requires keeping a web browser open.",
+    "body":"Main article Reading books crqt-ng. E-book reader. AUR package. See Notes. Foliate. A simple and modern eBook viewer. Arch Linux package. See Notes. KOreader. KOreader is a book reader application that was designed to be used on E-ink devices, but it can also be used on a PC. It properly displays furigana. See Notes. Zathura. A minimalistic document viewer. Doesn't display furigana correctly. calibre. Ebook management application. This program is primarily used to convert from various formats (including azw3) to epub. It's not very good as a reader app. AJATT Reader. A web-based book reader that supports Rikaitan. Not recommended because it requires keeping a web browser open.",
     "url":"resources.html#reading-ebooks",
     "parent":"Resources"
   },
