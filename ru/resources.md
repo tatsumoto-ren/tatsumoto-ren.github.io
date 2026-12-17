@@ -3,7 +3,7 @@ title: "Список ресурсов"
 date: 1621275994
 tags: ["guide"]
 position: [71]
-updated: "06 December 2026"
+updated: "17 December 2026"
 ---
 
 Здесь собраны ресурсы для изучения японского по методу [AJATT](whats-ajatt.html)
@@ -616,6 +616,8 @@ mpv 'https://gitflic.ru/project/utako/utako/blob/raw?file=jp.m3u'
 ### Морфологический анализ
 
 * [mecab](https://aur.archlinux.org/packages/mecab).
+* [MeCab от shogo82148](https://github.com/shogo82148/mecab/).
+  Неофициальный форк taku910/mecab.
 * [mecab-ipadic](https://aur.archlinux.org/packages/mecab-ipadic).
   Словарь IPA для MeCab.
 * [mecab-ipadic-neologd-git](https://aur.archlinux.org/packages/mecab-ipadic-neologd-git).
@@ -687,49 +689,18 @@ mpv 'https://gitflic.ru/project/utako/utako/blob/raw?file=jp.m3u'
 * [crqt-ng](https://gitlab.com/coolreader-ng/crqt-ng/).
   Читалка электронных книг.
   [Пакет в AUR](https://aur.archlinux.org/packages?K=crqt).
-
-  После установки откройте Settings > Styles и выберите любимый японский шрифт в поле Default font,
-  чтобы программа не подставляла [китайские начертания](japanese-fonts.html#chinese-glyphs).
-  У меня подошёл [Yu Mincho](https://disk.yandex.com/d/cj0hetiqGjhDiA/Yu%20Mincho).
-  С японскими шрифтами `Noto` часть знаков по-прежнему отображалась в китайском начертании.
-  На вкладке Page можно выбрать режим просмотра (View Mode).
-  У меня выбран Scroll View.
-  На вкладке Window можно включить свою тему [kvantum](setting-up-anki.html#kvantum).
-  В crqt-ng можно автоматически копировать выделенный текст в буфер обмена, что удобно для работы с [Rikaitan Search](what-is-yomichan-search.html).
-  Для этого на вкладке Window включите пункт «automatically copy when selected».
-
-  Чтобы добавить закладку, выделите текст и нажмите <kbd>Ctrl</kbd>+<kbd>B</kbd>.
-  Чтобы посмотреть сохранённые закладки, нажмите <kbd>F6</kbd>.
+  См. [заметки о настройке crqt-ng](reading-books.html#crqt-ng).
 * [Foliate](https://johnfactotum.github.io/foliate/).
   Простая современная читалка.
   [Пакет для Arch Linux](https://archlinux.org/packages/?name=foliate).
-
-  Если книги не открываются, выполните команду `chmod` из [обсуждения ошибки](https://github.com/johnfactotum/foliate/issues/668).
-  В **Preferences** выберите «Copy» для обоих параметров: «When a word is selected» и «When multiple words are selected».
-  Этого должно хватить для удобной работы с [Rikaitan Search](what-is-yomichan-search.html).
-  В разделе Advanced выберите для Layout значение «Scrolled», чтобы страницы не тормозили и вёрстка не менялась.
-
-  Клавиша `n` открывает следующую страницу, а `p` возвращает на предыдущую.
-  Для прокрутки без мыши используйте `j` и `k`.
+  См. [заметки о настройке Foliate](reading-books.html#foliate).
 * [KOreader](https://koreader.rocks/).
   KOReader разработан для устройств с экранами на электронных чернилах, но работает и на компьютере.
   Корректно отображает фуригану.
-
-  Рекомендую устанавливать [версию AppImage из AUR](https://aur.archlinux.org/packages/koreader-appimage/).
-  Можно попробовать и пакет [koreader-bin](https://aur.archlinux.org/packages/koreader-bin) из AUR, но он работает не у всех.
-
-  KOReader [поддерживает](https://github.com/koreader/koreader/wiki/Dictionary-support) словари `StarDict`.
-  Их можно [скачать](https://mega.nz/folder/rIIHhAxb#d6GV9ZNTj9gUEaQtfGluqg/folder/LYAmgLLI) или преобразовать свои словари в `StarDict` с помощью [PyGlossary](https://github.com/ilius/pyglossary).
-  В GNU/Linux поместите файлы в `~/.config/koreader/data/dict`.
-  Для других платформ см. [инструкцию в вики](https://github.com/koreader/koreader/wiki/Dictionary-support).
-
-  Чтобы воспользоваться своими [японскими шрифтами](japanese-fonts.html), отметьте «Enable system fonts» в начале списка Font.
-  Затем в настройках документа выберите `Noto Serif CJK JP` или аналогичный японский шрифт.
-
-  Для создания карточек установите [плагин Anki для KOReader](https://github.com/Ajatt-Tools/anki.koplugin).
+  См. [заметки о настройке KOReader](reading-books.html#koreader).
 * [Zathura](https://wiki.archlinux.org/title/Zathura).
   Минималистичная программа для просмотра документов.
-  Подходит для чтения романов, но некорректно отображает фуригану.
+  Некорректно отображает фуригану.
 * [calibre](https://archlinux.org/packages/community/x86_64/calibre/).
   Программа для управления электронной библиотекой.
   Пригодится в первую очередь для преобразования книг из разных форматов, в том числе azw3, в epub.
