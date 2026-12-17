@@ -1,155 +1,234 @@
 ---
-title: "Reading books"
+title: "Чтение книг"
 date: 1678350776
 tags: ["guide"]
 position: [46]
-updated: "26 October 2026"
+updated: "17 December 2026"
 ---
 
-<div class="translation-note">
+Читать книги просто.
+Для этого не нужно много технических средств.
+Для сравнения:
+когда вы смотрите фильм,
+вам нужна программа, которая умеет создавать карточки Anki из субтитров.
+Или, например,
+когда вы читаете мангу,
+вам нужна программа оптического распознавания символов (OCR), чтобы извлекать текст из изображений.
+А для чтения книги порой достаточно
+держать под рукой словарь, чтобы узнавать значения незнакомых слов.
+И, конечно, нужна программа, в которой можно открыть и прочитать книгу.
+Если же книга бумажная, вам даже компьютер не нужен.
+И всё же я хотел бы поделиться несколькими советами.
 
-**Примечание:** Обратите внимание, что эта статья ещё не переведена полностью.
-Если вы хотите помочь, [присоединяйтесь к нашему сообществу](join-our-community.html)
-и [создайте pull request на GitHub](https://github.com/tatsumoto-ren/tatsumoto-ren.github.io).
-
-</div>
-
-Reading a book is a simple process.
-You don't need much technology to read a book.
-In contrast,
-when watching a movie,
-you need software that can create Anki cards from the subtitles.
-Or,
-when reading manga,
-you need an OCR tool to extract text from the images.
-But to read a book, all you may need is
-a dictionary on hand to look up unfamiliar words.
-And a program that can open and display books, of course.
-If you have a paper book, you don't even need a computer.
-Nevertheless, there are some tips I'd like to discuss here.
-
-In this article, we'll discuss a few tips and tricks to help make
-reading books in Japanese easier and more enjoyable.
+В этой статье мы разберём несколько приёмов, которые помогут вам
+читать книги на японском с большей лёгкостью и удовольствием.
 
 ****
 
-## Obtaining books
+## Где брать книги
 
-There are many ways to obtain books.
-For your convenience
-I have compiled a list of various places [in Resources](resources.html#knigi).
-In my experience `Zlibrary` together with torrent sites are able to satisfy most needs.
+Достать книги можно разными способами.
+Для вашего удобства
+я собрал ссылки на разные источники в [списке ресурсов](resources.html#knigi).
+По моему опыту, на `Zlibrary` и торрент-трекерах можно найти почти всё, что нужно.
 
-Things to avoid are [Amazon](https://stallman.org/amazon.html),
-books with [DRM](https://drm.info/what-is-drm.en.html).
+Стоит избегать [Amazon](https://stallman.org/amazon.html)
+и книг с [DRM](https://drm.info/what-is-drm.en.html).
 
-## Book reader software
+## Программы для чтения книг
 
-Most book readers
-[listed on Arch Wiki](https://wiki.archlinux.org/title/List_of_applications/Documents#Readers_and_viewers)
-suck ass.
-But some are okay.
-I have tried a lot,
-and for the most decent ones I have written short [reviews](resources.html#chtenie-elektronnykh-knig).
-`crqt-ng` is what I use these days.
-It does a lot of things right.
+Большинство читалок,
+[перечисленных на ArchWiki](https://wiki.archlinux.org/title/List_of_applications/Documents#Readers_and_viewers),
+никуда не годятся.
+Но есть и неплохие.
+[crqt-ng](#crqt-ng)
+я пользуюсь чаще всего.
 
-* It runs natively, without nasty technologies like Electron, JavaScript, etc.
-* It can display furigana correctly.
-* You can set up Japanese fonts instead of Chinese fonts,
-  which is important because Chinese kanji and Japanese kanji
-  are printed [differently](japanese-fonts.html#chinese-glyphs).
-* It doesn't lag.
-* You have a continuous view mode.
-* You can create bookmarks.
-  Bookmarks can be easily accessed,
-  you can have any number of them,
-  and they are easy to spot visually.
-* It can automatically send text to the system clipboard when you select it.
-  This is extremely useful
-  if you want to use `crqt-ng` alongside [Rikaitan Search](what-is-yomichan-search.html),
-  [Qolibri](setting-up-qolibri.html#watch-clipboard)
-  or [GoldenDict](setting-up-goldendict.html#enable-clipboard-scanning).
+<p align="center"><img src="../blog/img/coolreader-yomichan.webp" alt="crqt-ng и Rikaitan Search"></p>
+<p align="center"><i>Окна crqt-ng и Rikaitan Search рядом в i3wm.</i></p>
 
-<p align="center"><img src="../blog/img/coolreader-yomichan.webp" alt="crqt-ng and Rikaitan Search"></p>
-<p align="center"><i>crqt-ng and Rikaitan Search, side by side in i3wm.</i></p>
+**Примечание:** другие читалки вы найдёте в разделе
+[«Список программ»](#spisok-programm).
 
-## Reading on Android
+## Чтение на Android
 
-If you have an [Andriod](our-immersion-learning-toolset.html#android) device,
-try [KOreader](https://f-droid.org/en/packages/org.koreader.launcher.fdroid/) from F-Droid.
-KOreader is a book reader application
-that was designed to be used on E-ink devices,
-but it can also be used on Android.
-It properly displays furigana.
+Если у вас есть устройство на [Android](our-immersion-learning-toolset.html#android),
+попробуйте [KOReader](https://f-droid.org/en/packages/org.koreader.launcher.fdroid/) из F-Droid.
+KOReader это читалка,
+которую разработали для устройств с экранами на электронных чернилах (E-Ink),
+но пользоваться ею можно и на Android.
+Она правильно отображает фуригану.
 
-This app [supports](https://github.com/koreader/koreader/wiki/Dictionary-support) `StarDict` dictionaries.
-You can download the dictionaries
-[from here](https://mega.nz/folder/rIIHhAxb#d6GV9ZNTj9gUEaQtfGluqg/folder/LYAmgLLI),
-or you can use your own dictionaries,
-converting them to the `StarDict` format
-with [PyGlossary](https://github.com/ilius/pyglossary).
-The dictionaries should be placed in `/sdcard/koreader/data/dict`.
-[Refer to the Wiki](https://github.com/koreader/koreader/wiki/Dictionary-support)
-for further details.
+Программа [поддерживает](https://github.com/koreader/koreader/wiki/Dictionary-support) словари `StarDict`.
+Словари можно скачать
+[отсюда](https://mega.nz/folder/rIIHhAxb#d6GV9ZNTj9gUEaQtfGluqg/folder/LYAmgLLI)
+или использовать свои,
+предварительно преобразовав их в формат `StarDict`
+с помощью [PyGlossary](https://github.com/ilius/pyglossary).
+Поместите словари в каталог `/sdcard/koreader/data/dict`.
+[В вики KOReader](https://github.com/koreader/koreader/wiki/Dictionary-support)
+вы найдёте подробные инструкции.
 
-If you want to create Anki cards,
-install [Anki plugin for KOreader](https://github.com/Ajatt-Tools/anki.koplugin).
+Если хотите создавать карточки Anki,
+установите [плагин Anki для KOReader](https://github.com/Ajatt-Tools/anki.koplugin).
 
-## Reading alongside an audiobook
+## Чтение с аудиокнигой
 
-This is a tip for people who aren't used to reading in a foreign language yet.
-Hearing the audio as you're reading helps comprehend what's going on
-and teaches you how the words you read should be pronounced.
+Этот совет для тех, кто ещё не привык читать на иностранном языке.
+Если во время чтения слушать аудиокнигу, легче понять, что происходит,
+и запомнить, как произносятся слова, которые вы читаете.
 
-If a book is old,
-for example if it's something by `夏目漱石`,
-audiobooks can be grabbed directly [from YouTube](immersion-with-youtube.html#yt-dlp).
-But to find audiobooks for most modern books
-you have to search on Torrent sites or elsewhere.
+Если книга написана давно,
+например если это одно из произведений Нацумэ Сосэки (`夏目漱石`),
+аудиокнигу можно скачать прямо [с YouTube](immersion-with-youtube.html#yt-dlp).
+А вот аудиоверсии большинства современных книг
+придётся искать на торрент-трекерах или где-нибудь ещё.
 
-[Mpvacious](mining-from-movies-and-tv-shows.html#mpvacious) can create Anki cards from audio files.
-Creating cards from audiobooks is similar to creating cards for movies and TV shows,
-except you have to set timings manually,
-and it won't create a picture because there is no video stream.
-If you have mpvacious installed, open an audio-book in mpv just by calling `mpv /path/to/file`.
-Each time you want to create a new card,
-press <kbd>a</kbd> to bring up the advanced menu,
-press <kbd>s</kbd> to set the start time,
-seek forward with arrow keys or the `h` and `l` keys to the end of the phrase,
-and press <kbd>e</kbd> to set the end time.
-Press <kbd>n</kbd> to create a card,
-or update an existing card by pressing <kbd>m</kbd>.
+[mpvacious](mining-from-movies-and-tv-shows.html#mpvacious) умеет создавать карточки Anki из аудиофайлов.
+Карточки по аудиокнигам создаются почти так же, как по фильмам и сериалам,
+только начало и конец фрагмента нужно отмечать вручную,
+а снимка кадра не будет, поскольку в файле нет видеодорожки.
+Если у вас установлен mpvacious, откройте аудиокнигу в mpv командой `mpv /path/to/file`.
+Каждый раз, когда захотите создать карточку,
+нажмите <kbd>a</kbd>, чтобы открыть расширенное меню,
+нажмите <kbd>s</kbd>, чтобы отметить начало фрагмента,
+перемотайте запись до конца фразы с помощью стрелок или клавиш `h` и `l`
+и нажмите <kbd>e</kbd>, чтобы отметить конец фрагмента.
+Нажмите <kbd>n</kbd>, чтобы создать карточку,
+или <kbd>m</kbd>, чтобы обновить существующую.
 
-## Remove silence from an audiobook
+## Как убрать паузы из аудиокниги
 
-Before listening to an audiobook,
-it may be desirable to remove any sections containing no spoken dialogue (silence).
-To accomplish this, a command like the following should suffice.
-You need FFmpeg installed to run it.
+Прежде чем слушать аудиокнигу,
+возможно, вы захотите вырезать из неё все фрагменты, в которых нет речи, то есть паузы.
+Для этого должно хватить следующей команды.
+Чтобы её выполнить, нужно установить FFmpeg.
 
 ```
 ffmpeg -i /path/to/audiobook -af silenceremove=stop_periods=-1:stop_duration=0.3:stop_threshold=-50dB -c:a libopus /path/to/output.opus
 ```
 
-* Add this command as a function to your `.bashrc` to avoid copying it every time.
-* See this [reference](http://underpop.online.fr/f/ffmpeg/help/silenceremove.htm.gz).
+* Добавьте эту команду в `.bashrc` в виде функции, чтобы не копировать её каждый раз.
+* См. [справку по фильтру silenceremove](http://underpop.online.fr/f/ffmpeg/help/silenceremove.htm.gz).
 
-## Hand-held book readers
+## Портативные устройства для чтения
 
-There are dedicated mobile devices made specifically for reading books.
-My advice regarding them is the same as with [Andriod](our-immersion-learning-toolset.html#android):
-find a device that you can use without running any non-free software.
-Definitely don't buy [Amazon Swindle](should-i-buy-a-kindle-to-read-japanese-books.html).
+Есть портативные устройства, предназначенные специально для чтения книг.
+Мой совет тот же, что и в случае с [Android](our-immersion-learning-toolset.html#android):
+найдите устройство, которым можно пользоваться без несвободных программ.
+И уж точно не покупайте [Amazon Swindle](should-i-buy-a-kindle-to-read-japanese-books.html).
 
-Often people want to read on an e-ink device.
-I have never owned one, but it would probably be nice to have!
-The main advantage is apparently that your eyes don't get tired as much
-compared to reading on a computer screen.
-One example of such a device is [PineNote](https://wiki.pine64.org/wiki/PineNote).
+Многие хотят читать с экрана на электронных чернилах.
+У меня никогда не было такого устройства.
+Главное преимущество, судя по всему, в том, что глаза устают меньше,
+чем при чтении с экрана компьютера.
+Один из примеров таких устройств: [PineNote](https://wiki.pine64.org/wiki/PineNote).
 
-[KOreader](resources.html#chtenie-elektronnykh-knig)
-is a book reader application designed for e-ink devices,
-and it supports installing dictionaries,
-which is great for language learners.
-Try it if you have an e-ink device.
+[KOReader](resources.html#chtenie-elektronnykh-knig)
+это программа для чтения книг на устройствах с экранами на электронных чернилах.
+В ней можно устанавливать словари,
+что очень удобно для тех, кто изучает языки.
+Если у вас есть такое устройство, попробуйте KOReader.
+
+## Список программ
+
+### [crqt-ng](https://gitlab.com/coolreader-ng/crqt-ng/)
+
+Читалка электронных книг.
+[Пакет в AUR](https://aur.archlinux.org/packages?K=crqt).
+
+В crqt-ng многое сделано как надо.
+
+* Программа работает без всякой гадости вроде Electron и JavaScript, используя штатные средства системы.
+* Правильно отображает фуригану.
+* Вместо китайских шрифтов можно выбрать японские.
+  Это важно, потому что в китайском и японском языках одни и те же иероглифы
+  в печати [выглядят по-разному](japanese-fonts.html#chinese-glyphs).
+* Программа не тормозит.
+* Есть режим непрерывной прокрутки.
+* Можно создавать закладки.
+  К ним легко перейти,
+  их количество ничем не ограничено,
+  и они хорошо заметны.
+* При выделении текста программа может автоматически копировать его в системный буфер обмена.
+  Это особенно удобно,
+  если вы хотите пользоваться `crqt-ng` вместе с [Rikaitan Search](what-is-yomichan-search.html),
+  [Qolibri](setting-up-qolibri.html#watch-clipboard)
+  или [GoldenDict](setting-up-goldendict.html#enable-clipboard-scanning).
+
+После установки откройте настройки (Settings), перейдите на вкладку «Styles»
+и в поле «Default font» выберите японский шрифт, который вам нравится,
+чтобы программа не подставляла [китайские начертания](japanese-fonts.html#chinese-glyphs).
+Мне подошёл [Yu Mincho](https://disk.yandex.com/d/cj0hetiqGjhDiA/Yu%20Mincho).
+С японскими шрифтами `Noto` часть знаков по-прежнему отображалась в китайском начертании.
+На вкладке «Page» можно выбрать режим просмотра (View Mode).
+У меня выбран «Scroll View».
+На вкладке «Window»
+можно включить свою тему [kvantum](setting-up-anki.html#kvantum).
+В crqt-ng можно настроить автоматическое копирование выделенного текста в буфер обмена.
+Это удобно при работе с [Rikaitan Search](what-is-yomichan-search.html).
+Для этого на вкладке «Window» включите пункт «automatically copy when selected».
+
+Чтобы добавить закладку, выделите текст и нажмите <kbd>Ctrl</kbd>+<kbd>B</kbd>.
+Чтобы посмотреть сохранённые закладки, нажмите <kbd>F6</kbd>.
+
+### [Foliate](https://johnfactotum.github.io/foliate/)
+
+Простая современная читалка.
+[Пакет для Arch Linux](https://archlinux.org/packages/?name=foliate).
+
+Если книги не открываются, выполните команду `chmod`
+из [обсуждения ошибки](https://github.com/johnfactotum/foliate/issues/668).
+В **Preferences** выберите «Copy» для параметра «When a word is selected»
+и «Copy» для «When multiple words are selected».
+Этого должно хватить для удобной работы в Foliate с
+[Rikaitan Search](what-is-yomichan-search.html).
+В разделе меню «Advanced» выберите для «Layout» значение «Scrolled»,
+чтобы страницы не тормозили и вёрстка не менялась.
+
+Клавиша `n` открывает следующую страницу, а `p` возвращает на предыдущую.
+Для прокрутки без мыши используйте `j` и `k`.
+
+### [KOReader](https://koreader.rocks/)
+
+[KOReader](https://github.com/koreader/koreader) это читалка,
+которую разработали для устройств с экранами на электронных чернилах, но пользоваться ею можно и на компьютере.
+Она правильно отображает фуригану.
+
+Рекомендую установить
+[пакет AppImage из AUR](https://aur.archlinux.org/packages/koreader-appimage/).
+Можно попробовать и пакет
+[koreader-bin](https://aur.archlinux.org/packages/koreader-bin)
+из AUR, но он работает не у всех.
+
+Программа [поддерживает](https://github.com/koreader/koreader/wiki/Dictionary-support) словари `StarDict`.
+Словари можно скачать
+[отсюда](https://mega.nz/folder/rIIHhAxb#d6GV9ZNTj9gUEaQtfGluqg/folder/LYAmgLLI)
+или использовать свои,
+предварительно преобразовав их в формат `StarDict`
+с помощью [PyGlossary](https://github.com/ilius/pyglossary).
+В GNU/Linux поместите словари в каталог `~/.config/koreader/data/dict`.
+Для других платформ см. [инструкцию в вики](https://github.com/koreader/koreader/wiki/Dictionary-support).
+
+В разделе «Font» отметьте «Enable system fonts» (флажок в начале списка шрифтов),
+чтобы получить доступ к своим [японским шрифтам](japanese-fonts.html).
+Затем в настройках документа выберите `Noto Serif CJK JP` или аналогичный японский шрифт.
+
+Для создания карточек Anki установите [плагин Anki для KOReader](https://github.com/Ajatt-Tools/anki.koplugin).
+
+### [Zathura](https://wiki.archlinux.org/title/Zathura)
+
+Минималистичная программа для просмотра документов.
+Неправильно отображает фуригану.
+
+### [calibre](https://archlinux.org/packages/community/x86_64/calibre/)
+
+Программа для управления электронной библиотекой.
+Её используют в основном для преобразования книг из разных форматов, в том числе azw3, в epub.
+Для самого чтения она не очень удобна.
+
+### [AJATT Reader](https://reader.ajatt.top/)
+
+Браузерная читалка с поддержкой [Rikaitan](setting-up-yomichan.html).
+Чтобы ею пользоваться, нужно всё время держать браузер открытым,
+поэтому я не могу рекомендовать её всем.
