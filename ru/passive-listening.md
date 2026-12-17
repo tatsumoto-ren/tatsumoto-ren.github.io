@@ -3,7 +3,7 @@ title: "Passive immersion tech"
 date: 1618268880
 tags: ["guide"]
 position: [47]
-updated: "26 October 2026"
+updated: "17 December 2026"
 ---
 
 <div class="translation-note">
@@ -232,7 +232,7 @@ Effect > Truncate silence. After you adjust the settings, press OK.
 <p align="center"><img src="../blog/img/audacity-truncate-silence.webp" alt="Truncate silence" class="shadow"></p>
 <p align="center"><i>Truncate silence.</i></p>
 
-Alternatively, you can [use FFmpeg](reading-books.html#remove-silence-from-an-audiobook).
+Alternatively, you can [use FFmpeg](reading-books.html#kak-ubrat-pauzy-iz-audioknigi).
 
 ## Podcasts
 
