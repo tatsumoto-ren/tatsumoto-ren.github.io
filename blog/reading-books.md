@@ -41,7 +41,7 @@ Most book readers
 [listed on Arch Wiki](https://wiki.archlinux.org/title/List_of_applications/Documents#Readers_and_viewers)
 suck ass.
 But some are okay.
-[crqt-ng](https://gitlab.com/coolreader-ng/crqt-ng/)
+[crqt-ng](#crqt-ng)
 is what typically use.
 
 <p align="center"><img src="img/coolreader-yomichan.webp" alt="crqt-ng and Rikaitan Search"></p>
