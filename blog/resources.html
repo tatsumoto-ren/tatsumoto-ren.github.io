@@ -317,7 +317,7 @@
     <!-- entry begin -->
     <article timestamp="1621275994">
         <h1 class="title"><a class="ablack" href="resources.html">Resources</a></h1>
-        <div class="subtitle">May 17, 2021 (updated December 06, 2026) &mdash; Tatsumoto Ren</div>
+        <div class="subtitle">May 17, 2021 (updated December 17, 2026) &mdash; Tatsumoto Ren</div>
         <!-- text begin -->
         <p>This is the <a href="whats-ajatt.html">AJATT</a> Resources List.
 With the help of <a href="join-our-community.html">our community</a>
@@ -1071,6 +1071,8 @@ Supports videos, manga, PDFs, has built-in OCR and Anki support.</li>
 <h3 id="morphological-analysis"><a class="anchor" href="#morphological-analysis" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Morphological analysis</h3>
 <ul>
 <li><a href="https://aur.archlinux.org/packages/mecab" target="_blank" rel="noopener noreferrer nofollow">mecab</a>.</li>
+<li><a href="https://github.com/shogo82148/mecab/" target="_blank" rel="noopener noreferrer nofollow">shogo82148's mecab</a>.
+Unofficial fork of taku910/mecab.</li>
 <li><a href="https://aur.archlinux.org/packages/mecab-ipadic" target="_blank" rel="noopener noreferrer nofollow">mecab-ipadic</a>.
 IPA dictionary for MeCab.</li>
 <li><a href="https://aur.archlinux.org/packages/mecab-ipadic-neologd-git" target="_blank" rel="noopener noreferrer nofollow">mecab-ipadic-neologd-git</a>.
@@ -1147,80 +1149,29 @@ Note that you can't use Japanese to Japanese dictionaries with it.</li>
 <p>Main article <a href="reading-books.html">Reading books</a></p>
 </blockquote>
 <ul>
-<li>
-<p><a href="https://gitlab.com/coolreader-ng/crqt-ng/" target="_blank" rel="noopener noreferrer nofollow">crqt-ng</a>.
+<li><a href="https://gitlab.com/coolreader-ng/crqt-ng/" target="_blank" rel="noopener noreferrer nofollow">crqt-ng</a>.
 E-book reader.
-<a href="https://aur.archlinux.org/packages?K=crqt" target="_blank" rel="noopener noreferrer nofollow">AUR package</a>.</p>
-<p>After installation open Settings, go to &quot;Styles&quot;
-and set &quot;Default font&quot; to your Japanese font of choice
-to avoid <a href="japanese-fonts.html#chinese-glyphs">Chinese</a> fallbacks.
-<a href="https://disk.yandex.com/d/cj0hetiqGjhDiA/Yu%20Mincho" target="_blank" rel="noopener noreferrer nofollow">Yu Mincho</a> worked for me.
-Japanese <code>Noto</code> fonts did not, some text was still in Chinese.
-On the &quot;Page&quot; tab you can choose View Mode.
-I have it set to &quot;Scroll View&quot;.
-On the &quot;Window&quot; tab
-you can tell the program to apply your <a href="setting-up-anki.html#kvantum">kvantum</a> theme.
-crqt-ng can automatically copy selected text to the clipboard,
-which is handy when using <a href="what-is-yomichan-search.html">Rikaitan Search</a>.
-To enable the feature, under the &quot;Window&quot; tab check &quot;automatically copy when selected.&quot;</p>
-<p>To add a bookmark, select some text and press <kbd>Ctrl</kbd>+<kbd>B</kbd>.
-To view saved bookmarks, press <kbd>F6</kbd>.</p>
-</li>
-<li>
-<p><a href="https://johnfactotum.github.io/foliate/" target="_blank" rel="noopener noreferrer nofollow">Foliate</a>.
+<a href="https://aur.archlinux.org/packages?K=crqt" target="_blank" rel="noopener noreferrer nofollow">AUR package</a>.
+See <a href="reading-books.html#crqt-ng">Notes</a>.</li>
+<li><a href="https://johnfactotum.github.io/foliate/" target="_blank" rel="noopener noreferrer nofollow">Foliate</a>.
 A simple and modern eBook viewer.
-<a href="https://archlinux.org/packages/?name=foliate" target="_blank" rel="noopener noreferrer nofollow">Arch Linux package</a>.</p>
-<p>If you can't open books, run the <code>chmod</code> command
-<a href="https://github.com/johnfactotum/foliate/issues/668" target="_blank" rel="noopener noreferrer nofollow">from their issue tracker</a>.
-In <strong>Preferences</strong>, set &quot;When a word is selected&quot; to &quot;Copy&quot;
-and &quot;When multiple words are selected&quot; to &quot;Copy&quot;.
-This should be enough to comfortably use Foliate with
-<a href="what-is-yomichan-search.html">Rikaitan Search</a>.
-Change Layout to &quot;Scrolled&quot; in Advanced section of the menu
-to prevent lags and ensure a consistent layout.</p>
-<p>Use keyboard shortcuts, &quot;n&quot; to go to the next page and &quot;p&quot; to go to the previous page.
-To scroll without the mouse, press &quot;j&quot; and &quot;k&quot;.</p>
-</li>
-<li>
-<p><a href="https://koreader.rocks/" target="_blank" rel="noopener noreferrer nofollow">KOreader</a>.
+<a href="https://archlinux.org/packages/?name=foliate" target="_blank" rel="noopener noreferrer nofollow">Arch Linux package</a>.
+See <a href="reading-books.html#foliate">Notes</a>.</li>
+<li><a href="https://koreader.rocks/" target="_blank" rel="noopener noreferrer nofollow">KOreader</a>.
 KOreader is a book reader application
 that was designed to be used on E-ink devices, but it can also be used on a PC.
-It properly displays furigana.</p>
-<p>The best way to install it is to use the
-<a href="https://aur.archlinux.org/packages/koreader-appimage/" target="_blank" rel="noopener noreferrer nofollow">appimage AUR package</a>
-Alternatively, the
-<a href="https://aur.archlinux.org/packages/koreader-bin" target="_blank" rel="noopener noreferrer nofollow">koreader-bin</a>
-AUR package can be used, but it may not work for everyone.</p>
-<p>This app <a href="https://github.com/koreader/koreader/wiki/Dictionary-support" target="_blank" rel="noopener noreferrer nofollow">supports</a> <code>StarDict</code> dictionaries.
-You can download the dictionaries
-<a href="https://mega.nz/folder/rIIHhAxb#d6GV9ZNTj9gUEaQtfGluqg/folder/LYAmgLLI" target="_blank" rel="noopener noreferrer nofollow">from here</a>,
-or you can use your own dictionaries,
-converting them to the <code>StarDict</code> format
-with <a href="https://github.com/ilius/pyglossary" target="_blank" rel="noopener noreferrer nofollow">PyGlossary</a>.
-The dictionaries should be placed in <code>~/.config/koreader/data/dict</code> if you're on GNU/Linux.
-<a href="https://github.com/koreader/koreader/wiki/Dictionary-support" target="_blank" rel="noopener noreferrer nofollow">Refer to the Wiki</a> for other platforms.</p>
-<p>Under &quot;Font&quot; check &quot;Enable system fonts&quot; (the checkbox is at the beginning of the font list)
-to have access to your <a href="japanese-fonts.html">Japanese fonts</a>.
-Then in document settings set the font to <code>Noto Serif CJK JP</code> or a similar Japanese font.</p>
-<p>If you want to create Anki cards, install <a href="https://github.com/Ajatt-Tools/anki.koplugin" target="_blank" rel="noopener noreferrer nofollow">Anki plugin for KOreader</a>.</p>
-</li>
-<li>
-<p><a href="https://wiki.archlinux.org/title/Zathura" target="_blank" rel="noopener noreferrer nofollow">Zathura</a>.
+It properly displays furigana.
+See <a href="reading-books.html#koreader">Notes</a>.</li>
+<li><a href="https://wiki.archlinux.org/title/Zathura" target="_blank" rel="noopener noreferrer nofollow">Zathura</a>.
 A minimalistic document viewer.
-Can be used to read novels.
-Doesn't display furigana correctly.</p>
-</li>
-<li>
-<p><a href="https://archlinux.org/packages/community/x86_64/calibre/" target="_blank" rel="noopener noreferrer nofollow">calibre</a>.
+Doesn't display furigana correctly.</li>
+<li><a href="https://archlinux.org/packages/community/x86_64/calibre/" target="_blank" rel="noopener noreferrer nofollow">calibre</a>.
 Ebook management application.
 This program is primarily used to convert from various formats (including azw3) to epub.
-It's not very good as a reader app.</p>
-</li>
-<li>
-<p><a href="https://reader.ajatt.top/" target="_blank" rel="noopener noreferrer nofollow">AJATT Reader</a>.
+It's not very good as a reader app.</li>
+<li><a href="https://reader.ajatt.top/" target="_blank" rel="noopener noreferrer nofollow">AJATT Reader</a>.
 A web-based book reader that supports <a href="setting-up-yomichan.html">Rikaitan</a>.
-Not recommended because it requires keeping a web browser open.</p>
-</li>
+Not recommended because it requires keeping a web browser open.</li>
 </ul>
 <h3 id="mpv"><a class="anchor" href="#mpv" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>MPV</h3>
 <p><code>mpv</code> is the best video player for language learning.</p>

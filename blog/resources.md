@@ -3,7 +3,7 @@ title: "Resources"
 date: 1621275994
 tags: ["guide"]
 position: [71]
-updated: "06 December 2026"
+updated: "17 December 2026"
 ---
 
 This is the [AJATT](whats-ajatt.html) Resources List.
@@ -670,6 +670,8 @@ You may need a Japanese IP address for some of these.
 ### Morphological analysis
 
 * [mecab](https://aur.archlinux.org/packages/mecab).
+* [shogo82148's mecab](https://github.com/shogo82148/mecab/).
+  Unofficial fork of taku910/mecab.
 * [mecab-ipadic](https://aur.archlinux.org/packages/mecab-ipadic).
   IPA dictionary for MeCab.
 * [mecab-ipadic-neologd-git](https://aur.archlinux.org/packages/mecab-ipadic-neologd-git).
@@ -747,65 +749,18 @@ convert text in manga into a digital form.
 * [crqt-ng](https://gitlab.com/coolreader-ng/crqt-ng/).
   E-book reader.
   [AUR package](https://aur.archlinux.org/packages?K=crqt).
-
-  After installation open Settings, go to "Styles"
-  and set "Default font" to your Japanese font of choice
-  to avoid [Chinese](japanese-fonts.html#chinese-glyphs) fallbacks.
-  [Yu Mincho](https://disk.yandex.com/d/cj0hetiqGjhDiA/Yu%20Mincho) worked for me.
-  Japanese `Noto` fonts did not, some text was still in Chinese.
-  On the "Page" tab you can choose View Mode.
-  I have it set to "Scroll View".
-  On the "Window" tab
-  you can tell the program to apply your [kvantum](setting-up-anki.html#kvantum) theme.
-  crqt-ng can automatically copy selected text to the clipboard,
-  which is handy when using [Rikaitan Search](what-is-yomichan-search.html).
-  To enable the feature, under the "Window" tab check "automatically copy when selected."
-
-  To add a bookmark, select some text and press <kbd>Ctrl</kbd>+<kbd>B</kbd>.
-  To view saved bookmarks, press <kbd>F6</kbd>.
+  See [Notes](reading-books.html#crqt-ng).
 * [Foliate](https://johnfactotum.github.io/foliate/).
   A simple and modern eBook viewer.
   [Arch Linux package](https://archlinux.org/packages/?name=foliate).
-
-  If you can't open books, run the `chmod` command
-  [from their issue tracker](https://github.com/johnfactotum/foliate/issues/668).
-  In **Preferences**, set "When a word is selected" to "Copy"
-  and "When multiple words are selected" to "Copy".
-  This should be enough to comfortably use Foliate with
-  [Rikaitan Search](what-is-yomichan-search.html).
-  Change Layout to "Scrolled" in Advanced section of the menu
-  to prevent lags and ensure a consistent layout.
-
-  Use keyboard shortcuts, "n" to go to the next page and "p" to go to the previous page.
-  To scroll without the mouse, press "j" and "k".
+  See [Notes](reading-books.html#foliate).
 * [KOreader](https://koreader.rocks/).
   KOreader is a book reader application
   that was designed to be used on E-ink devices, but it can also be used on a PC.
   It properly displays furigana.
-
-  The best way to install it is to use the
-  [appimage AUR package](https://aur.archlinux.org/packages/koreader-appimage/)
-  Alternatively, the
-  [koreader-bin](https://aur.archlinux.org/packages/koreader-bin)
-  AUR package can be used, but it may not work for everyone.
-
-  This app [supports](https://github.com/koreader/koreader/wiki/Dictionary-support) `StarDict` dictionaries.
-  You can download the dictionaries
-  [from here](https://mega.nz/folder/rIIHhAxb#d6GV9ZNTj9gUEaQtfGluqg/folder/LYAmgLLI),
-  or you can use your own dictionaries,
-  converting them to the `StarDict` format
-  with [PyGlossary](https://github.com/ilius/pyglossary).
-  The dictionaries should be placed in `~/.config/koreader/data/dict` if you're on GNU/Linux.
-  [Refer to the Wiki](https://github.com/koreader/koreader/wiki/Dictionary-support) for other platforms.
-
-  Under "Font" check "Enable system fonts" (the checkbox is at the beginning of the font list)
-  to have access to your [Japanese fonts](japanese-fonts.html).
-  Then in document settings set the font to `Noto Serif CJK JP` or a similar Japanese font.
-
-  If you want to create Anki cards, install [Anki plugin for KOreader](https://github.com/Ajatt-Tools/anki.koplugin).
+  See [Notes](reading-books.html#koreader).
 * [Zathura](https://wiki.archlinux.org/title/Zathura).
   A minimalistic document viewer.
-  Can be used to read novels.
   Doesn't display furigana correctly.
 * [calibre](https://archlinux.org/packages/community/x86_64/calibre/).
   Ebook management application.
