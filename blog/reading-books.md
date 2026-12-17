@@ -97,6 +97,12 @@ and press <kbd>e</kbd> to set the end time.
 Press <kbd>n</kbd> to create a card,
 or update an existing card by pressing <kbd>m</kbd>.
 
+Sometimes you can find torrents that include subtitle files with audiobooks,
+like [this one](https://nyaa.si/view/2077196).
+When you open an audiobook in mpv, the subtitle file should load automatically.
+You can listen to it and make cards just as you would for an
+[anime episode](mining-from-movies-and-tv-shows.html).
+
 ## Remove silence from an audiobook
 
 Before listening to an audiobook,
