@@ -1,153 +1,146 @@
 ---
-title: Setting up GoldenDict-NG
+title: "Настройка GoldenDict-NG"
 date: 1679452222
-tags: ['guide', 'dictionaries', 'mdx']
+tags: ["guide", "dictionaries", "mdx"]
 position: [31, 0, 0]
+updated: "19 December 2026"
 ---
 
-<div class="translation-note">
-
-**Примечание:** Обратите внимание, что эта статья ещё не переведена полностью.
-Если вы хотите помочь, [присоединяйтесь к нашему сообществу](join-our-community.html)
-и [создайте pull request на GitHub](https://github.com/tatsumoto-ren/tatsumoto-ren.github.io).
-
-</div>
-
-GoldenDict-NG is a libre dictionary application for GNU/Linux and other OSes.
-Like [Qolibri](setting-up-qolibri.html), it lets you search multiple dictionaries at the same time
-so for every word you look up you immediately get a number of definitions.
-GoldenDict-NG is a great tool for language learners,
-and it becomes especially helpful
-when one switches from bilingual dictionaries to monolingual dictionaries.
-It can aid during the [monolingual transition](going-monolingual.html)
-thanks to the ability to look up many words at once in separate tabs,
-simplifying recursive look-ups.
+[GoldenDict-NG](https://github.com/xiaoyifang/goldendict-ng) это свободная программа для работы со словарями в GNU/Linux и других ОС.
+Как и [Qolibri](setting-up-qolibri.html), она позволяет искать сразу в нескольких словарях,
+поэтому для каждого слова вы сразу получаете несколько определений.
+GoldenDict-NG отлично подходит для изучения языков
+и особенно полезна,
+когда вы переходите с двуязычных словарей на моноязычные.
+Во время [перехода на моноязычные словари](going-monolingual.html) (monolingual transition)
+удобно искать сразу несколько слов в отдельных вкладках:
+так проще находить значения незнакомых слов из самих определений (recursive look-ups).
 
 ****
 
-## Installation
+## Установка
 
-GoldenDict-NG is available as a free download from GitHub
-or from repositories of many GNU distributions.
-GoldenDict-NG is a successor of the vanilla GoldenDict.
-It can create Anki cards, which is important for people following the AJATT method.
+GoldenDict-NG можно бесплатно скачать с GitHub
+или установить из репозиториев многих дистрибутивов GNU.
+GoldenDict-NG пришла на смену оригинальной GoldenDict.
+В ней можно создавать карточки Anki, что важно для тех, кто занимается по методу AJATT.
 
-### Pacman-based distributions
+### Дистрибутивы с pacman
 
-If you use a Pacman-based distribution,
-you can enable the
-[archlinuxcn](https://github.com/archlinuxcn/repo/blob/master/README.md) repository
-and then run Pacman to install GoldenDict-NG.
+Если в вашем дистрибутиве используется менеджер пакетов (package manager) pacman,
+можно подключить
+репозиторий [archlinuxcn](https://github.com/archlinuxcn/repo/blob/master/README.md),
+а затем установить GoldenDict-NG через pacman.
 
 ```
 sudo pacman -S goldendict-ng
 ```
 
-Alternatively,
-install [goldendict-ng](https://aur.archlinux.org/packages/goldendict-ng)
-from the [AUR](https://wiki.archlinux.org/title/Arch_User_Repository).
-You're going to have to wait for it to compile.
+Другой вариант:
+установите [goldendict-ng](https://aur.archlinux.org/packages/goldendict-ng)
+из [AUR](https://wiki.archlinux.org/title/Arch_User_Repository).
+Придётся подождать, пока программа скомпилируется.
 
 ```
 trizen -S goldendict-ng
 ```
 
-### Other distributions
+### Другие дистрибутивы
 
-Users of other distributions need to follow
-[these instructions](https://xiaoyifang.github.io/goldendict-ng/install/)
-or clone the repository and
-[build from source](https://xiaoyifang.github.io/goldendict-ng/howto/build_from_source/).
+Если вы пользуетесь другим дистрибутивом, следуйте
+[этим инструкциям](https://xiaoyifang.github.io/goldendict-ng/install/)
+или клонируйте репозиторий и
+[соберите программу из исходного кода](https://xiaoyifang.github.io/goldendict-ng/howto/build_from_source/).
 
-## Obtain dictionaries
+## Где взять словари
 
-GoldenDict-NG supports a wide range of dictionary formats,
-including [EPWING](yomichan-and-epwing-dictionaries.html#epwing)
-and [MDX](yomichan-and-epwing-dictionaries.html#mdx).
-They can be downloaded by clicking on the provided links.
-EPWING support is a little buggy,
-so I use GoldenDict-NG to view MDX dictionaries and Qolibri to view EPWING dictionaries.
+GoldenDict-NG поддерживает множество словарных форматов,
+в том числе [EPWING](yomichan-and-epwing-dictionaries.html#epwing)
+и [MDX](yomichan-and-epwing-dictionaries.html#mdx).
+Скачать словари можно по этим ссылкам.
+При работе с EPWING иногда возникают ошибки,
+поэтому для словарей MDX я использую GoldenDict-NG, а для EPWING пользуюсь Qolibri.
 
-After download finishes, open GoldenDict-NG,
-go to "Dictionaries" (<kbd>F3</kbd>)
-and specify the folders you've downloaded the dictionary files to
-under "Sources" > "Files".
+Когда скачивание завершится, откройте GoldenDict-NG,
+перейдите в «Словари» (Dictionaries, <kbd>F3</kbd>)
+и укажите папки, в которые вы скачали словари,
+в разделе «Источники» (Sources) > «Файлы» (Files).
 
-## Dictionary groups
+## Группы словарей
 
-Open "Dictionaries" (<kbd>F3</kbd>),
-go to "Groups" and create any groups you want.
-For example, you can have a group of dictionaries for learning English, Japanese, etc.
-Dictionaries can be added to a group by dragging and dropping.
+Откройте «Словари» (<kbd>F3</kbd>),
+перейдите на вкладку «Группы» (Groups) и создайте нужные группы.
+Например, можно завести отдельные группы словарей для английского, японского и других языков.
+Чтобы добавить словарь в группу, перетащите его туда мышью.
 
-<p align="center"><img class="shadow" src="../blog/img/goldendict-groups.webp" alt="goldendict-groups"></p>
-<p align="center"><i>Screenshot.</i></p>
+<p align="center"><img class="shadow" src="../blog/img/goldendict-groups.webp" alt="Группы словарей GoldenDict-NG"></p>
+<p align="center"><i>Снимок экрана.</i></p>
 
-Place the dictionaries you like the most on top for easy access.
-If you are new to monolingual dictionaries,
-I recommend `明鏡`, `大辞林`, `大辞泉`, `新明解`, `実用日本語表現辞典`.
-During the [monolingual transition](going-monolingual.html),
-having as many dictionaries enabled as possible will help you
-find a definition that is easier to understand.
+Переместите любимые словари в начало списка, чтобы они всегда были под рукой.
+Если вы только начинаете пользоваться моноязычными словарями,
+рекомендую `明鏡`, `大辞林`, `大辞泉`, `新明解` и `実用日本語表現辞典`.
+Во время [перехода на моноязычные словари](going-monolingual.html)
+чем больше словарей у вас включено, тем проще
+найти понятное определение.
 
-If you haven't started using monolingual dictionaries yet,
-enable dictionaries that include `和英` in their name.
-For example, 斎藤和英大辞典.
+Если вы ещё не начали пользоваться моноязычными словарями,
+включите словари, в названии которых есть `和英`.
+Например, 斎藤和英大辞典.
 
-## Hunspell dictionaries
+## Словари Hunspell
 
-Hunspell is a popular spell checker used by many applications, including GoldenDict-NG.
-It helps deinflect Japanese words, catch typos and provide suggestions when searching.
-To set up Hunspell dictionaries in GoldenDict-NG,
-users need to download and install them first.
+Hunspell это популярное средство проверки орфографии, которое используют многие программы, в том числе GoldenDict-NG.
+Оно помогает приводить японские слова к начальной форме, находить опечатки и подсказывает варианты при поиске.
+Прежде чем настраивать словари Hunspell в GoldenDict-NG,
+нужно их скачать и установить.
 
-Users of pacman-based distributions can install
+В дистрибутивах с pacman можно установить пакет
 [hunspell-ja-git](https://aur.archlinux.org/packages/hunspell-ja-git).
-Others can install the package manually from
+В остальных дистрибутивах можно установить пакет вручную, скачав его с
 [GitHub](https://github.com/Ajatt-Tools/hunspell-ja).
 
-If you are learning other languages, install Hunspell dictionaries for them too.
-For example:
+Если вы изучаете и другие языки, установите словари Hunspell и для них.
+Например:
 
 * [hunspell-en_us](https://archlinux.org/packages/?q=hunspell-en_us)
 * [hunspell-ru](https://archlinux.org/packages/?q=hunspell-ru)
 
-The advantage of installing Hunspell dictionaries with `pacman`
-(or the package manager of your distro)
-is that all of them will be placed in the same directory: `/usr/share/hunspell`.
-GoldenDict-NG doesn't have an option to load Hunspell dictionaries from different folders.
-Once installed, open GoldenDict-NG, go to "Edit" > "Preferences" and finish setting them up.
+Преимущество установки словарей Hunspell через `pacman`
+или менеджер пакетов вашего дистрибутива
+в том, что все словари окажутся в одном каталоге: `/usr/share/hunspell`.
+GoldenDict-NG не умеет загружать словари Hunspell из разных папок.
+После установки откройте GoldenDict-NG, выберите «Правка» (Edit) > «Параметры» (Preferences) и завершите настройку словарей.
 
-<p align="center"><img class="shadow" src="../blog/img/goldendict-hunspell.webp" alt="goldendict-hunspell"></p>
-<p align="center"><i>Screenshot.</i></p>
+<p align="center"><img class="shadow" src="../blog/img/goldendict-hunspell.webp" alt="Настройки Hunspell в GoldenDict-NG"></p>
+<p align="center"><i>Снимок экрана.</i></p>
 
-## Pronunciation audio
+## Записи произношения
 
-[Forvo.com pronunciation collection for GoldenDict](https://rutracker.org/forum/viewtopic.php?t=6211002)
-is a collection of audio files from `Forvo.com`.
-Among other languages,
-this torrent includes 292,342 native pronunciations of Japanese words.
-You can use these folders in Goldendict
-after unpacking them into a directory of your choice.
-To add a new folder,
-open GoldenDict-NG,
-go to "Dictionaries (<kbd>F3</kbd>)" > "Sources" > "Sound Dirs" > "Add",
-then paste the path to an extracted folder.
+В [коллекцию записей произношения для GoldenDict](https://rutracker.org/forum/viewtopic.php?t=6211002)
+входят аудиофайлы с сайта `Forvo.com`.
+Помимо записей на других языках,
+в раздаче есть 292 342 записи произношения японских слов носителями языка.
+Эти папки можно подключить к GoldenDict,
+распаковав их в любой удобный каталог.
+Чтобы добавить папку,
+откройте GoldenDict-NG,
+выберите «Словари» (<kbd>F3</kbd>) > «Источники» > «Папки со звуками» (Sound Dirs) > «Добавить» (Add)
+и вставьте путь к распакованной папке.
 
-<p align="center"><img class="shadow" alt="Sound Dirs" src="../blog/img/goldendict-sound-dirs.webp"></p>
-<p align="center"><i>Sound Dirs Settings.</i></p>
+<p align="center"><img class="shadow" alt="Папки со звуками" src="../blog/img/goldendict-sound-dirs.webp"></p>
+<p align="center"><i>Настройка папок со звуками.</i></p>
 
-<p align="center"><img class="shadow" alt="Forvo Search" src="../blog/img/goldendic-forvo-search.webp"></p>
-<p align="center"><i>Search Forvo audio.</i></p>
+<p align="center"><img class="shadow" alt="Поиск по записям Forvo" src="../blog/img/goldendic-forvo-search.webp"></p>
+<p align="center"><i>Поиск аудиозаписей Forvo.</i></p>
 
-**Note:**
-GoldenDict scans the sound directory on each startup.
-It may take a long time because audio files are stored in folders,
-each folder being named after the person who recorded the audio clips.
-To help the scanning finish faster,
-*flatten* the directory by moving the audio files from the subfolders
-into the parent directory.
-You can do it by launching a terminal in the directory and executing:
+**Примечание:**
+при каждом запуске GoldenDict сканирует папку со звуками.
+Это может занять много времени, потому что записи разложены по папкам,
+каждая из которых носит имя человека, записавшего эти фрагменты.
+Чтобы ускорить сканирование,
+*соберите все записи в одной папке*, переместив файлы из вложенных папок
+в родительскую.
+Для этого откройте терминал в родительской папке и выполните команды:
 
 ```
 find . -type f -exec mv -n -- "{}" ./ \;
@@ -157,172 +150,172 @@ find . -empty -delete
 ## gd-tools
 
 [gd-tools](https://github.com/Ajatt-Tools/gd-tools)
-is a collection of tools for GoldenDict-NG
-that aim to help in learning foreign languages.
-To install `gd-tools`, follow the [instructions on GitHub](https://github.com/Ajatt-Tools/gd-tools#installation).
-Arch Linux users can install the program [from the AUR](https://aur.archlinux.org/packages/gd-tools-git).
+это набор инструментов для GoldenDict-NG,
+которые помогают изучать иностранные языки.
+Чтобы установить `gd-tools`, следуйте [инструкции на GitHub](https://github.com/Ajatt-Tools/gd-tools#installation).
+В Arch Linux программу можно установить [из AUR](https://aur.archlinux.org/packages/gd-tools-git).
 
-External programs can be added by opening Preferences (<kbd>F4</kbd>)
-and going to "Sources" > "Programs".
+Чтобы добавить внешние программы, откройте «Параметры» (<kbd>F4</kbd>)
+и перейдите в раздел «Источники» > «Программы» (Programs).
 
-<p align="center"><img class="shadow" alt="Programs" src="../blog/img/goldendict-programs.webp"></p>
-<p align="center"><i>Screenshot.</i></p>
+<p align="center"><img class="shadow" alt="Внешние программы" src="../blog/img/goldendict-programs.webp"></p>
+<p align="center"><i>Снимок экрана.</i></p>
 
 
-**Available features:**
+**Возможности:**
 
-* Sentence parsing.
-* Image search.
-* Stroke order diagrams.
-* Example sentences.
-* Query Anki collection to see if you already have a card for the word you're lookin up.
+* Разбор предложений.
+* Поиск изображений.
+* Схемы порядка написания черт кандзи.
+* Примеры предложений.
+* Поиск по коллекции Anki, чтобы проверить, есть ли у вас уже карточка для искомого слова.
 
-## Sentence splitting
+## Разбиение предложений на слова
 
-`gd-marisa` is a part of `gd-tools` and can be used to split sentences into words.
-Each word is clickable.
-It allows you to look up a full sentence and then click on individual words.
+Утилита `gd-marisa` входит в состав `gd-tools` и позволяет разбивать предложения на слова.
+На каждое слово можно нажать.
+Так вы можете ввести в строку поиска целое предложение, а затем нажимать на отдельные слова.
 
-Add the following command as and **external program**.
+Добавьте следующую команду в качестве **внешней программы** (external program).
 
 ```
 gd-marisa --word %GDWORD% --sentence %GDSEARCH%
 ```
 
 <p align="center"><img class="shadow" src="../blog/img/goldendict-marisa-trie.webp"></p>
-<p align="center"><i>Screenshot.</i></p>
+<p align="center"><i>Снимок экрана.</i></p>
 
-## Anki integration
+## Интеграция с Anki
 
-Read [how to connect with anki](https://github.com/xiaoyifang/goldendict-ng/blob/staged/website/docs/topic_anki.md)
-to configure Anki integration.
-Additionally, you need [AnkiConnect](https://ankiweb.net/shared/info/2055492159) installed.
+Прочитайте [инструкцию по подключению к Anki](https://github.com/xiaoyifang/goldendict-ng/blob/staged/website/docs/topic_anki.md),
+чтобы настроить интеграцию.
+Кроме того, вам нужно установить [AnkiConnect](https://ankiweb.net/shared/info/2055492159).
 
-<p align="center"><img class="shadow" alt="Anki settings" src="../blog/img/goldendict-ankiconnect.webp"></p>
-<p align="center"><i>Screenshot.</i></p>
+<p align="center"><img class="shadow" alt="Настройки интеграции с Anki" src="../blog/img/goldendict-ankiconnect.webp"></p>
+<p align="center"><i>Снимок экрана.</i></p>
 
-On the "Network" tab fill the following fields:
+На вкладке «Сеть» (Network) заполните следующие поля:
 
-* Deck: The name of your Anki deck.
-* Model: The name of your Note Type
-* Word: Headword, vocabulary
-* Text: Selected text, definition.
-* Sentence: The contents of the translate line.
+* Колода (Deck): название вашей колоды Anki.
+* Model: название типа записи (Note Type).
+* Слово (Word): заглавное слово словарной статьи.
+* Текст (Text): выделенный текст, определение.
+* Предложение (Sentence): содержимое строки ввода (translate line).
 
-To create a new Anki card,
-select the definition, right-click and select "Send to Anki".
+Чтобы создать карточку Anki,
+выделите определение, нажмите правую кнопку мыши и выберите «Отправить выбранный текст в Anki» (Send to Anki).
 
-## Mpvacious setup
+## Настройка mpvacious
 
-> More information on Mpvacious is provided on subsequent pages.
+> Подробнее о mpvacious мы расскажем на следующих страницах.
 
-[Mpvacious](https://github.com/Ajatt-Tools/mpvacious) can work with GoldenDict-NG.
-If you append `autoclip_method=goldendict` to the config file (`subs2srs.conf`),
-mpvacious will send every subtitle line directly to GoldenDict-NG
-instead of copying text to the system clipboard.
+[mpvacious](https://github.com/Ajatt-Tools/mpvacious) умеет работать с GoldenDict-NG.
+Если добавить в конец файла настроек (`subs2srs.conf`) строку `autoclip_method=goldendict`,
+mpvacious будет отправлять каждую строку субтитров прямо в GoldenDict-NG,
+а не копировать текст в системный буфер обмена (clipboard).
 
-A video demonstration is available
-[here](https://github.com/Ajatt-Tools/mpvacious/blob/master/howto/goldendict.md).
+Видео с демонстрацией можно посмотреть
+[здесь](https://github.com/Ajatt-Tools/mpvacious/blob/master/howto/goldendict.md).
 
-## Lancet OCR setup
+## Настройка Lancet OCR
 
-> [More information](mining-from-manga.html) on Lancet is available on subsequent pages.
+> [Подробнее о Lancet](mining-from-manga.html) мы расскажем на следующих страницах.
 
 [lancet](https://github.com/Ajatt-Tools/lancet)
-can send recognized text directly to GoldenDict‑NG instead of copying it to the system clipboard.
-To enable this, set "Copy to" to "goldendict" in Lancet's preferences.
+может отправлять распознанный текст прямо в GoldenDict-NG, минуя системный буфер обмена.
+Для этого в настройках Lancet выберите «goldendict» для параметра «Copy to».
 
-## Tips
+## Советы
 
-### Enable clipboard scanning
+### Как включить отслеживание буфера обмена
 
-Many third-party programs, such as [crqt-ng](resources.html#chtenie-elektronnykh-knig)
-can copy text to the system clipboard when it is selected.
-GoldenDict-NG can watch the clipboard
-and automatically perform lookups when new text is copied.
+Многие сторонние программы, например [crqt-ng](resources.html#chtenie-elektronnykh-knig),
+умеют копировать текст в системный буфер обмена сразу при выделении.
+GoldenDict-NG может следить за буфером обмена
+и автоматически искать в словарях каждый новый фрагмент текста, который вы копируете.
 
-To *enable scanning*,
-click on the **light bulb icon** on the toolbar.
-You can configure this feature under "Preferences" (<kbd>F4</kbd>) > "Popup".
-Enable the "Track clipboard change" checkbox.
+Чтобы *включить отслеживание* (clipboard scanning),
+нажмите на **значок лампочки** на панели инструментов.
+Настроить эту функцию можно в разделе «Параметры» (<kbd>F4</kbd>) > «Всплывающее окно» (Popup).
+Установите флажок «Следить за изменениями в буфере обмена» (Track clipboard change).
 
-### Disable Popup
+### Как отключить всплывающее окно
 
-The annoying dictionary Popup may significantly degrade user experience.
-Thankfully, it can be disabled in Preferences.
-Navigate to "Preferences" (<kbd>F4</kbd>) > "Popup",
-and check the "Send translated word to main window" checkbox.
+Назойливое всплывающее окно словаря может сильно мешать работе.
+К счастью, его можно отключить в настройках.
+Откройте «Параметры» (<kbd>F4</kbd>) > «Всплывающее окно» (Popup)
+и установите флажок «Отправлять переводимое слово в главное окно» (Send translated word to main window).
 
-<p align="center"><img class="shadow" alt="toolbar" src="../blog/img/goldendict-popup-settings.webp"></p>
-<p align="center"><i>Screenshot.</i></p>
+<p align="center"><img class="shadow" alt="Настройки всплывающего окна" src="../blog/img/goldendict-popup-settings.webp"></p>
+<p align="center"><i>Снимок экрана.</i></p>
 
-### Disable main window stealing focus when searching
+### Как запретить главному окну перехватывать фокус при поиске
 
-When a search is triggered (for example, by mpvacious),
-the main window focuses itself even if it's already visible,
-which may be undesirable for some users.
-To change this behavior,
-go to "Preferences" > "Advanced" >
-disable "On a new search, focus the main window even if it's visible."
+Когда запускается поиск, например из mpvacious,
+главное окно перехватывает фокус, даже если его и так видно.
+Некоторым пользователям это мешает.
+Чтобы изменить это поведение,
+откройте «Параметры» > «Дополнительно» (Advanced)
+и снимите флажок «При каждом поиске переводить фокус на окно программы даже если оно уже открыто» (On a new search, focus the main window even if it's visible).
 
-### Focus the translate line
+### Как перейти к строке ввода
 
-Pressing <kbd>Ctrl</kbd>+<kbd>L</kbd> puts the mouse cursor inside the translate line.
-This keyboard shortcut is the same as in web browsers, such as Firefox, so it's easy to remember.
+Нажмите <kbd>Ctrl</kbd>+<kbd>L</kbd>, чтобы переместить курсор в строку ввода.
+Это сочетание клавиш легко запомнить, ведь оно такое же, как в браузерах, например в Firefox.
 
-### Make the translate line larger
+### Как увеличить текст в строке ввода
 
-Japanese characters look tiny on the translate line.
-But you can click on it and press <kbd>Alt</kbd>+<kbd>+</kbd>
-to make it bigger.
+Японские знаки в строке ввода выглядят совсем мелкими.
+Щёлкните по строке и нажмите <kbd>Alt</kbd>+<kbd>+</kbd>,
+чтобы увеличить их.
 
-### Unclutter the top panel
+### Как убрать лишнее с верхней панели
 
-Disabling "Edit" > "Dictionary bar" hides toggleable dictionaries.
+Снимите флажок «Правка» > «Панель словарей» (Dictionary bar), чтобы скрыть кнопки включения и отключения словарей.
 
-<p align="center"><img class="shadow" alt="toolbar" src="../blog/img/goldendict-toolbar.webp"></p>
-<p align="center"><i>Screenshot.</i></p>
+<p align="center"><img class="shadow" alt="Панель инструментов" src="../blog/img/goldendict-toolbar.webp"></p>
+<p align="center"><i>Снимок экрана.</i></p>
 
-A wider translate line is more convenient when editing pasted sentences.
+В широкой строке ввода удобнее редактировать вставленные предложения.
 
-Alternatively, enable "View" > "Search Pane".
-The advantage of this mode is that there's a separate box for search suggestions.
+Другой вариант: включите «Вид» (View) > «Панель поиска» (Search Pane).
+Преимущество этого режима в том, что подсказки при поиске выводятся в отдельном поле.
 
-### Set example sentence
+### Как добавить пример предложения
 
-If a dictionary has example sentences, it is possible to send an example to the *translate line*
-before making an Anki card.
-To do so, select the sentence, right-click and choose "Send *sentence* to the input line".
+Если в словаре есть примеры предложений, один из них можно отправить в *строку ввода*,
+прежде чем создавать карточку Anki.
+Выделите предложение, нажмите правую кнопку мыши и выберите «Поместить „*предложение*“ в строку ввода» (Send *sentence* to the input line).
 
-### Disable Full Text Search
+### Как отключить полнотекстовый поиск
 
-[Full Text Search](https://xiaoyifang.github.io/goldendict-ng/ui_fulltextsearch/)
-can cause the program to utilize 100% of the CPU **all the time**.
-This is likely a bug.
-Disable the feature in "Preferences" > "Full-text search".
+[Полнотекстовый поиск](https://xiaoyifang.github.io/goldendict-ng/ui_fulltextsearch/) (Full Text Search)
+может привести к тому, что программа будет **постоянно** загружать процессор на 100%.
+Скорее всего, это ошибка в программе.
+Отключите эту функцию в разделе «Параметры» > «Полнотекстовый поиск».
 
-### Keyboard shortcuts
+### Сочетания клавиш
 
-All the available keyboard shortcuts are listed [here](https://xiaoyifang.github.io/goldendict-ng/ui_shortcuts/).
-It's nice to memorize some of them to make navigation easier.
+Все доступные сочетания клавиш перечислены [здесь](https://xiaoyifang.github.io/goldendict-ng/ui_shortcuts/).
+Стоит запомнить хотя бы некоторые из них, чтобы было проще ориентироваться в программе.
 
-### Jump between definitions
+### Как переходить от одного определения к другому
 
-Pressing <kbd>Alt</kbd>+Up arrow or <kbd>Alt</kbd>+Down arrow
-switches to the previous or next dictionary definition.
+Сочетания <kbd>Alt</kbd>+стрелка вверх и <kbd>Alt</kbd>+стрелка вниз
+позволяют перейти к предыдущему или следующему определению в словаре.
 
-### Remove duplicate display of EPWING headwords
+### Как убрать повторяющиеся заглавные слова в словарях EPWING
 
-Paste the code below in a file named `article-style.css`
-in a folder with a name of your choosing in the `styles` folder of GoldenDict-NG.
+Вставьте приведённый ниже код в файл `article-style.css`
+и сохраните его в подпапке с любым названием в каталоге `styles` программы GoldenDict-NG.
 
-* GNU+Linux folder location: `~/.goldendict/styles/`.
-* Windows-like (ReactOS) folder location: `C:\Users\<user>\AppData\Roaming\GoldenDict\styles\`.
+* Путь к каталогу в GNU+Linux: `~/.goldendict/styles/`.
+* Путь в системах наподобие Windows (ReactOS): `C:\Users\<user>\AppData\Roaming\GoldenDict\styles\`.
 
-Restart GoldenDict-NG and enable the style in "Edit" > "Preferences" > "Add-on style".
+Перезапустите GoldenDict-NG и включите стиль в разделе «Правка» > «Параметры» > «Стиль дополнения» (Add-on style).
 
 <details>
-<summary>CSS for GoldenDict-NG</summary>
+<summary>Код CSS для GoldenDict-NG</summary>
 
 ```css
 /* Add padding and a horizontal bar between each entry for the sake of readability */
@@ -357,10 +350,10 @@ Restart GoldenDict-NG and enable the style in "Edit" > "Preferences" > "Add-on s
 
 </details>
 
-## Conclusion
+## Вывод
 
-GoldenDict-NG is an excellent tool that offers users a comprehensive range of features.
-It is easy to install, set up, and users have access to many dictionaries.
-The program is capable of generating Anki cards,
-which is ideal for people doing AJATT.
-Additionally, the option to create tabs makes it possible to do recursive look-ups.
+GoldenDict-NG это отличная программа с широкими возможностями.
+Её легко установить и настроить, а пользователям доступно множество словарей.
+В программе можно создавать карточки Anki,
+что идеально подходит для тех, кто занимается по методу AJATT.
+Кроме того, благодаря вкладкам удобно искать незнакомые слова из самих определений.
