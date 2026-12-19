@@ -3,7 +3,7 @@ title: "Чтение книг"
 date: 1678350776
 tags: ["guide"]
 position: [46]
-updated: "17 December 2026"
+updated: "19 December 2026"
 ---
 
 Читать книги просто.
@@ -160,7 +160,7 @@ ffmpeg -i /path/to/audiobook -af silenceremove=stop_periods=-1:stop_duration=0.3
   Это особенно удобно,
   если вы хотите пользоваться `crqt-ng` вместе с [Rikaitan Search](what-is-yomichan-search.html),
   [Qolibri](setting-up-qolibri.html#watch-clipboard)
-  или [GoldenDict](setting-up-goldendict.html#enable-clipboard-scanning).
+  или [GoldenDict](setting-up-goldendict.html#kak-vkliuchit-otslezhivanie-bufera-obmena).
 
 После установки откройте настройки (Settings), перейдите на вкладку «Styles»
 и в поле «Default font» выберите японский шрифт, который вам нравится,

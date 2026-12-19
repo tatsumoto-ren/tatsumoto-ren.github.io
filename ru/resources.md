@@ -3,7 +3,7 @@ title: "Список ресурсов"
 date: 1621275994
 tags: ["guide"]
 position: [71]
-updated: "17 December 2026"
+updated: "19 December 2026"
 ---
 
 Здесь собраны ресурсы для изучения японского по методу [AJATT](whats-ajatt.html)
@@ -168,7 +168,7 @@ updated: "17 December 2026"
   Записи из словаря японского произношения NHK, издание 1998 года.
 * [Коллекция записей Forvo для GoldenDict](https://rutracker.org/forum/viewtopic.php?t=6211002).
   В раздаче 292 342 записи японских слов в исполнении носителей языка.
-  Распакуйте их в удобное место и [подключите папки к GoldenDict](setting-up-goldendict.html#pronunciation-audio).
+  Распакуйте их в удобное место и [подключите папки к GoldenDict](setting-up-goldendict.html#zapisi-proiznosheniia).
 * Если у вас установлен [CroPro](cross-profile-search-and-import.html),
   вы можете использовать [колоды Anki](#kolody-anki) как банки предложений без подключения к интернету.
 
