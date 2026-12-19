@@ -41,6 +41,7 @@
     --sidebar-background-color: #111;
     --background-secondary-color: #dee2e6;
     --table-header-color: hsl(210, 11%, 93%);
+    --table-header-text-color: var(--body-text-color);
     --table-border-color: hsl(from var(--table-header-color) h s 88%);
     --code-bg-color: #f6f8fa;
     --elem-shadow-color: rgba(0, 0, 0, 0.05);
@@ -106,7 +107,7 @@
     /* Pink theme */
     color-scheme: light;
 
-    --body-text-color: #955e4b;
+    --body-text-color: #8d5344;
     --body-bg-color: #fcf2f5;
     --logo-text-color: var(--body-text-color);
 
@@ -120,6 +121,8 @@
 
     --background-secondary-color: #f2ddd4cc;
     --table-header-color: var(--background-secondary-color);
+    /* Keep header text readable against the darker pink table background. */
+    --table-header-text-color: #58273e;
     --article-background: #fff9f3cc;
 
     --link: #943954;
@@ -895,6 +898,7 @@ main table {
     }
     th {
         text-align: left;
+        color: var(--table-header-text-color);
         background-color: var(--table-header-color, rgba(0, 0, 0, 0.1));
     }
     td:first-child {
