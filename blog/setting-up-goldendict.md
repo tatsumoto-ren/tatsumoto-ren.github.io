@@ -1,11 +1,12 @@
 ---
-title: Setting up GoldenDict-NG
+title: "Setting up GoldenDict-NG"
 date: 1679452222
-tags: ['guide', 'dictionaries', 'mdx']
+tags: ["guide", "dictionaries", "mdx"]
 position: [31, 0, 0]
+updated: "19 December 2026"
 ---
 
-GoldenDict-NG is a libre dictionary application for GNU/Linux and other OSes.
+[GoldenDict-NG](https://github.com/xiaoyifang/goldendict-ng) is a libre dictionary application for GNU/Linux and other OSes.
 Like [Qolibri](setting-up-qolibri.html), it lets you search multiple dictionaries at the same time
 so for every word you look up you immediately get a number of definitions.
 GoldenDict-NG is a great tool for language learners,
