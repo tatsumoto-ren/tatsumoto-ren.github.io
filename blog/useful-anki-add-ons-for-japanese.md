@@ -68,10 +68,10 @@ Additionally, it has a configurable toolbar button and context menu actions.
 
 ### [Flexible Grading](https://ankiweb.net/shared/info/1715096333)
 
-Bring keyboard-driven reviewing to Anki 2.1.
-Use the Vim-keys of the keyboard to grade cards,
-answer cards from their front side
-and disable "Hard" and "Easy" buttons.
+Add keyboard-driven reviewing to Anki 2.1.
+Use Vim-style keyboard shortcuts to grade cards,
+answer cards from the front side,
+and disable the "Hard" and "Easy" buttons.
 
 <p align="center"><img alt="flexible grading" src="https://raw.githubusercontent.com/Ajatt-Tools/FlexibleGrading/main/img/flexible_grading.webp"></p>
 
