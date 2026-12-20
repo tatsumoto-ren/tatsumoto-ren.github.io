@@ -3,14 +3,18 @@ title: "Useful Anki add-ons for Japanese"
 date: 1609282554
 tags: ["anki", "guide"]
 position: [0, 14]
-updated: "29 November 2026"
+updated: "20 December 2026"
 ---
 
-In this article I want to talk about Anki add-ons I recommend using when studying Japanese.
-Anki add-ons are small Python programs that extend or change functionality of Anki.
-To install an add-on open Anki, go to "Tools" > "Add-ons" > "Get add-ons"
-and paste the code of the add-on.
-To find the code you need to open the corresponding add-on page on
+In this article,
+I'll cover the Anki add-ons I recommend for studying Japanese.
+Anki add-ons are small Python programs that extend or modify Anki's functionality.
+
+To install an add-on,
+open Anki and go to "Tools" > "Add-ons" > "Get Add-ons",
+then paste in the add-on's code.
+To find the code,
+open the add-on's page on
 [AnkiWeb](https://ankiweb.net/shared/addons/)
 and scroll down to the "Download" section.
 
@@ -18,9 +22,9 @@ and scroll down to the "Download" section.
 
 ## Install add-ons I use
 
-Anki has an option to install many add-ons at once.
-By following the instructions below
-you can install the add-ons I use in my everyday studies (not every add-on from this page).
+Anki lets you install multiple add-ons at once.
+Follow the instructions below to install the add-ons I use in my day-to-day studies.
+This won't install every add-on listed on this page.
 
 1) Open Anki and go to "Tools" > "Add-ons" > "Get Add-ons...".
 1) Paste multiple codes separated by spaces.
@@ -73,42 +77,43 @@ and disable "Hard" and "Easy" buttons.
 
 ### [Review Heatmap](https://github.com/glutanimate/review-heatmap)
 
-If you look around you see that everybody uses this add-on.
-It visualizes your learning performance and encourages you to do your
-reps every day to keep your current streak.
+A lot of people seem to use this add-on.
+It visualizes your study progress
+and might encourage you to stay motivated
+to do your reviews every day and keep your streak going.
 
-Set a goal for yourself - not a single empty square for the next 1000 days,
-and punish yourself if you won't be able to fulfill it.
+Set yourself a goal: no empty squares for the next 1,000 days.
+And decide how you'll punish yourself if you miss one.
 
 <p align="center"><img alt="heatmap-screenshot" class="shadow" src="img/review-heatmap.png"></p>
 <p align="center"><i>Maintaining long streaks is very easy.</i></p>
 
 ### [Speed Focus Mode](https://docs.ankiweb.net/manual/deck-options#auto-advance)
 
-It is not uncommon for people to spend more time than necessary on their reviews.
-It is likely that they get stuck on some material for too long,
-their reading speed is slow,
-or they start mind-wandering in the process.
-With this add-on it is possible to stay focused and do your reviews quickly.
+It is not uncommon for people to spend more time than they need to on reviews.
+They may get stuck on certain material for too long,
+read slowly,
+or start to lose focus.
+This add-on helps you stay focused and get through your reviews faster.
 
-The add-on takes a few days to adjust to,
-but after that you get used to reading your sentences faster.
-I don't recommend this add-on to beginners though.
+It takes a few days to get used to the add-on,
+but after that, you'll get used to reading sentences faster.
+I don't recommend it for beginners, though.
 If you've just started
 [mining sentences](sentence-mining.html),
-you are lucky to read them at all,
-let alone doing it fast.
-At the intermediate stage the add-on is certainly useful,
-and becomes unnecessary once you're advanced.
+you'll be lucky to read them at all,
+let alone quickly.
+The add-on is useful at the intermediate level,
+but becomes unnecessary once you're advanced.
 
 <p align="center"><img alt="speed-focus-mode" class="shadow" src="img/speed-focus-mode.png"></p>
 <p align="center"><i>Screenshot.</i></p>
 
-As the answers get automatically revealed,
-you can't spend too much time on a card
+Since the answers are revealed automatically,
+you can't spend too long on a card
 unless you want to re-read the target word's definition.
 This also encourages you to add shorter sentences to your deck,
-which is a good practice.
+which is good practice.
 
 ### [Reset Card Scheduling](https://ankiweb.net/shared/info/1021636467)
 
