@@ -3,7 +3,7 @@ title: "Useful Anki add-ons for Japanese"
 date: 1609282554
 tags: ["anki", "guide"]
 position: [0, 14]
-updated: "20 December 2026"
+updated: "21 December 2026"
 ---
 
 In this article,
@@ -117,10 +117,13 @@ which is good practice.
 
 ### [Reset Card Scheduling](https://ankiweb.net/shared/info/1021636467)
 
-This add-on turns selected cards back into new cards and erases any recorded lapse and repetition counts.
-It is very handy for dealing with [leeches](setting-up-anki.html#lapses)
-because you can reset a card and then change its contents
-to make sure that you won't forget it anymore, and then learn it again.
+This add-on turns selected cards back into new cards
+and erases their recorded lapse and review counts.
+It's especially useful for dealing with
+[leeches](setting-up-anki.html#lapses)
+because you can reset a card,
+update its contents to make it easier to remember,
+and then learn it again.
 
 <p align="center"><img alt="reset-card" class="shadow" src="img/reset-card.webp"></p>
 <p align="center"><i>Screenshot.</i></p>
