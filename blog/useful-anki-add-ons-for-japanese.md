@@ -250,19 +250,18 @@ Simply click the field you want to edit and make changes directly on the card.
 
 Convert images to
 [WebP](https://developers.google.com/speed/webp)
-on-the-fly when you make Anki cards.
+on-the-fly when you create Anki cards.
 
-As you're going to use Anki for years, expect your collection to slowly grow in size.
-It's nice to keep your media files small
-out of respect for people who run AnkiWeb servers
-as well as to make syncing faster.
-Paste Images As WebP helps to compress images on-the-fly when you make Anki cards.
-As the name says, it does that by converting images to
-[WebP](https://wikipedia.org/wiki/WebP?lang=en)
-format which is famous for excellent compression.
+Since you'll use Anki for years, your collection will gradually grow.
+It's a good idea to keep your media files small,
+both to reduce the load on AnkiWeb's servers and to speed up syncing.
+Media Converter helps compress images as you create Anki cards.
+As the name suggests, it does this by converting images to
+[WebP](https://wikipedia.org/wiki/WebP?lang=en) format,
+which is known for its excellent compression.
 
-The add-on comes with a number of settings,
-namely you can define the desired resolution and quality.
+The add-on comes with many settings,
+including options for setting the resolution and quality.
 A [video demo](https://redirect.invidious.io/watch?v=kEsIykks1WY) is available on YouTube.
 
 <p align="center"><img alt="paste_images_as_webp" src="https://user-images.githubusercontent.com/69171671/104761753-3f441900-575b-11eb-8773-0f7b036775cc.png"></p>
