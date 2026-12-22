@@ -315,11 +315,17 @@
         });
     }
 
-    /** Open external links in a new tab without changing existing targets on local links. */
+    /** Open external links in a new tab except for add-on installers. */
     function open_all_external_links_in_a_new_tab() {
         // Walk the anchors directly so a large catalog index needs no temporary link arrays.
         for (const anchor of document.getElementsByTagName("a")) {
-            if (is_external(anchor)) {
+            if (!is_external(anchor)) {
+                continue;
+            }
+            // LibreWolf can block XPI installs when the link opens a new tab, even for targets set in the HTML.
+            if (anchor.pathname.toLowerCase().endsWith(".xpi")) {
+                anchor.removeAttribute("target");
+            } else {
                 anchor.target = "_blank";
             }
         }
