@@ -389,17 +389,22 @@ Basically everything that modifies the scheduler is completely unreliable and pr
 
 I provide some examples below.
 
-Straight Reward
+*Straight Reward*
 messes your Anki cards when you rate them "Good" or "Easy".
-The idea is that with the add-on your Ease will eventually recover after a lapse.
-After trying it for a week with default Anki settings I found that it simply doesn't work,
-and my cards aren't modified in any way. So the only thing I can recommend you is
-to set your Ease to 131% with [ResetEase](#resetease) and keep your Anki setup simple.
+The idea is that the add-on will eventually restore your Ease after a lapse.
+After trying it for a week with Anki's default settings, I found that it simply didn't work,
+and it didn't modify my cards at all.
+So the only thing I can recommend is setting your Ease to 131%
+with [ResetEase](#resetease)
+and keeping your Anki setup simple.
 
-Load Balancer
-prevents you from reviewing your cards on the right day, when they should be reviewed.
+*Load Balancer*
+keeps you from reviewing your cards on the day they're due.
+Note that vanilla Anki includes a similar feature.
+It's called "Easy days."
+You should avoid using it.
 
-Auto Ease Factor
+*Auto Ease Factor*
 is similar to Straight Reward.
-It adjusts ease factor on cards automatically after each rep.
-Terrible idea.
+It automatically adjusts a card's ease factor after each review.
+It's a terrible idea.
