@@ -422,17 +422,20 @@ Media Converter сжимает изображения прямо при созд
 Оно позволяет редактировать шаблоны в VSCodium
 и автоматически обновлять предпросмотр (preview).</p>
 <h3 id="true-retention"><a class="anchor" href="#true-retention" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a><a href="https://ankiweb.net/shared/info/613684242" target="_blank" rel="noopener noreferrer nofollow">True Retention</a></h3>
-<p>Добавляет дополнительную информацию в окно «Статистика» (Stats).
-В зависимости от значения True Retention за последний месяц можно подкорректировать
-<a href="setting-up-anki.html#modifikator-intervala">модификатор интервала</a>. Старайтесь держать его в районе 75–90%.
-Если вы слишком хорошо помните карточки, стоит увеличить <code>IM</code>
-и учить больше карточек в день или проводить больше времени в иммерсии.</p>
+<p>Дополнение выводит больше данных в окне «Статистика» (Stats).
+Проверьте показатель True Retention за последний месяц и подберите такое значение параметра
+<a href="setting-up-anki.html#modifikator-intervala">«Модификатор интервала»</a> (Interval Modifier, IM),
+чтобы True Retention составлял примерно от 75 до 90%.
+Если вы слишком хорошо помните ответы на карточки,
+возможно, стоит увеличить IM
+и изучать больше карточек в день
+или уделять больше времени иммерсии.</p>
 <p>True Retention рассчитывается так:</p>
 <div class="pre-wrap"><pre><code>tr = passed / (passed + flunked)
 </code></pre></div>
 <p>где <code>passed</code> это количество <code>review</code>-карточек, на которые вы ответили <code>hard</code>, <code>good</code> или <code>easy</code>,
 а <code>flunked</code> это количество <code>review</code>-карточек, на которых вы нажали <code>again</code>.</p>
-<p><strong>Примечание:</strong> в Anki 2.1.35 и новее нужно удерживать <code>Shift</code>, когда нажимаете «Статистика» (Stats),
+<p><strong>Примечание:</strong> в Anki 2.1.35 и новее нужно удерживать <code>Shift</code>, когда нажимаете «Статистика»,
 чтобы увидеть статистику, которую показывает дополнение.
 Если открыть новое окно статистики,
 True Retention будет доступен без установки этого дополнения.</p>
