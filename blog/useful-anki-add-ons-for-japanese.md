@@ -177,9 +177,11 @@ You can choose which decks to import from and search for cards containing specif
 
 ### [Advanced Browser](https://ankiweb.net/shared/info/874215009)
 
-An add-on that lets you sort your cards by a myriad of additional parameters and fields.
-Very useful when you want to sort a subs2srs deck based on its audio timestamps or if you want
-to sort a premade deck using a frequency list without the need to export it as a `tsv` file.
+This add-on lets you sort your cards by many additional parameters and fields.
+It's especially useful for sorting a subs2srs deck by the audio timestamps in its notes,
+or for sorting a premade deck with a
+[frequency list](yomichan-and-epwing-dictionaries.html#frequency-lists)
+without exporting it as a TSV file.
 
 <p align="center"><img alt="advanced-browser" class="shadow" src="img/advanced-browser.webp"></p>
 
@@ -196,6 +198,7 @@ This is in my opinion the best way to solve the Ease Hell problem once and for a
 because in Anki any given card can't have Ease lower than 130%.
 After applying the settings you can uninstall the add-on.
 
+* [Ease hell](setting-up-anki.html#ease-hell)
 * [The Ease Factor Problem](https://web.archive.org/web/20200926103540/https://massimmersionapproach.com/table-of-contents/anki/low-key-anki/the-ease-factor-problem/)
 * [Guide to Anki Intervals and Learning Steps](https://redirect.invidious.io/watch?v=1XaJjbCSXT0)
 
