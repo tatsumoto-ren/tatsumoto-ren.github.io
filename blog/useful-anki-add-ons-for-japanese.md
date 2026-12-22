@@ -320,15 +320,20 @@ and automatically reload the preview.
 ### [True Retention](https://ankiweb.net/shared/info/613684242)
 
 Adds more info to the "Stats" window.
-Depending on the value of your True Retention for the past month you can adjust your
-[Interval Modifier](setting-up-anki.html#reviews). Aim at around 75-90%.
-If you remember your cards too well it's worth increasing your `IM`
-and studying more cards a day or spending more time immersing.
+Check your True Retention over the past month and adjust your
+[Interval Modifier](setting-up-anki.html#reviews)
+to aim for a True Retention of around 75% to 90%.
+If you remember your cards too well,
+consider increasing your IM
+and studying more cards each day
+or spending more time immersing.
 
 This is how True Retention is calculated:
+
 ```
 tr = passed / (passed + flunked)
 ```
+
 where `passed` is a number of `review` cards that you answered `hard`, `good` or `easy`,
 and `flunked` is a number of `review` cards that you answered `again` on.
 
