@@ -174,9 +174,11 @@ updated: "22 December 2026"
 
 ### [Advanced Browser](https://ankiweb.net/shared/info/874215009)
 
-Дополнение, которое позволяет сортировать карточки по множеству дополнительных параметров и полей.
-Очень полезно, если вы хотите отсортировать колоду subs2srs по временным меткам аудио
-или отсортировать готовую колоду по частотному списку, не экспортируя её в файл `tsv`.
+Это дополнение позволяет сортировать карточки по множеству дополнительных параметров и полей.
+Оно особенно полезно, если вы хотите отсортировать колоду subs2srs по времени начала аудиофрагментов (timestamps), указанному в записях (notes),
+или отсортировать готовую колоду по
+[частотному списку](yomichan-and-epwing-dictionaries.html#frequency-lists) (frequency list),
+не экспортируя её в файл TSV.
 
 <p align="center"><img alt="Advanced Browser" class="shadow" src="../blog/img/advanced-browser.webp"></p>
 
@@ -193,6 +195,7 @@ ResetEase позволяет управлять множителем лёгко�
 ведь в Anki множитель лёгкости карточки не может быть ниже 130%.
 После применения настроек дополнение можно удалить.
 
+* [Ease hell](setting-up-anki.html#ad-liogkosti)
 * [Проблема множителя лёгкости](https://web.archive.org/web/20200926103540/https://massimmersionapproach.com/table-of-contents/anki/low-key-anki/the-ease-factor-problem/)
 * [Руководство по интервалам и шагам изучения в Anki](https://redirect.invidious.io/watch?v=1XaJjbCSXT0)
 
