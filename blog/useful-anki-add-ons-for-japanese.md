@@ -3,7 +3,7 @@ title: "Useful Anki add-ons for Japanese"
 date: 1609282554
 tags: ["anki", "guide"]
 position: [0, 14]
-updated: "21 December 2026"
+updated: "22 December 2026"
 ---
 
 In this article,
@@ -164,11 +164,14 @@ and has a nice interface that shows kanji in a colored grid.
 
 > Main article: [Cross Profile Search And Import](cross-profile-search-and-import.html)
 
-With this add-on you can keep your [subs2srs](our-immersion-learning-toolset.html#subs2srs)
-bank in a different profile and copy cards to your main profile on demand.
-It lets you keep your main profile clean and not overload AnkiWeb servers
-with hundreds of megabytes of media files.
-You can select decks to import from and search cards containing certain words.
+With this add-on, you can keep your
+[sentence bank](cross-profile-search-and-import.html#sentence-banks)
+created with [subs2srs](our-immersion-learning-toolset.html#subs2srs) or similar tools
+in a separate profile
+and copy cards to your main profile whenever you need them.
+This helps keep your main profile clean
+and avoids using hundreds of megabytes of AnkiWeb storage for media files.
+You can choose which decks to import from and search for cards containing specific words.
 
 <p align="center"><img alt="cropro" class="shadow" src="img/cropro.webp"></p>
 
