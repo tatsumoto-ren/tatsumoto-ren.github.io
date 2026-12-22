@@ -3,7 +3,7 @@ title: "Setting up Rikaitan"
 date: 1619220247
 tags: ["guide", "dictionaries", "rikaitan"]
 position: [33, 0, 0]
-updated: "16 August 2026"
+updated: "22 December 2026"
 ---
 
 [Rikaitan](https://rikaitan.github.io/)
@@ -470,32 +470,45 @@ You can try it with this text:
 <p align="center"><img class="shadow" alt="yomichan window" src="img/yomichan_popup.webp"></p>
 <p align="center"><i>Rikaitan popup.</i></p>
 
-Inside the box you can see definitions grouped by dictionary.
-To hide the window press `Esc` or click outside the box.
-If you have KANJIDIC installed, clicking on individual kanji in the expression
-will bring up additional information about the kanji.
+Inside the popup, definitions are grouped by dictionary.
+To close it, press `Esc` or click outside the popup.
+If you have a kanji dictionary installed
+(e.g. [KANJIDIC](rikaitan-dictionaries.html#beginner-dictionaries)),
+click an individual kanji in an expression to see more information about it.
 
 [Rikaitan Search](what-is-yomichan-search.html)
-is a tool that helps analyze text in the system clipboard.
+is the search page for looking up text.
+When clipboard monitoring is enabled,
+it can automatically search text copied to the clipboard.
 It is helpful when reading manga, books, or watching videos in `mpv`.
 
-By clicking on
-![play-audio](https://raw.githubusercontent.com/Ajatt-Tools/rikaitan/main/ext/images/play-audio.svg)
-you can hear an approximate pronunciation of the selected word.
-Unless you're using a custom pronunciation server, **don't trust** the default audio sources
-and don't add the pronunciations to Anki for the reasons explained earlier.
+To hear an approximate pronunciation,
+enable audio playback in Settings, then click
+![play-audio](https://raw.githubusercontent.com/Ajatt-Tools/rikaitan/dc12cc05c4cfedfab355f8d6516063c417c2eb33/ext/images/play-audio.svg).
+Rikaitan uses your configured audio sources.
+The default online sources are convenient but may be inaccurate,
+especially for Japanese.
+**Don't trust** the default audio sources
+or add their pronunciations to Anki, for the reasons explained earlier.
+For more accurate pronunciations,
+configure a custom audio source that uses native-speaker recordings.
 
 [AJT Japanese](https://ankiweb.net/shared/info/1344485230)
-for Anki 2.1 solves the problem with pronunciations
-by letting you add a custom audio source
-that features pronunciations made by native speakers.
-The audio files will be downloaded and added to Anki
-whenever a new cards is created or an existing card is updated.
+for Anki
+solves this pronunciation problem
+by letting you configure a custom audio source
+with pronunciations recorded by native speakers.
+Audio files can be downloaded automatically and added to Anki
+when you create a new card or update an existing one.
 
-The ![plus](https://raw.githubusercontent.com/Ajatt-Tools/rikaitan/main/ext/images/add-term-kanji.svg) button
-allows you to make Anki cards in one click.
-Assuming you've configured your Note Type,
-now you can create properly formatted targeted sentence cards while reading.
+The ![Add Expression note](https://raw.githubusercontent.com/Ajatt-Tools/rikaitan/dc12cc05c4cfedfab355f8d6516063c417c2eb33/ext/images/big-circle.svg)
+button adds an Anki note in one click.
+Rikaitan supports multiple card formats,
+each with its own note type, field mappings, and icon.
+Once you configure your [note type and deck](setting-up-yomichan.html#anki-settings),
+you can create properly formatted
+[targeted sentence cards](discussing-various-card-templates.html#targeted-sentence-cards)
+while reading.
 
 ## Rikaitan PDF Viewer
 
