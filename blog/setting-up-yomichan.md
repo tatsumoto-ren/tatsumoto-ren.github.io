@@ -3,22 +3,25 @@ title: "Setting up Rikaitan"
 date: 1619220247
 tags: ["guide", "dictionaries", "rikaitan"]
 position: [33, 0, 0]
-updated: "22 December 2026"
+updated: "23 December 2026"
 ---
 
 [Rikaitan](https://rikaitan.github.io/)
 is a browser extension with a pop-up dictionary
-that allows you to look up unknown words with the hover of a mouse.
-On top of that Rikaitan can be set up to create Anki cards from the words which you look up.
+that lets you look up unknown words with the hover of a mouse.
+You can also configure Rikaitan to create Anki cards from the words you look up.
 
 The process of picking sentences from your immersion
-and making Anki cards is called *sentence-mining* or *sentence-picking*.
-Each mined sentence has to contain one unknown piece of information,
+and turning them into Anki cards
+is called *sentence mining* or *sentence picking*.
+Each sentence you mine should contain one unknown piece of information,
 which is referred to as *target word*.
 
-You don't necessarily have to pick an entire sentence,
-but if you're a TSC user it is not necessary to keep mined items short.
-When you're out in the wild picking sentences, select the ones that are interesting to you.
+You don't have to pick an entire sentence,
+but if you're a [TSC](discussing-various-card-templates.html#targeted-sentence-cards) user,
+you don't need to keep mined items short.
+When you're out in the wild picking sentences,
+choose ones that interest you.
 Your goal is not to mine every word.
 
 ****
