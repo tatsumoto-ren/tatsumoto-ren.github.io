@@ -3,7 +3,7 @@ title: "Discussing various card templates"
 date: 1610646660
 tags: ["guide", "anki"]
 position: [15, 0]
-updated: "08 December 2026"
+updated: "23 December 2026"
 ---
 
 <div class="translation-note">
@@ -399,7 +399,7 @@ Go to Rikaitan Settings > "Anki" > "Configure Anki card format…".
 <p align="center"><i>Rikaitan settings.</i></p>
 
 **Note:**
-All Rikaitan settings are covered in [Setting up Rikaitan](setting-up-yomichan.html#anki-settings) later.
+All Rikaitan settings are covered in [Setting up Rikaitan](setting-up-yomichan.html#nastroiki-anki) later.
 
 ### Why TSCs?
 
