@@ -106,7 +106,7 @@ bc1q5q36gjlclzhhqet2fkav82cr7y6dqwfk5s2lga
 Вы можете также помочь через [Boosty](https://boosty.to/tatsumoto/donate).
 Это платформа, похожая на Patreon.
 
-<a target="V_blank" class="md-button boosty" href="https://boosty.to/tatsumoto/donate">Boosty</a>
+<a target="_blank" class="md-button boosty" href="https://boosty.to/tatsumoto/donate">Boosty</a>
 
 ## Помочь через бота в Telegram
 
