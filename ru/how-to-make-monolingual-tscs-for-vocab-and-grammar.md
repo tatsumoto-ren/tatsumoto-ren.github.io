@@ -3,7 +3,7 @@ title: "How to make monolingual TSCs for vocab and grammar?"
 date: 1674943245
 tags: ["faq", "grammar"]
 position: [-9957, 0]
-updated: "08 August 2026"
+updated: "23 December 2026"
 ---
 
 <div class="translation-note">
@@ -37,7 +37,7 @@ Some preparations, as explained in the [main article](going-monolingual.html):
 1) Download and install monolingual
    [dictionaries](yomichan-and-epwing-dictionaries.html)
    for tools like [GoldenDict](setting-up-goldendict.html), [Rikaitan](setting-up-yomichan.html), etc.
-2) In Rikaitan, keep JMdict enabled ([but hidden](setting-up-yomichan.html#collapse-dictionaries))
+2) In Rikaitan, keep JMdict enabled ([but hidden](setting-up-yomichan.html#kak-svernut-slovari))
    for times when your monolingual dictionaries don't pick up certain words.
    Monolingual dictionaries tend to be smaller than JMdict.
 3) Mine sentences as you usually would.
