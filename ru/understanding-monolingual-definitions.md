@@ -1,8 +1,9 @@
 ---
-title: Understanding monolingual definitions
+title: "Understanding monolingual definitions"
 date: 1641419148
-tags: ['dictionaries', 'epwing', 'pitch', 'guide']
+tags: ["dictionaries", "epwing", "pitch", "guide"]
 position: [9999, 9999, 9999, 56]
+updated: "23 December 2026"
 ---
 
 <div class="translation-note">
@@ -118,7 +119,7 @@ After the kanji reading inside round brackets the entry is telling you the part 
 For example, `名` means it's a noun, `動五` means it's a `五段活用` verb, etc.
 The part of speech notation can be a bit complex and has to do with 学校文法,
 so I recommend [getting familiar](https://www.kokugobunpou.com/) with that.
-If you have [recursive lookups](setting-up-yomichan.html#recursive-lookups) enabled
+If you have [recursive lookups](setting-up-yomichan.html#rekursivnyi-poisk) enabled
 in [Rikaitan](setting-up-yomichan.html), hover over the part of speech to see what it means.
 
 Sometimes after `[文]` it tells you what part of speech this word was in classical Japanese.
