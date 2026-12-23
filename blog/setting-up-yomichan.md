@@ -101,13 +101,13 @@ Rikaitan needs dictionary files to operate.
 Dictionaries are distributed in `.zip` archives.
 The archives should not be unzipped before installation.
 
-You can find dictionary files [here](yomichan-and-epwing-dictionaries.html).
+You can find dictionary files [here](rikaitan-dictionaries.html).
 
 ## Configuration
 
 The great thing about Rikaitan is that it is customizable.
 To access the settings page, click the
-![yomichan-settings](https://raw.githubusercontent.com/Ajatt-Tools/rikaitan/main/ext/images/rikaitan-icon.svg)
+![yomichan-settings](https://raw.githubusercontent.com/Ajatt-Tools/rikaitan/dc12cc05c4cfedfab355f8d6516063c417c2eb33/ext/images/rikaitan-icon.svg)
 button in the browser toolbar and choose "Settings".
 In the bottom left corner enable "Advanced" to access hidden settings mentioned in this guide.
 
@@ -195,10 +195,11 @@ and everyone is welcome to add their templates by making a pull request.
 | `VocabPitchNum`      | `{pitch-accent-positions}`                        |
 | `VocabDef`           | `{glossary-brief}`                                |
 
-#### Screenshot
-
-<p align="center"><img class="shadow" alt="yomichan settings" src="img/yomichan_anki_settings.webp"></p>
+<details>
+<summary>Screenshot</summary>
+<p align="center"><img class="shadow" alt="rikaitan settings" src="img/yomichan_anki_settings.webp"></p>
 <p align="center"><i>Anki Cards settings.</i></p>
+</details>
 
 #### Commentary
 
@@ -207,7 +208,8 @@ and everyone is welcome to add their templates by making a pull request.
 * `SentFurigana` is left empty.
   You may have noticed that Rikaitan can add furigana to sentences
   with the `{sentence-furigana}` tag.
-  Unfortunately, it uses a html-based `ruby` format which is hard for the user to edit.
+  Unfortunately, it makes mistakes and uses a `ruby` format based on HTML,
+  which is difficult to edit.
   I recommend leaving the `SentFurigana` field blank
   and using the [AJT Japanese](anki-japanese-support.html)
   add-on to generate furigana.
@@ -215,9 +217,6 @@ and everyone is welcome to add their templates by making a pull request.
   [subs2srs](our-immersion-learning-toolset.html#subs2srs)
   and premade decks such as
   [Ankidrone Essentials](ankidrone-essentials.html).
-* `MorphManFocus`
-  is a field for compatibility with
-  [Morphman](https://ankiweb.net/shared/info/900801631).
 * `SentAudio` and `Image` are to be filled by [mpvacious](mining-from-movies-and-tv-shows.html).
 * If you set `VocabDef` to `{clipboard-text}`
   you can manually select which part of the definition you want
@@ -396,6 +395,7 @@ you may often require looking up words inside definitions.
 
 To enable this feature, go to "Settings" > "Popup".
 Change the following settings:
+
 * Allow scanning popup content - on.
 * Maximum number of child popups - any high number.
   When using [monolingual dictionaries](going-monolingual.html),
@@ -413,8 +413,8 @@ Before you lose your mind,
 change some keyboard shortcuts.
 Go to "Settings" > "Shortcuts" > "Configure standard keyboard shortcuts…".
 
-* Go to previous entry: `K`
-* Go to next entry: `J`
+* Go to previous entry: `Shift`+`K` or `K`.
+* Go to next entry: `Shift`+`J` or `J`.
 
 These shortcuts let you jump between entries faster.
 You don't have to scroll anymore,

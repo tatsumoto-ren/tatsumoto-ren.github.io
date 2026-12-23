@@ -131,9 +131,6 @@
         <a href="#settings-overview">Settings overview</a>
     </li>
     <li>
-        <a href="#screenshot">Screenshot</a>
-    </li>
-    <li>
         <a href="#commentary">Commentary</a>
     </li>
 </ol>
@@ -268,11 +265,11 @@ and then install Rikaitan from <a href="#gecko-based">Firefox add-ons</a>.</p>
 <p>Rikaitan needs dictionary files to operate.
 Dictionaries are distributed in <code>.zip</code> archives.
 The archives should not be unzipped before installation.</p>
-<p>You can find dictionary files <a href="yomichan-and-epwing-dictionaries.html">here</a>.</p>
+<p>You can find dictionary files <a href="rikaitan-dictionaries.html">here</a>.</p>
 <h2 id="configuration"><a class="anchor" href="#configuration" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Configuration</h2>
 <p>The great thing about Rikaitan is that it is customizable.
 To access the settings page, click the
-<img src="https://raw.githubusercontent.com/Ajatt-Tools/rikaitan/main/ext/images/rikaitan-icon.svg" alt="yomichan-settings" />
+<img src="https://raw.githubusercontent.com/Ajatt-Tools/rikaitan/dc12cc05c4cfedfab355f8d6516063c417c2eb33/ext/images/rikaitan-icon.svg" alt="yomichan-settings" />
 button in the browser toolbar and choose &quot;Settings&quot;.
 In the bottom left corner enable &quot;Advanced&quot; to access hidden settings mentioned in this guide.</p>
 <p><img src="img/rikaitan-advanced-toggle.webp" alt="screenshot" /></p>
@@ -366,9 +363,11 @@ and everyone is welcome to add their templates by making a pull request.</p>
 </tr>
 </tbody>
 </table></div>
-<h4 id="screenshot"><a class="anchor" href="#screenshot" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Screenshot</h4>
-<p align="center"><img class="shadow" alt="yomichan settings" src="img/yomichan_anki_settings.webp"></p>
+<details>
+<summary>Screenshot</summary>
+<p align="center"><img class="shadow" alt="rikaitan settings" src="img/yomichan_anki_settings.webp"></p>
 <p align="center"><i>Anki Cards settings.</i></p>
+</details>
 <h4 id="commentary"><a class="anchor" href="#commentary" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Commentary</h4>
 <ul>
 <li>The value set for <code>SentKanji</code> lets you automatically make the target word bold.
@@ -376,7 +375,8 @@ Alternatively, replace it with <code>{sentence}</code> if you don't want it to b
 <li><code>SentFurigana</code> is left empty.
 You may have noticed that Rikaitan can add furigana to sentences
 with the <code>{sentence-furigana}</code> tag.
-Unfortunately, it uses a html-based <code>ruby</code> format which is hard for the user to edit.
+Unfortunately, it makes mistakes and uses a <code>ruby</code> format based on HTML,
+which is difficult to edit.
 I recommend leaving the <code>SentFurigana</code> field blank
 and using the <a href="anki-japanese-support.html">AJT Japanese</a>
 add-on to generate furigana.</li>
@@ -384,9 +384,6 @@ add-on to generate furigana.</li>
 <a href="our-immersion-learning-toolset.html#subs2srs">subs2srs</a>
 and premade decks such as
 <a href="ankidrone-essentials.html">Ankidrone Essentials</a>.</li>
-<li><code>MorphManFocus</code>
-is a field for compatibility with
-<a href="https://ankiweb.net/shared/info/900801631" target="_blank" rel="noopener noreferrer nofollow">Morphman</a>.</li>
 <li><code>SentAudio</code> and <code>Image</code> are to be filled by <a href="mining-from-movies-and-tv-shows.html">mpvacious</a>.</li>
 <li>If you set <code>VocabDef</code> to <code>{clipboard-text}</code>
 you can manually select which part of the definition you want
@@ -554,8 +551,8 @@ Before you lose your mind,
 change some keyboard shortcuts.
 Go to &quot;Settings&quot; &gt; &quot;Shortcuts&quot; &gt; &quot;Configure standard keyboard shortcuts…&quot;.</p>
 <ul>
-<li>Go to previous entry: <code>K</code></li>
-<li>Go to next entry: <code>J</code></li>
+<li>Go to previous entry: <code>Shift</code>+<code>K</code> or <code>K</code>.</li>
+<li>Go to next entry: <code>Shift</code>+<code>J</code> or <code>J</code>.</li>
 </ul>
 <p>These shortcuts let you jump between entries faster.
 You don't have to scroll anymore,
