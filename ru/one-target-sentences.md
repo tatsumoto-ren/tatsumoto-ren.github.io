@@ -1,8 +1,9 @@
 ---
-title: One target sentences
+title: "One target sentences"
 date: 1631221476
-tags: [guide]
+tags: ["guide"]
 position: [38]
+updated: "23 December 2026"
 ---
 
 <div class="translation-note">
@@ -42,7 +43,7 @@ If for some reason you choose to add an MT sentence to Anki,
 only test yourself on the **target word** which you have highlighted.
 
 > A word can be highlighted in Anki by selecting it and pressing `Ctrl+b` to make it bold
-> or by [setting up](setting-up-yomichan.html#settings-overview) Rikaitan to do it for you.
+> or by [setting up](setting-up-yomichan.html#obzor-nastroek) Rikaitan to do it for you.
 
 Having to recall several unknown words at once is very difficult
 and lowers your retention.
