@@ -337,7 +337,7 @@
     "tags":[
       "guide"
     ],
-    "body":"Изучение языка, или сознательные занятия им (studying), мало чем отличается от того, чем мы занимаемся в школе. Вы садитесь за уроки и сознательно заучиваете слова и правила грамматики изучаемого языка (target language, TL). Другими словами, вы намеренно накапливаете знания о языке. Во время слушания или чтения вы вспоминаете эти сведения, чтобы разобраться в услышанном или прочитанном. Когда вам нужно что-нибудь сказать или написать, вы опираетесь на заученные правила и слова. Подход, при котором язык осваивают только через сознательное изучение и последующую отработку, называют формированием навыков (skill-building). Идея проста: сначала вы сознательно учите слова и грамматические правила, а потом много тренируетесь говорить, применяя их. Предполагается, что при достаточной практике вы научитесь хорошо говорить, а со временем начнёте пользоваться языком интуитивно и естественно. Отсюда и название: формирование навыков. Большинство методов изучения языков опираются на формирование навыков, а не на усвоение. Именно поэтому они неэффективны. Слова и грамматику преподают как набор деталей, из которых можно собирать предложения. Так вы учитесь переводить свои мысли с родного языка (native language, NL) на изучаемый. Одним лишь формированием навыков свободного владения языком не добиться.",
+    "body":"Целенаправленное изучение языка мало отличается от того, чему учат в школе. Вы сознательно заучиваете слова и грамматические правила. Другими словами, вы намеренно запоминаете язык. Когда вы слушаете или читаете, вы вспоминаете выученное и опираетесь на него, чтобы разобраться в услышанном или прочитанном. Когда же нужно что-то сказать или написать, вы складываете фразу из заученных слов и правил. Подход, при котором язык осваивают только через сознательное изучение и последующую отработку, называют формированием навыков (skill-building). Идея проста: сначала вы сознательно учите слова и грамматические правила, а потом много тренируетесь говорить, применяя их. Предполагается, что при достаточной практике вы научитесь хорошо говорить, а со временем начнёте пользоваться языком интуитивно и естественно. Отсюда и название: формирование навыков. Большинство методов изучения языков опираются на формирование навыков, а не на усвоение. Именно поэтому они неэффективны. Слова и грамматику преподают как набор деталей, из которых можно собирать предложения. Так вы учитесь переводить свои мысли с родного языка (native language, NL) на изучаемый. Одним лишь формированием навыков свободного владения языком не добиться.",
     "url":"acquisition-vs-learning.html#izuchenie",
     "parent":"Усвоение и изучение"
   },
@@ -7531,136 +7531,136 @@
     "parent":"Предисловие"
   },
   {
-    "title":"Setting up Rikaitan",
+    "title":"Настройка Rikaitan",
     "tags":[
       "guide",
       "dictionaries",
       "rikaitan"
     ],
-    "body":"Примечание: Обратите внимание, что эта статья ещё не переведена полностью. Если вы хотите помочь, присоединяйтесь к нашему сообществу и создайте pull request на GitHub. Rikaitan is a browser extension with a pop-up dictionary that allows you to look up unknown words with the hover of a mouse. On top of that Rikaitan can be set up to create Anki cards from the words which you look up. The process of picking sentences from your immersion and making Anki cards is called sentence-mining or sentence-picking. Each mined sentence has to contain one unknown piece of information, which is referred to as target word. You don't necessarily have to pick an entire sentence, but if you're a TSC user it is not necessary to keep mined items short. When you're out in the wild picking sentences, select the ones that are interesting to you. Your goal is not to mine every word.",
+    "body":"Rikaitan это расширение для браузера со всплывающим словарём (pop-up dictionary). Чтобы узнать значение незнакомого слова, достаточно навести на него указатель мыши. В Rikaitan также можно настроить создание карточек Anki для слов, которые вы ищете в словаре. Отбор предложений во время иммерсии (immersion) и создание из них карточек Anki называют майнингом предложений (sentence mining, или sentence picking). В каждом предложении, которое вы майните, должен быть один незнакомый элемент, который называют таргет-словом (target word). Необязательно брать предложение целиком, но если вы используете карточки с таргет-словом в предложении (targeted sentence cards, TSC), то и сокращать его необязательно. Когда майните предложения из того, что читаете или смотрите, выбирайте те, которые вам интересны. Ваша цель вовсе не в том, чтобы майнить каждое слово.",
     "url":"setting-up-yomichan.html",
     "date":"2021-04-23"
   },
   {
-    "title":"Installation",
+    "title":"Установка",
     "tags":[
       "guide",
       "dictionaries",
       "rikaitan"
     ],
-    "body":"Note: Avoid fake clones of Rikaitan.",
-    "url":"setting-up-yomichan.html#installation",
-    "parent":"Setting up Rikaitan"
+    "body":"Примечание: остерегайтесь подделок под Rikaitan.",
+    "url":"setting-up-yomichan.html#ustanovka",
+    "parent":"Настройка Rikaitan"
   },
   {
-    "title":"Gecko-based",
+    "title":"Браузеры на базе Gecko",
     "tags":[
       "guide",
       "dictionaries",
       "rikaitan"
     ],
-    "body":"Rikaitan is available for Firefox-based web browsers. We recommend LibreWolf as your everyday web browser. Release version Development version Caveats Add-on verification by Mozilla can take a long time. You can still install the extension if you open about:config and set xpinstall.signatures.required to false. Mozilla is making it difficult to install extensions on Android! To install an extension in Firefox for Android (Fennec) from a file, download and save the extension file to your device. In Firefox, open Settings, then About Firefox (Fennec). Tap the Firefox logo five times quickly to unlock hidden menu items. Return and open Settings again, then choose Install Extension from File. Browse to and open the saved extension file. When prompted, tap Add. The extension appears in the Extension list of installed extensions and is ready to use.",
-    "url":"setting-up-yomichan.html#gecko-based",
-    "parent":"Setting up Rikaitan"
+    "body":"Rikaitan доступен для браузеров на базе Firefox. Для повседневного использования мы рекомендуем LibreWolf. Стабильная версия Версия в разработке Что стоит учесть Проверка расширений в Mozilla может занять много времени. Установить расширение можно и до окончания проверки, если открыть about:config и задать для xpinstall.signatures.required значение false. Mozilla усложняет установку расширений на Android! Чтобы установить расширение из файла в Firefox для Android (Fennec), скачайте файл расширения и сохраните его на устройстве. В Firefox откройте «Настройки» (Settings), затем «О Firefox» (About Firefox) или «О Fennec». Быстро нажмите на логотип Firefox пять раз, чтобы открыть скрытые пункты меню. Вернитесь назад, снова откройте настройки и выберите Install Extension from File. Найдите и откройте сохранённый файл расширения. Когда появится запрос, нажмите «Добавить» (Add). Расширение появится в списке установленных расширений, и им можно будет пользоваться.",
+    "url":"setting-up-yomichan.html#brauzery-na-baze-gecko",
+    "parent":"Настройка Rikaitan"
   },
   {
-    "title":"Chromium-based",
+    "title":"Браузеры на базе Chromium",
     "tags":[
       "guide",
       "dictionaries",
       "rikaitan"
     ],
-    "body":"Rikaitan is available for Chromium-based web browsers. We recommend ungoogled-chromium as your everyday web browser. Chrome Web Store GitHub Releases The official GitHub Releases page. Save latest zip. Right click on this link, and click \"Save Link As...\" to save it. Go to Extension Manager: chrome://extensions/, and enable developer mode. Refresh the page. Drag and drop the rikaitan-chrome.zip file.",
-    "url":"setting-up-yomichan.html#chromium-based",
-    "parent":"Setting up Rikaitan"
+    "body":"Rikaitan доступен для браузеров на базе Chromium. Для повседневного использования мы рекомендуем ungoogled-chromium. Chrome Web Store Выпуски на GitHub Официальная страница выпусков на GitHub. Сохраните zip-архив с последней версией. Нажмите правой кнопкой мыши на эту ссылку и выберите «Сохранить ссылку как...» (Save Link As...). Откройте страницу управления расширениями chrome://extensions/ и включите режим разработчика (developer mode). Обновите страницу. Перетащите на неё файл rikaitan-chrome.zip.",
+    "url":"setting-up-yomichan.html#brauzery-na-baze-chromium",
+    "parent":"Настройка Rikaitan"
   },
   {
-    "title":"AnkiConnect plugin",
+    "title":"Дополнение AnkiConnect",
     "tags":[
       "guide",
       "dictionaries",
       "rikaitan"
     ],
-    "body":"In order to be able to create Anki cards later you need the AnkiConnect plugin. It can be installed by opening Anki and going to Tools > Add-ons > Get Add-ons... > Code: 2055492159 > OK.",
-    "url":"setting-up-yomichan.html#ankiconnect-plugin",
-    "parent":"Setting up Rikaitan"
+    "body":"Чтобы в дальнейшем создавать карточки Anki, вам понадобится дополнение AnkiConnect. Для установки откройте Anki и выберите «Инструменты» (Tools) > «Дополнения» (Add-ons) > «Загрузить дополнения...» (Get Add-ons...) > «Код» (Code): 2055492159 > OK.",
+    "url":"setting-up-yomichan.html#dopolnenie-ankiconnect",
+    "parent":"Настройка Rikaitan"
   },
   {
-    "title":"Mobile devices",
+    "title":"Мобильные устройства",
     "tags":[
       "guide",
       "dictionaries",
       "rikaitan"
     ],
-    "body":"On Android devices you can install Fennec and then install Rikaitan from Firefox add-ons.",
-    "url":"setting-up-yomichan.html#mobile-devices",
-    "parent":"Setting up Rikaitan"
+    "body":"На устройствах с Android можно установить Fennec и затем установить Rikaitan по инструкции для Firefox.",
+    "url":"setting-up-yomichan.html#mobilnye-ustroistva",
+    "parent":"Настройка Rikaitan"
   },
   {
-    "title":"Download dictionaries",
+    "title":"Где скачать словари",
     "tags":[
       "guide",
       "dictionaries",
       "rikaitan"
     ],
-    "body":"Rikaitan needs dictionary files to operate. Dictionaries are distributed in .zip archives. The archives should not be unzipped before installation. You can find dictionary files here.",
-    "url":"setting-up-yomichan.html#download-dictionaries",
-    "parent":"Setting up Rikaitan"
+    "body":"Для работы Rikaitan нужны файлы словарей. Словари распространяются в архивах .zip. Распаковывать архивы перед установкой не нужно. Файлы словарей можно найти здесь.",
+    "url":"setting-up-yomichan.html#gde-skachat-slovari",
+    "parent":"Настройка Rikaitan"
   },
   {
-    "title":"Configuration",
+    "title":"Настройка",
     "tags":[
       "guide",
       "dictionaries",
       "rikaitan"
     ],
-    "body":"The great thing about Rikaitan is that it is customizable. To access the settings page, click the button in the browser toolbar and choose \"Settings\". In the bottom left corner enable \"Advanced\" to access hidden settings mentioned in this guide.",
-    "url":"setting-up-yomichan.html#configuration",
-    "parent":"Setting up Rikaitan"
+    "body":"Rikaitan хорош тем, что его можно настроить под себя. Чтобы открыть страницу настроек, нажмите на значок на панели инструментов браузера и выберите «Settings». В левом нижнем углу включите «Advanced», чтобы увидеть скрытые настройки, о которых пойдёт речь ниже.",
+    "url":"setting-up-yomichan.html#nastroika",
+    "parent":"Настройка Rikaitan"
   },
   {
-    "title":"Backups",
+    "title":"Резервные копии",
     "tags":[
       "guide",
       "dictionaries",
       "rikaitan"
     ],
-    "body":"If you are installing the extension on a new device, export and import your setting by going to \"Settings\" > \"Backup\" > \"Export/Import settings\".",
-    "url":"setting-up-yomichan.html#backups",
-    "parent":"Setting up Rikaitan"
+    "body":"Если вы устанавливаете расширение на новое устройство, экспортируйте настройки на старом устройстве и импортируйте их на новом через меню «Settings» > «Backup» > «Export/Import settings».",
+    "url":"setting-up-yomichan.html#rezervnye-kopii",
+    "parent":"Настройка Rikaitan"
   },
   {
-    "title":"Install dictionaries",
+    "title":"Установка словарей",
     "tags":[
       "guide",
       "dictionaries",
       "rikaitan"
     ],
-    "body":"To install a new dictionary, select \"Dictionaries\" on the sidebar, then click \"Configure installed and enabled dictionaries…\". The \"Import\" button in the bottom lets you choose a dictionary file. For the first month or two after finishing kanji and basic vocabulary you're going to need only the English JMdict and optionally the English KANJIDIC. The first one is a very popular Japanese to English dictionary which you can find on jisho.org, the second one lets you see information about individual kanji. Apart from regular dictionaries for looking up vocabulary, there are grammar dictionaries and frequency lists. They are not must have, but consider exploring them too. After you begin transitioning to Japanese-Japanese dictionaries, install them as well. My favorite ones are 大辞林, 明鏡 and 新明解.",
-    "url":"setting-up-yomichan.html#install-dictionaries",
-    "parent":"Setting up Rikaitan"
+    "body":"Чтобы установить новый словарь, выберите «Dictionaries» на боковой панели, затем нажмите «Configure installed and enabled dictionaries…». Кнопка «Import» внизу окна позволяет выбрать файл словаря. Первый месяц или два после того, как вы освоите кандзи и базовую лексику, вам понадобится только английская версия JMdict и, по желанию, английская версия KANJIDIC. Первый из них это очень популярный японско-английский словарь, который можно найти на jisho.org. Во втором можно посмотреть сведения об отдельных кандзи. Помимо обычных словарей, в которых вы ищете слова, есть ещё словари грамматики и частотные списки (frequency lists). Они необязательны, но с ними тоже стоит познакомиться. Когда начнёте переходить на японские толковые словари, установите и их. Мои любимые словари: 大辞林, 明鏡 и 新明解.",
+    "url":"setting-up-yomichan.html#ustanovka-slovarei",
+    "parent":"Настройка Rikaitan"
   },
   {
-    "title":"Pitch accents",
+    "title":"Питч-акцент",
     "tags":[
       "guide",
       "dictionaries",
       "rikaitan"
     ],
-    "body":"Pitch accent is taken very seriously among Japanese learners. If you don't know pitch accent of a word, you don't know how it's pronounced. To view pitch accent information in Rikaitan popups, you need to install Kanjium dictionary. You can find it in the archive with all the other dictionaries you downloaded earlier. To configure how pitch accent information is displayed, go to \"Settings\" > \"Appearance\" > \"Pitch accent display styles\". Enable \"Downstep notation\" and \"Downstep position\". I don't recommend enabling \"Graph\" because it doesn't show connections between moraes and their corresponding pitches.",
-    "url":"setting-up-yomichan.html#pitch-accents",
-    "parent":"Setting up Rikaitan"
+    "body":"К питч-акценту (pitch accent) люди, изучающие японский, относятся очень серьёзно. Если вы не знаете питч-акцента слова, вы не знаете, как оно произносится. Чтобы во всплывающих окнах Rikaitan отображались сведения о питч-акценте, установите словарь Kanjium. Он есть в архиве с остальными словарями, который вы скачали ранее. Чтобы настроить отображение питч-акцента, откройте «Settings» > «Appearance» > «Pitch accent display styles». Включите «Downstep notation» и «Downstep position». Я не рекомендую включать «Graph», поскольку на графике не показана связь между каждой морой и соответствующей ей высотой тона.",
+    "url":"setting-up-yomichan.html#pitch-aktsent",
+    "parent":"Настройка Rikaitan"
   },
   {
-    "title":"Anki settings",
+    "title":"Настройки Anki",
     "tags":[
       "guide",
       "dictionaries",
       "rikaitan"
     ],
-    "body":"To set up Anki integration, go to \"Settings\" > \"Anki\". Make sure \"Enable Anki integration\" is on, Anki is running and AnkiConnect is installed. I advise you to disable the \"Check for card duplicates\" option unless you are sure that you need duplicate checking. Although it's a very useful feature, it is known to significantly affect performance to the point when Rikaitan and Anki freeze and become unusable. Scroll down and click \"Configure Anki card format...\" to select the Note Type for your mining deck. The settings below are for the Japanese sentences Note Type. You can install it by importing this example deck. We have a repository with user-created Note Types. It includes a very convenient system of importing and exporting the Note Types, and everyone is welcome to add their templates by making a pull request. Settings overview Field Value SentKanji {cloze-prefix}<b>{cloze-body}</b>{cloze-suffix} VocabKanji {expression} VocabFurigana {furigana-plain} VocabPitchPattern {pitch-accents} VocabPitchNum {pitch-accent-positions} VocabDef {glossary-brief} Screenshot Anki Cards settings. Commentary The value set for SentKanji lets you automatically make the target word bold. Alternatively, replace it with {sentence} if you don't want it to be highlighted. SentFurigana is left empty. You may have noticed that Rikaitan can add furigana to sentences with the {sentence-furigana} tag. Unfortunately, it uses a html-based ruby format which is hard for the user to edit. I recommend leaving the SentFurigana field blank and using the AJT Japanese add-on to generate furigana. SentEng can be used together with subs2srs and premade decks such as Ankidrone Essentials. MorphManFocus is a field for compatibility with Morphman. SentAudio and Image are to be filled by mpvacious. If you set VocabDef to {clipboard-text} you can manually select which part of the definition you want by pressing Ctrl+C before you make a card. VocabAudio is left empty. I don't recommend assigning {audio} because all default audio sources in Rikaitan often provide samples with incorrect pronunciation and pitch accent. For example, you get はは instead of はば or ぼせい instead of ほせい. It's pretty bad, even harmful for language learning. Furthermore, enabling {audio} significantly slows down card creation because Rikaitan has to access pronunciation servers and download audio every time. Instead you can use audio sources provided by AJT Japanese.",
-    "url":"setting-up-yomichan.html#anki-settings",
-    "parent":"Setting up Rikaitan"
+    "body":"Чтобы настроить интеграцию с Anki, откройте «Settings» > «Anki». Убедитесь, что параметр «Enable Anki integration» включён, Anki запущена, а AnkiConnect установлен. Советую отключить «Check for card duplicates», если вы не уверены, что вам нужна проверка на дубликаты карточек. Хотя эта функция очень полезна, известно, что она может значительно снизить производительность, вплоть до того, что Rikaitan и Anki зависают и пользоваться ими становится невозможно. Прокрутите страницу вниз и нажмите «Configure Anki card format...», чтобы выбрать тип записи (Note Type) для колоды, в которую вы майните предложения (mining deck). Ниже приведены настройки для типа записи Japanese sentences из нашей коллекции. Чтобы установить этот тип записи, импортируйте образец колоды. У нас есть репозиторий с типами записей, которые создали сами пользователи. В нём есть удобная система импорта и экспорта типов записей, и любой желающий может добавить свои шаблоны, отправив pull request. Обзор настроек Поле Значение SentKanji {cloze-prefix}<b>{cloze-body}</b>{cloze-suffix} VocabKanji {expression} VocabFurigana {furigana-plain} VocabPitchPattern {pitch-accents} VocabPitchNum {pitch-accent-positions} VocabDef {glossary-brief} Снимок экрана Настройки карточек Anki. Пояснения При таком значении SentKanji таргет-слово автоматически выделяется жирным. Если выделение вам не нужно, замените это значение на {sentence}. Поле SentFurigana оставьте пустым. Возможно, вы заметили, что Rikaitan умеет добавлять фуригану к предложениям с помощью тега {sentence-furigana}. К сожалению, Rikaitan ошибается и использует HTML-разметку ruby, которую трудно редактировать вручную. Рекомендую оставить поле SentFurigana пустым и воспользоваться дополнением AJT Japanese для создания фуриганы. Поле SentEng пригодится при работе с subs2srs и готовыми колодами, такими как Ankidrone Essentials. Поля SentAudio и Image заполняет mpvacious. Если задать для VocabDef значение {clipboard-text}, вы сможете сами выделить нужную часть определения и нажать Ctrl+C перед созданием карточки. Поле VocabAudio оставьте пустым. Я не рекомендую указывать в нём {audio}, потому что все стандартные источники аудио в Rikaitan часто выдают аудиофайлы с неправильным произношением и неверным питч-акцентом. Например, вместо はば вы услышите はは, а вместо ほせい услышите ぼせい. Для изучения языка это плохо и даже вредно. Кроме того, с {audio} карточки создаются заметно медленнее, поскольку Rikaitan каждый раз обращается к серверам произношения и скачивает аудиофайл. Вместо этого можно использовать источники аудио из AJT Japanese.",
+    "url":"setting-up-yomichan.html#nastroiki-anki",
+    "parent":"Настройка Rikaitan"
   },
   {
     "title":"Handlebars",
@@ -7669,119 +7669,119 @@
       "dictionaries",
       "rikaitan"
     ],
-    "body":"Usually the term handlebars is used to refer to the formatting of Anki cards created by Rikaitan. Handlebars can be configured by going to \"Settings\" > \"Anki\" > \"Configure Anki card templates...\". Some people may recommend you to modify the handlebars but no matter what you do your settings are going to be broken on next Rikaitan update anyway, and you can't prevent it. Instead, it is advised to modify styling of your Note Type directly in Anki. For example, you can remove dictionary bullet points by copying the code below. The following snippet was taken from the Japanese sentences Note Type. ul, ol { list-style-type: none; display: inline; margin: 0px; padding: 0px; }",
+    "body":"Под Handlebars обычно подразумевают форматирование карточек Anki, которые создаёт Rikaitan. Настройки Handlebars находятся в разделе «Settings» > «Anki» > «Configure Anki card templates...». Вам могут посоветовать изменить шаблоны Handlebars, но что бы вы ни сделали, ваши настройки всё равно слетят при следующем обновлении Rikaitan, и предотвратить это нельзя. Лучше изменить оформление типа записи прямо в Anki. Например, чтобы убрать маркеры списков из словарных статей, скопируйте код ниже. Этот фрагмент взят из типа записи Japanese sentences из нашей коллекции. ul, ol { list-style-type: none; display: inline; margin: 0px; padding: 0px; }",
     "url":"setting-up-yomichan.html#handlebars",
-    "parent":"Setting up Rikaitan"
+    "parent":"Настройка Rikaitan"
   },
   {
-    "title":"Popup size",
+    "title":"Размер всплывающего окна",
     "tags":[
       "guide",
       "dictionaries",
       "rikaitan"
     ],
-    "body":"The default pop up box size is rather small which makes it difficult to work with monolingual dictionaries. To increase its size, go to \"Settings\" > \"Position & Size\" and set the size to a higher value. I use 480x480.",
-    "url":"setting-up-yomichan.html#popup-size",
-    "parent":"Setting up Rikaitan"
+    "body":"По умолчанию всплывающее окно довольно маленькое, из-за чего трудно пользоваться моноязычными словарями. Чтобы увеличить окно, откройте «Settings» > «Position & Size» и задайте больший размер. Я использую 480x480.",
+    "url":"setting-up-yomichan.html#razmer-vsplyvaiushchego-okna",
+    "parent":"Настройка Rikaitan"
   },
   {
-    "title":"Styling",
+    "title":"Оформление",
     "tags":[
       "guide",
       "dictionaries",
       "rikaitan"
     ],
-    "body":"Rikaitan offers rich capabilities for styling thanks to the use of CSS. The appearance of the popup window can be changed by going to \"Settings\" > \"Appearance\" > \"Configure custom CSS...\". Most people keep their settings rather simple, but there are a few important modifications I'd like to mention. Hide furigana. When you use the popup window, it shows you all kanji readings right away. This is not desirable because you want to recall the readings yourself before looking them up. The code below makes furigana appear only when you hover over words. ruby rt { visibility: hidden; } ruby:hover rt { visibility: visible; } Increase font size. By default, Rikaitan uses very small font. If you're using monolingual dictionaries, you're going to find the font uncomfortable. To increase its size, the following code can be used. .gloss-content { font-size: 1.5em; } Or, more complex rules with the popups and the search page styled separately. /* popup */ [data-page-type=\"popup\"] .gloss-content { font-size: clamp(1rem, 6.5vw, 4rem); font-weight: 300; } /* search page */ [data-page-type=\"search\"] .gloss-content { font-size: 2rem; } Adjust the size to suit your preference. Make tags smaller. Tags aren't that important, so it makes sense to shrink them a bit to save space. .tag-label-content { font-size: 12px; } [data-page-type=\"popup\"] .tag-label-content { font-size: 3vw; font-weight: 300; } Popup page in the Anki-card style. Makes your popups look similar to your targeted sentence cards. .content-body { background-color: #fffaf0; color: #2a1b0a; } [class^=tag], [class*=icon] { filter: sepia(50%); } [class^=tag] { font-size: 0.9rem; font-weight: 300; } Miscellaneous. CSS can do almost everything. To find the right class name to apply your styles to, right-click on the part of the popup window that you're interested in and choose \"Inspect\". You will be presented with the HTML structure of the popup. Classes are defined inside HTML tags. For example, the class name for the tag below is gloss-content. <span class=\"gloss-content\" lang=\"ja\">...</span>",
-    "url":"setting-up-yomichan.html#styling",
-    "parent":"Setting up Rikaitan"
+    "body":"Благодаря поддержке CSS в Rikaitan можно многое изменить в оформлении. Чтобы настроить внешний вид всплывающего окна, откройте «Settings» > «Appearance» > «Configure custom CSS...». Большинство пользователей обходится простыми настройками, но я хотел бы рассказать о нескольких важных изменениях. Скройте фуригану. Во всплывающем окне сразу видны чтения всех кандзи. Это нежелательно: прежде чем подсматривать чтение, лучше попытаться вспомнить его самостоятельно. С кодом ниже фуригана появится только при наведении указателя мыши на слово. ruby rt { visibility: hidden; } ruby:hover rt { visibility: visible; } Увеличьте размер шрифта. По умолчанию шрифт в Rikaitan очень мелкий. Если вы пользуетесь моноязычными словарями, читать такой мелкий текст будет неудобно. Чтобы увеличить шрифт, можно использовать следующий код. .gloss-content { font-size: 1.5em; } Или более сложный набор правил с отдельными стилями для всплывающих окон и страницы поиска. /* popup */ [data-page-type=\"popup\"] .gloss-content { font-size: clamp(1rem, 6.5vw, 4rem); font-weight: 300; } /* search page */ [data-page-type=\"search\"] .gloss-content { font-size: 2rem; } Подберите удобный для вас размер. Уменьшите теги. Теги не так уж важны, поэтому ради экономии места их можно немного уменьшить. .tag-label-content { font-size: 12px; } [data-page-type=\"popup\"] .tag-label-content { font-size: 3vw; font-weight: 300; } Оформите всплывающее окно в стиле карточки Anki. Тогда всплывающие окна будут похожи на ваши карточки с таргет-словом в предложении. .content-body { background-color: #fffaf0; color: #2a1b0a; } [class^=tag], [class*=icon] { filter: sepia(50%); } [class^=tag] { font-size: 0.9rem; font-weight: 300; } Прочее. С помощью CSS можно сделать почти всё. Чтобы узнать имя класса, к которому нужно применить стили, щёлкните правой кнопкой мыши по нужной части всплывающего окна и выберите «Inspect». Вы увидите HTML-структуру окна. Классы указаны внутри HTML-тегов. Например, у тега ниже имя класса gloss-content. <span class=\"gloss-content\" lang=\"ja\">...</span>",
+    "url":"setting-up-yomichan.html#oformlenie",
+    "parent":"Настройка Rikaitan"
   },
   {
-    "title":"Profiles",
+    "title":"Профили",
     "tags":[
       "guide",
       "dictionaries",
       "rikaitan"
     ],
-    "body":"Set up a second profile to make it easier to switch between mining simple word cards and targeted sentence cards. Go to \"Settings\" > \"Profile\" > \"Configure profiles...\". Under \"Conditions\" select: if \"Modifier Keys\" \"Include\" \"Ctrl\" Profile Conditions. The modifier key can be anything. To insert Ctrl you sometimes have to press both Ctrl and Shift at the same time, which appears to be a bug of Rikaitan. Change which profile is being modified under \"Profile\" > \"Editing profile\", go back to Anki settings and set up a second Note Type to mine simple word cards. An example Note Type can be found here. Now when you press Shift+Ctrl while reading, Rikaitan is going to use the new profile.",
-    "url":"setting-up-yomichan.html#profiles",
-    "parent":"Setting up Rikaitan"
+    "body":"Настройте второй профиль, чтобы при майнинге было проще переключаться между созданием простых карточек со словами (simple word cards) и карточек с таргет-словом в предложении (targeted sentence cards). Откройте «Settings» > «Profile» > «Configure profiles...». В разделе «Conditions» выберите: if \"Modifier Keys\" \"Include\" \"Ctrl\" Условия выбора профиля. В качестве клавиши-модификатора (modifier key) можно выбрать любую клавишу. Чтобы указать Ctrl, иногда приходится одновременно нажимать Ctrl и Shift. Похоже, это ошибка в Rikaitan. Выберите другой профиль для редактирования в разделе «Profile» > «Editing profile», вернитесь в настройки Anki и настройте второй тип записи для майнинга простых карточек со словами. Образец типа записи можно найти здесь. Теперь при нажатии Shift+Ctrl во время чтения Rikaitan будет использовать новый профиль.",
+    "url":"setting-up-yomichan.html#profili",
+    "parent":"Настройка Rikaitan"
   },
   {
-    "title":"Replacement patterns",
+    "title":"Шаблоны замены",
     "tags":[
       "guide",
       "dictionaries",
       "rikaitan"
     ],
-    "body":"If Rikaitan fails to look up words such as 近々 or 屡々, try adding the following replacement pattern. Go to \"Settings\" > \"Translation\" > \"Configure custom text replacement patterns…\", then press \"Add\". Pattern: (.)々 Replacement: $1$1",
-    "url":"setting-up-yomichan.html#replacement-patterns",
-    "parent":"Setting up Rikaitan"
+    "body":"Если Rikaitan не находит такие слова, как 近々 или 屡々, попробуйте добавить следующий шаблон замены (replacement pattern). Откройте «Settings» > «Translation» > «Configure custom text replacement patterns…», затем нажмите «Add». Pattern: (.)々 Replacement: $1$1",
+    "url":"setting-up-yomichan.html#shablony-zameny",
+    "parent":"Настройка Rikaitan"
   },
   {
-    "title":"Recursive lookups",
+    "title":"Рекурсивный поиск",
     "tags":[
       "guide",
       "dictionaries",
       "rikaitan"
     ],
-    "body":"If you're someone who just started using monolingual dictionaries, you may often require looking up words inside definitions. Recursive lookups. To enable this feature, go to \"Settings\" > \"Popup\". Change the following settings: Allow scanning popup content - on. Maximum number of child popups - any high number. When using monolingual dictionaries, you want to be able to look up any words you don't know within definitons. Allow scanning popup source terms - on. Settings.",
-    "url":"setting-up-yomichan.html#recursive-lookups",
-    "parent":"Setting up Rikaitan"
+    "body":"Если вы только начали пользоваться моноязычными словарями, вам, вероятно, часто приходится искать значения слов из самих определений. Рекурсивный поиск (recursive lookups). Чтобы включить эту функцию, откройте «Settings» > «Popup». Измените следующие настройки: «Allow scanning popup content»: включите. «Maximum number of child popups»: укажите любое большое число. Когда вы пользуетесь моноязычными словарями, важно иметь возможность искать любые незнакомые слова внутри определений. «Allow scanning popup source terms»: включите. Настройки.",
+    "url":"setting-up-yomichan.html#rekursivnyi-poisk",
+    "parent":"Настройка Rikaitan"
   },
   {
-    "title":"Keyboard shortcuts",
+    "title":"Сочетания клавиш",
     "tags":[
       "guide",
       "dictionaries",
       "rikaitan"
     ],
-    "body":"There's one thing about Rikaitan that probably annoys everyone. That's having to scroll down to find the right definition. Before you lose your mind, change some keyboard shortcuts. Go to \"Settings\" > \"Shortcuts\" > \"Configure standard keyboard shortcuts…\". Go to previous entry: K Go to next entry: J These shortcuts let you jump between entries faster. You don't have to scroll anymore, especially if you keep many monolingual dictionaries installed. Shortcuts.",
-    "url":"setting-up-yomichan.html#keyboard-shortcuts",
-    "parent":"Setting up Rikaitan"
+    "body":"В Rikaitan есть одна вещь, которая, пожалуй, раздражает всех. Чтобы найти нужное определение, приходится прокручивать список вниз. Пока это не свело вас с ума, измените пару сочетаний клавиш. Откройте «Settings» > «Shortcuts» > «Configure standard keyboard shortcuts…». Переход к предыдущей статье (Go to previous entry): Shift+K или K. Переход к следующей статье (Go to next entry): Shift+J или J. С этими клавишами вы сможете быстрее переходить от одной словарной статьи к другой. Вам больше не придётся прокручивать список, что особенно удобно, если у вас установлено много моноязычных словарей. Сочетания клавиш.",
+    "url":"setting-up-yomichan.html#sochetaniia-klavish",
+    "parent":"Настройка Rikaitan"
   },
   {
-    "title":"Collapse dictionaries",
+    "title":"Как свернуть словари",
     "tags":[
       "guide",
       "dictionaries",
       "rikaitan"
     ],
-    "body":"Go to \"Appearance\" > \"Configure collapsible dictionaries…\". Here you can hide definitions from some dictionaries. Screenshot. This feature can be useful for going monolingual. After you install monolingual (Jp-Jp) dictionaries, hide JMdict and other bilingual dictionaries to avoid associating Japanese words with their English translations. This is different from simply uninstalling bilingual dictionaries. Often there are words that Jp-Jp dictionaries don't define. Rikaitan won't be able to parse such words if JMdict is not installed.",
-    "url":"setting-up-yomichan.html#collapse-dictionaries",
-    "parent":"Setting up Rikaitan"
+    "body":"Откройте «Appearance» > «Configure collapsible dictionaries…». Здесь можно скрыть определения из отдельных словарей. Снимок экрана. Эта функция может пригодиться при переходе на моноязычные словари (going monolingual). После установки японских толковых словарей (Jp-Jp) скройте JMdict и другие двуязычные словари, чтобы не ассоциировать японские слова с их английскими переводами. Скрыть двуязычные словари и удалить их не одно и то же. Часто встречаются слова, для которых в японских толковых словарях нет определений. Без JMdict Rikaitan не сможет разобрать такие слова.",
+    "url":"setting-up-yomichan.html#kak-svernut-slovari",
+    "parent":"Настройка Rikaitan"
   },
   {
-    "title":"Audio",
+    "title":"Звук",
     "tags":[
       "guide",
       "dictionaries",
       "rikaitan"
     ],
-    "body":"Since the offered pronunciations are not correct, just disable them and rely on other sources of audio. AJT Japanese can add audio files to Anki cards. \"Auto-play search result audio\" - disable. \"Enable audio playback for terms\" - disable.",
-    "url":"setting-up-yomichan.html#audio",
-    "parent":"Setting up Rikaitan"
+    "body":"Поскольку в предлагаемых аудиофайлах слова произносятся неправильно, просто отключите их и используйте другие источники аудио. Добавлять аудиофайлы на карточки Anki умеет AJT Japanese. «Auto-play search result audio»: отключите. «Enable audio playback for terms»: отключите.",
+    "url":"setting-up-yomichan.html#zvuk",
+    "parent":"Настройка Rikaitan"
   },
   {
-    "title":"Miscellaneous",
+    "title":"Прочие настройки",
     "tags":[
       "guide",
       "dictionaries",
       "rikaitan"
     ],
-    "body":"\"General\" > \"Show the welcome guide on browser startup\": disable. \"Scanning\" > \"Scan delay\": 0. You don't want to be slowed down by anything. \"Popup Position & Size\" > \"Scale\": adjust to your preference. \"Text Parsing\" > \"Show space between parsed words\": disable. \"Clipboard\" > \"Enable search page clipboard text monitoring\": enable. Scan delay.",
-    "url":"setting-up-yomichan.html#miscellaneous",
-    "parent":"Setting up Rikaitan"
+    "body":"«General» > «Show the welcome guide on browser startup»: отключите. «Scanning» > «Scan delay»: укажите 0. Лишние задержки вам ни к чему. «Popup Position & Size» > «Scale»: подберите удобный масштаб. «Text Parsing» > «Show space between parsed words»: отключите. «Clipboard» > «Enable search page clipboard text monitoring»: включите. Задержка сканирования.",
+    "url":"setting-up-yomichan.html#prochie-nastroiki",
+    "parent":"Настройка Rikaitan"
   },
   {
-    "title":"Usage",
+    "title":"Как пользоваться Rikaitan",
     "tags":[
       "guide",
       "dictionaries",
       "rikaitan"
     ],
-    "body":"Rikaitan popups appear when you hover over Japanese text while holding down the Shift key. You can try it with this text: 私達はイラク出身です。 Rikaitan popup. Inside the box you can see definitions grouped by dictionary. To hide the window press Esc or click outside the box. If you have KANJIDIC installed, clicking on individual kanji in the expression will bring up additional information about the kanji. Rikaitan Search is a tool that helps analyze text in the system clipboard. It is helpful when reading manga, books, or watching videos in mpv. By clicking on you can hear an approximate pronunciation of the selected word. Unless you're using a custom pronunciation server, don't trust the default audio sources and don't add the pronunciations to Anki for the reasons explained earlier. AJT Japanese for Anki 2.1 solves the problem with pronunciations by letting you add a custom audio source that features pronunciations made by native speakers. The audio files will be downloaded and added to Anki whenever a new cards is created or an existing card is updated. The button allows you to make Anki cards in one click. Assuming you've configured your Note Type, now you can create properly formatted targeted sentence cards while reading.",
-    "url":"setting-up-yomichan.html#usage",
-    "parent":"Setting up Rikaitan"
+    "body":"Чтобы открыть всплывающее окно Rikaitan, наведите указатель мыши на японский текст, удерживая Shift. Попробуйте на этом примере: 私達はイラク出身です。 Всплывающее окно Rikaitan. Во всплывающем окне определения сгруппированы по словарям. Чтобы закрыть окно, нажмите Esc или щёлкните мышью за его пределами. Если у вас установлен словарь кандзи (например, KANJIDIC), нажмите на любой кандзи в выражении, чтобы узнать о нём больше. Rikaitan Search это страница поиска по словарям. Если включить отслеживание буфера обмена (clipboard monitoring), Rikaitan сможет автоматически искать текст, который вы туда копируете. Это удобно, когда вы читаете мангу, книги или смотрите видео в mpv. Чтобы услышать, как примерно произносится слово, включите воспроизведение звука в настройках (Settings), затем нажмите . Rikaitan использует те источники аудио, которые вы настроили. Стандартные онлайн-источники удобны, но произношение в них бывает неточным, особенно для японского языка. Не доверяйте стандартным источникам аудио и не добавляйте аудиофайлы из них в Anki по причинам, о которых я говорил выше. Чтобы получить более точное произношение, настройте собственный источник аудио, в котором слова произносят носители языка. AJT Japanese для Anki решает эту проблему с произношением: дополнение позволяет настроить собственный источник аудио с аудиозаписями, на которых слова произносят носители языка. Аудиофайлы можно автоматически скачивать и добавлять в Anki при создании новой карточки или обновлении существующей. Кнопка добавляет запись (note) в Anki одним щелчком. Rikaitan поддерживает несколько форматов карточек, для каждого можно выбрать тип записи (note type), настроить соответствие полей (field mappings) и задать значок. Когда вы настроите тип записи и колоду, вы сможете создавать правильно оформленные карточки с таргет-словом в предложении (targeted sentence cards) прямо во время чтения.",
+    "url":"setting-up-yomichan.html#kak-polzovatsia-rikaitan",
+    "parent":"Настройка Rikaitan"
   },
   {
     "title":"Rikaitan PDF Viewer",
@@ -7790,9 +7790,9 @@
       "dictionaries",
       "rikaitan"
     ],
-    "body":"Rikaitan PDF Viewer. Read PDF files with Rikaitan text scanning.",
+    "body":"Rikaitan PDF Viewer. Читайте PDF-файлы с поддержкой сканирования текста в Rikaitan.",
     "url":"setting-up-yomichan.html#rikaitan-pdf-viewer",
-    "parent":"Setting up Rikaitan"
+    "parent":"Настройка Rikaitan"
   },
   {
     "title":"Пожертвовать Тацумото",
@@ -9323,34 +9323,34 @@
     "parent":"Discussing various card templates"
   },
   {
-    "title":"Useful Anki add-ons for Japanese",
+    "title":"Полезные дополнения Anki для японского",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"Примечание: Обратите внимание, что эта статья ещё не переведена полностью. Если вы хотите помочь, присоединяйтесь к нашему сообществу и создайте pull request на GitHub. In this article I want to talk about Anki add-ons I recommend using when studying Japanese. Anki add-ons are small Python programs that extend or change functionality of Anki. To install an add-on open Anki, go to \"Tools\" > \"Add-ons\" > \"Get add-ons\" and paste the code of the add-on. To find the code you need to open the corresponding add-on page on AnkiWeb and scroll down to the \"Download\" section.",
+    "body":"В этой статье я расскажу о дополнениях (add-ons) Anki, которые рекомендую использовать при изучении японского. Дополнения Anki это небольшие программы на Python, которые расширяют или меняют возможности Anki. Чтобы установить дополнение, откройте Anki и перейдите в «Инструменты» (Tools) > «Дополнения» (Add-ons) > «Загрузить дополнения...» (Get Add-ons), затем вставьте код дополнения. Чтобы найти код, откройте страницу нужного дополнения на AnkiWeb и прокрутите вниз до раздела «Download».",
     "url":"useful-anki-add-ons-for-japanese.html",
     "date":"2020-12-29"
   },
   {
-    "title":"Install add-ons I use",
+    "title":"Как установить дополнения, которыми пользуюсь я",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"Anki has an option to install many add-ons at once. By following the instructions below you can install the add-ons I use in my everyday studies (not every add-on from this page). Open Anki and go to \"Tools\" > \"Add-ons\" > \"Get Add-ons...\". Paste multiple codes separated by spaces.1995103628 182970692 1021636467 1772763629 1715096333 1344485230 1151815987 1425504015 1255924302 819023663 196231552 Restart Anki.",
-    "url":"useful-anki-add-ons-for-japanese.html#install-add-ons-i-use",
-    "parent":"Useful Anki add-ons for Japanese"
+    "body":"В Anki можно установить сразу несколько дополнений. Следуйте инструкции ниже, чтобы установить дополнения, которыми я пользуюсь каждый день. Данная команда установит не все дополнения, перечисленные на этой странице. Откройте Anki и перейдите в «Инструменты» > «Дополнения» > «Загрузить дополнения...». Вставьте несколько кодов через пробел.1995103628 182970692 1021636467 1772763629 1715096333 1344485230 1151815987 1425504015 1255924302 819023663 196231552 Перезапустите Anki.",
+    "url":"useful-anki-add-ons-for-japanese.html#kak-ustanovit-dopolneniia-kotorymi-polzuius-ia",
+    "parent":"Полезные дополнения Anki для японского"
   },
   {
-    "title":"Add-ons worth trying",
+    "title":"Дополнения, которые стоит попробовать",
     "tags":[
       "anki",
       "guide"
     ],
     "body":"",
-    "url":"useful-anki-add-ons-for-japanese.html#add-ons-worth-trying",
-    "parent":"Useful Anki add-ons for Japanese"
+    "url":"useful-anki-add-ons-for-japanese.html#dopolneniia-kotorye-stoit-poprobovat",
+    "parent":"Полезные дополнения Anki для японского"
   },
   {
     "title":"Japanese",
@@ -9358,9 +9358,9 @@
       "anki",
       "guide"
     ],
-    "body":"Main article: Japanese support for Anki The most important add-on you'll need is AJT Japanese. It's primary feature is generating furigana, which you're going to need every day. This add-on is similar to Japanese support. To configure the add-on, open Anki and select \"AJT\" > \"Japanese Options...\". The add-on can add pitch accent graphs to your cards. Note that Rikaitan has a similar feature, but this add-on can be used when Rikaitan doesn't have pitch graphs for the target word. It also lets you mass-generate pitches for all cards in your sentence bank.",
+    "body":"Основная статья: Поддержка японского языка в Anki Самое важное дополнение, которое вам понадобится, это AJT Japanese. Его главная функция состоит в создании фуриганы (furigana), которая будет нужна вам каждый день. Это дополнение похоже на Japanese support. Чтобы настроить дополнение, откройте Anki и выберите «AJT» > «Japanese Options...». Дополнение умеет добавлять на карточки графики питч-акцента (pitch accent). Учтите, что у Rikaitan есть похожая функция, но это дополнение поможет, когда для нужного слова в Rikaitan нет графиков питч-акцента. С его помощью можно также создать графики питч-акцента сразу для всех карточек в вашем банке предложений (sentence bank).",
     "url":"useful-anki-add-ons-for-japanese.html#japanese",
-    "parent":"Useful Anki add-ons for Japanese"
+    "parent":"Полезные дополнения Anki для японского"
   },
   {
     "title":"Browser Play Button",
@@ -9368,9 +9368,9 @@
       "anki",
       "guide"
     ],
-    "body":"This add-on lets you play audio on your cards right from the Anki Browser window. Additionally, it has a configurable toolbar button and context menu actions.",
+    "body":"Это дополнение позволяет воспроизводить звук с карточек прямо в окне списка карточек Anki (Browser). Кроме того, оно добавляет настраиваемую кнопку на панель инструментов и команды в контекстное меню.",
     "url":"useful-anki-add-ons-for-japanese.html#browser-play-button",
-    "parent":"Useful Anki add-ons for Japanese"
+    "parent":"Полезные дополнения Anki для японского"
   },
   {
     "title":"Flexible Grading",
@@ -9378,9 +9378,9 @@
       "anki",
       "guide"
     ],
-    "body":"Bring keyboard-driven reviewing to Anki 2.1. Use the Vim-keys of the keyboard to grade cards, answer cards from their front side and disable \"Hard\" and \"Easy\" buttons.",
+    "body":"Добавляет в Anki 2.1 оценивание карточек с клавиатуры. Оценивайте карточки горячими клавишами, как в Vim, отвечайте на карточки с лицевой стороны и отключайте кнопки «Трудно» и «Легко».",
     "url":"useful-anki-add-ons-for-japanese.html#flexible-grading",
-    "parent":"Useful Anki add-ons for Japanese"
+    "parent":"Полезные дополнения Anki для японского"
   },
   {
     "title":"Review Heatmap",
@@ -9388,9 +9388,9 @@
       "anki",
       "guide"
     ],
-    "body":"If you look around you see that everybody uses this add-on. It visualizes your learning performance and encourages you to do your reps every day to keep your current streak. Set a goal for yourself - not a single empty square for the next 1000 days, and punish yourself if you won't be able to fulfill it. Maintaining long streaks is very easy.",
+    "body":"Похоже, этим дополнением пользуются многие. Оно наглядно показывает ваш прогресс в учёбе и может мотивировать вас повторять карточки каждый день и не прерывать серию. Поставьте себе цель: ни одной пустой клетки в течение следующих 1000 дней. И решите, как накажете себя, если пропустите день. Поддерживать долгие серии очень легко.",
     "url":"useful-anki-add-ons-for-japanese.html#review-heatmap",
-    "parent":"Useful Anki add-ons for Japanese"
+    "parent":"Полезные дополнения Anki для японского"
   },
   {
     "title":"Speed Focus Mode",
@@ -9398,9 +9398,9 @@
       "anki",
       "guide"
     ],
-    "body":"It is not uncommon for people to spend more time than necessary on their reviews. It is likely that they get stuck on some material for too long, their reading speed is slow, or they start mind-wandering in the process. With this add-on it is possible to stay focused and do your reviews quickly. The add-on takes a few days to adjust to, but after that you get used to reading your sentences faster. I don't recommend this add-on to beginners though. If you've just started mining sentences, you are lucky to read them at all, let alone doing it fast. At the intermediate stage the add-on is certainly useful, and becomes unnecessary once you're advanced. Screenshot. As the answers get automatically revealed, you can't spend too much time on a card unless you want to re-read the target word's definition. This also encourages you to add shorter sentences to your deck, which is a good practice.",
+    "body":"Люди нередко тратят на повторения больше времени, чем нужно. Они могут слишком долго застревать на каком-то материале, медленно читать или терять концентрацию. Это дополнение помогает сохранять сосредоточенность и быстрее проходить повторения. К дополнению понадобится привыкнуть несколько дней, но потом вы научитесь быстрее читать предложения. Однако новичкам я его не рекомендую. Если вы только начали майнить предложения (sentence mining), то, что вы вообще можете их прочитать, уже достижение, не говоря уже о том, чтобы читать быстро. На среднем уровне владения языком дополнение полезно, а на продвинутом оно становится ненужным. Снимок экрана. Поскольку ответы раскрываются автоматически, вы не сможете слишком долго задерживаться на карточке, если только не захотите ещё раз перечитать определение целевого слова. Ещё это побуждает добавлять в колоду более короткие предложения, и это хорошая привычка.",
     "url":"useful-anki-add-ons-for-japanese.html#speed-focus-mode",
-    "parent":"Useful Anki add-ons for Japanese"
+    "parent":"Полезные дополнения Anki для японского"
   },
   {
     "title":"Reset Card Scheduling",
@@ -9408,9 +9408,9 @@
       "anki",
       "guide"
     ],
-    "body":"This add-on turns selected cards back into new cards and erases any recorded lapse and repetition counts. It is very handy for dealing with leeches because you can reset a card and then change its contents to make sure that you won't forget it anymore, and then learn it again. Screenshot.",
+    "body":"Это дополнение снова делает выбранные карточки новыми и стирает все записи о забываниях и повторениях. Оно очень удобно для работы с приставучими карточками (leeches): можно сбросить карточку, затем изменить её содержимое, чтобы больше её не забывать, и снова выучить. Снимок экрана.",
     "url":"useful-anki-add-ons-for-japanese.html#reset-card-scheduling",
-    "parent":"Useful Anki add-ons for Japanese"
+    "parent":"Полезные дополнения Anki для японского"
   },
   {
     "title":"Mortician",
@@ -9418,19 +9418,19 @@
       "anki",
       "guide"
     ],
-    "body":"Postpone difficult cards to the next day. Still can't remember a card after several Agains? Unfortunately, some knowledge just won't stick, and it happens randomly. Mortician will automatically bury cards that you've failed too many times in a given period of time. Usually the next day you find that the cards have become easy. That's how weird our brains are.",
+    "body":"Откладывает сложные карточки на следующий день. Всё ещё не удаётся вспомнить карточку после нескольких «Снова»? К сожалению, некоторые знания просто не запоминаются, и это случается случайно. Mortician автоматически откладывает (bury) карточки, которые вы провалили слишком много раз за определённый промежуток времени. Обычно на следующий день такие карточки кажутся лёгкими. Вот так странно работает наш мозг.",
     "url":"useful-anki-add-ons-for-japanese.html#mortician",
-    "parent":"Useful Anki add-ons for Japanese"
+    "parent":"Полезные дополнения Anki для японского"
   },
   {
-    "title":"Quick Colour changing",
+    "title":"Quick Color changing",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"mattvsjapan suggests marking the pitch with this add-on. You can select a word, press a keyboard shortcut, and the word will change its color to a value you defined in Settings. You can set multiple shortcuts, one for each color you need.",
-    "url":"useful-anki-add-ons-for-japanese.html#quick-colour-changing",
-    "parent":"Useful Anki add-ons for Japanese"
+    "body":"Выделите слово, нажмите сочетание клавиш, и цвет слова изменится на тот, который вы выбрали в настройках (Settings). Для каждого нужного цвета можно назначить своё сочетание клавиш. С помощью этого дополнения удобно также отмечать цветом питч-акцент слова (pitch accent).",
+    "url":"useful-anki-add-ons-for-japanese.html#quick-color-changing",
+    "parent":"Полезные дополнения Anki для японского"
   },
   {
     "title":"Kanji Grid",
@@ -9438,9 +9438,9 @@
       "anki",
       "guide"
     ],
-    "body":"Tells you exactly which kanji from a given deck you have learned and how many kanji you know overall. To use the add-on, Press \"AJT\" > \"Analyze known kanji...\". You can group the kanji by Kentei level, JLPT level, or school grade. Comes with the ability to limit results to the required field name and has a nice interface that shows kanji in a colored grid.",
+    "body":"Показывает, какие именно кандзи из данной колоды вы выучили и сколько кандзи знаете всего. Чтобы воспользоваться дополнением, нажмите «AJT» > «Analyze known kanji...». Кандзи можно сгруппировать по уровню Kentei, JLPT или по школьному классу. Можно ограничить результаты определённым полем, а удобный интерфейс показывает кандзи в цветной сетке.",
     "url":"useful-anki-add-ons-for-japanese.html#kanji-grid",
-    "parent":"Useful Anki add-ons for Japanese"
+    "parent":"Полезные дополнения Anki для японского"
   },
   {
     "title":"Cross Profile Search and Import",
@@ -9448,9 +9448,9 @@
       "anki",
       "guide"
     ],
-    "body":"Main article: Cross Profile Search And Import With this add-on you can keep your subs2srs bank in a different profile and copy cards to your main profile on demand. It lets you keep your main profile clean and not overload AnkiWeb servers with hundreds of megabytes of media files. You can select decks to import from and search cards containing certain words.",
+    "body":"Основная статья: Поиск и импорт из других профилей С этим дополнением вы можете хранить банк предложений (sentence bank), созданный с помощью subs2srs или аналогичных инструментов, в отдельном профиле и копировать карточки в основной профиль по мере необходимости. Так вы не загромождаете основной профиль и не занимаете сотни мегабайт в хранилище AnkiWeb медиафайлами. Можно выбирать, из каких колод импортировать карточки, и искать карточки с определёнными словами.",
     "url":"useful-anki-add-ons-for-japanese.html#cross-profile-search-and-import",
-    "parent":"Useful Anki add-ons for Japanese"
+    "parent":"Полезные дополнения Anki для японского"
   },
   {
     "title":"Advanced Browser",
@@ -9458,9 +9458,9 @@
       "anki",
       "guide"
     ],
-    "body":"An add-on that lets you sort your cards by a myriad of additional parameters and fields. Very useful when you want to sort a subs2srs deck based on its audio timestamps or if you want to sort a premade deck using a frequency list without the need to export it as a tsv file.",
+    "body":"Это дополнение позволяет сортировать карточки по множеству дополнительных параметров и полей. Оно особенно полезно, если вы хотите отсортировать колоду subs2srs по времени начала аудиофрагментов (timestamps), указанному в записях (notes), или отсортировать готовую колоду по частотному списку (frequency list), не экспортируя её в файл TSV.",
     "url":"useful-anki-add-ons-for-japanese.html#advanced-browser",
-    "parent":"Useful Anki add-ons for Japanese"
+    "parent":"Полезные дополнения Anki для японского"
   },
   {
     "title":"ResetEase",
@@ -9468,9 +9468,9 @@
       "anki",
       "guide"
     ],
-    "body":"It is believed that the Ease factor can be harmful when memorizing items with similar intrinsic difficulties, such as sentence cards. After a card gets graded \"Again\" too many times, its Ease factor becomes smaller and prevents the card's interval from growing at a normal rate. ResetEase lets you control Ease of cards in your collection. Run this add-on once to set Ease of your cards to 131% and change Interval Modifier and Starting Ease of your decks accordingly. This is in my opinion the best way to solve the Ease Hell problem once and for all because in Anki any given card can't have Ease lower than 130%. After applying the settings you can uninstall the add-on. The Ease Factor Problem Guide to Anki Intervals and Learning Steps Settings.",
+    "body":"Считается, что множитель лёгкости (Ease factor) может вредить при запоминании элементов сходной изначальной сложности, например карточек с предложениями. Когда карточку слишком много раз оценивают на «Снова», её множитель лёгкости уменьшается и не даёт интервалу расти с нормальной скоростью. ResetEase позволяет управлять множителем лёгкости карточек в вашей коллекции. Запустите дополнение один раз, чтобы установить множитель лёгкости карточек на 131% и соответствующим образом изменить модификатор интервала и начальную лёгкость в колодах. По-моему, это лучший способ раз и навсегда решить проблему ада лёгкости (ease hell), ведь в Anki множитель лёгкости карточки не может быть ниже 130%. После применения настроек дополнение можно удалить. Ease hell Проблема множителя лёгкости Руководство по интервалам и шагам изучения в Anki Настройки.",
     "url":"useful-anki-add-ons-for-japanese.html#resetease",
-    "parent":"Useful Anki add-ons for Japanese"
+    "parent":"Полезные дополнения Anki для японского"
   },
   {
     "title":"Learn now & Grade now",
@@ -9478,9 +9478,9 @@
       "anki",
       "guide"
     ],
-    "body":"This add-on adds new buttons to the card browser. The Learn now button immediately puts selected new cards in the learning queue. The Grade now button lets you grade selected cards without opening Reviewer. Easier than faffing about in the menus to do the same thing in 10 clicks. — Review on AnkiWeb Context menu. Learn Now moves selected new cards to the learning queue. The cards will be shown to you next time you go to the review screen. You can use this feature if you have a big collection of cards, and you find a card that you want to learn right away without manually repositioning it. Grade Now answers selected cards right from the Browser window. For example, imagine that you learn a new Japanese word. Then one day when reading a book in Japanese you see the word but can't recall it. In this case it would be rational to open Anki and fail the corresponding card. The card will be put in the relearning queue.",
+    "body":"Это дополнение добавляет новые кнопки в обозреватель карточек Anki (Browser). Кнопка Learn now сразу помещает выбранные новые карточки в очередь изучения. Кнопка Grade now позволяет оценить выбранные карточки, не открывая режим повторения (Reviewer). Так проще, чем возиться с меню и делать то же самое в 10 кликов. — Отзыв на AnkiWeb Контекстное меню. Learn Now переносит выбранные новые карточки в очередь изучения. Они появятся, когда вы в следующий раз откроете экран повторения. Эта функция пригодится, если у вас большая коллекция карточек и вы нашли карточку, которую хотите выучить прямо сейчас, не меняя её позицию вручную. Grade Now оценивает выбранные карточки прямо в окне обозревателя. Например, вы учите новое японское слово. Однажды, читая книгу на японском, вы встречаете это слово, но не можете его вспомнить. В этом случае логично открыть Anki и провалить соответствующую карточку. Карточка попадёт в очередь переучиваемых карточек (relearning queue).",
     "url":"useful-anki-add-ons-for-japanese.html#learn-now-and-grade-now",
-    "parent":"Useful Anki add-ons for Japanese"
+    "parent":"Полезные дополнения Anki для японского"
   },
   {
     "title":"Add Hyperlink",
@@ -9488,9 +9488,9 @@
       "anki",
       "guide"
     ],
-    "body":"As you know from the rule 18 of formulating knowledge: It is highly recommended that you include sources from which you have gathered your knowledge. The add-on makes it simple to insert hyperlinks to provide sources on your cards.",
+    "body":"Как известно из правила 18 о формулировке знаний: Настоятельно рекомендуется указывать источники, из которых вы получили знания. Дополнение позволяет легко вставлять гиперссылки, чтобы указывать источники на карточках.",
     "url":"useful-anki-add-ons-for-japanese.html#add-hyperlink",
-    "parent":"Useful Anki add-ons for Japanese"
+    "parent":"Полезные дополнения Anki для японского"
   },
   {
     "title":"Edit Field During Review",
@@ -9498,9 +9498,9 @@
       "anki",
       "guide"
     ],
-    "body":"An Anki add-on that makes it quicker and easier to edit cards while reviewing. You can edit cards while reviewing without having to open up a separate editor window. Simply click the field you want to edit and make changes directly on the card.",
+    "body":"Дополнение Anki, которое упрощает и ускоряет редактирование карточек во время повторения. Можно редактировать карточки, не открывая отдельного окна редактора. Просто нажмите на нужное поле и внесите изменения прямо на карточке.",
     "url":"useful-anki-add-ons-for-japanese.html#edit-field-during-review",
-    "parent":"Useful Anki add-ons for Japanese"
+    "parent":"Полезные дополнения Anki для японского"
   },
   {
     "title":"Media Converter",
@@ -9508,9 +9508,9 @@
       "anki",
       "guide"
     ],
-    "body":"Convert images to WebP on-the-fly when you make Anki cards. As you're going to use Anki for years, expect your collection to slowly grow in size. It's nice to keep your media files small out of respect for people who run AnkiWeb servers as well as to make syncing faster. Paste Images As WebP helps to compress images on-the-fly when you make Anki cards. As the name says, it does that by converting images to WebP format which is famous for excellent compression. The add-on comes with a number of settings, namely you can define the desired resolution and quality. A video demo is available on YouTube. Settings.",
+    "body":"Преобразует изображения в WebP на лету при создании карточек Anki. За годы работы с Anki ваша коллекция будет постепенно расти. Стоит следить за тем, чтобы медиафайлы занимали как можно меньше места: так вы снизите нагрузку на серверы AnkiWeb и ускорите синхронизацию. Media Converter сжимает изображения прямо при создании карточек Anki. Как и следует из названия, дополнение преобразует изображения в формат WebP, который известен высокой степенью сжатия. У дополнения много настроек, в том числе можно задать разрешение и качество изображений. На YouTube можно посмотреть видео с демонстрацией. Настройки.",
     "url":"useful-anki-add-ons-for-japanese.html#media-converter",
-    "parent":"Useful Anki add-ons for Japanese"
+    "parent":"Полезные дополнения Anki для японского"
   },
   {
     "title":"MergeNotes",
@@ -9518,9 +9518,9 @@
       "anki",
       "guide"
     ],
-    "body":"The add-on is designed to fix premade subs2srs decks. Due to the way subs2srs works usually many sentences in the produced decks are split between two and more notes. MergeNotes lets you merge content of selected cards without copy-pasting. Context menu and settings.",
+    "body":"Дополнение предназначено для исправления готовых колод subs2srs. Из-за особенностей работы subs2srs многие предложения в созданных колодах оказываются разделены между двумя и более записями (notes). MergeNotes позволяет объединять содержимое выбранных карточек без копирования и вставки. Контекстное меню и настройки.",
     "url":"useful-anki-add-ons-for-japanese.html#mergenotes",
-    "parent":"Useful Anki add-ons for Japanese"
+    "parent":"Полезные дополнения Anki для японского"
   },
   {
     "title":"Advanced Copy Fields",
@@ -9528,9 +9528,9 @@
       "anki",
       "guide"
     ],
-    "body":"I use this add-on when editing Ankidrone decks. It helps mass-generate/replace/copy data. Repo.",
+    "body":"Я использую это дополнение при редактировании колод Ankidrone. Оно помогает массово создавать, заменять и копировать данные. Репозиторий.",
     "url":"useful-anki-add-ons-for-japanese.html#advanced-copy-fields",
-    "parent":"Useful Anki add-ons for Japanese"
+    "parent":"Полезные дополнения Anki для японского"
   },
   {
     "title":"Ze Frozen Fields",
@@ -9538,9 +9538,9 @@
       "anki",
       "guide"
     ],
-    "body":"When you add many cards at once manually, it lets you keep what's typed in a field. Note: This add-on is no longer needed on newer versions of Anki. You can achieve the same functionality by pressing the 📌 button.",
+    "body":"Когда вы вручную добавляете много карточек сразу, дополнение сохраняет текст, введённый в поле. Примечание: В новых версиях Anki это дополнение больше не нужно. Ту же функцию выполняет кнопка 📌.",
     "url":"useful-anki-add-ons-for-japanese.html#ze-frozen-fields",
-    "parent":"Useful Anki add-ons for Japanese"
+    "parent":"Полезные дополнения Anki для японского"
   },
   {
     "title":"AnkiWebView Inspector",
@@ -9548,9 +9548,9 @@
       "anki",
       "guide"
     ],
-    "body":"This add-on adds a new button named Inspect to the right-click context menu in an Anki's WebView. For example, by clicking it in the Review screen you can see what HTML code Anki adds to your cards. It helps users tweak their Card Templates and developers make new Anki add-ons.",
+    "body":"Это дополнение добавляет в контекстное меню по правому щелчку мыши в WebView Anki новый пункт Inspect. Например, если нажать его на экране повторения, можно увидеть, какой код HTML Anki добавляет к вашим карточкам. Это помогает пользователям настраивать шаблоны карточек (card templates), а разработчикам создавать новые дополнения Anki.",
     "url":"useful-anki-add-ons-for-japanese.html#ankiwebview-inspector",
-    "parent":"Useful Anki add-ons for Japanese"
+    "parent":"Полезные дополнения Anki для японского"
   },
   {
     "title":"Autocopy",
@@ -9558,9 +9558,9 @@
       "anki",
       "guide"
     ],
-    "body":"This simple add-on automatically copies text from a card to the clipboard. It is intended to assist in editing large amounts of cards. For example, when you select a fresh subs2srs (or mpvacious) card in the Anki browser, it will copy the sentence to the clipboard. Then you can analyze the sentence using Rikaitan Search and add dictionary definitions to the card. Autocopy - Settings.",
+    "body":"Это простое дополнение автоматически копирует текст с карточки в буфер обмена. Оно призвано помочь при редактировании большого количества карточек. Например, когда вы выбираете новую карточку из колоды subs2srs или mpvacious в обозревателе Anki, предложение копируется в буфер обмена. Затем можно разобрать предложение с помощью Rikaitan Search и добавить определения из словаря на карточку. Autocopy: настройки.",
     "url":"useful-anki-add-ons-for-japanese.html#autocopy",
-    "parent":"Useful Anki add-ons for Japanese"
+    "parent":"Полезные дополнения Anki для японского"
   },
   {
     "title":"Anki Preview Reloader",
@@ -9568,9 +9568,9 @@
       "anki",
       "guide"
     ],
-    "body":"This add-on helps when editing card templates. It allows you to edit your card templates in Vscodium and automatically reload the preview.",
+    "body":"Это дополнение помогает при редактировании шаблонов карточек. Оно позволяет редактировать шаблоны в VSCodium и автоматически обновлять предпросмотр (preview).",
     "url":"useful-anki-add-ons-for-japanese.html#anki-preview-reloader",
-    "parent":"Useful Anki add-ons for Japanese"
+    "parent":"Полезные дополнения Anki для японского"
   },
   {
     "title":"True Retention",
@@ -9578,19 +9578,19 @@
       "anki",
       "guide"
     ],
-    "body":"Adds more info to the \"Stats\" window. Depending on the value of your True Retention for the past month you can adjust your Interval Modifier. Aim at around 75-90%. If you remember your cards too well it's worth increasing your IM and studying more cards a day or spending more time immersing. This is how True Retention is calculated: tr = passed / (passed + flunked) where passed is a number of review cards that you answered hard, good or easy, and flunked is a number of review cards that you answered again on. Note: on Anki 2.1.35+ you need to hold Shift down when you click \"Stats\" in order to view add-on based stats information. If you open the new Stats window, True Retention will be available without having to install this add-on.",
+    "body":"Дополнение выводит больше данных в окне «Статистика» (Stats). Проверьте показатель True Retention за последний месяц и подберите такое значение параметра «Модификатор интервала» (Interval Modifier, IM), чтобы True Retention составлял примерно от 75 до 90%. Если вы слишком хорошо помните ответы на карточки, возможно, стоит увеличить IM и изучать больше карточек в день или уделять больше времени иммерсии. True Retention рассчитывается так: tr = passed / (passed + flunked) где passed это количество review-карточек, на которые вы ответили hard, good или easy, а flunked это количество review-карточек, на которых вы нажали again. Примечание: в Anki 2.1.35 и новее нужно удерживать Shift, когда нажимаете «Статистика», чтобы увидеть статистику, которую показывает дополнение. Если открыть новое окно статистики, True Retention будет доступен без установки этого дополнения.",
     "url":"useful-anki-add-ons-for-japanese.html#true-retention",
-    "parent":"Useful Anki add-ons for Japanese"
+    "parent":"Полезные дополнения Anki для японского"
   },
   {
-    "title":"Add-ons to avoid",
+    "title":"Дополнения, которых стоит избегать",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"All Anki add-ons by design add some new functionality to the program. But among them are those that just feel like a fifth wheel and don't bring a lot of value for language learners. Nevertheless, they're popular, so I might as well mention them.",
-    "url":"useful-anki-add-ons-for-japanese.html#add-ons-to-avoid",
-    "parent":"Useful Anki add-ons for Japanese"
+    "body":"По замыслу все дополнения Anki добавляют в программу новые функции. Но среди них есть такие, которые выглядят лишними и не приносят большой пользы тем, кто изучает языки. Тем не менее они популярны, поэтому стоит о них упомянуть.",
+    "url":"useful-anki-add-ons-for-japanese.html#dopolneniia-kotorykh-stoit-izbegat",
+    "parent":"Полезные дополнения Anki для японского"
   },
   {
     "title":"Kanji Colorizer",
@@ -9598,9 +9598,9 @@
       "anki",
       "guide"
     ],
-    "body":"If you want to add stroke diagrams to your cards, use the KanjiStrokeOrders font instead. The font can be stored in your collection.media folder and used to display kanji on your writing cards. It comes with the example mining deck or can be downloaded separately from here. Example mpvacious writing card.",
+    "body":"Если вы хотите добавить на карточки схемы порядка написания черт, используйте вместо этого шрифт KanjiStrokeOrders. Шрифт можно положить в папку collection.media и использовать для отображения кандзи на карточках для письма. Он входит в образец колоды для майнинга или его можно отдельно скачать здесь. Пример карточки для письма из mpvacious.",
     "url":"useful-anki-add-ons-for-japanese.html#kanji-colorizer",
-    "parent":"Useful Anki add-ons for Japanese"
+    "parent":"Полезные дополнения Anki для японского"
   },
   {
     "title":"Awesome TTS",
@@ -9608,19 +9608,19 @@
       "anki",
       "guide"
     ],
-    "body":"The plugin adds computer-generated audio to your Anki cards using text-to-speech. Obviously, listening to robotic voice is not ideal when you're learning a language. To acquire phonetics of your target language you need to listen to native speech, you don't want to pick up weird habits from the robot. And due to abundance of voiced native media in Japanese and the ability to mine sentences with mpv scripts there won't be many times when you actually need it.",
+    "body":"Дополнение добавляет на карточки Anki аудио, синтезированное компьютером с помощью преобразования текста в речь (text-to-speech). Очевидно, слушать роботизированный голос не лучшая идея, когда вы учите язык. Чтобы освоить фонетику изучаемого языка, нужно слушать речь носителей, а не перенимать странные привычки у робота. К тому же в японском много озвученных материалов от носителей, а предложения можно майнить с помощью скриптов для mpv, поэтому фактическая потребность в дополнении возникает редко.",
     "url":"useful-anki-add-ons-for-japanese.html#awesome-tts",
-    "parent":"Useful Anki add-ons for Japanese"
+    "parent":"Полезные дополнения Anki для японского"
   },
   {
-    "title":"Add-ons that modify Anki Scheduler",
+    "title":"Дополнения, которые изменяют планировщик Anki",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"Basically everything that modifies the scheduler is completely unreliable and prone to breakage. If an add-on tunes the Ease factor on a card by card basis, you can't predict your retention and will likely be forgetting more cards. If an add-on modifies the Due value, a card may come up for review too early or too late, resulting in more forgetting. I provide some examples below. Straight Reward messes your Anki cards when you rate them \"Good\" or \"Easy\". The idea is that with the add-on your Ease will eventually recover after a lapse. After trying it for a week with default Anki settings I found that it simply doesn't work, and my cards aren't modified in any way. So the only thing I can recommend you is to set your Ease to 131% with ResetEase and keep your Anki setup simple. Load Balancer prevents you from reviewing your cards on the right day, when they should be reviewed. Auto Ease Factor is similar to Straight Reward. It adjusts ease factor on cards automatically after each rep. Terrible idea.",
-    "url":"useful-anki-add-ons-for-japanese.html#add-ons-that-modify-anki-scheduler",
-    "parent":"Useful Anki add-ons for Japanese"
+    "body":"Всё, что изменяет планировщик, по сути совершенно ненадёжно и легко ломается. Если дополнение подстраивает множитель лёгкости (Ease) для каждой карточки отдельно, нельзя предсказать долю правильных ответов, и, скорее всего, вы станете забывать больше карточек. Если дополнение изменяет срок повторения (Due), карточка может появиться на повторении слишком рано или слишком поздно, и вы забудете больше. Ниже я привожу несколько примеров. Straight Reward портит карточки Anki, когда вы нажимаете «Хорошо» (Good) или «Легко» (Easy). По задумке, если вы забыли ответ (lapse), дополнение со временем восстановит множитель лёгкости карточки. Я неделю пользовался дополнением со стандартными настройками Anki и обнаружил, что оно попросту не работало и никак не меняло мои карточки. Поэтому могу посоветовать только одно: установите множитель лёгкости на 131% с помощью ResetEase и не усложняйте настройку Anki. Load Balancer мешает повторять карточки в тот день, на который назначено повторение. Обратите внимание, что в самой Anki есть похожая функция. Она называется «Лёгкие Дни» (Easy Days). Пользоваться ею не стоит. Auto Ease Factor похож на Straight Reward. Он автоматически подстраивает множитель лёгкости карточки после каждого повторения. Это ужасная идея.",
+    "url":"useful-anki-add-ons-for-japanese.html#dopolneniia-kotorye-izmeniaiut-planirovshchik-anki",
+    "parent":"Полезные дополнения Anki для японского"
   },
   {
     "title":"Настройка Anki",

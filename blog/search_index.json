@@ -7537,7 +7537,7 @@
       "dictionaries",
       "rikaitan"
     ],
-    "body":"Rikaitan is a browser extension with a pop-up dictionary that allows you to look up unknown words with the hover of a mouse. On top of that Rikaitan can be set up to create Anki cards from the words which you look up. The process of picking sentences from your immersion and making Anki cards is called sentence-mining or sentence-picking. Each mined sentence has to contain one unknown piece of information, which is referred to as target word. You don't necessarily have to pick an entire sentence, but if you're a TSC user it is not necessary to keep mined items short. When you're out in the wild picking sentences, select the ones that are interesting to you. Your goal is not to mine every word.",
+    "body":"Rikaitan is a browser extension with a pop-up dictionary that lets you look up unknown words with the hover of a mouse. You can also configure Rikaitan to create Anki cards from the words you look up. The process of picking sentences from your immersion and turning them into Anki cards is called sentence mining or sentence picking. Each sentence you mine should contain one unknown piece of information, which is referred to as target word. You don't have to pick an entire sentence, but if you're a TSC user, you don't need to keep mined items short. When you're out in the wild picking sentences, choose ones that interest you. Your goal is not to mine every word.",
     "url":"setting-up-yomichan.html",
     "date":"2021-04-23"
   },
@@ -7658,7 +7658,7 @@
       "dictionaries",
       "rikaitan"
     ],
-    "body":"To set up Anki integration, go to \"Settings\" > \"Anki\". Make sure \"Enable Anki integration\" is on, Anki is running and AnkiConnect is installed. I advise you to disable the \"Check for card duplicates\" option unless you are sure that you need duplicate checking. Although it's a very useful feature, it is known to significantly affect performance to the point when Rikaitan and Anki freeze and become unusable. Scroll down and click \"Configure Anki card format...\" to select the Note Type for your mining deck. The settings below are for the Japanese sentences Note Type. You can install it by importing this example deck. We have a repository with user-created Note Types. It includes a very convenient system of importing and exporting the Note Types, and everyone is welcome to add their templates by making a pull request. Settings overview Field Value SentKanji {cloze-prefix}<b>{cloze-body}</b>{cloze-suffix} VocabKanji {expression} VocabFurigana {furigana-plain} VocabPitchPattern {pitch-accents} VocabPitchNum {pitch-accent-positions} VocabDef {glossary-brief} Screenshot Anki Cards settings. Commentary The value set for SentKanji lets you automatically make the target word bold. Alternatively, replace it with {sentence} if you don't want it to be highlighted. SentFurigana is left empty. You may have noticed that Rikaitan can add furigana to sentences with the {sentence-furigana} tag. Unfortunately, it uses a html-based ruby format which is hard for the user to edit. I recommend leaving the SentFurigana field blank and using the AJT Japanese add-on to generate furigana. SentEng can be used together with subs2srs and premade decks such as Ankidrone Essentials. MorphManFocus is a field for compatibility with Morphman. SentAudio and Image are to be filled by mpvacious. If you set VocabDef to {clipboard-text} you can manually select which part of the definition you want by pressing Ctrl+C before you make a card. VocabAudio is left empty. I don't recommend assigning {audio} because all default audio sources in Rikaitan often provide samples with incorrect pronunciation and pitch accent. For example, you get はは instead of はば or ぼせい instead of ほせい. It's pretty bad, even harmful for language learning. Furthermore, enabling {audio} significantly slows down card creation because Rikaitan has to access pronunciation servers and download audio every time. Instead you can use audio sources provided by AJT Japanese.",
+    "body":"To set up Anki integration, go to \"Settings\" > \"Anki\". Make sure \"Enable Anki integration\" is on, Anki is running and AnkiConnect is installed. I advise you to disable the \"Check for card duplicates\" option unless you are sure that you need duplicate checking. Although it's a very useful feature, it is known to significantly affect performance to the point when Rikaitan and Anki freeze and become unusable. Scroll down and click \"Configure Anki card format...\" to select the Note Type for your mining deck. The settings below are for the Japanese sentences Note Type. You can install it by importing this example deck. We have a repository with user-created Note Types. It includes a very convenient system of importing and exporting the Note Types, and everyone is welcome to add their templates by making a pull request. Settings overview Field Value SentKanji {cloze-prefix}<b>{cloze-body}</b>{cloze-suffix} VocabKanji {expression} VocabFurigana {furigana-plain} VocabPitchPattern {pitch-accents} VocabPitchNum {pitch-accent-positions} VocabDef {glossary-brief} Screenshot Anki Cards settings. Commentary The value set for SentKanji lets you automatically make the target word bold. Alternatively, replace it with {sentence} if you don't want it to be highlighted. SentFurigana is left empty. You may have noticed that Rikaitan can add furigana to sentences with the {sentence-furigana} tag. Unfortunately, it makes mistakes and uses a ruby format based on HTML, which is difficult to edit. I recommend leaving the SentFurigana field blank and using the AJT Japanese add-on to generate furigana. SentEng can be used together with subs2srs and premade decks such as Ankidrone Essentials. SentAudio and Image are to be filled by mpvacious. If you set VocabDef to {clipboard-text} you can manually select which part of the definition you want by pressing Ctrl+C before you make a card. VocabAudio is left empty. I don't recommend assigning {audio} because all default audio sources in Rikaitan often provide samples with incorrect pronunciation and pitch accent. For example, you get はは instead of はば or ぼせい instead of ほせい. It's pretty bad, even harmful for language learning. Furthermore, enabling {audio} significantly slows down card creation because Rikaitan has to access pronunciation servers and download audio every time. Instead you can use audio sources provided by AJT Japanese.",
     "url":"setting-up-yomichan.html#anki-settings",
     "parent":"Setting up Rikaitan"
   },
@@ -7735,7 +7735,7 @@
       "dictionaries",
       "rikaitan"
     ],
-    "body":"There's one thing about Rikaitan that probably annoys everyone. That's having to scroll down to find the right definition. Before you lose your mind, change some keyboard shortcuts. Go to \"Settings\" > \"Shortcuts\" > \"Configure standard keyboard shortcuts…\". Go to previous entry: K Go to next entry: J These shortcuts let you jump between entries faster. You don't have to scroll anymore, especially if you keep many monolingual dictionaries installed. Shortcuts.",
+    "body":"There's one thing about Rikaitan that probably annoys everyone. That's having to scroll down to find the right definition. Before you lose your mind, change some keyboard shortcuts. Go to \"Settings\" > \"Shortcuts\" > \"Configure standard keyboard shortcuts…\". Go to previous entry: Shift+K or K. Go to next entry: Shift+J or J. These shortcuts let you jump between entries faster. You don't have to scroll anymore, especially if you keep many monolingual dictionaries installed. Shortcuts.",
     "url":"setting-up-yomichan.html#keyboard-shortcuts",
     "parent":"Setting up Rikaitan"
   },
@@ -7779,7 +7779,7 @@
       "dictionaries",
       "rikaitan"
     ],
-    "body":"Rikaitan popups appear when you hover over Japanese text while holding down the Shift key. You can try it with this text: 私達はイラク出身です。 Rikaitan popup. Inside the box you can see definitions grouped by dictionary. To hide the window press Esc or click outside the box. If you have KANJIDIC installed, clicking on individual kanji in the expression will bring up additional information about the kanji. Rikaitan Search is a tool that helps analyze text in the system clipboard. It is helpful when reading manga, books, or watching videos in mpv. By clicking on you can hear an approximate pronunciation of the selected word. Unless you're using a custom pronunciation server, don't trust the default audio sources and don't add the pronunciations to Anki for the reasons explained earlier. AJT Japanese for Anki 2.1 solves the problem with pronunciations by letting you add a custom audio source that features pronunciations made by native speakers. The audio files will be downloaded and added to Anki whenever a new cards is created or an existing card is updated. The button allows you to make Anki cards in one click. Assuming you've configured your Note Type, now you can create properly formatted targeted sentence cards while reading.",
+    "body":"Rikaitan popups appear when you hover over Japanese text while holding down the Shift key. You can try it with this text: 私達はイラク出身です。 Rikaitan popup. Inside the popup, definitions are grouped by dictionary. To close it, press Esc or click outside the popup. If you have a kanji dictionary installed (e.g. KANJIDIC), click an individual kanji in an expression to see more information about it. Rikaitan Search is the search page for looking up text. When clipboard monitoring is enabled, it can automatically search text copied to the clipboard. It is helpful when reading manga, books, or watching videos in mpv. To hear an approximate pronunciation, enable audio playback in Settings, then click . Rikaitan uses your configured audio sources. The default online sources are convenient but may be inaccurate, especially for Japanese. Don't trust the default audio sources or add their pronunciations to Anki, for the reasons explained earlier. For more accurate pronunciations, configure a custom audio source that uses native-speaker recordings. AJT Japanese for Anki solves this pronunciation problem by letting you configure a custom audio source with pronunciations recorded by native speakers. Audio files can be downloaded automatically and added to Anki when you create a new card or update an existing one. The button adds an Anki note in one click. Rikaitan supports multiple card formats, each with its own note type, field mappings, and icon. Once you configure your note type and deck, you can create properly formatted targeted sentence cards while reading.",
     "url":"setting-up-yomichan.html#usage",
     "parent":"Setting up Rikaitan"
   },
@@ -9328,7 +9328,7 @@
       "anki",
       "guide"
     ],
-    "body":"In this article I want to talk about Anki add-ons I recommend using when studying Japanese. Anki add-ons are small Python programs that extend or change functionality of Anki. To install an add-on open Anki, go to \"Tools\" > \"Add-ons\" > \"Get add-ons\" and paste the code of the add-on. To find the code you need to open the corresponding add-on page on AnkiWeb and scroll down to the \"Download\" section.",
+    "body":"In this article, I'll cover the Anki add-ons I recommend for studying Japanese. Anki add-ons are small Python programs that extend or modify Anki's functionality. To install an add-on, open Anki and go to \"Tools\" > \"Add-ons\" > \"Get Add-ons\", then paste in the add-on's code. To find the code, open the add-on's page on AnkiWeb and scroll down to the \"Download\" section.",
     "url":"useful-anki-add-ons-for-japanese.html",
     "date":"2020-12-29"
   },
@@ -9338,7 +9338,7 @@
       "anki",
       "guide"
     ],
-    "body":"Anki has an option to install many add-ons at once. By following the instructions below you can install the add-ons I use in my everyday studies (not every add-on from this page). Open Anki and go to \"Tools\" > \"Add-ons\" > \"Get Add-ons...\". Paste multiple codes separated by spaces.1995103628 182970692 1021636467 1772763629 1715096333 1344485230 1151815987 1425504015 1255924302 819023663 196231552 Restart Anki.",
+    "body":"Anki lets you install multiple add-ons at once. Follow the instructions below to install the add-ons I use in my day-to-day studies. This won't install every add-on listed on this page. Open Anki and go to \"Tools\" > \"Add-ons\" > \"Get Add-ons...\". Paste multiple codes separated by spaces.1995103628 182970692 1021636467 1772763629 1715096333 1344485230 1151815987 1425504015 1255924302 819023663 196231552 Restart Anki.",
     "url":"useful-anki-add-ons-for-japanese.html#install-add-ons-i-use",
     "parent":"Useful Anki add-ons for Japanese"
   },
@@ -9378,7 +9378,7 @@
       "anki",
       "guide"
     ],
-    "body":"Bring keyboard-driven reviewing to Anki 2.1. Use the Vim-keys of the keyboard to grade cards, answer cards from their front side and disable \"Hard\" and \"Easy\" buttons.",
+    "body":"Add keyboard-driven reviewing to Anki 2.1. Use Vim-style keyboard shortcuts to grade cards, answer cards from the front side, and disable the \"Hard\" and \"Easy\" buttons.",
     "url":"useful-anki-add-ons-for-japanese.html#flexible-grading",
     "parent":"Useful Anki add-ons for Japanese"
   },
@@ -9388,7 +9388,7 @@
       "anki",
       "guide"
     ],
-    "body":"If you look around you see that everybody uses this add-on. It visualizes your learning performance and encourages you to do your reps every day to keep your current streak. Set a goal for yourself - not a single empty square for the next 1000 days, and punish yourself if you won't be able to fulfill it. Maintaining long streaks is very easy.",
+    "body":"A lot of people seem to use this add-on. It visualizes your study progress and might encourage you to stay motivated to do your reviews every day and keep your streak going. Set yourself a goal: no empty squares for the next 1,000 days. And decide how you'll punish yourself if you miss one. Maintaining long streaks is very easy.",
     "url":"useful-anki-add-ons-for-japanese.html#review-heatmap",
     "parent":"Useful Anki add-ons for Japanese"
   },
@@ -9398,7 +9398,7 @@
       "anki",
       "guide"
     ],
-    "body":"It is not uncommon for people to spend more time than necessary on their reviews. It is likely that they get stuck on some material for too long, their reading speed is slow, or they start mind-wandering in the process. With this add-on it is possible to stay focused and do your reviews quickly. The add-on takes a few days to adjust to, but after that you get used to reading your sentences faster. I don't recommend this add-on to beginners though. If you've just started mining sentences, you are lucky to read them at all, let alone doing it fast. At the intermediate stage the add-on is certainly useful, and becomes unnecessary once you're advanced. Screenshot. As the answers get automatically revealed, you can't spend too much time on a card unless you want to re-read the target word's definition. This also encourages you to add shorter sentences to your deck, which is a good practice.",
+    "body":"It is not uncommon for people to spend more time than they need to on reviews. They may get stuck on certain material for too long, read slowly, or start to lose focus. This add-on helps you stay focused and get through your reviews faster. It takes a few days to get used to the add-on, but after that, you'll get used to reading sentences faster. I don't recommend it for beginners, though. If you've just started mining sentences, you'll be lucky to read them at all, let alone quickly. The add-on is useful at the intermediate level, but becomes unnecessary once you're advanced. Screenshot. Since the answers are revealed automatically, you can't spend too long on a card unless you want to re-read the target word's definition. This also encourages you to add shorter sentences to your deck, which is good practice.",
     "url":"useful-anki-add-ons-for-japanese.html#speed-focus-mode",
     "parent":"Useful Anki add-ons for Japanese"
   },
@@ -9408,7 +9408,7 @@
       "anki",
       "guide"
     ],
-    "body":"This add-on turns selected cards back into new cards and erases any recorded lapse and repetition counts. It is very handy for dealing with leeches because you can reset a card and then change its contents to make sure that you won't forget it anymore, and then learn it again. Screenshot.",
+    "body":"This add-on turns selected cards back into new cards and erases their recorded lapse and review counts. It's especially useful for dealing with leeches because you can reset a card, update its contents to make it easier to remember, and then learn it again. Screenshot.",
     "url":"useful-anki-add-ons-for-japanese.html#reset-card-scheduling",
     "parent":"Useful Anki add-ons for Japanese"
   },
@@ -9423,13 +9423,13 @@
     "parent":"Useful Anki add-ons for Japanese"
   },
   {
-    "title":"Quick Colour changing",
+    "title":"Quick Color changing",
     "tags":[
       "anki",
       "guide"
     ],
-    "body":"mattvsjapan suggests marking the pitch with this add-on. You can select a word, press a keyboard shortcut, and the word will change its color to a value you defined in Settings. You can set multiple shortcuts, one for each color you need.",
-    "url":"useful-anki-add-ons-for-japanese.html#quick-colour-changing",
+    "body":"Select a word, press a keyboard shortcut, and it changes to a color you've set in Settings. You can set up multiple shortcuts, one for each color you need. This add-on is also useful for marking a word's pitch accent.",
+    "url":"useful-anki-add-ons-for-japanese.html#quick-color-changing",
     "parent":"Useful Anki add-ons for Japanese"
   },
   {
@@ -9448,7 +9448,7 @@
       "anki",
       "guide"
     ],
-    "body":"Main article: Cross Profile Search And Import With this add-on you can keep your subs2srs bank in a different profile and copy cards to your main profile on demand. It lets you keep your main profile clean and not overload AnkiWeb servers with hundreds of megabytes of media files. You can select decks to import from and search cards containing certain words.",
+    "body":"Main article: Cross Profile Search And Import With this add-on, you can keep your sentence bank created with subs2srs or similar tools in a separate profile and copy cards to your main profile whenever you need them. This helps keep your main profile clean and avoids using hundreds of megabytes of AnkiWeb storage for media files. You can choose which decks to import from and search for cards containing specific words.",
     "url":"useful-anki-add-ons-for-japanese.html#cross-profile-search-and-import",
     "parent":"Useful Anki add-ons for Japanese"
   },
@@ -9458,7 +9458,7 @@
       "anki",
       "guide"
     ],
-    "body":"An add-on that lets you sort your cards by a myriad of additional parameters and fields. Very useful when you want to sort a subs2srs deck based on its audio timestamps or if you want to sort a premade deck using a frequency list without the need to export it as a tsv file.",
+    "body":"This add-on lets you sort your cards by many additional parameters and fields. It's especially useful for sorting a subs2srs deck by the audio timestamps in its notes, or for sorting a premade deck with a frequency list without exporting it as a TSV file.",
     "url":"useful-anki-add-ons-for-japanese.html#advanced-browser",
     "parent":"Useful Anki add-ons for Japanese"
   },
@@ -9468,7 +9468,7 @@
       "anki",
       "guide"
     ],
-    "body":"It is believed that the Ease factor can be harmful when memorizing items with similar intrinsic difficulties, such as sentence cards. After a card gets graded \"Again\" too many times, its Ease factor becomes smaller and prevents the card's interval from growing at a normal rate. ResetEase lets you control Ease of cards in your collection. Run this add-on once to set Ease of your cards to 131% and change Interval Modifier and Starting Ease of your decks accordingly. This is in my opinion the best way to solve the Ease Hell problem once and for all because in Anki any given card can't have Ease lower than 130%. After applying the settings you can uninstall the add-on. The Ease Factor Problem Guide to Anki Intervals and Learning Steps Settings.",
+    "body":"It is believed that the Ease factor can be harmful when memorizing items with similar intrinsic difficulties, such as sentence cards. After a card gets graded \"Again\" too many times, its Ease factor becomes smaller and prevents the card's interval from growing at a normal rate. ResetEase lets you control Ease of cards in your collection. Run this add-on once to set Ease of your cards to 131% and change Interval Modifier and Starting Ease of your decks accordingly. This is in my opinion the best way to solve the Ease Hell problem once and for all because in Anki any given card can't have Ease lower than 130%. After applying the settings you can uninstall the add-on. Ease hell The Ease Factor Problem Guide to Anki Intervals and Learning Steps Settings.",
     "url":"useful-anki-add-ons-for-japanese.html#resetease",
     "parent":"Useful Anki add-ons for Japanese"
   },
@@ -9508,7 +9508,7 @@
       "anki",
       "guide"
     ],
-    "body":"Convert images to WebP on-the-fly when you make Anki cards. As you're going to use Anki for years, expect your collection to slowly grow in size. It's nice to keep your media files small out of respect for people who run AnkiWeb servers as well as to make syncing faster. Paste Images As WebP helps to compress images on-the-fly when you make Anki cards. As the name says, it does that by converting images to WebP format which is famous for excellent compression. The add-on comes with a number of settings, namely you can define the desired resolution and quality. A video demo is available on YouTube. Settings.",
+    "body":"Convert images to WebP on-the-fly when you create Anki cards. Since you'll use Anki for years, your collection will gradually grow. It's a good idea to keep your media files small, both to reduce the load on AnkiWeb's servers and to speed up syncing. Media Converter helps compress images as you create Anki cards. As the name suggests, it does this by converting images to WebP format, which is known for its excellent compression. The add-on comes with many settings, including options for setting the resolution and quality. A video demo is available on YouTube. Settings.",
     "url":"useful-anki-add-ons-for-japanese.html#media-converter",
     "parent":"Useful Anki add-ons for Japanese"
   },
@@ -9558,7 +9558,7 @@
       "anki",
       "guide"
     ],
-    "body":"This simple add-on automatically copies text from a card to the clipboard. It is intended to assist in editing large amounts of cards. For example, when you select a fresh subs2srs (or mpvacious) card in the Anki browser, it will copy the sentence to the clipboard. Then you can analyze the sentence using Rikaitan Search and add dictionary definitions to the card. Autocopy - Settings.",
+    "body":"This simple add-on automatically copies text from a card to the clipboard. It's designed to make it easier to edit large batches of cards. For example, when you select a fresh subs2srs (or mpvacious) card in the Anki browser, the add-on copies the sentence to your clipboard. You can then look it up with Rikaitan Search and add dictionary definitions to the card. Autocopy - Settings.",
     "url":"useful-anki-add-ons-for-japanese.html#autocopy",
     "parent":"Useful Anki add-ons for Japanese"
   },
@@ -9578,7 +9578,7 @@
       "anki",
       "guide"
     ],
-    "body":"Adds more info to the \"Stats\" window. Depending on the value of your True Retention for the past month you can adjust your Interval Modifier. Aim at around 75-90%. If you remember your cards too well it's worth increasing your IM and studying more cards a day or spending more time immersing. This is how True Retention is calculated: tr = passed / (passed + flunked) where passed is a number of review cards that you answered hard, good or easy, and flunked is a number of review cards that you answered again on. Note: on Anki 2.1.35+ you need to hold Shift down when you click \"Stats\" in order to view add-on based stats information. If you open the new Stats window, True Retention will be available without having to install this add-on.",
+    "body":"Adds more info to the \"Stats\" window. Check your True Retention over the past month and adjust your Interval Modifier to aim for a True Retention of around 75% to 90%. If you remember your cards too well, consider increasing your IM and studying more cards each day or spending more time immersing. This is how True Retention is calculated: tr = passed / (passed + flunked) where passed is a number of review cards that you answered hard, good or easy, and flunked is a number of review cards that you answered again on. Note: on Anki 2.1.35+ you need to hold Shift down when you click \"Stats\" in order to view add-on based stats information. If you open the new Stats window, True Retention will be available without having to install this add-on.",
     "url":"useful-anki-add-ons-for-japanese.html#true-retention",
     "parent":"Useful Anki add-ons for Japanese"
   },
@@ -9618,7 +9618,7 @@
       "anki",
       "guide"
     ],
-    "body":"Basically everything that modifies the scheduler is completely unreliable and prone to breakage. If an add-on tunes the Ease factor on a card by card basis, you can't predict your retention and will likely be forgetting more cards. If an add-on modifies the Due value, a card may come up for review too early or too late, resulting in more forgetting. I provide some examples below. Straight Reward messes your Anki cards when you rate them \"Good\" or \"Easy\". The idea is that with the add-on your Ease will eventually recover after a lapse. After trying it for a week with default Anki settings I found that it simply doesn't work, and my cards aren't modified in any way. So the only thing I can recommend you is to set your Ease to 131% with ResetEase and keep your Anki setup simple. Load Balancer prevents you from reviewing your cards on the right day, when they should be reviewed. Auto Ease Factor is similar to Straight Reward. It adjusts ease factor on cards automatically after each rep. Terrible idea.",
+    "body":"Basically everything that modifies the scheduler is completely unreliable and prone to breakage. If an add-on tunes the Ease factor on a card by card basis, you can't predict your retention and will likely be forgetting more cards. If an add-on modifies the Due value, a card may come up for review too early or too late, resulting in more forgetting. I provide some examples below. Straight Reward messes your Anki cards when you rate them \"Good\" or \"Easy\". The idea is that the add-on will eventually restore your Ease after a lapse. After trying it for a week with Anki's default settings, I found that it simply didn't work, and it didn't modify my cards at all. So the only thing I can recommend is setting your Ease to 131% with ResetEase and keeping your Anki setup simple. Load Balancer keeps you from reviewing your cards on the day they're due. Note that vanilla Anki includes a similar feature. It's called \"Easy days.\" You should avoid using it. Auto Ease Factor is similar to Straight Reward. It automatically adjusts a card's ease factor after each review. It's a terrible idea.",
     "url":"useful-anki-add-ons-for-japanese.html#add-ons-that-modify-anki-scheduler",
     "parent":"Useful Anki add-ons for Japanese"
   },
