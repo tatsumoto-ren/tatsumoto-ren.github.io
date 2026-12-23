@@ -1,197 +1,191 @@
 ---
-title: "Setting up Rikaitan"
+title: "Настройка Rikaitan"
 date: 1619220247
 tags: ["guide", "dictionaries", "rikaitan"]
 position: [33, 0, 0]
-updated: "08 December 2026"
+updated: "23 December 2026"
 ---
 
-<div class="translation-note">
-
-**Примечание:** Обратите внимание, что эта статья ещё не переведена полностью.
-Если вы хотите помочь, [присоединяйтесь к нашему сообществу](join-our-community.html)
-и [создайте pull request на GitHub](https://github.com/tatsumoto-ren/tatsumoto-ren.github.io).
-
-</div>
-
 [Rikaitan](https://rikaitan.github.io/)
-is a browser extension with a pop-up dictionary
-that allows you to look up unknown words with the hover of a mouse.
-On top of that Rikaitan can be set up to create Anki cards from the words which you look up.
+это расширение для браузера со всплывающим словарём (pop-up dictionary).
+Чтобы узнать значение незнакомого слова, достаточно навести на него указатель мыши.
+Кроме того, Rikaitan можно настроить так, чтобы создавать карточки Anki для слов, которые вы ищете в словаре.
 
-The process of picking sentences from your immersion
-and making Anki cards is called *sentence-mining* or *sentence-picking*.
-Each mined sentence has to contain one unknown piece of information,
-which is referred to as *target word*.
+Когда вы отбираете предложения во время иммерсии (immersion)
+и делаете из них карточки Anki, вы *майните предложения* (sentence-mining, или sentence-picking).
+В каждом таком предложении должен быть один незнакомый элемент,
+который называют *таргет-словом* (target word).
 
-You don't necessarily have to pick an entire sentence,
-but if you're a TSC user it is not necessary to keep mined items short.
-When you're out in the wild picking sentences, select the ones that are interesting to you.
-Your goal is not to mine every word.
+Необязательно брать предложение целиком,
+но если вы используете карточки с таргет-словом в предложении
+(targeted sentence cards, [TSC](discussing-various-card-templates.html#targeted-sentence-cards)),
+то и сокращать его необязательно.
+Когда майните предложения из того, что читаете или смотрите, выбирайте те, которые вам интересны.
+Ваша цель вовсе не в том, чтобы майнить каждое слово.
 
 ****
 
-## Installation
+## Установка
 
-**Note:** [Avoid fake clones of Rikaitan](avoid-fake-clones-of-rikaitan.html).
+**Примечание:** [остерегайтесь подделок под Rikaitan](avoid-fake-clones-of-rikaitan.html).
 
-### Gecko-based
+### Браузеры на базе Gecko
 
-Rikaitan is available for [Firefox](https://wiki.archlinux.org/title/Firefox)-based web browsers.
-We recommend [LibreWolf](https://librewolf.net/) as your everyday web browser.
+Rikaitan доступен для браузеров на базе [Firefox](https://wiki.archlinux.org/title/Firefox).
+Для повседневного использования мы рекомендуем [LibreWolf](https://librewolf.net/).
 
 <p align="center">
-<a class="download_button" href="https://github.com/Ajatt-Tools/rikaitan/releases/latest/download/rikaitan-firefox-selfhosted.xpi">Release version</a>
+<a class="download_button" href="https://github.com/Ajatt-Tools/rikaitan/releases/latest/download/rikaitan-firefox-selfhosted.xpi">Стабильная версия</a>
 </p>
 
 <p align="center">
-<a class="download_button" href="https://github.com/Ajatt-Tools/rikaitan/releases/latest/download/rikaitan-firefox-dev.xpi">Development version</a>
+<a class="download_button" href="https://github.com/Ajatt-Tools/rikaitan/releases/latest/download/rikaitan-firefox-dev.xpi">Версия в разработке</a>
 </p>
 
-#### Caveats
+#### Что стоит учесть
 
-Add-on verification by [Mozilla](https://digdeeper.club/articles/mozilla.xhtml) can take a long time.
-You can still install the extension if you open `about:config`
-and set `xpinstall.signatures.required` to `false`.
+Проверка расширений в [Mozilla](https://digdeeper.club/articles/mozilla.xhtml) может занять много времени.
+Установить расширение можно и до окончания проверки, если открыть `about:config`
+и задать для `xpinstall.signatures.required` значение `false`.
 
 [Mozilla](https://digdeeper.club/articles/mozilla.xhtml)
-is making it difficult to install extensions on Android!
-To install an extension in
-[Firefox for Android](https://f-droid.org/en/packages/org.mozilla.fennec_fdroid/) (Fennec) from a file,
-download and save the extension file to your device.
-In Firefox, open Settings, then About Firefox (Fennec).
-Tap the Firefox logo five times quickly to unlock hidden menu items.
-Return and open Settings again, then choose *Install Extension from File*.
-Browse to and open the saved extension file.
-When prompted, tap Add.
-The extension appears in the Extension list of installed extensions and is ready to use.
+усложняет установку расширений на Android!
+Чтобы установить расширение из файла в
+[Firefox для Android](https://f-droid.org/en/packages/org.mozilla.fennec_fdroid/) (Fennec),
+скачайте файл расширения и сохраните его на устройстве.
+В Firefox откройте «Настройки» (Settings), затем «О Firefox» (About Firefox) или «О Fennec».
+Быстро нажмите на логотип Firefox пять раз, чтобы открыть скрытые пункты меню.
+Вернитесь назад, снова откройте настройки и выберите *Install Extension from File*.
+Найдите и откройте сохранённый файл расширения.
+Когда появится запрос, нажмите «Добавить» (Add).
+Расширение появится в списке установленных расширений, и им можно будет пользоваться.
 
-### Chromium-based
+### Браузеры на базе Chromium
 
-Rikaitan is available for [Chromium](https://wiki.archlinux.org/title/Chromium)-based web browsers.
-We recommend [ungoogled-chromium](https://aur.archlinux.org/packages/ungoogled-chromium) as your everyday web browser.
+Rikaitan доступен для браузеров на базе [Chromium](https://wiki.archlinux.org/title/Chromium).
+Для повседневного использования мы рекомендуем [ungoogled-chromium](https://aur.archlinux.org/packages/ungoogled-chromium).
 
 <p align="center">
 <a class="download_button" href="https://chromewebstore.google.com/detail/rikaitan/pnjdahdadbkhcfamabafkjbjblbgkodk">Chrome Web Store</a>
 </p>
 
-#### GitHub Releases
+#### Выпуски на GitHub
 
-The official [GitHub Releases page](https://github.com/Ajatt-Tools/rikaitan/releases).
+Официальная [страница выпусков на GitHub](https://github.com/Ajatt-Tools/rikaitan/releases).
 
-1. Save latest `zip`.
-   Right click on [this link](https://github.com/Ajatt-Tools/rikaitan/releases/latest/download/rikaitan-chrome.zip),
-   and click "Save Link As..." to save it.
-4. Go to Extension Manager: `chrome://extensions/`, and enable developer mode.
-5. Refresh the page.
-6. Drag and drop the `rikaitan-chrome.zip` file.
+1. Сохраните `zip`-архив с последней версией.
+   Нажмите правой кнопкой мыши на [эту ссылку](https://github.com/Ajatt-Tools/rikaitan/releases/latest/download/rikaitan-chrome.zip)
+   и выберите «Сохранить ссылку как...» (Save Link As...).
+4. Откройте страницу управления расширениями `chrome://extensions/` и включите режим разработчика (developer mode).
+5. Обновите страницу.
+6. Перетащите на неё файл `rikaitan-chrome.zip`.
 
-### AnkiConnect plugin
+### Дополнение AnkiConnect
 
-In order to be able to create Anki cards later you need the
-[AnkiConnect](https://ankiweb.net/shared/info/2055492159) plugin.
-It can be installed by opening Anki and going to
-Tools > Add-ons > Get Add-ons... > Code: `2055492159` > OK.
+Чтобы в дальнейшем создавать карточки Anki, вам понадобится
+дополнение [AnkiConnect](https://ankiweb.net/shared/info/2055492159).
+Для установки откройте Anki и выберите
+«Инструменты» (Tools) > «Дополнения» (Add-ons) > «Загрузить дополнения...» (Get Add-ons...) > «Код» (Code): `2055492159` > OK.
 
-### Mobile devices
+### Мобильные устройства
 
-On [Android](our-immersion-learning-toolset.html#android) devices
-you can install
+На устройствах с [Android](our-immersion-learning-toolset.html#android)
+можно установить
 [Fennec](https://f-droid.org/packages/org.mozilla.fennec_fdroid/)
-and then install Rikaitan from [Firefox add-ons](#gecko-based).
+и затем установить Rikaitan по [инструкции для Firefox](#brauzery-na-baze-gecko).
 
-## Download dictionaries
+## Где скачать словари
 
-Rikaitan needs dictionary files to operate.
-Dictionaries are distributed in `.zip` archives.
-The archives should not be unzipped before installation.
+Для работы Rikaitan нужны файлы словарей.
+Словари распространяются в архивах `.zip`.
+Распаковывать архивы перед установкой не нужно.
 
-You can find dictionary files [here](yomichan-and-epwing-dictionaries.html).
+Файлы словарей можно найти [здесь](rikaitan-dictionaries.html).
 
-## Configuration
+## Настройка
 
-The great thing about Rikaitan is that it is customizable.
-To access the settings page, click the
-![yomichan-settings](https://raw.githubusercontent.com/Ajatt-Tools/rikaitan/main/ext/images/rikaitan-icon.svg)
-button in the browser toolbar and choose "Settings".
-In the bottom left corner enable "Advanced" to access hidden settings mentioned in this guide.
+Rikaitan хорош тем, что его можно настроить под себя.
+Чтобы открыть страницу настроек, нажмите на значок
+![Настройки Rikaitan](https://raw.githubusercontent.com/Ajatt-Tools/rikaitan/dc12cc05c4cfedfab355f8d6516063c417c2eb33/ext/images/rikaitan-icon.svg)
+на панели инструментов браузера и выберите «Settings».
+В левом нижнем углу включите «Advanced», чтобы увидеть скрытые настройки, о которых пойдёт речь ниже.
 
-![screenshot](../blog/img/rikaitan-advanced-toggle.webp)
+![Переключатель расширенных настроек](../blog/img/rikaitan-advanced-toggle.webp)
 
-### Backups
+### Резервные копии
 
-If you are installing the extension on a new device,
-export and import your setting by going to
-"Settings" > "Backup" > "Export/Import settings".
+Если вы устанавливаете расширение на новое устройство,
+экспортируйте настройки на старом устройстве и импортируйте их на новом через меню
+«Settings» > «Backup» > «Export/Import settings».
 
-### Install dictionaries
+### Установка словарей
 
-To install a new dictionary, select "Dictionaries" on the sidebar,
-then click "Configure installed and enabled dictionaries…".
-The "Import" button in the bottom lets you choose a dictionary file.
+Чтобы установить новый словарь, выберите «Dictionaries» на боковой панели,
+затем нажмите «Configure installed and enabled dictionaries…».
+Кнопка «Import» внизу окна позволяет выбрать файл словаря.
 
-For the first month or two after finishing
-[kanji](jp1k-anki-deck.html)
-and
-[basic vocabulary](basic-vocabulary.html)
-you're going to need only the English JMdict and optionally the English KANJIDIC.
-The first one is a very popular Japanese to English dictionary
-which you can find on [jisho.org](https://jisho.org/),
-the second one lets you see information about individual kanji.
-Apart from regular dictionaries for looking up vocabulary,
-there are grammar dictionaries and frequency lists.
-They are not must have, but consider exploring them too.
+Первый месяц или два после того, как вы освоите
+[кандзи](jp1k-anki-deck.html)
+и
+[базовую лексику](basic-vocabulary.html),
+вам понадобится только английская версия JMdict и, по желанию, английская версия KANJIDIC.
+Первый из них это очень популярный японско-английский словарь,
+который можно найти на [jisho.org](https://jisho.org/).
+Во втором можно посмотреть сведения об отдельных кандзи.
+Помимо обычных словарей, в которых вы ищете слова,
+есть ещё словари грамматики и частотные списки (frequency lists).
+Они необязательны, но с ними тоже стоит познакомиться.
 
-After you begin transitioning to Japanese-Japanese dictionaries, install them as well.
-My favorite ones are `大辞林`, `明鏡` and `新明解`.
+Когда начнёте переходить на японские толковые словари, установите и их.
+Мои любимые словари: `大辞林`, `明鏡` и `新明解`.
 
-### Pitch accents
+### Питч-акцент
 
-[Pitch accent](japanese-pitch-accents.html)
-is taken very seriously among Japanese learners.
-If you don't know pitch accent of a word,
-you don't know how it's pronounced.
+К [питч-акценту](japanese-pitch-accents.html) (pitch accent)
+люди, изучающие японский, относятся очень серьёзно.
+Если вы не знаете питч-акцента слова,
+вы не знаете, как оно произносится.
 
-To view pitch accent information in Rikaitan popups,
-you need to install **Kanjium dictionary**.
-You can find it in the archive with all the other dictionaries you downloaded earlier.
+Чтобы во всплывающих окнах Rikaitan отображались сведения о питч-акценте,
+установите **словарь Kanjium**.
+Он есть в архиве с остальными словарями, который вы скачали ранее.
 
-To configure how pitch accent information is displayed,
-go to "Settings" > "Appearance" > "Pitch accent display styles".
-Enable "Downstep notation" and "Downstep position".
-I don't recommend enabling "Graph"
-because it doesn't show connections between moraes and their corresponding pitches.
+Чтобы настроить отображение питч-акцента,
+откройте «Settings» > «Appearance» > «Pitch accent display styles».
+Включите «Downstep notation» и «Downstep position».
+Я не рекомендую включать «Graph»,
+поскольку на графике не показана связь между каждой морой и соответствующей ей высотой тона.
 
-### Anki settings
+### Настройки Anki
 
-To set up Anki integration,
-go to "Settings" > "Anki".
-Make sure "Enable Anki integration" is on,
-Anki is running and AnkiConnect is installed.
+Чтобы настроить интеграцию с Anki,
+откройте «Settings» > «Anki».
+Убедитесь, что параметр «Enable Anki integration» включён,
+Anki запущена, а AnkiConnect установлен.
 
-I advise you to disable the "Check for card duplicates" option
-unless you are sure that you need duplicate checking.
-Although it's a very useful feature,
-it is known to significantly affect performance
-to the point when Rikaitan and Anki freeze and become unusable.
+Советую отключить «Check for card duplicates»,
+если вы не уверены, что вам нужна проверка на дубликаты карточек.
+Хотя эта функция очень полезна,
+известно, что она может значительно снизить производительность,
+вплоть до того, что Rikaitan и Anki зависают и пользоваться ими становится невозможно.
 
-Scroll down and click "Configure Anki card format..."
-to select the Note Type for your mining deck.
+Прокрутите страницу вниз и нажмите «Configure Anki card format...»,
+чтобы выбрать тип записи (Note Type) для колоды, в которую вы майните предложения (mining deck).
 
-The settings below are for the
+Ниже приведены настройки для типа записи
 [Japanese sentences](https://github.com/Ajatt-Tools/AnkiNoteTypes/tree/main/templates/Japanese%20sentences)
-Note Type.
-You can install it by importing [this example deck](setting-up-anki.html#import-obraztsa-kolody-dlia-maininga).
+из нашей коллекции.
+Чтобы установить этот тип записи, импортируйте [образец колоды](setting-up-anki.html#import-obraztsa-kolody-dlia-maininga).
 
-We have a
-[repository](https://github.com/Ajatt-Tools/AnkiNoteTypes)
-with user-created Note Types.
-It includes a very convenient system of importing and exporting the Note Types,
-and everyone is welcome to add their templates by making a pull request.
+У нас есть
+[репозиторий](https://github.com/Ajatt-Tools/AnkiNoteTypes)
+с типами записей, которые создали сами пользователи.
+В нём есть удобная система импорта и экспорта типов записей,
+и любой желающий может добавить свои шаблоны, отправив pull request.
 
-#### Settings overview
+#### Обзор настроек
 
-| Field                | Value                                             |
+| Поле                 | Значение                                          |
 | -----------          | -----------                                       |
 | `SentKanji`          | `{cloze-prefix}<b>{cloze-body}</b>{cloze-suffix}` |
 | `VocabKanji`         | `{expression}`                                    |
@@ -200,57 +194,55 @@ and everyone is welcome to add their templates by making a pull request.
 | `VocabPitchNum`      | `{pitch-accent-positions}`                        |
 | `VocabDef`           | `{glossary-brief}`                                |
 
-#### Screenshot
+<details>
+<summary>Снимок экрана</summary>
+<p align="center"><img class="shadow" alt="Настройки карточек Anki в Rikaitan" src="../blog/img/yomichan_anki_settings.webp"></p>
+<p align="center"><i>Настройки карточек Anki.</i></p>
+</details>
 
-<p align="center"><img class="shadow" alt="yomichan settings" src="../blog/img/yomichan_anki_settings.webp"></p>
-<p align="center"><i>Anki Cards settings.</i></p>
+#### Пояснения
 
-#### Commentary
-
-* The value set for `SentKanji` lets you automatically make the target word bold.
-  Alternatively, replace it with `{sentence}` if you don't want it to be highlighted.
-* `SentFurigana` is left empty.
-  You may have noticed that Rikaitan can add furigana to sentences
-  with the `{sentence-furigana}` tag.
-  Unfortunately, it uses a html-based `ruby` format which is hard for the user to edit.
-  I recommend leaving the `SentFurigana` field blank
-  and using the [AJT Japanese](anki-japanese-support.html)
-  add-on to generate furigana.
-* `SentEng` can be used together with
+* При таком значении `SentKanji` таргет-слово автоматически выделяется жирным.
+  Если выделение вам не нужно, замените это значение на `{sentence}`.
+* Поле `SentFurigana` оставьте пустым.
+  Возможно, вы заметили, что Rikaitan умеет добавлять фуригану к предложениям
+  с помощью тега `{sentence-furigana}`.
+  К сожалению, для этого используется HTML-разметка `ruby`, которую неудобно редактировать вручную.
+  Рекомендую оставить поле `SentFurigana` пустым
+  и воспользоваться дополнением [AJT Japanese](anki-japanese-support.html)
+  для создания фуриганы.
+* Поле `SentEng` пригодится при работе с
   [subs2srs](our-immersion-learning-toolset.html#subs2srs)
-  and premade decks such as
+  и готовыми колодами, такими как
   [Ankidrone Essentials](ankidrone-essentials.html).
-* `MorphManFocus`
-  is a field for compatibility with
-  [Morphman](https://ankiweb.net/shared/info/900801631).
-* `SentAudio` and `Image` are to be filled by [mpvacious](mining-from-movies-and-tv-shows.html).
-* If you set `VocabDef` to `{clipboard-text}`
-  you can manually select which part of the definition you want
-  by pressing `Ctrl+C` before you make a card.
-* `VocabAudio` is left empty.
-  I don't recommend assigning `{audio}`
-  because all default audio sources in Rikaitan
-  often provide samples with **incorrect pronunciation** and pitch accent.
-  For example, you get `はは` instead of `はば` or `ぼせい` instead of `ほせい`.
-  It's pretty bad, even harmful for language learning.
-  Furthermore, enabling `{audio}` significantly slows down card creation
-  because Rikaitan has to access pronunciation servers and download audio every time.
-  Instead you can use [audio sources](anki-japanese-support.html#audio-files) provided by AJT Japanese.
+* Поля `SentAudio` и `Image` заполняет [mpvacious](mining-from-movies-and-tv-shows.html).
+* Если задать для `VocabDef` значение `{clipboard-text}`,
+  вы сможете сами выделить нужную часть определения
+  и нажать `Ctrl+C` перед созданием карточки.
+* Поле `VocabAudio` оставьте пустым.
+  Я не рекомендую указывать в нём `{audio}`,
+  потому что все стандартные источники аудио в Rikaitan
+  часто выдают аудиофайлы с **неправильным произношением** и неверным питч-акцентом.
+  Например, вместо `はば` вы услышите `はは`, а вместо `ほせい` услышите `ぼせい`.
+  Для изучения языка это плохо и даже вредно.
+  Кроме того, с `{audio}` карточки создаются заметно медленнее,
+  поскольку Rikaitan каждый раз обращается к серверам произношения и скачивает аудиофайл.
+  Вместо этого можно использовать [источники аудио](anki-japanese-support.html#audio-files) из AJT Japanese.
 
 ### Handlebars
 
-Usually the term *handlebars* is used to refer to the formatting of Anki cards created by Rikaitan.
-Handlebars can be configured by going to
-"Settings" > "Anki" > "Configure Anki card templates...".
-Some people may recommend you to modify the handlebars
-but no matter what you do your settings
-are going to be broken on next Rikaitan update anyway, and you can't prevent it.
+Под *Handlebars* обычно подразумевают форматирование карточек Anki, которые создаёт Rikaitan.
+Настройки Handlebars находятся в разделе
+«Settings» > «Anki» > «Configure Anki card templates...».
+Вам могут посоветовать изменить шаблоны Handlebars,
+но что бы вы ни сделали, ваши настройки
+всё равно слетят при следующем обновлении Rikaitan, и предотвратить это нельзя.
 
-Instead, it is advised to modify styling of your Note Type directly in Anki.
-For example, you can remove dictionary bullet points by copying the code below.
-The following snippet was taken from the
+Лучше изменить оформление типа записи прямо в Anki.
+Например, чтобы убрать маркеры списков из словарных статей, скопируйте код ниже.
+Этот фрагмент взят из типа записи
 [Japanese sentences](https://github.com/Ajatt-Tools/AnkiNoteTypes/tree/main/templates/Japanese%20sentences)
-Note Type.
+из нашей коллекции.
 
 ```
 ul, ol {
@@ -261,41 +253,41 @@ ul, ol {
 }
 ```
 
-### Popup size
+### Размер всплывающего окна
 
-The default pop up box size is rather small
-which makes it difficult to work with monolingual dictionaries.
-To increase its size, go to "Settings" > "Position & Size" and set the size to a higher value.
-I use `480x480`.
+По умолчанию всплывающее окно довольно маленькое,
+из-за чего трудно пользоваться моноязычными словарями.
+Чтобы увеличить окно, откройте «Settings» > «Position & Size» и задайте больший размер.
+Я использую `480x480`.
 
-### Styling
+### Оформление
 
-Rikaitan offers rich capabilities for styling thanks to the use of CSS.
-The appearance of the popup window can be changed by going to
-"Settings" > "Appearance" > "Configure custom CSS...".
+Благодаря поддержке CSS в Rikaitan можно многое изменить в оформлении.
+Чтобы настроить внешний вид всплывающего окна, откройте
+«Settings» > «Appearance» > «Configure custom CSS...».
 
-Most people keep their settings rather simple,
-but there are a few important modifications I'd like to mention.
+Большинство пользователей обходится простыми настройками,
+но я хотел бы рассказать о нескольких важных изменениях.
 
-1) **Hide furigana.**
-   When you use the popup window, it shows you all kanji readings right away.
-   This is not desirable because you want to recall the readings yourself before looking them up.
-   The code below makes furigana appear only when you hover over words.
+1) **Скройте фуригану.**
+   Во всплывающем окне сразу видны чтения всех кандзи.
+   Это нежелательно: прежде чем подсматривать чтение, лучше попытаться вспомнить его самостоятельно.
+   С кодом ниже фуригана появится только при наведении указателя мыши на слово.
 
    ```
    ruby rt { visibility: hidden; }
    ruby:hover rt { visibility: visible; }
    ```
-1) **Increase font size.**
-   By default, Rikaitan uses very small font.
-   If you're using monolingual dictionaries, you're going to find the font uncomfortable.
-   To increase its size, the following code can be used.
+1) **Увеличьте размер шрифта.**
+   По умолчанию шрифт в Rikaitan очень мелкий.
+   Если вы пользуетесь моноязычными словарями, читать такой мелкий текст будет неудобно.
+   Чтобы увеличить шрифт, можно использовать следующий код.
 
    ```
    .gloss-content { font-size: 1.5em; }
    ```
 
-   Or, more complex rules with the popups and the search page styled separately.
+   Или более сложный набор правил с отдельными стилями для всплывающих окон и страницы поиска.
 
    ```
    /* popup */
@@ -309,9 +301,9 @@ but there are a few important modifications I'd like to mention.
    }
    ```
 
-   Adjust the size to suit your preference.
-1) **Make tags smaller.**
-   Tags aren't that important, so it makes sense to shrink them a bit to save space.
+   Подберите удобный для вас размер.
+1) **Уменьшите теги.**
+   Теги не так уж важны, поэтому ради экономии места их можно немного уменьшить.
 
    ```
    .tag-label-content { font-size: 12px; }
@@ -323,8 +315,8 @@ but there are a few important modifications I'd like to mention.
        font-weight: 300;
    }
    ```
-1) **Popup page in the Anki-card style.**
-   Makes your popups look similar to your targeted sentence cards.
+1) **Оформите всплывающее окно в стиле карточки Anki.**
+   Тогда всплывающие окна будут похожи на ваши карточки с таргет-словом в предложении.
 
    ```
    .content-body {
@@ -340,172 +332,186 @@ but there are a few important modifications I'd like to mention.
        font-weight: 300;
    }
    ```
-1) **Miscellaneous.**
-   CSS can do almost everything.
+1) **Прочее.**
+   С помощью CSS можно сделать почти всё.
 
-   To find the right class name to apply your styles to,
-   right-click on the part of the popup window that you're interested in and choose "Inspect".
-   You will be presented with the HTML structure of the popup.
-   Classes are defined inside HTML tags.
-   For example, the class name for the tag below is `gloss-content`.
+   Чтобы узнать имя класса, к которому нужно применить стили,
+   щёлкните правой кнопкой мыши по нужной части всплывающего окна и выберите «Inspect».
+   Вы увидите HTML-структуру окна.
+   Классы указаны внутри HTML-тегов.
+   Например, у тега ниже имя класса `gloss-content`.
 
    ```
    <span class="gloss-content" lang="ja">...</span>
    ```
 
-### Profiles
+### Профили
 
-Set up a second profile to make it easier to switch between mining
-[simple word cards](discussing-various-card-templates.html#simple-word-cards)
-and
-[targeted sentence cards](discussing-various-card-templates.html#targeted-sentence-cards).
-Go to "Settings" > "Profile" > "Configure profiles...".
-Under "Conditions" select:
+Настройте второй профиль, чтобы при майнинге было проще переключаться между созданием
+[простых карточек со словами](discussing-various-card-templates.html#simple-word-cards) (simple word cards)
+и
+[карточек с таргет-словом в предложении](discussing-various-card-templates.html#targeted-sentence-cards) (targeted sentence cards).
+Откройте «Settings» > «Profile» > «Configure profiles...».
+В разделе «Conditions» выберите:
 
 ```
 if "Modifier Keys" "Include" "Ctrl"
 ```
 
-<p align="center"><img alt="Profile Conditions" src="../blog/img/yomichan-profile-conditions.webp"></p>
-<p align="center"><i>Profile Conditions.</i></p>
+<p align="center"><img alt="Условия выбора профиля" src="../blog/img/yomichan-profile-conditions.webp"></p>
+<p align="center"><i>Условия выбора профиля.</i></p>
 
-The modifier key can be anything.
-To insert `Ctrl` you sometimes have to press both Ctrl and Shift at the same time,
-which appears to be a bug of Rikaitan.
+В качестве клавиши-модификатора (modifier key) можно выбрать любую клавишу.
+Чтобы указать `Ctrl`, иногда приходится одновременно нажимать Ctrl и Shift.
+Похоже, это ошибка в Rikaitan.
 
-Change which profile is being modified under "Profile" > "Editing profile",
-go back to [Anki settings](#anki-settings) and set up a second Note Type to mine simple word cards.
-An example Note Type can be found
-[here](https://github.com/Ajatt-Tools/AnkiNoteTypes/tree/main/templates/Japanese%20words).
-Now when you press `Shift+Ctrl` while reading,
-Rikaitan is going to use the new profile.
+Выберите другой профиль для редактирования в разделе «Profile» > «Editing profile»,
+вернитесь в [настройки Anki](#nastroiki-anki) и настройте второй тип записи для майнинга простых карточек со словами.
+Образец типа записи можно найти
+[здесь](https://github.com/Ajatt-Tools/AnkiNoteTypes/tree/main/templates/Japanese%20words).
+Теперь при нажатии `Shift+Ctrl` во время чтения
+Rikaitan будет использовать новый профиль.
 
-### Replacement patterns
+### Шаблоны замены
 
-If Rikaitan fails to look up words such as
-`近々` or `屡々`,
-try adding the following replacement pattern.
-Go to "Settings" > "Translation" > "Configure custom text replacement patterns…",
-then press "Add".
+Если Rikaitan не находит такие слова, как
+`近々` или `屡々`,
+попробуйте добавить следующий шаблон замены (replacement pattern).
+Откройте «Settings» > «Translation» > «Configure custom text replacement patterns…»,
+затем нажмите «Add».
 
 * Pattern: `(.)々`
 * Replacement: `$1$1`
 
-### Recursive lookups
+### Рекурсивный поиск
 
-If you're someone who just started using monolingual dictionaries,
-you may often require looking up words inside definitions.
+Если вы только начали пользоваться моноязычными словарями,
+вам, вероятно, часто приходится искать значения слов из самих определений.
 
-<p align="center"><img alt="child popup" src="../blog/img/child-popup.webp"></p>
-<p align="center"><i>Recursive lookups.</i></p>
+<p align="center"><img alt="Вложенное всплывающее окно" src="../blog/img/child-popup.webp"></p>
+<p align="center"><i>Рекурсивный поиск (recursive lookups).</i></p>
 
-To enable this feature, go to "Settings" > "Popup".
-Change the following settings:
-* Allow scanning popup content - on.
-* Maximum number of child popups - any high number.
-  When using [monolingual dictionaries](going-monolingual.html),
-  you want to be able to look up any words you don't know **within** definitons.
-* Allow scanning popup source terms - on.
+Чтобы включить эту функцию, откройте «Settings» > «Popup».
+Измените следующие настройки:
 
-<p align="center"><img class="shadow" alt="child popups settings" src="../blog/img/child-popups-settings.webp"></p>
-<p align="center"><i>Settings.</i></p>
+* «Allow scanning popup content»: включите.
+* «Maximum number of child popups»: укажите любое большое число.
+  Когда вы пользуетесь [моноязычными словарями](going-monolingual.html),
+  важно иметь возможность искать любые незнакомые слова **внутри** определений.
+* «Allow scanning popup source terms»: включите.
 
-### Keyboard shortcuts
+<p align="center"><img class="shadow" alt="Настройки вложенных всплывающих окон" src="../blog/img/child-popups-settings.webp"></p>
+<p align="center"><i>Настройки.</i></p>
 
-There's one thing about Rikaitan that probably annoys everyone.
-That's having to scroll down to find the right definition.
-Before you lose your mind,
-change some keyboard shortcuts.
-Go to "Settings" > "Shortcuts" > "Configure standard keyboard shortcuts…".
+### Сочетания клавиш
 
-* Go to previous entry: `K`
-* Go to next entry: `J`
+В Rikaitan есть одна вещь, которая, пожалуй, раздражает всех.
+Чтобы найти нужное определение, приходится прокручивать список вниз.
+Пока это не свело вас с ума,
+измените пару сочетаний клавиш.
+Откройте «Settings» > «Shortcuts» > «Configure standard keyboard shortcuts…».
 
-These shortcuts let you jump between entries faster.
-You don't have to scroll anymore,
-especially if you keep many monolingual dictionaries installed.
+* Переход к предыдущей статье (Go to previous entry): `Shift`+`K` или `K`.
+* Переход к следующей статье (Go to next entry): `Shift`+`J` или `J`.
 
-<p align="center"><img class="shadow" alt="shortcuts" src="../blog/img/yomichan-shortcuts.webp"></p>
-<p align="center"><i>Shortcuts.</i></p>
+С этими клавишами вы сможете быстрее переходить от одной словарной статьи к другой.
+Вам больше не придётся прокручивать список,
+что особенно удобно, если у вас установлено много моноязычных словарей.
 
-### Collapse dictionaries
+<p align="center"><img class="shadow" alt="Настройка сочетаний клавиш" src="../blog/img/yomichan-shortcuts.webp"></p>
+<p align="center"><i>Сочетания клавиш.</i></p>
 
-Go to "Appearance" > "Configure collapsible dictionaries…".
-Here you can hide definitions from some dictionaries.
+### Как свернуть словари
 
-<p align="center"><img alt="collapse jmdict" src="../blog/img/yomichan-collapse.webp"></p>
-<p align="center"><i>Screenshot.</i></p>
+Откройте «Appearance» > «Configure collapsible dictionaries…».
+Здесь можно скрыть определения из отдельных словарей.
 
-This feature can be useful for going monolingual.
-After you install monolingual (Jp-Jp) dictionaries,
-hide JMdict and other bilingual dictionaries
-to avoid associating Japanese words with their English translations.
+<p align="center"><img alt="Как свернуть JMdict" src="../blog/img/yomichan-collapse.webp"></p>
+<p align="center"><i>Снимок экрана.</i></p>
 
-This is different from simply uninstalling bilingual dictionaries.
-Often there are words that Jp-Jp dictionaries don't define.
-Rikaitan won't be able to parse such words if JMdict is not installed.
+Эта функция может пригодиться при переходе на моноязычные словари (going monolingual).
+После установки японских толковых словарей (Jp-Jp)
+скройте JMdict и другие двуязычные словари,
+чтобы не ассоциировать японские слова с их английскими переводами.
 
-### Audio
+Скрыть двуязычные словари и удалить их не одно и то же.
+Часто встречаются слова, для которых в японских толковых словарях нет определений.
+Без JMdict Rikaitan не сможет разобрать такие слова.
 
-Since the offered pronunciations are not correct,
-just disable them and rely on other sources of audio.
-AJT Japanese can add audio files to Anki cards.
+### Звук
 
-* "Auto-play search result audio" - disable.
-* "Enable audio playback for terms" - disable.
+Поскольку в предлагаемых аудиофайлах слова произносятся неправильно,
+просто отключите их и используйте другие источники аудио.
+Добавлять аудиофайлы на карточки Anki умеет AJT Japanese.
 
-### Miscellaneous
+* «Auto-play search result audio»: отключите.
+* «Enable audio playback for terms»: отключите.
 
-* "General" > "Show the welcome guide on browser startup": disable.
-* "Scanning" > "Scan delay": `0`. You don't want to be slowed down by anything.
-* "Popup Position & Size" > "Scale": adjust to your preference.
-* "Text Parsing" > "Show space between parsed words": disable.
-* "Clipboard" > "Enable search page clipboard text monitoring": enable.
+### Прочие настройки
 
-<p align="center"><img alt="screenshot" class="shadow" src="../blog/img/rikaitan-scan-delay.webp"></p>
-<p align="center"><i>Scan delay.</i></p>
+* «General» > «Show the welcome guide on browser startup»: отключите.
+* «Scanning» > «Scan delay»: укажите `0`. Лишние задержки вам ни к чему.
+* «Popup Position & Size» > «Scale»: подберите удобный масштаб.
+* «Text Parsing» > «Show space between parsed words»: отключите.
+* «Clipboard» > «Enable search page clipboard text monitoring»: включите.
 
-## Usage
+<p align="center"><img alt="Настройка задержки сканирования" class="shadow" src="../blog/img/rikaitan-scan-delay.webp"></p>
+<p align="center"><i>Задержка сканирования.</i></p>
 
-Rikaitan popups appear when you hover over Japanese text while holding down the Shift key.
+## Как пользоваться Rikaitan
 
-You can try it with this text:
+Чтобы открыть всплывающее окно Rikaitan, наведите указатель мыши на японский текст, удерживая Shift.
+
+Попробуйте на этом примере:
 
 ```
 私達はイラク出身です。
 ```
 
-<p align="center"><img class="shadow" alt="yomichan window" src="../blog/img/yomichan_popup.webp"></p>
-<p align="center"><i>Rikaitan popup.</i></p>
+<p align="center"><img class="shadow" alt="Всплывающее окно Rikaitan" src="../blog/img/yomichan_popup.webp"></p>
+<p align="center"><i>Всплывающее окно Rikaitan.</i></p>
 
-Inside the box you can see definitions grouped by dictionary.
-To hide the window press `Esc` or click outside the box.
-If you have KANJIDIC installed, clicking on individual kanji in the expression
-will bring up additional information about the kanji.
+Во всплывающем окне определения сгруппированы по словарям.
+Чтобы закрыть окно, нажмите `Esc` или щёлкните мышью за его пределами.
+Если у вас установлен словарь кандзи
+(например, [KANJIDIC](rikaitan-dictionaries.html#slovari-dlia-nachinaiushchikh)),
+нажмите на любой кандзи в выражении, чтобы узнать о нём больше.
 
 [Rikaitan Search](what-is-yomichan-search.html)
-is a tool that helps analyze text in the system clipboard.
-It is helpful when reading manga, books, or watching videos in `mpv`.
+это страница поиска по словарям.
+Если включить отслеживание буфера обмена (clipboard monitoring),
+Rikaitan сможет автоматически искать текст, который вы туда копируете.
+Это удобно, когда вы читаете мангу, книги или смотрите видео в `mpv`.
 
-By clicking on
-![play-audio](https://raw.githubusercontent.com/Ajatt-Tools/rikaitan/main/ext/images/play-audio.svg)
-you can hear an approximate pronunciation of the selected word.
-Unless you're using a custom pronunciation server, **don't trust** the default audio sources
-and don't add the pronunciations to Anki for the reasons explained earlier.
+Чтобы услышать, как примерно произносится слово,
+включите воспроизведение звука в настройках (Settings), затем нажмите
+![Воспроизвести звук](https://raw.githubusercontent.com/Ajatt-Tools/rikaitan/dc12cc05c4cfedfab355f8d6516063c417c2eb33/ext/images/play-audio.svg).
+Rikaitan использует те источники аудио, которые вы настроили.
+Стандартные онлайн-источники удобны, но произношение в них бывает неточным,
+особенно для японского языка.
+**Не доверяйте** стандартным источникам аудио
+и не добавляйте аудиофайлы из них в Anki по причинам, о которых я говорил выше.
+Чтобы получить более точное произношение,
+настройте собственный источник аудио, в котором слова произносят носители языка.
 
 [AJT Japanese](https://ankiweb.net/shared/info/1344485230)
-for Anki 2.1 solves the problem with pronunciations
-by letting you add a custom audio source
-that features pronunciations made by native speakers.
-The audio files will be downloaded and added to Anki
-whenever a new cards is created or an existing card is updated.
+для Anki
+решает эту проблему с произношением:
+дополнение позволяет настроить собственный источник аудио
+с аудиозаписями, на которых слова произносят носители языка.
+Аудиофайлы можно автоматически скачивать и добавлять в Anki
+при создании новой карточки или обновлении существующей.
 
-The ![plus](https://raw.githubusercontent.com/Ajatt-Tools/rikaitan/main/ext/images/add-term-kanji.svg) button
-allows you to make Anki cards in one click.
-Assuming you've configured your Note Type,
-now you can create properly formatted targeted sentence cards while reading.
+Кнопка ![Добавить запись с выражением](https://raw.githubusercontent.com/Ajatt-Tools/rikaitan/dc12cc05c4cfedfab355f8d6516063c417c2eb33/ext/images/big-circle.svg)
+добавляет запись (note) в Anki одним щелчком.
+Rikaitan поддерживает несколько форматов карточек,
+для каждого можно выбрать тип записи (note type), настроить соответствие полей (field mappings) и задать значок.
+Когда вы настроите [тип записи и колоду](setting-up-yomichan.html#nastroiki-anki),
+вы сможете создавать правильно оформленные
+[карточки с таргет-словом в предложении](discussing-various-card-templates.html#targeted-sentence-cards) (targeted sentence cards)
+прямо во время чтения.
 
 ## Rikaitan PDF Viewer
 
 [Rikaitan PDF Viewer](https://rikaitan.github.io/rikaitan-pdf-viewer/web/).
-Read PDF files with Rikaitan text scanning.
+Читайте PDF-файлы с поддержкой сканирования текста в Rikaitan.
