@@ -35,11 +35,6 @@
         return existing_node.parentNode.insertBefore(new_node, existing_node.nextSibling);
     };
 
-    /** Return whether an anchor points to a different host. */
-    const is_external = anchor => {
-        return anchor.host && anchor.host !== window.location.host;
-    };
-
     /**
      * @param {string} str - Rendered code from the clicked block.
      * @returns {Promise<void>} Rejects even if clipboard access throws before writeText returns a promise.
@@ -315,22 +310,6 @@
         });
     }
 
-    /** Open external links in a new tab except for add-on installers. */
-    function open_all_external_links_in_a_new_tab() {
-        // Walk the anchors directly so a large catalog index needs no temporary link arrays.
-        for (const anchor of document.getElementsByTagName("a")) {
-            if (!is_external(anchor)) {
-                continue;
-            }
-            // LibreWolf can block XPI installs when the link opens a new tab, even for targets set in the HTML.
-            if (anchor.pathname.toLowerCase().endsWith(".xpi")) {
-                anchor.removeAttribute("target");
-            } else {
-                anchor.target = "_blank";
-            }
-        }
-    }
-
     function remove_no_js_elements() {
         document.querySelectorAll(".no-js").forEach(el => el.classList.remove("no-js"));
         document.querySelectorAll(".no-js-msg").forEach(el => el.remove());
@@ -354,7 +333,6 @@
             remove_no_js_elements();
             ThemePicker.init();
             MegaTags.mark_links();
-            open_all_external_links_in_a_new_tab();
             document.querySelectorAll("main pre").forEach(pre => pre.append(create_code_select_button(pre)));
             ReorderTags.init();
             close_sidebar_on_outside_click();
