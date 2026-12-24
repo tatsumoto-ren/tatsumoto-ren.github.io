@@ -61,6 +61,27 @@ function assertSidebarSwitch(page: string, label: string, english: string, russi
 }
 
 describe("generated pages", (): void => {
+    test.each(["blog/setting-up-yomichan.html", "ru/setting-up-yomichan.html"])(
+        "keeps add-on installers in the current tab without JavaScript on %s",
+        (page): void => {
+            const doc = loadGeneratedPage(page).window.document;
+            // LibreWolf can block extension installation when a link opens a new tab.
+            const installers = doc.querySelectorAll('a.download_button[href$=".xpi" i]');
+            expect(installers.length).toBeGreaterThan(0);
+            for (const installer of installers) {
+                expect(installer.hasAttribute("target")).toBe(false);
+                expect(installer.getAttribute("rel")).toBe("noopener noreferrer nofollow");
+            }
+            for (const selector of [
+                'a.download_button[href^="https://chromewebstore.google.com/"]',
+                'a[href="https://github.com/tatsumoto-ren/dotfiles"]',
+            ]) {
+                const link = doc.querySelector(selector);
+                expect(link?.getAttribute("target")).toBe("_blank");
+                expect(link?.getAttribute("rel")).toBe("noopener noreferrer nofollow");
+            }
+        },
+    );
     test.each([
         ["blog/search.html", "Switch language", "search.html", "../ru/search.html"],
         ["ru/learning-kanji.html", "Сменить язык", "../blog/learning-kanji.html", "learning-kanji.html"],
