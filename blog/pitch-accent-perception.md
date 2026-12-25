@@ -257,7 +257,7 @@ You're trying to hear if it sounds like how it's supposed to sound.
 1) 機械
 1) 機会
 1) 物語
- 
+
 ## Odaka
 
 1) 駄目
