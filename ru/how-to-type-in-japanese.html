@@ -184,11 +184,11 @@
 Для этого воспользуйтесь <a href="japanese-locale.html">инструкцией по настройке японской локали</a>.</p>
 <h2 id="platforma-metodov-vvoda"><a class="anchor" href="#platforma-metodov-vvoda" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Платформа методов ввода</h2>
 <p>В этой статье я покажу, как пользоваться
-<a href="https://wiki.archlinux.org/title/Fcitx5" target="_blank" rel="noopener noreferrer nofollow">Fcitx5</a> [ˈfaɪtɪks],
+<a href="https://wiki.archlinux.org/title/Fcitx5" rel="noopener noreferrer nofollow" target="_blank">Fcitx5</a> [ˈfaɪtɪks],
 но есть и другие платформы.</p>
 <details>
 <summary>Другие платформы методов ввода</summary>
-<p><a href="https://wiki.archlinux.org/title/IBus" target="_blank" rel="noopener noreferrer nofollow">IBus</a> предустановлен в средах рабочего стола (desktop environments) на базе GTK, таких как GNOME.
+<p><a href="https://wiki.archlinux.org/title/IBus" rel="noopener noreferrer nofollow" target="_blank">IBus</a> предустановлен в средах рабочего стола (desktop environments) на базе GTK, таких как GNOME.
 Если вы пользуетесь GNOME, скорее всего, вам вообще ничего не придётся настраивать.
 Достаточно открыть настройки и включить японский ввод.
 У меня возникали проблемы с запуском IBus в i3wm, поэтому я его не рекомендую.</p>
@@ -208,8 +208,8 @@
 <li>Если ваш дистрибутив не основан на Arch, найдите соответствующие пакеты в его репозиториях.</li>
 </ul>
 <p>Следующий шаг: включите автозапуск.
-Если вы запускаете X11 (<a href="https://wiki.archlinux.org/title/XLibre" target="_blank" rel="noopener noreferrer nofollow">XLibre</a>) через
-<a href="https://wiki.archlinux.org/title/Xinit" target="_blank" rel="noopener noreferrer nofollow">startx/xinit</a>
+Если вы запускаете X11 (<a href="https://wiki.archlinux.org/title/XLibre" rel="noopener noreferrer nofollow" target="_blank">XLibre</a>) через
+<a href="https://wiki.archlinux.org/title/Xinit" rel="noopener noreferrer nofollow" target="_blank">startx/xinit</a>
 как настоящий Чад (Chad), проще всего добавить в <code>~/.xinitrc</code> следующие строки:</p>
 <div class="pre-wrap"><pre><code>export GTK_IM_MODULE=fcitx
 export QT_IM_MODULE=fcitx
@@ -220,16 +220,16 @@ fcitx5 -dr &amp;
 а не в файлы запуска X11, потому что, в отличие от fcitx4,
 fcitx5 может не запуститься как следует, если запустить его раньше оконного менеджера.</p>
 <p>Обратите внимание: файл
-<a href="https://wiki.archlinux.org/title/Xinit#xinitrc" target="_blank" rel="noopener noreferrer nofollow">xinitrc</a>
+<a href="https://wiki.archlinux.org/title/Xinit#xinitrc" rel="noopener noreferrer nofollow" target="_blank">xinitrc</a>
 может находиться где угодно в зависимости от того, как вы храните свои
-<a href="https://wiki.archlinux.org/title/Dotfiles" target="_blank" rel="noopener noreferrer nofollow">dotfiles</a>.
+<a href="https://wiki.archlinux.org/title/Dotfiles" rel="noopener noreferrer nofollow" target="_blank">dotfiles</a>.
 Если у вас есть
-файл <a href="https://wiki.archlinux.org/title/Xprofile" target="_blank" rel="noopener noreferrer nofollow">xprofile</a>
+файл <a href="https://wiki.archlinux.org/title/Xprofile" rel="noopener noreferrer nofollow" target="_blank">xprofile</a>
 и вы подключаете (source) его при запуске,
 команды можно поместить и туда.
 Неважно, какой файл вы выберете, главное, чтобы оболочка подключала его при запуске.</p>
 <p>Если раньше вы использовали <code>localectl</code>, <code>setxkbmap</code> или файлы конфигурации X для
-<a href="https://wiki.archlinux.org/title/Xorg/Keyboard_configuration#Setting_keyboard_layout" target="_blank" rel="noopener noreferrer nofollow">настройки раскладки клавиатуры</a>,
+<a href="https://wiki.archlinux.org/title/Xorg/Keyboard_configuration#Setting_keyboard_layout" rel="noopener noreferrer nofollow" target="_blank">настройки раскладки клавиатуры</a>,
 измените или удалите эти настройки: сочетания клавиш, заданные в X11, будут мешать работе Fcitx.
 Отключите в X11 те сочетания клавиш, которые собираетесь использовать в Fcitx.
 Например, чтобы отключить файл конфигурации, созданный <code>localectl</code>, выполните команду:</p>
@@ -239,30 +239,30 @@ fcitx5 может не запуститься как следует, если з
 проверьте остальные файлы конфигурации в <code>/etc/X11/</code> и <code>/etc/X11/xorg.conf.d</code>.
 Если в вашем <code>xinitrc</code> есть команды <code>setxkbmap</code>, отредактируйте и их.</p>
 <p><strong>Примечание:</strong> содержимое моего файла <code>xinitrc</code> можно посмотреть
-<a href="https://github.com/tatsumoto-ren/dotfiles/blob/main/.config/x11/xinitrc" target="_blank" rel="noopener noreferrer nofollow">здесь</a>.
-Я запускаю <a href="https://github.com/tatsumoto-ren/dotfiles/blob/main/.config/x11/keyboard_layouts" target="_blank" rel="noopener noreferrer nofollow">этот скрипт</a>
+<a href="https://github.com/tatsumoto-ren/dotfiles/blob/main/.config/x11/xinitrc" rel="noopener noreferrer nofollow" target="_blank">здесь</a>.
+Я запускаю <a href="https://github.com/tatsumoto-ren/dotfiles/blob/main/.config/x11/keyboard_layouts" rel="noopener noreferrer nofollow" target="_blank">этот скрипт</a>
 при входе в систему, чтобы Fcitx запускался автоматически.</p>
 <h2 id="fcitx5-i-kitty"><a class="anchor" href="#fcitx5-i-kitty" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Fcitx5 и Kitty</h2>
-<p>По умолчанию <a href="https://wiki.archlinux.org/title/Kitty" target="_blank" rel="noopener noreferrer nofollow">kitty</a> не работает с Fcitx. Чтобы это исправить, добавьте в <code>xprofile</code> или <code>xinitrc</code> следующую строку.
-<a href="https://github.com/kovidgoyal/kitty/issues/469#issuecomment-778814173" target="_blank" rel="noopener noreferrer nofollow">Источник</a>.</p>
+<p>По умолчанию <a href="https://wiki.archlinux.org/title/Kitty" rel="noopener noreferrer nofollow" target="_blank">kitty</a> не работает с Fcitx. Чтобы это исправить, добавьте в <code>xprofile</code> или <code>xinitrc</code> следующую строку.
+<a href="https://github.com/kovidgoyal/kitty/issues/469#issuecomment-778814173" rel="noopener noreferrer nofollow" target="_blank">Источник</a>.</p>
 <div class="pre-wrap"><pre><code>export GLFW_IM_MODULE=ibus
 </code></pre></div>
 <h2 id="redaktor-metodov-vvoda"><a class="anchor" href="#redaktor-metodov-vvoda" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Редактор методов ввода</h2>
-<p><strong>Примечание:</strong> <a href="https://fcitx-im.org/wiki/Special:MyLanguage/Input_method_engines#Japanese" target="_blank" rel="noopener noreferrer nofollow">список всех методов ввода в вики Fcitx</a>.</p>
+<p><strong>Примечание:</strong> <a href="https://fcitx-im.org/wiki/Special:MyLanguage/Input_method_engines#Japanese" rel="noopener noreferrer nofollow" target="_blank">список всех методов ввода в вики Fcitx</a>.</p>
 <p>Я рекомендую KKC или Mozc.</p>
 <p>У KKC меньше возможностей, чем у Mozc,
 зато им проще пользоваться сразу после установки.</p>
-<p>Установите <a href="https://archlinux.org/packages/?name=fcitx5-kkc" target="_blank" rel="noopener noreferrer nofollow">fcitx5-kkc</a>.</p>
+<p>Установите <a href="https://archlinux.org/packages/?name=fcitx5-kkc" rel="noopener noreferrer nofollow" target="_blank">fcitx5-kkc</a>.</p>
 <div class="pre-wrap"><pre><code>$ sudo pacman -S fcitx5-kkc
 </code></pre></div>
 <p>Хотя Mozc основан на Google Japanese Input, это свободная программа.</p>
-<p>Установите <a href="https://archlinux.org/packages/?name=fcitx5-mozc" target="_blank" rel="noopener noreferrer nofollow">fcitx5-mozc</a>.</p>
+<p>Установите <a href="https://archlinux.org/packages/?name=fcitx5-mozc" rel="noopener noreferrer nofollow" target="_blank">fcitx5-mozc</a>.</p>
 <div class="pre-wrap"><pre><code>$ sudo pacman -S fcitx5-mozc
 </code></pre></div>
 <h2 id="nastroika"><a class="anchor" href="#nastroika" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Настройка</h2>
 <p>Чтобы настроить Fcitx, запустите <code>fcitx5-configtool</code>.
 Его также можно открыть через меню запуска приложений, например через
-<a href="https://wiki.archlinux.org/title/Rofi" target="_blank" rel="noopener noreferrer nofollow">Rofi</a>.</p>
+<a href="https://wiki.archlinux.org/title/Rofi" rel="noopener noreferrer nofollow" target="_blank">Rofi</a>.</p>
 <p>Чтобы добавить методы ввода,
 введите их названия в поле «Search input method».
 Обычно методы ввода не требуют дополнительной настройки.
@@ -333,7 +333,7 @@ fcitx5 может не запуститься как следует, если з
 <p>На Android
 вам понадобится скачать японскую клавиатуру.
 Для этого воспользуйтесь
-каталогом <a href="https://f-droid.org/" target="_blank" rel="noopener noreferrer nofollow">F-Droid</a>.</p>
+каталогом <a href="https://f-droid.org/" rel="noopener noreferrer nofollow" target="_blank">F-Droid</a>.</p>
 <p align="center"><img src="../blog/img/f-droid-mozc.webp" alt="Mozc для Android" style="width: 400px;"></p>
 <p align="center"><i>Mozc для Android.</i></p>
 <p><strong>Примечание:</strong> прочитайте <a href="our-immersion-learning-toolset.html#android">наши рекомендации</a>
@@ -343,26 +343,26 @@ fcitx5 может не запуститься как следует, если з
 из-за которых программы обычно не принимают в F-Droid.</p>
 <p>Приложения для японского ввода:</p>
 <ul>
-<li><a href="https://github.com/urikdev/Urik" target="_blank" rel="noopener noreferrer nofollow">Urik</a>.
+<li><a href="https://github.com/urikdev/Urik" rel="noopener noreferrer nofollow" target="_blank">Urik</a>.
 Клавиатура для Android с упором на конфиденциальность, поддержкой ввода жестами, собственных раскладок и менеджеров паролей.
-<a href="https://f-droid.org/packages/com.urik.keyboard/" target="_blank" rel="noopener noreferrer nofollow">F-Droid</a>.</li>
-<li><a href="https://github.com/KazumaProject/JapaneseKeyboard/" target="_blank" rel="noopener noreferrer nofollow">スミレ 日本語キーボード</a>.
+<a href="https://f-droid.org/packages/com.urik.keyboard/" rel="noopener noreferrer nofollow" target="_blank">F-Droid</a>.</li>
+<li><a href="https://github.com/KazumaProject/JapaneseKeyboard/" rel="noopener noreferrer nofollow" target="_blank">スミレ 日本語キーボード</a>.
 Sumire позволяет быстро и без лишних усилий печатать по-японски и заботится о вашей конфиденциальности.
-<a href="https://f-droid.org/packages/com.kazumaproject.markdownhelperkeyboard.lite.fdroid/" target="_blank" rel="noopener noreferrer nofollow">F-Droid</a>.</li>
-<li><a href="https://f-droid.org/packages/org.fcitx.fcitx5.android/" target="_blank" rel="noopener noreferrer nofollow">Fcitx5</a>.
+<a href="https://f-droid.org/packages/com.kazumaproject.markdownhelperkeyboard.lite.fdroid/" rel="noopener noreferrer nofollow" target="_blank">F-Droid</a>.</li>
+<li><a href="https://f-droid.org/packages/org.fcitx.fcitx5.android/" rel="noopener noreferrer nofollow" target="_blank">Fcitx5</a>.
 Поддерживает японский ввод с помощью
-<a href="https://f-droid.org/packages/org.fcitx.fcitx5.android.plugin.anthy" target="_blank" rel="noopener noreferrer nofollow">дополнение Anthy</a>.</li>
+<a href="https://f-droid.org/packages/org.fcitx.fcitx5.android.plugin.anthy" rel="noopener noreferrer nofollow" target="_blank">дополнение Anthy</a>.</li>
 <li>Gboard.
-Несвободное приложение Google <strong>Gboard</strong> относится к <a href="https://www.gnu.org/proprietary/proprietary.html" target="_blank" rel="noopener noreferrer nofollow">вредоносному ПО</a>.
+Несвободное приложение Google <strong>Gboard</strong> относится к <a href="https://www.gnu.org/proprietary/proprietary.html" rel="noopener noreferrer nofollow" target="_blank">вредоносному ПО</a>.
 Если вы всё же выбрали его,
 <strong>запретите</strong> приложению доступ в интернет, чтобы ограничить сбор телеметрии.
 Установить его можно через
-<a href="https://f-droid.org/en/packages/com.aurora.store/" target="_blank" rel="noopener noreferrer nofollow">Aurora Store</a>.</li>
+<a href="https://f-droid.org/en/packages/com.aurora.store/" rel="noopener noreferrer nofollow" target="_blank">Aurora Store</a>.</li>
 </ul>
 <p>Для других свободных клавиатур тоже есть открытые запросы на добавление японской раскладки:</p>
 <ul>
-<li><a href="https://github.com/Helium314/HeliBoard/issues/639" target="_blank" rel="noopener noreferrer nofollow">Helium</a></li>
-<li><a href="https://github.com/florisboard/florisboard/issues/2290" target="_blank" rel="noopener noreferrer nofollow">FlorisBoard</a></li>
+<li><a href="https://github.com/Helium314/HeliBoard/issues/639" rel="noopener noreferrer nofollow" target="_blank">Helium</a></li>
+<li><a href="https://github.com/florisboard/florisboard/issues/2290" rel="noopener noreferrer nofollow" target="_blank">FlorisBoard</a></li>
 </ul>
 <p>После установки метода ввода
 откройте приложение и следуйте инструкциям по настройке.</p>

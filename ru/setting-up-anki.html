@@ -292,11 +292,11 @@
         <h1 class="title"><a class="ablack" href="setting-up-anki.html">Настройка Anki</a></h1>
         <div class="subtitle">28 декабря 2020 (обновлено 8 декабря 2026) &mdash; Тацумото Рен</div>
         <!-- text begin -->
-        <p><a href="https://wiki.archlinux.org/title/Anki" target="_blank" rel="noopener noreferrer nofollow">Anki</a>
+        <p><a href="https://wiki.archlinux.org/title/Anki" rel="noopener noreferrer nofollow" target="_blank">Anki</a>
 относится к системам
-<a href="https://wikipedia.org/wiki/Spaced_repetition?lang=en" target="_blank" rel="noopener noreferrer nofollow">интервальных повторений</a>
+<a href="https://wikipedia.org/wiki/Spaced_repetition?lang=en" rel="noopener noreferrer nofollow" target="_blank">интервальных повторений</a>
 (spaced repetition system, SRS). В этой программе можно создавать, упорядочивать и повторять
-<a href="https://wikipedia.org/wiki/Flashcard?lang=en" target="_blank" rel="noopener noreferrer nofollow">карточки</a> (flashcards).</p>
+<a href="https://wikipedia.org/wiki/Flashcard?lang=en" rel="noopener noreferrer nofollow" target="_blank">карточки</a> (flashcards).</p>
 <p>Многим Anki помогает за короткое время заранее выучить (front-load)
 базовую лексику изучаемого языка (target language, TL),
 а в дальнейшем запоминать новый материал.</p>
@@ -305,7 +305,7 @@
 можно либо заметно сократить время занятий,
 либо превратить работу с Anki в сущий ад.
 Если вы не понимаете, как устроена программа,
-советую прочитать <a href="https://docs.ankiweb.net/manual/intro" target="_blank" rel="noopener noreferrer nofollow">руководство Anki</a>.
+советую прочитать <a href="https://docs.ankiweb.net/manual/intro" rel="noopener noreferrer nofollow" target="_blank">руководство Anki</a>.
 Но руководство подробное и в нём много технических деталей,
 поэтому большую часть статьи я посвящу самым полезным настройкам Anki,
 чтобы вы могли как можно скорее приступить к делу.</p>
@@ -314,8 +314,8 @@
 <img alt="Логотип Anki" src="../blog/img/anki_logo.webp" float="right">
 <p>Установить Anki можно несколькими способами:</p>
 <ul>
-<li>Через менеджер пакетов (package manager) вашего дистрибутива, например <a href="https://wiki.archlinux.org/title/Pacman" target="_blank" rel="noopener noreferrer nofollow">pacman</a>, apt или dnf.</li>
-<li>Через <a href="https://pipx.pypa.io/stable/" target="_blank" rel="noopener noreferrer nofollow">pipx</a>, утилиту для установки программ на Python.</li>
+<li>Через менеджер пакетов (package manager) вашего дистрибутива, например <a href="https://wiki.archlinux.org/title/Pacman" rel="noopener noreferrer nofollow" target="_blank">pacman</a>, apt или dnf.</li>
+<li>Через <a href="https://pipx.pypa.io/stable/" rel="noopener noreferrer nofollow" target="_blank">pipx</a>, утилиту для установки программ на Python.</li>
 <li>Скачав программу с официального сайта.</li>
 </ul>
 <p>При первом способе все нужные зависимости установятся автоматически,
@@ -325,22 +325,22 @@
 Второй способ позволяет установить последнюю версию,
 но вам придётся самостоятельно проверить, все ли зависимости установлены.
 Третий способ подходит для операционных систем без менеджера пакетов.</p>
-<p>Пожалуйста, не устанавливайте Anki через <a href="https://flatkill.org/" target="_blank" rel="noopener noreferrer nofollow">Flatpak</a>,
+<p>Пожалуйста, не устанавливайте Anki через <a href="https://flatkill.org/" rel="noopener noreferrer nofollow" target="_blank">Flatpak</a>,
 Snap или другие менеджеры пакетов, не являющиеся штатными для дистрибутива.
 Пользователи сообщали о различных проблемах при таком способе установки.</p>
-<p>Если вы используете <a href="https://gist.github.com/probonopd/9feb7c20257af5dd915e3a9f2d1f2277" target="_blank" rel="noopener noreferrer nofollow">Wayland</a>,
-перейдите на X11 (<a href="https://wiki.archlinux.org/title/XLibre" target="_blank" rel="noopener noreferrer nofollow">XLibre</a>),
+<p>Если вы используете <a href="https://gist.github.com/probonopd/9feb7c20257af5dd915e3a9f2d1f2277" rel="noopener noreferrer nofollow" target="_blank">Wayland</a>,
+перейдите на X11 (<a href="https://wiki.archlinux.org/title/XLibre" rel="noopener noreferrer nofollow" target="_blank">XLibre</a>),
 чтобы избежать возможных проблем.</p>
 <h3 id="cherez-menedzher-paketov"><a class="anchor" href="#cherez-menedzher-paketov" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Через менеджер пакетов</h3>
 <ul>
-<li>В <a href="https://wiki.archlinux.org/" target="_blank" rel="noopener noreferrer nofollow">Arch Linux</a> и других дистрибутивах с pacman
-Anki есть в <a href="https://wiki.archlinux.org/title/Anki" target="_blank" rel="noopener noreferrer nofollow">официальных репозиториях</a>.
+<li>В <a href="https://wiki.archlinux.org/" rel="noopener noreferrer nofollow" target="_blank">Arch Linux</a> и других дистрибутивах с pacman
+Anki есть в <a href="https://wiki.archlinux.org/title/Anki" rel="noopener noreferrer nofollow" target="_blank">официальных репозиториях</a>.
 Установите её как обычный пакет командой <code>sudo pacman -S anki</code>.</li>
 <li>Если вы пользуетесь не Arch Linux,
 думаю, Anki найдётся и в репозиториях вашего дистрибутива.
-Найти пакет для вашей ОС можно на <a href="https://pkgs.org/search/?q=Anki" target="_blank" rel="noopener noreferrer nofollow">pkgs.org</a>.
+Найти пакет для вашей ОС можно на <a href="https://pkgs.org/search/?q=Anki" rel="noopener noreferrer nofollow" target="_blank">pkgs.org</a>.
 Примечание: для работы <code>pkgs.org</code> нужно включить JavaScript.</li>
-<li>В <a href="https://ubuntu.com/" target="_blank" rel="noopener noreferrer nofollow">Ubuntu</a> можно установить Anki через <em>App Center</em>.
+<li>В <a href="https://ubuntu.com/" rel="noopener noreferrer nofollow" target="_blank">Ubuntu</a> можно установить Anki через <em>App Center</em>.
 Учтите, что на самом деле он устанавливает Snap-пакет.
 Кроме того, ваша коллекция будет храниться в <code>~/snap/anki-desktop/</code>,
 а не в обычном каталоге <code>~/.local/share/Anki2</code>.</li>
@@ -349,7 +349,7 @@ Anki есть в <a href="https://wiki.archlinux.org/title/Anki" target="_blank"
 Используйте версию, вышедшую полгода назад, или более свежую.</li>
 </ul>
 <h3 id="cherez-pipx"><a class="anchor" href="#cherez-pipx" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Через pipx</h3>
-<p>Последнюю версию можно установить с помощью пакета <a href="https://pypi.org/project/aqt/" target="_blank" rel="noopener noreferrer nofollow">aqt</a>.</p>
+<p>Последнюю версию можно установить с помощью пакета <a href="https://pypi.org/project/aqt/" rel="noopener noreferrer nofollow" target="_blank">aqt</a>.</p>
 <div class="pre-wrap"><pre><code>$ pipx install aqt
 </code></pre></div>
 <details>
@@ -360,30 +360,30 @@ Anki есть в <a href="https://wiki.archlinux.org/title/Anki" target="_blank"
 <a href="how-do-i-add-a-directory-to-the-path.html">PATH</a>.</li>
 <li>Чтобы запустить Anki, наберите <code>anki</code> в терминале и нажмите Enter.
 Однако пользоваться
-<a href="https://wiki.archlinux.org/title/Desktop_entries" target="_blank" rel="noopener noreferrer nofollow">ярлыком в меню приложений</a>
+<a href="https://wiki.archlinux.org/title/Desktop_entries" rel="noopener noreferrer nofollow" target="_blank">ярлыком в меню приложений</a>
 удобнее.
 Скачайте
-<a href="https://github.com/tatsumoto-ren/dotfiles/blob/main/.local/share/applications/anki.desktop" target="_blank" rel="noopener noreferrer nofollow">этот файл</a>
+<a href="https://github.com/tatsumoto-ren/dotfiles/blob/main/.local/share/applications/anki.desktop" rel="noopener noreferrer nofollow" target="_blank">этот файл</a>
 и сохраните его в <code>~/.local/share/applications</code>.</li>
 <li>Если после установки Anki через <code>pipx</code>
-<a href="https://wiki.archlinux.org/title/Fcitx5" target="_blank" rel="noopener noreferrer nofollow">Fcitx</a>
+<a href="https://wiki.archlinux.org/title/Fcitx5" rel="noopener noreferrer nofollow" target="_blank">Fcitx</a>
 не работает,
 добавьте <code>export QT_PLUGIN_PATH=/usr/lib/qt/plugins</code>
 в список <a href="how-do-i-change-an-environment-variable.html">переменных окружения</a>.</li>
-<li>Для воспроизведения звука Anki нужен <a href="https://mpv.io/" target="_blank" rel="noopener noreferrer nofollow">mpv</a>.
+<li>Для воспроизведения звука Anki нужен <a href="https://mpv.io/" rel="noopener noreferrer nofollow" target="_blank">mpv</a>.
 Его нужно установить отдельно через <code>pacman</code> или другой менеджер пакетов.</li>
-<li>Для <a href="https://pypi.org/pypi/aqt/26.9.5/json" target="_blank" rel="noopener noreferrer nofollow">aqt 26.9.5</a> <code>pipx</code> автоматически устанавливает PyQt6 и PyQt6-WebEngine.
+<li>Для <a href="https://pypi.org/pypi/aqt/26.9.5/json" rel="noopener noreferrer nofollow" target="_blank">aqt 26.9.5</a> <code>pipx</code> автоматически устанавливает PyQt6 и PyQt6-WebEngine.
 Если указать <code>aqt[qt]</code>, будут установлены конкретные версии этих пакетов. Для установки Anki это необязательно.
 Пакеты с описаниями типов PyQt (type stubs) не указаны среди зависимостей, необходимых для работы программы.</li>
 <li>Если Anki установилась, но не запускается в GNU+Linux, возможно, для Qt или WebEngine не хватает системной библиотеки.
-Сверьте ошибку при запуске с разделом <a href="https://docs.ankiweb.net/manual/platform/linux/missing-libraries" target="_blank" rel="noopener noreferrer nofollow">Missing Libraries</a> в руководстве Anki.
+Сверьте ошибку при запуске с разделом <a href="https://docs.ankiweb.net/manual/platform/linux/missing-libraries" rel="noopener noreferrer nofollow" target="_blank">Missing Libraries</a> в руководстве Anki.
 Установите недостающую библиотеку через менеджер пакетов вашего дистрибутива.
 По умолчанию пакеты Python, установленные средствами дистрибутива, недоступны в окружении <code>pipx</code>.
 Чтобы Anki могла использовать эти пакеты, установите её командой <code>pipx install --system-site-packages aqt</code>.</li>
 </ul>
 <p>В <code>pipx</code> можно указать, какую именно версию установить.
 Это удобно, если последняя версия работает со сбоями.
-В <a href="https://pypi.org/pypi/aqt/2.1.60/json" target="_blank" rel="noopener noreferrer nofollow">aqt 2.1.60</a> модули Qt для Python и WebEngine были необязательными зависимостями.
+В <a href="https://pypi.org/pypi/aqt/2.1.60/json" rel="noopener noreferrer nofollow" target="_blank">aqt 2.1.60</a> модули Qt для Python и WebEngine были необязательными зависимостями.
 Чтобы установить и то и другое для этой версии, укажите <code>qt6</code>:</p>
 <div class="pre-wrap"><pre><code>pipx install &quot;aqt[qt6]==2.1.60&quot;
 </code></pre></div>
@@ -392,30 +392,30 @@ Anki есть в <a href="https://wiki.archlinux.org/title/Anki" target="_blank"
 <p>Если в вашей операционной системе есть менеджер пакетов, как в большинстве дистрибутивов GNU+Linux,
 устанавливать Anki напрямую с официального сайта не рекомендуется,
 поскольку менеджер пакетов автоматизирует скачивание, установку, удаление и обновление.</p>
-<p>Но в некоторых операционных системах, особенно похожих на Windows, таких как <a href="https://reactos.org/" target="_blank" rel="noopener noreferrer nofollow">ReactOS</a>,
+<p>Но в некоторых операционных системах, особенно похожих на Windows, таких как <a href="https://reactos.org/" rel="noopener noreferrer nofollow" target="_blank">ReactOS</a>,
 этой возможности нет.
-В таком случае откройте <a href="https://apps.ankiweb.net/" target="_blank" rel="noopener noreferrer nofollow">apps.ankiweb.net</a> и прочитайте инструкции на сайте.</p>
+В таком случае откройте <a href="https://apps.ankiweb.net/" rel="noopener noreferrer nofollow" target="_blank">apps.ankiweb.net</a> и прочитайте инструкции на сайте.</p>
 <h3 id="esli-voznikli-problemy"><a class="anchor" href="#esli-voznikli-problemy" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Если возникли проблемы</h3>
 <ul>
 <li>Если установить или запустить Anki так и не удалось, обратитесь к
-<a href="https://docs.ankiweb.net/manual/platform/linux/installing" target="_blank" rel="noopener noreferrer nofollow">руководству Anki</a>
+<a href="https://docs.ankiweb.net/manual/platform/linux/installing" rel="noopener noreferrer nofollow" target="_blank">руководству Anki</a>
 и
-<a href="https://betas.ankiweb.net/" target="_blank" rel="noopener noreferrer nofollow">руководству по бета-версиям Anki</a>.</li>
+<a href="https://betas.ankiweb.net/" rel="noopener noreferrer nofollow" target="_blank">руководству по бета-версиям Anki</a>.</li>
 <li>Некоторые пользователи сообщают, что при запуске видят чёрный экран.
 По их словам, этого можно избежать, запустив Anki без песочницы: <code>anki --no-sandbox</code>.</li>
 </ul>
 <h2 id="sinkhronizatsiia-ustroistv"><a class="anchor" href="#sinkhronizatsiia-ustroistv" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Синхронизация устройств</h2>
-<p>Если вы <a href="https://ankiweb.net/account/register" target="_blank" rel="noopener noreferrer nofollow">зарегистрируетесь</a> в AnkiWeb,
+<p>Если вы <a href="https://ankiweb.net/account/register" rel="noopener noreferrer nofollow" target="_blank">зарегистрируетесь</a> в AnkiWeb,
 то сможете синхронизировать карточки между несколькими устройствами,
 например между компьютером, телефоном и планшетом.</p>
 <p>Чтобы синхронизировать коллекцию на компьютере, нажмите <kbd>Y</kbd> или кнопку «Синхронизация» (Sync) на панели инструментов.</p>
 <h2 id="anki-dlia-android"><a class="anchor" href="#anki-dlia-android" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Anki для Android</h2>
-<p>Установите <a href="https://f-droid.org/en/packages/com.ichi2.anki/" target="_blank" rel="noopener noreferrer nofollow">AnkiDroid</a>
+<p>Установите <a href="https://f-droid.org/en/packages/com.ichi2.anki/" rel="noopener noreferrer nofollow" target="_blank">AnkiDroid</a>
 на своё устройство с Android и синхронизируйте коллекцию.
 Так вы сможете повторять карточки вне дома,
 когда компьютера нет под рукой.</p>
 <p>Я предпочитаю скачивать последнюю альфа-версию AnkiDroid с
-<a href="https://github.com/ankidroid/Anki-Android/releases" target="_blank" rel="noopener noreferrer nofollow">GitHub</a>
+<a href="https://github.com/ankidroid/Anki-Android/releases" rel="noopener noreferrer nofollow" target="_blank">GitHub</a>
 потому что в F-Droid новые версии обычно появляются позже.</p>
 <h2 id="import-obraztsa-kolody-dlia-maininga"><a class="anchor" href="#import-obraztsa-kolody-dlia-maininga" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Импорт образца колоды для майнинга</h2>
 <p>После установки Anki нужно настроить тип записи (Note Type),
@@ -426,16 +426,16 @@ Anki есть в <a href="https://wiki.archlinux.org/title/Anki" target="_blank"
 Поэтому я рекомендую импортировать готовую колоду для майнинга (mining deck).</p>
 <p>Образец колоды можно скачать здесь:</p>
 <ul>
-<li><a href="https://ankiweb.net/shared/info/1557722832" target="_blank" rel="noopener noreferrer nofollow">AnkiWeb</a></li>
-<li><a href="https://disk.yandex.com/d/BSmZ2mCRgMZHgQ" target="_blank" rel="noopener noreferrer nofollow">Зеркало</a></li>
+<li><a href="https://ankiweb.net/shared/info/1557722832" rel="noopener noreferrer nofollow" target="_blank">AnkiWeb</a></li>
+<li><a href="https://disk.yandex.com/d/BSmZ2mCRgMZHgQ" rel="noopener noreferrer nofollow" target="_blank">Зеркало</a></li>
 </ul>
 <h2 id="podderzhka-iaponskogo-iazyka"><a class="anchor" href="#podderzhka-iaponskogo-iazyka" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Поддержка японского языка</h2>
 <p>Откройте «Инструменты» (Tools) &gt; «Дополнения» (Add-ons) &gt; «Загрузить дополнения...» (Get Add-ons...), чтобы скачать и установить дополнение
-<a href="https://ankiweb.net/shared/info/1344485230" target="_blank" rel="noopener noreferrer nofollow">AJT Japanese</a>
+<a href="https://ankiweb.net/shared/info/1344485230" rel="noopener noreferrer nofollow" target="_blank">AJT Japanese</a>
 для работы с японским языком.
 Затем перезапустите Anki.
 В комплект дополнения входит
-<a href="https://aur.archlinux.org/packages/mecab-git" target="_blank" rel="noopener noreferrer nofollow">Mecab</a>,
+<a href="https://aur.archlinux.org/packages/mecab-git" rel="noopener noreferrer nofollow" target="_blank">Mecab</a>,
 поэтому отдельно устанавливать зависимости не нужно.</p>
 <h2 id="nastroiki-anki"><a class="anchor" href="#nastroiki-anki" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Настройки Anki</h2>
 <p>С помощью Anki можно изучать языки, биологию, математику, физику и многое другое,
@@ -483,7 +483,7 @@ Anki начнёт игнорировать интервалы карточек �
 <p>Отключите эту настройку.
 Изображения в формате PNG занимают больше места на диске, чем <code>WebP</code> или <code>Avif</code>.
 Чтобы вставлять изображения в формате WebP, установите
-<a href="https://ankiweb.net/shared/info/1151815987" target="_blank" rel="noopener noreferrer nofollow">это дополнение</a>.</p>
+<a href="https://ankiweb.net/shared/info/1151815987" rel="noopener noreferrer nofollow" target="_blank">это дополнение</a>.</p>
 <h3 id="set-syncing"><a class="anchor" href="#set-syncing" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Сеть (Syncing)</h3>
 <p>Здесь проверьте, что ваш профиль синхронизируется с AnkiWeb.
 Войдите в свою учётную запись и включите «Синхронизировать аудио и изображения» (Synchronize audio and images too).</p>
@@ -507,7 +507,7 @@ Anki начнёт игнорировать интервалы карточек �
 <li>
 <p><strong>Планировщик Anki 2021 (Anki 2021 scheduler).</strong> В версии 2.1.45 флажок называется <code>V3 scheduler (beta)</code>, а в 2.1.60 он подписан «Планировщик V3».
 Это
-<a href="https://docs.ankiweb.net/faqs/the-2021-scheduler" target="_blank" rel="noopener noreferrer nofollow">новый планировщик</a>,
+<a href="https://docs.ankiweb.net/faqs/the-2021-scheduler" rel="noopener noreferrer nofollow" target="_blank">новый планировщик</a>,
 который входит в Anki начиная с версии 2.1.45.
 Если в вашей версии Anki такого параметра нет, планировщик уже включён по умолчанию.
 Если параметр есть, обязательно включите его.</p>
@@ -556,7 +556,7 @@ Anki начнёт игнорировать интервалы карточек �
 но обычно в сообществе AJATT <a href="how-to-review.html#new-cards">рекомендуют</a>
 изучать не больше <code>30</code> новых карточек в день.</p>
 <p>У меня здесь стоит <code>0</code>.
-Дело в том, что я пользуюсь дополнением <a href="https://ankiweb.net/shared/info/1021636467" target="_blank" rel="noopener noreferrer nofollow">Learn Now Button</a>,
+Дело в том, что я пользуюсь дополнением <a href="https://ankiweb.net/shared/info/1021636467" rel="noopener noreferrer nofollow" target="_blank">Learn Now Button</a>,
 чтобы <strong>вручную выбирать</strong> карточки из своего банка предложений (sentence bank) и изучать их.
 Мне так удобнее, чем поручать выбор Anki.</p>
 <h4 id="maksimum-povtoriaemykh-v-den-maximum-reviews-day"><a class="anchor" href="#maksimum-povtoriaemykh-v-den-maximum-reviews-day" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Максимум повторяемых в день (Maximum reviews/day)</h4>
@@ -684,10 +684,10 @@ FSRS ещё недостаточно зрел, чтобы можно было н
 <p align="center"><i>Кнопки «Трудно» и «Легко».</i></p>
 <p>Кнопки «Трудно» и «Легко» влияют на алгоритм Anki совсем не так, как можно было бы ожидать,
 и со временем это создаёт проблемы с множителем лёгкости карточек.</p>
-<p><strong>Примечание:</strong> <a href="https://ankiweb.net/shared/info/1715096333" target="_blank" rel="noopener noreferrer nofollow">AJT Flexible Grading</a> позволяет скрыть ненужные кнопки.
+<p><strong>Примечание:</strong> <a href="https://ankiweb.net/shared/info/1715096333" rel="noopener noreferrer nofollow" target="_blank">AJT Flexible Grading</a> позволяет скрыть ненужные кнопки.
 Позже мы разберём это дополнение подробнее.
 Есть и другой способ сделать так, чтобы кнопки «Трудно», «Хорошо» и «Легко» работали одинаково:
-<a href="https://forums.ankiweb.net/t/low-key-anki-with-v3-scheduler-s-custom-scheduling/19707" target="_blank" rel="noopener noreferrer nofollow">задать свои правила для планировщика V3</a>.</p>
+<a href="https://forums.ankiweb.net/t/low-key-anki-with-v3-scheduler-s-custom-scheduling/19707" rel="noopener noreferrer nofollow" target="_blank">задать свои правила для планировщика V3</a>.</p>
 <h4 id="modifikator-intervala"><a class="anchor" href="#modifikator-intervala" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Модификатор интервала</h4>
 <p>Это множитель, который применяется к интервалу повторения при ответе «Снова».
 Если вы отвечаете <strong>«Хорошо»</strong>, интервал карточки пересчитывается:</p>
@@ -723,7 +723,7 @@ FSRS ещё недостаточно зрел, чтобы можно было н
 Этот профиль синхронизировать не нужно.</p>
 <p>Чтобы создать несколько профилей, откройте «Файл» (File) &gt; «Сменить профиль» (Switch Profile).</p>
 <p>Другой вариант: используйте собственный сервер синхронизации Anki.
-<a href="https://aur.archlinux.org/packages/anki-sync-server-git" target="_blank" rel="noopener noreferrer nofollow">anki-sync-server</a>
+<a href="https://aur.archlinux.org/packages/anki-sync-server-git" rel="noopener noreferrer nofollow" target="_blank">anki-sync-server</a>
 позволяет синхронизировать коллекцию со своим сервером вместо AnkiWeb.</p>
 <h2 id="ad-liogkosti"><a class="anchor" href="#ad-liogkosti" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Ад лёгкости</h2>
 <p>В «ад лёгкости» вы попадаете, когда Anki постепенно снижает множители лёгкости ваших карточек,
@@ -762,16 +762,16 @@ FSRS ещё недостаточно зрел, чтобы можно было н
 </blockquote>
 <p>Если вы уже пользовались Anki до того, как прочитали эту статью,
 вам нужно обновить коллекцию, чтобы сбросить множитель лёгкости у старых карточек.
-Для этого воспользуйтесь дополнением <a href="https://ankiweb.net/shared/info/819023663" target="_blank" rel="noopener noreferrer nofollow">ResetEase</a>.</p>
+Для этого воспользуйтесь дополнением <a href="https://ankiweb.net/shared/info/819023663" rel="noopener noreferrer nofollow" target="_blank">ResetEase</a>.</p>
 <p>Подробнее об аде лёгкости:</p>
 <ul>
-<li><a href="https://redirect.invidious.io/watch?v=1XaJjbCSXT0" target="_blank" rel="noopener noreferrer nofollow">Руководство по интервалам и шагам изучения в Anki</a></li>
-<li><a href="https://web.archive.org/web/20200926103540/https://massimmersionapproach.com/table-of-contents/anki/low-key-anki/the-ease-factor-problem/" target="_blank" rel="noopener noreferrer nofollow">Проблема множителя лёгкости</a></li>
-<li><a href="https://readbroca.com/anki/ease-hell/" target="_blank" rel="noopener noreferrer nofollow">Ад лёгкости в Anki</a></li>
+<li><a href="https://redirect.invidious.io/watch?v=1XaJjbCSXT0" rel="noopener noreferrer nofollow" target="_blank">Руководство по интервалам и шагам изучения в Anki</a></li>
+<li><a href="https://web.archive.org/web/20200926103540/https://massimmersionapproach.com/table-of-contents/anki/low-key-anki/the-ease-factor-problem/" rel="noopener noreferrer nofollow" target="_blank">Проблема множителя лёгкости</a></li>
+<li><a href="https://readbroca.com/anki/ease-hell/" rel="noopener noreferrer nofollow" target="_blank">Ад лёгкости в Anki</a></li>
 </ul>
 <h2 id="tema-gtk"><a class="anchor" href="#tema-gtk" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Тема GTK</h2>
 <p>Интерфейс Anki построен на библиотеке
-<a href="https://wiki.archlinux.org/title/Qt" target="_blank" rel="noopener noreferrer nofollow">Qt</a>
+<a href="https://wiki.archlinux.org/title/Qt" rel="noopener noreferrer nofollow" target="_blank">Qt</a>
 для создания графических приложений.
 Если вы не пользуетесь Plasma (или другой средой рабочего стола на базе Qt, где это тоже может работать),
 оформление приложений Qt не будет соответствовать
@@ -784,9 +784,9 @@ FSRS ещё недостаточно зрел, чтобы можно было н
 <ol>
 <li>
 <p>Если ваша версия Anki использует <code>Qt5</code>,
-установите <a href="https://aur.archlinux.org/packages/qt5-styleplugins/" target="_blank" rel="noopener noreferrer nofollow">qt5-styleplugins</a>.
+установите <a href="https://aur.archlinux.org/packages/qt5-styleplugins/" rel="noopener noreferrer nofollow" target="_blank">qt5-styleplugins</a>.
 Если ваша версия Anki использует <code>Qt6</code>,
-установите <a href="https://aur.archlinux.org/packages/qt6gtk2" target="_blank" rel="noopener noreferrer nofollow">qt6gtk2</a>.</p>
+установите <a href="https://aur.archlinux.org/packages/qt6gtk2" rel="noopener noreferrer nofollow" target="_blank">qt6gtk2</a>.</p>
 </li>
 <li>
 <p>Задайте следующую
@@ -828,7 +828,7 @@ FSRS ещё недостаточно зрел, чтобы можно было н
 С <code>Qt6</code> пока есть проблемы.
 Чтобы их обойти,
 установите версию Anki с <code>Qt5</code>
-и/или <a href="https://pip.pypa.io/en/stable/cli/pip_uninstall/" target="_blank" rel="noopener noreferrer nofollow">удалите</a> через <code>pip</code> пакеты <code>PyQt6-*</code>, если они установлены,
+и/или <a href="https://pip.pypa.io/en/stable/cli/pip_uninstall/" rel="noopener noreferrer nofollow" target="_blank">удалите</a> через <code>pip</code> пакеты <code>PyQt6-*</code>, если они установлены,
 а переменную окружения задайте не для всей системы,
 а только для Anki.
 Для этого запустите программу так:</p>
@@ -842,9 +842,9 @@ FSRS ещё недостаточно зрел, чтобы можно было н
 <p>Если вы хотите установить несколько версий Anki одновременно и попробовать каждую,
 воспользуйтесь следующими функциями.
 Добавьте их в файл
-<a href="https://wiki.archlinux.org/title/Bash#Configuration_files" target="_blank" rel="noopener noreferrer nofollow">~/.bashrc</a>
+<a href="https://wiki.archlinux.org/title/Bash#Configuration_files" rel="noopener noreferrer nofollow" target="_blank">~/.bashrc</a>
 или
-<a href="https://wiki.archlinux.org/title/Zsh#Configure_Zsh" target="_blank" rel="noopener noreferrer nofollow">~/.zshrc</a>.</p>
+<a href="https://wiki.archlinux.org/title/Zsh#Configure_Zsh" rel="noopener noreferrer nofollow" target="_blank">~/.zshrc</a>.</p>
 <p>Первая функция устанавливает указанную версию.
 Например, выполните <code>anki_test_install 2.1.45</code>, чтобы установить Anki <code>2.1.45</code>.</p>
 <div class="pre-wrap"><pre><code>anki_test_install() {
@@ -859,7 +859,7 @@ FSRS ещё недостаточно зрел, чтобы можно было н
 }
 </code></pre></div>
 <p>Вторая функция запускает выбранную версию.
-Этот скрипт предлагает выбрать версию для запуска через <a href="https://wiki.archlinux.org/title/Dmenu" target="_blank" rel="noopener noreferrer nofollow">dmenu</a>.</p>
+Этот скрипт предлагает выбрать версию для запуска через <a href="https://wiki.archlinux.org/title/Dmenu" rel="noopener noreferrer nofollow" target="_blank">dmenu</a>.</p>
 <div class="pre-wrap"><pre><code>anki_test_run() {
 	local -r dir=~/.local/share/anki_builds
 	if [[ $* ]]; then
@@ -873,19 +873,19 @@ FSRS ещё недостаточно зрел, чтобы можно было н
 }
 </code></pre></div>
 <p>Обе функции
-<a href="https://github.com/tatsumoto-ren/dotfiles/blob/main/.config/shell/functionrc" target="_blank" rel="noopener noreferrer nofollow">доступны в моём репозитории на GitHub</a>.</p>
+<a href="https://github.com/tatsumoto-ren/dotfiles/blob/main/.config/shell/functionrc" rel="noopener noreferrer nofollow" target="_blank">доступны в моём репозитории на GitHub</a>.</p>
 <h2 id="normalizatsiia-unicode"><a class="anchor" href="#normalizatsiia-unicode" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Нормализация Unicode</h2>
 <p>Если вы изучаете некоторые знаки
 <abbr title="Традиционные формы кандзи, использовавшиеся в Японии до 1946 года">旧字体</abbr>
 и добавляете их на карточки,
 то, возможно, замечали, что в Anki
-они <a href="https://docs.ankiweb.net/manual/editing#unicode-normalization" target="_blank" rel="noopener noreferrer nofollow">автоматически преобразуются</a>
+они <a href="https://docs.ankiweb.net/manual/editing#unicode-normalization" rel="noopener noreferrer nofollow" target="_blank">автоматически преобразуются</a>
 в свои
 <abbr title="Упрощённые формы кандзи, используемые в Японии с 1946 года">新字体</abbr>,
 то есть современные варианты.
-Например, вы создаёте карточку со знаком 「<a href="https://kanji.jitenon.jp/kanjim/6401.html" target="_blank" rel="noopener noreferrer nofollow">禎</a>」,
+Например, вы создаёте карточку со знаком 「<a href="https://kanji.jitenon.jp/kanjim/6401.html" rel="noopener noreferrer nofollow" target="_blank">禎</a>」,
 а когда снова открываете карточку,
-вместо него видите 「<a href="https://kanji.jitenon.jp/kanjif/2754.html" target="_blank" rel="noopener noreferrer nofollow">禎</a>」.</p>
+вместо него видите 「<a href="https://kanji.jitenon.jp/kanjif/2754.html" rel="noopener noreferrer nofollow" target="_blank">禎</a>」.</p>
 <p>Если вы изучаете знаки <code>旧字体</code>,
 в том числе некоторые <code>人名用漢字</code>,
 и не хотите, чтобы они заменялись современными эквивалентами,
@@ -896,12 +896,12 @@ FSRS ещё недостаточно зрел, чтобы можно было н
 </code></pre></div>
 <p>Эту настройку нужно применить отдельно <strong>к каждой коллекции</strong> (профилю Anki).</p>
 <p>Подробнее об этом можно прочитать
-в <a href="https://forums.ankiweb.net/t/inconsistent-unicode-normalization/22634" target="_blank" rel="noopener noreferrer nofollow">сообщении на форуме Anki</a>.</p>
+в <a href="https://forums.ankiweb.net/t/inconsistent-unicode-normalization/22634" rel="noopener noreferrer nofollow" target="_blank">сообщении на форуме Anki</a>.</p>
 <h2 id="tipy-zapisei-dlia-anki"><a class="anchor" href="#tipy-zapisei-dlia-anki" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Типы записей для Anki</h2>
 <p>Сообщество AJATT разработало для Anki различные типы записей для разных задач,
 в том числе для изучения языков.
 Для удобства мы храним все свои типы записей в одном репозитории Git.
-Репозиторий доступен <a href="https://github.com/Ajatt-Tools/AnkiNoteTypes" target="_blank" rel="noopener noreferrer nofollow">на GitHub</a>.</p>
+Репозиторий доступен <a href="https://github.com/Ajatt-Tools/AnkiNoteTypes" rel="noopener noreferrer nofollow" target="_blank">на GitHub</a>.</p>
 
         <!-- text end -->
         <div class="blog_tags_list">
