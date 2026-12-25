@@ -61,6 +61,20 @@ function assertSidebarSwitch(page: string, label: string, english: string, russi
 }
 
 describe("generated pages", (): void => {
+    test.each(["blog/index.html", "ru/index.html"])(
+        "preserves both GitHub search parameters in the MPV scripts link on %s",
+        (page): void => {
+            const doc = loadGeneratedPage(page).window.document;
+            const link = doc.querySelector<HTMLAnchorElement>('a[href^="https://github.com/search?"]');
+            expect(link).not.toBeNull();
+            // Double escaping would give GitHub a parameter named "amp;type" instead of "type".
+            const query = new URL(link!.href).searchParams;
+            expect(query.get("q")).toBe("topic:mpv org:Ajatt-Tools fork:true");
+            expect(query.get("type")).toBe("repositories");
+            expect(link?.target).toBe("_blank");
+            expect(link?.rel).toBe("noopener noreferrer nofollow");
+        },
+    );
     test.each(["blog/setting-up-yomichan.html", "ru/setting-up-yomichan.html"])(
         "keeps add-on installers in the current tab without JavaScript on %s",
         (page): void => {
