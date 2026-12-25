@@ -152,8 +152,8 @@
                     <li><a href="{{ 'setting-up-goldendict.html' | in_blog | as_rel_url }}">GoldenDict-NG</a></li>
                     <li><a href="{{ 'tag_rikaitan.html' | in_blog | as_rel_url }}">Rikaitan</a></li>
                     <li><a href="{{ 'tag_mpv.html' | in_blog | as_rel_url }}">MPV</a></li>
-                    <li><a href="https://github.com/search?q=topic%3Ampv+org%3AAjatt-Tools+fork%3Atrue&type=repositories" target="_blank" rel="noopener noreferrer nofollow">{{ tr("MPV scripts") }}</a></li>
-                    <li><a href="https://github.com/tatsumoto-ren/dotfiles" target="_blank" rel="noopener noreferrer nofollow">{{ tr("My dotfiles") }}</a></li>
+                    <li><a href="https://github.com/search?q=topic%3Ampv+org%3AAjatt-Tools+fork%3Atrue&type=repositories">{{ tr("MPV scripts") }}</a></li>
+                    <li><a href="https://github.com/tatsumoto-ren/dotfiles">{{ tr("My dotfiles") }}</a></li>
                 </ul>
             </div>
             <div>
@@ -161,9 +161,9 @@
                 <ul>
                     <li><a href="{{ ctx.blog_feed_path | as_rel_url }}">{{ tr("RSS") }}</a></li>
                     <li><a href="{{ 'join-our-community.html' | in_blog | as_rel_url }}">{{ tr("Our community") }}</a></li>
-                    <li><a href="https://t.me/ajatt_tools" target="_blank" rel="noopener noreferrer nofollow">{{ tr("Telegram") }}</a></li>
-                    <li><a href="https://freesoftwareextremist.com/tatsumoto?tab=statuses" target="_blank" rel="noopener noreferrer nofollow">{{ tr("Pleroma") }}</a></li>
-                    <li><a href="https://github.com/Ajatt-Tools" target="_blank" rel="noopener noreferrer nofollow">{{ tr("GitHub") }}</a></li>
+                    <li><a href="https://t.me/ajatt_tools">{{ tr("Telegram") }}</a></li>
+                    <li><a href="https://freesoftwareextremist.com/tatsumoto?tab=statuses">{{ tr("Pleroma") }}</a></li>
+                    <li><a href="https://github.com/Ajatt-Tools">{{ tr("GitHub") }}</a></li>
                     {% if cfg.blog.global_email %}
                     <li><a href="mailto:{{ cfg.blog.global_email | obfuscate_email }}">{{ cfg.blog.global_email | obfuscate_email }}</a></li>
                     {% endif %}
