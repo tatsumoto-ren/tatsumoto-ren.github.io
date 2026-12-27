@@ -1,8 +1,15 @@
 ---
 title: "Table of Contents"
 date: 1616375454
-updated: "24 November 2026"
+updated: "27 December 2026"
 ---
+
+Below is a list of articles in the order we recommend reading them.
+If you're new to AJATT, start with the Foreword and work your way down the list.
+If you're already familiar with the method,
+you can use this page or the [Search](search.html) page to find specific topics.
+
+****
 
 * [Foreword](foreword.html)
 * [About](about-this-site.html)
