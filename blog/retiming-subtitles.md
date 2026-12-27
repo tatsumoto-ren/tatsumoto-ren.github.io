@@ -1,8 +1,9 @@
 ---
-title: Retiming subtitles
+title: "Retiming subtitles"
 date: 1634149975
-tags: [guide, mpv]
+tags: ["guide", "mpv"]
 position: [48, 0]
+updated: "27 December 2026"
 ---
 
 Reading target language subtitles
@@ -23,10 +24,10 @@ Japanese subtitles can be found in
 ## Loading subtitles
 
 [mpv](https://wiki.archlinux.org/title/Mpv)
-can automatically detect and load subtitle files when opening a video.
-To set mpv to load all subs containing media filename, enable `fuzzy` searching.
-To be able to store subtitles in their own subfolder,
-specify a list of desired folder names separated by colons in `sub-file-paths` parameter.
+can automatically detect and load subtitle files when you open a video.
+To make mpv load subtitle files whose names contain the media filename, enable **fuzzy** searching.
+To store subtitles in a separate subfolder,
+list the folder names to search, separated by colons, in the `sub-file-paths` parameter.
 
 Add the following settings to `~/.config/mpv/mpv.conf`.
 
@@ -36,35 +37,49 @@ subs-with-matching-audio=yes
 sub-file-paths=ass:srt:sub:subs:subtitles:subs.en:subs.ja
 ```
 
-Although you can load a subtitle file if you drag and drop it into a mpv window,
-this requires you to have a graphical file manager installed.
-These days almost everyone uses terminal-based file managers.
-I recommend renaming subtitles before opening a video to have mpv load them for you.
-The best tool for doing it in my opinion is
-[vidir](https://archlinux.org/packages/extra/x86_64/moreutils/).
-In addition to vidir, I advise you to install
-[lf](https://github.com/gokcehan/lf).
-It's an excellent terminal-based file manager.
-You can configure it to bring `vidir` for you when you press a certain key.
+Although you can load a subtitle file by dragging and dropping it into an mpv window,
+you need a graphical file manager to do that.
+These days, many people use file managers that run in the terminal.
+I use [lf](https://github.com/gokcehan/lf) as my file manager.
+I recommend renaming subtitle files before opening a video so mpv loads them automatically.
+To do that, use
+[vidir](https://archlinux.org/packages/extra/x86_64/moreutils/)
+or the [bulkrename](https://github.com/tatsumoto-ren/dotfiles/blob/f610dd8d0c6903a805835d311824340215b420de/.config/lf/lfrc#L179-L198)
+command.
 
-Another helpful program you might need is
+## Extracting archives
+
+Another useful program is
 [atool](https://archlinux.org/packages/community/any/atool/).
-Atool is going to help you extract archives
-with subtitles downloaded from the Internet.
-
-Add the following settings to `~/.config/lf/lfrc`.
+If you download subtitles in archives, use atool to extract them.
+Add this line to `~/.config/lf/lfrc` to extract selected archives by pressing <kbd>E</kbd>:
 
 ```
-# Set the `b` key to call vidir.
-map b $vidir
 # Extract archives by pressing `E`.
 map E !atool -x $fx
 ```
 
-If you don't have vidir installed, you can use
-[this bulkrename cmd](https://github.com/tatsumoto-ren/dotfiles/blob/main/.config/lf/lfrc#L177).
-It works the same way as vidir does.
-Add it to your `lfrc` file.
+## Renaming subtitles
+
+`mpv` will load subtitles automatically if each subtitle file has
+the same name as the corresponding video, but keeps its original extension.
+For example, if the video is `Steins;Gate 01.mkv`, name the subtitle file `Steins;Gate 01.srt`.
+I prefer to rename the subtitle files once so mpv loads the right subtitles every time.
+You can rename an entire folder or selected files at once in
+[lf](https://github.com/gokcehan/lf),
+a file manager that runs in the terminal.
+
+To bulk rename files in `lf`, set the `EDITOR`
+[environment variable](how-do-i-change-an-environment-variable.html)
+to your preferred text editor.
+I use [Neovim](https://wiki.archlinux.org/title/Neovim),
+so I have `export EDITOR="nvim"` in my shell configuration.
+
+### Using bulkrename
+
+Add the following [command](https://github.com/tatsumoto-ren/dotfiles/blob/f610dd8d0c6903a805835d311824340215b420de/.config/lf/lfrc#L179-L198)
+and [key binding](https://github.com/tatsumoto-ren/dotfiles/blob/f610dd8d0c6903a805835d311824340215b420de/.config/lf/lfrc#L313)
+to `~/.config/lf/lfrc`.
 
 ```
 cmd bulkrename ${{
@@ -88,21 +103,43 @@ cmd bulkrename ${{
     lf -remote "send $id unselect"
 }}
 
+# Set the `b` key to call bulkrename.
 map b bulkrename
 ```
 
-## Renaming subtitles
+1. Open the directory containing the subtitles in lf.
+2. Press `Space` to select each subtitle file you want to rename.
+   If you leave everything unselected, the command lists all files and directories, including hidden ones.
+3. Press `b` to open the list of filenames in your editor.
+4. Edit the filenames in place, keeping one filename per line.
+   Don't add, delete, or reorder lines.
+   The command matches each new name to the original by line number.
+5. Save the file and exit the editor to rename the subtitle files.
+   The command skips any rename if the destination already exists.
 
-Let's see how you can quickly rename subtitles with vidir.
-For this example I took
-[subs](https://kitsunekko.net/dirlist.php?dir=subtitles/japanese/Stein;Gate/&sort=date&order=desc)
-for
-[Steins;Gate](https://myanimelist.net/anime/9253/)
-from
-[Kitsunekko.net](resources.html#japanese-subtitles).
+I use these [Zsh settings](https://github.com/tatsumoto-ren/dotfiles/blob/f610dd8d0c6903a805835d311824340215b420de/.config/lf/lfrc#L16-L18)
+so lf splits the list of selected filenames at line breaks and preserves spaces within filenames.
+
+### Using vidir
+
+[vidir](https://archlinux.org/packages/extra/x86_64/moreutils/)
+is another tool for renaming multiple files at once.
+Install `moreutils` and add this binding in `~/.config/lf/lfrc` to use it:
+
+```
+# Set the `b` key to call vidir.
+map b $vidir
+```
+
+Follow the same steps as in [Using bulkrename](#using-bulkrename):
+open the subtitle directory in lf, press `b`,
+edit the filenames,
+leave the numbers at the start of each line unchanged,
+then save and quit.
+
 Watch
 [this video on ![YouTube](img/youtube_logo.webp)](https://redirect.invidious.io/watch?v=qasLFv8Rv7o)
-to get a gist of how it's done.
+to see how it works.
 
 <video width="1920" muted controls>
 	<source src="vid/bulk_renaming_japanese_subtitles.mp4" type="video/mp4">
@@ -110,11 +147,12 @@ to get a gist of how it's done.
 	<source src="https://ajatt.top/blog/vid/bulk_renaming_japanese_subtitles.mp4" type="video/mp4">
 </video>
 
-By default, `vidir` will try to use the text editor
-that is set via the `EDITOR` [environment variable](how-do-i-change-an-environment-variable.html).
-I have it set to `nvim`.
-To use `nvim`, install [Neovim](https://wiki.archlinux.org/title/Neovim)
-and add `export EDITOR="nvim"` as a new environment variable.
+For this example, I downloaded
+[subs](https://kitsunekko.net/dirlist.php?dir=subtitles/japanese/Stein;Gate/&sort=date&order=desc)
+for
+[Steins;Gate](https://myanimelist.net/anime/9253/)
+from
+[Kitsunekko.net](resources.html#japanese-subtitles).
 
 ## Extracting internal subtitles
 
