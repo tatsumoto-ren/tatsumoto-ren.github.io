@@ -991,7 +991,7 @@ mpv 'https://gitflic.ru/project/utako/utako/blob/raw?file=jp.m3u'
   3) [Яндекс Диск](https://disk.yandex.com/d/xcNycta7K59RWg).
 * [YouGlish для японского языка](https://youglish.com/japanese).
   Найдите слово и послушайте, как его произносит носитель языка в ролике на YouTube.
-* [日本語標準アクセントの概要](https://tokyoaccent.com/accent/accent.htm) + [詳細](https://tokyoaccent.com/accent/accent2.htm)
+* [日本語標準アクセントの概要](https://tokyoaccent.com/accent/accent.htm) + [詳細](https://tokyoaccent.com/accent/accent2.htm)
 * [助詞・助動詞のアクセントについての覚え書き](http://www.lang.osaka-u.ac.jp/~caris/articles/%E5%8A%A9%E8%A9%9E%E3%83%BB%E5%8A%A9%E5%8B%95%E8%A9%9E%E3%81%AE%E3%82%A2%E3%82%AF%E3%82%BB%E3%83%B3%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%AE%E8%A6%9A%E3%81%88%E6%9B%B8%E3%81%8D.pdf)
 * [東京外国語大学言語モジュール](http://www.coelang.tufs.ac.jp/mt/ja/pmod/practical/).
   Упражнения на понимание речи на слух и произношение.

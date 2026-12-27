@@ -75,11 +75,11 @@ We recommend [ungoogled-chromium](https://aur.archlinux.org/packages/ungoogled-c
 The official [GitHub Releases page](https://github.com/Ajatt-Tools/rikaitan/releases).
 
 1. Save latest `zip`.
-   Right click on [this link](https://github.com/Ajatt-Tools/rikaitan/releases/latest/download/rikaitan-chrome.zip),
-   and click "Save Link As..." to save it.
-4. Go to Extension Manager: `chrome://extensions/`, and enable developer mode.
+   Right click on [this link](https://github.com/Ajatt-Tools/rikaitan/releases/latest/download/rikaitan-chrome.zip),
+   and click "Save Link As..." to save it.
+4. Go to Extension Manager: `chrome://extensions/`, and enable developer mode.
 5. Refresh the page.
-6. Drag and drop the `rikaitan-chrome.zip` file.
+6. Drag and drop the `rikaitan-chrome.zip` file.
 
 ### AnkiConnect plugin
 
