@@ -3,7 +3,7 @@ title: "Mining from movies and TV-shows"
 date: 1622909216
 tags: ["guide", "mpv"]
 position: [43, 0]
-updated: "01 September 2026"
+updated: "27 December 2026"
 ---
 
 [Sentence mining](sentence-mining.html)
@@ -238,6 +238,8 @@ you can generate them using [pyTranscriber](https://aur.archlinux.org/packages/p
 You're going to get <abbr title="with errors">cursed subtitles</abbr>, but it's better than nothing.
 I have used it a few times for Japanese.
 
+To have mpv load the right subtitles for each episode,
+[rename the subtitle files](retiming-subtitles.html#renaming-subtitles) to match the videos.
 If you want to synchronize the subtitles, see
 [Retiming subtitles](retiming-subtitles.html).
 
