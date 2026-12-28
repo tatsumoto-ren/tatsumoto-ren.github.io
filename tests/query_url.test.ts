@@ -1,10 +1,10 @@
 // Copyright: Ajatt-Tools and contributors; https://github.com/Ajatt-Tools
 // License: GNU AGPL, version 3 or later; http://www.gnu.org/licenses/agpl.html
 
-import { describe, expect, test } from "vitest";
+import { describe, expect, test, vi } from "vitest";
 import type { DOMWindow } from "jsdom";
 
-import { bootSearch, makeEntry, resultTitles, typeQuery, type SearchEntry } from "./helpers.ts";
+import { bootSearch, makeEntry, resultTitles, typeQuery, typeQueryNoFlush, type SearchEntry } from "./helpers.ts";
 
 type ClearingScenario = Readonly<{ hash: string; input: string; name: string; expectedHash: string }>;
 type ResultStatusScenario = Readonly<{
@@ -31,11 +31,13 @@ function dispatchHashChange(win: DOMWindow, hash: string = win.location.hash): v
 /** Assert one query-clearing URL scenario. */
 async function assertQueryClearing(scenario: ClearingScenario): Promise<void> {
     const { input, status, results, win } = await bootSearch({ hash: scenario.hash });
+    const historyLength = win.history.length;
     expect(results?.children).toHaveLength(1);
     await typeQuery(input as HTMLInputElement, scenario.input);
     expect(status?.textContent).toBe("");
     expect(results?.children).toHaveLength(0);
     expect(win.location.hash).toBe(scenario.expectedHash);
+    expect(win.history.length).toBe(historyLength);
 }
 
 /** Assert one rendered query status and URL scenario. */
@@ -112,6 +114,78 @@ describe("query result status", (): void => {
 });
 
 describe("changed hash query navigation", (): void => {
+    test("restoring and repeating an equivalent query preserves the history entry", async (): Promise<void> => {
+        const hash = "#section&view=advanced&q=search%20guide";
+        const fixture = await bootSearch({ hash });
+        expect(fixture.input?.value).toBe("search guide");
+        await typeQuery(fixture.input as HTMLInputElement, "search guide");
+        expect(fixture.win.history.length).toBe(1);
+        expect(fixture.win.location.hash).toBe(hash);
+    });
+
+    test("Back cancels pending typing and Forward restores the next search", async (): Promise<void> => {
+        const index = [makeEntry({ title: "Alpha" }), makeEntry({ title: "Beta" })];
+        const fixture = await bootSearch({ index, hash: "#section&view=advanced" });
+        const input = fixture.input as HTMLInputElement;
+        const history = fixture.win.history;
+        await typeQuery(input, "alpha");
+        await typeQuery(input, "alpha");
+        await typeQuery(input, "beta");
+        await vi.runAllTimersAsync();
+        expect(history.length).toBe(3);
+        typeQueryNoFlush(input, "unfinished");
+        for (const [direction, title] of [
+            ["back", "Alpha"],
+            ["forward", "Beta"],
+        ] as const) {
+            history[direction]();
+            await vi.runAllTimersAsync();
+            expect(input.value).toBe(title.toLowerCase());
+            expect(fixture.win.location.hash).toBe(`#section&view=advanced&q=${input.value}`);
+            expect(resultTitles(fixture.results as HTMLElement)).toEqual([title]);
+            expect(fixture.status?.textContent).toBe("Results: 1");
+            expect(history.length).toBe(3);
+        }
+    });
+
+    test("Back cancels pending typing when clearing left two identical URLs", async (): Promise<void> => {
+        const fixture = await bootSearch();
+        const input = fixture.input as HTMLInputElement;
+        const history = fixture.win.history;
+        await typeQuery(input, "search");
+        await typeQuery(input, "");
+        expect(history.length).toBe(2);
+        // The URL alone cannot tell us whether Forward reached the cleared entry.
+        const onTraversal = vi.fn();
+        fixture.win.addEventListener("popstate", onTraversal);
+        typeQueryNoFlush(input, "unfinished");
+        history.back();
+        await vi.runAllTimersAsync();
+        expect(input.value).toBe("");
+        expect(fixture.win.location.hash).toBe("");
+        expect(fixture.status?.textContent).toBe("");
+        expect(onTraversal).toHaveBeenCalledTimes(1);
+        history.forward();
+        await vi.runAllTimersAsync();
+        expect(onTraversal).toHaveBeenCalledTimes(2);
+    });
+
+    test("a denied history write does not interrupt searching or clearing", async (): Promise<void> => {
+        const fixture = await bootSearch({ hash: "#q=missing" });
+        const input = fixture.input as HTMLInputElement;
+        for (const method of ["pushState", "replaceState"] as const) {
+            vi.spyOn(fixture.win.history, method).mockImplementation(() => {
+                throw new fixture.win.DOMException("History unavailable", "SecurityError");
+            });
+        }
+        await typeQuery(input, "search");
+        expect(fixture.status?.textContent).toBe("Results: 1");
+        expect(fixture.results?.children).toHaveLength(1);
+        await typeQuery(input, "");
+        expect(fixture.status?.textContent).toBe("");
+        expect(fixture.results?.children).toHaveLength(0);
+    });
+
     test("responds to changed hash queries and ignores unchanged hash queries", async (): Promise<void> => {
         const { input, status, results, win } = await bootSearch({
             index: [makeEntry({ title: "Alpha", body: "alpha" }), makeEntry({ title: "Beta", body: "beta" })],

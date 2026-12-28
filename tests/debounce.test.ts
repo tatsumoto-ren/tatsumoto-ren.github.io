@@ -15,6 +15,30 @@ const searchIndex = Object.freeze([
 ]);
 
 describe("search debounce", (): void => {
+    test.each([
+        { prefix: "kat", query: "kata" },
+        { prefix: "日本", query: "日本語" },
+    ])("keeps $query when the previous search just updated the URL", async scenario => {
+        const index = [makeEntry({ title: scenario.prefix }), makeEntry({ title: scenario.query })];
+        const fixture = await bootSearch({ index });
+        const input = fixture.input as HTMLInputElement;
+        typeQueryNoFlush(input, scenario.prefix);
+        vi.advanceTimersByTime(DEBOUNCE_MS);
+        const previousHash = `#q=${encodeURIComponent(scenario.prefix)}`;
+        expect(fixture.win.location.hash).toBe(previousHash);
+        expect(fixture.status?.textContent).toBe("Results: 2");
+
+        // Type before the browser can deliver a hashchange queued by the previous search.
+        typeQueryNoFlush(input, scenario.query);
+        vi.advanceTimersByTime(1);
+        expect(input.value).toBe(scenario.query);
+        expect(fixture.win.location.hash).toBe(previousHash);
+        vi.advanceTimersByTime(DEBOUNCE_MS - 1);
+        expect(fixture.win.location.hash).toBe(`#q=${encodeURIComponent(scenario.query)}`);
+        expect(resultTitles(fixture.results as HTMLElement)).toEqual([scenario.query]);
+        expect(fixture.status?.textContent).toBe("Results: 1");
+    });
+
     test("collapses rapid keystrokes into a single search for the final query", async (): Promise<void> => {
         const { input, status, results, win } = await bootSearch({ index: searchIndex });
 
@@ -39,10 +63,10 @@ describe("search debounce", (): void => {
         expect(resultTitles(results as HTMLElement)).toEqual(["Alpha"]);
     });
 
-    test("cancels a pending debounce when hash navigation supplies a query", async (): Promise<void> => {
+    test.each(["alpha", "beta"])("cancels pending %s when hash navigation supplies beta", async pending => {
         const { input, results, status, win } = await bootSearch({ index: searchIndex });
 
-        typeQueryNoFlush(input as HTMLInputElement, "alpha");
+        typeQueryNoFlush(input as HTMLInputElement, pending);
         expect(vi.getTimerCount()).toBe(1);
 
         win.history.replaceState(null, "", "#q=beta");
