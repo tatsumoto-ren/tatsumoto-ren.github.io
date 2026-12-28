@@ -1,8 +1,9 @@
 ---
-title: How to review and grade TSCs?
+title: "How to review and grade TSCs?"
 date: 1672079515
-tags: ['faq']
+tags: ["faq"]
 position: -9956
+updated: "28 December 2026"
 ---
 
 <div class="translation-note">
@@ -13,7 +14,7 @@ position: -9956
 
 </div>
 
-[TSCs](discussing-various-card-templates.html#targeted-sentence-cards)
+[TSCs](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii)
 are very flexible in how you can review them.
 
 When you learn a card for the first time,

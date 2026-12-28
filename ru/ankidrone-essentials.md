@@ -3,7 +3,7 @@ title: "Ankidrone Essentials"
 date: 1723216111
 tags: ["decks", "vocab", "guide"]
 position: [3, 3, 29]
-updated: "26 October 2026"
+updated: "28 December 2026"
 ---
 
 <div class="translation-note">
@@ -40,7 +40,7 @@ There are 5 subdecks.
 	1) JLPT Tango `N1`
 
 Most cards are preformatted as
-[targeted sentence cards (TSC)](discussing-various-card-templates.html#targeted-sentence-cards),
+[targeted sentence cards (TSC)](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii),
 the ideal card template for both beginners and advanced learners.
 Note that TSCs are not regular sentence cards you find in other Anki decks on the Internet
 and should be treated differently.

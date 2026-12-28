@@ -3,7 +3,7 @@ title: "Basic Vocabulary"
 date: 1612117335
 tags: ["guide", "vocab"]
 position: [28, 0]
-updated: "08 December 2026"
+updated: "28 December 2026"
 ---
 
 <div class="translation-note">
@@ -63,7 +63,7 @@ at times when the meaning of a single word would slip away.
 
 Of course, it's not possible to start reading full sentences if you know no words yet.
 To work around this temporary hindrance we employ
-[targeted sentence cards](discussing-various-card-templates.html#targeted-sentence-cards).
+[targeted sentence cards](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii).
 A targeted sentence card is a flashcard that gives you **context**,
 but knowing the context is not mandatory to pass the flashcard.
 Only the target word is taken into account.
@@ -84,7 +84,7 @@ to get familiar with how language is used and grammar structures are formed,
 in practice when a new learner starts with one of the premade sentence decks available on AnkiWeb,
 it is rare for all sentences to introduce only a single unknown word.
 One way to deal with it is to make isolated
-[word cards](discussing-various-card-templates.html#simple-word-cards) (vocabulary cards).
+[word cards](discussing-various-card-templates.html#prostye-kartochki-so-slovami) (vocabulary cards).
 Word cards have a different problem.
 They don't teach usages of words.
 From a word card it's impossible to learn how to use a word,

@@ -1,8 +1,9 @@
 ---
-title: What are your current thoughts on removing cards once they pass a certain interval?
+title: "What are your current thoughts on removing cards once they pass a certain interval?"
 date: 1666824717
-tags: ['faq']
+tags: ["faq"]
 position: -9899
+updated: "28 December 2026"
 ---
 
 <div class="translation-note">
@@ -24,7 +25,7 @@ Sentence cards take longer to review compared to other card types.
 In order to lower review load people suspend older cards
 and only spend time on relatively young cards.
 
-Instead of sentence cards I recommend using [targeted sentence cards](discussing-various-card-templates.html#targeted-sentence-cards)
+Instead of sentence cards I recommend using [targeted sentence cards](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii)
 because they allow you to take shortcuts and review faster.
 
 It's alright to suspend or delete cards once they reach obscene intervals like 10-15 years.

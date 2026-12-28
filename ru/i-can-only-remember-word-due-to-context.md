@@ -1,8 +1,9 @@
 ---
-title: When reviewing cards, if I could only remember a word due to the surrounding context, how should I grade the card?
+title: "When reviewing cards, if I could only remember a word due to the surrounding context, how should I grade the card?"
 date: 1677190388
-tags: ['faq']
-filename: i-can-only-remember-word-due-to-context
+tags: ["faq"]
+filename: "i-can-only-remember-word-due-to-context"
+updated: "28 December 2026"
 ---
 
 <div class="translation-note">
@@ -13,7 +14,7 @@ filename: i-can-only-remember-word-due-to-context
 
 </div>
 
-This means that you've formed a [context-dependent memory](discussing-various-card-templates.html#pros-and-cons-of-sentence-cards).
+This means that you've formed a [context-dependent memory](discussing-various-card-templates.html#pliusy-i-minusy-kartochek-s-predlozheniiami).
 Context-dependent memories can form no matter what card template you're using,
 including word cards,
 since no context is a type of context in itself.
@@ -31,7 +32,7 @@ failing it or grading it good will not make any difference.
 After you've successfully identified that the card is not helping you,
 the best course of action is to modify the card by either swapping the sentence with another
 one or converting it to a word card when applicable
-(e.g. [when it is a concrete noun](discussing-various-card-templates.html#pros-and-cons-of-swcs)).
+(e.g. [when it is a concrete noun](discussing-various-card-templates.html#pliusy-i-minusy-swc)).
 An argument against this would be the time it takes to edit the card,
 but it's probably not that difficult and time-consuming these days
 since with [cabl](plumbing-for-language-learners.html) you have example sentences at your fingertips.

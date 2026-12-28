@@ -3,7 +3,7 @@ title: "Введение в изучение японского"
 date: 1615372627
 tags: ["guide"]
 position: [4]
-updated: "20 November 2026"
+updated: "28 December 2026"
 ---
 
 Ниже кратко описан типичный путь изучения японского,
@@ -464,7 +464,7 @@ Khatz использовал «[All About Particles](all-about-particles.html)»
 Сочетание изучения грамматики с SRS может помочь лучше её понять.
 При желании добавляйте предложения-примеры в Anki.
 Выделяйте грамматическую конструкцию в предложении, чтобы обозначить её как целевой элемент.
-Так оформляются [целевые карточки с предложениями](discussing-various-card-templates.html#targeted-sentence-cards)
+Так оформляются [целевые карточки с предложениями](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii)
 (targeted sentence cards, TSC), о которых пойдёт речь ниже.
 Если вы решите пока не возиться с Anki,
 обязательно хотя бы прочитайте руководство по грамматике целиком и обратите внимание на примеры.

@@ -1,8 +1,9 @@
 ---
-title: I forget kanji readings in sentences. Should I use furigana?
+title: "I forget kanji readings in sentences. Should I use furigana?"
 date: 1673282256
-tags: ['faq']
+tags: ["faq"]
 position: -9907
+updated: "28 December 2026"
 ---
 
 <div class="translation-note">
@@ -29,7 +30,7 @@ Then I would deliberately find example sentences
 with the words that use the character and make Anki cards.
 
 Let's say you can't remember how to read `悠長`.
-You make [targeted sentence cards](discussing-various-card-templates.html#targeted-sentence-cards)
+You make [targeted sentence cards](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii)
 with the following sentences.
 
 * **悠々**とビールを一杯飲んだ

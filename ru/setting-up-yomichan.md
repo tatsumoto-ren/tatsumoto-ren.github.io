@@ -3,7 +3,7 @@ title: "Настройка Rikaitan"
 date: 1619220247
 tags: ["guide", "dictionaries", "rikaitan"]
 position: [33, 0, 0]
-updated: "23 December 2026"
+updated: "28 December 2026"
 ---
 
 [Rikaitan](https://rikaitan.github.io/)
@@ -18,7 +18,7 @@ updated: "23 December 2026"
 который называют *таргет-словом* (target word).
 
 Необязательно брать предложение целиком,
-но если вы используете [карточки с таргет-словом в предложении](discussing-various-card-templates.html#targeted-sentence-cards) (targeted sentence cards, TSC),
+но если вы используете [карточки с таргет-словом в предложении](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii) (targeted sentence cards, TSC),
 то и сокращать его необязательно.
 Когда майните предложения из того, что читаете или смотрите,
 выбирайте те, которые вам интересны.
@@ -350,9 +350,9 @@ ul, ol {
 ### Профили
 
 Настройте второй профиль, чтобы при майнинге было проще переключаться между созданием
-[простых карточек со словами](discussing-various-card-templates.html#simple-word-cards) (simple word cards)
+[простых карточек со словами](discussing-various-card-templates.html#prostye-kartochki-so-slovami) (simple word cards)
 и
-[карточек с таргет-словом в предложении](discussing-various-card-templates.html#targeted-sentence-cards) (targeted sentence cards).
+[карточек с таргет-словом в предложении](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii) (targeted sentence cards).
 Откройте «Settings» > «Profile» > «Configure profiles...».
 В разделе «Conditions» выберите:
 
@@ -510,7 +510,7 @@ Rikaitan поддерживает несколько форматов карто
 для каждого можно выбрать тип записи (note type), настроить соответствие полей (field mappings) и задать значок.
 Когда вы настроите [тип записи и колоду](setting-up-yomichan.html#nastroiki-anki),
 вы сможете создавать правильно оформленные
-[карточки с таргет-словом в предложении](discussing-various-card-templates.html#targeted-sentence-cards) (targeted sentence cards)
+[карточки с таргет-словом в предложении](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii) (targeted sentence cards)
 прямо во время чтения.
 
 ## Rikaitan PDF Viewer

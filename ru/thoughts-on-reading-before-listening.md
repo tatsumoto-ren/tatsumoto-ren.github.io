@@ -3,7 +3,7 @@ title: "Что вы думаете о том, чтобы начать с чте�
 date: 1666824716
 tags: ["faq", "guide"]
 position: [-9947, 61]
-updated: "06 December 2026"
+updated: "28 December 2026"
 ---
 
 Чтение даёт очень многое, но оно [может вам навредить](early-output-or-reading-ahead-of-listening.html),
@@ -27,7 +27,7 @@ updated: "06 December 2026"
 но большую часть времени при просмотре субтитры лучше держать выключенными или скрытыми.
 Для запоминания слов мы также используем текстовые карточки (text-based flashcards),
 поскольку карточки со звуком на лицевой стороне (audio-based flashcards)
-[не очень хорошо подходят](discussing-various-card-templates.html#audio-based-cards) для этой цели.
+[не очень хорошо подходят](discussing-various-card-templates.html#kartochki-so-zvukom-na-litsevoi-storone) для этой цели.
 Если слушать речь на изучаемом языке как можно больше,
 в идеале **всё время**,
 можно свести к минимуму вред от преждевременного чтения (premature reading).

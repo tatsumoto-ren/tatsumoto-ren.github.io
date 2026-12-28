@@ -3,7 +3,7 @@ title: "Sentence mining"
 date: 1638303348
 tags: ["guide"]
 position: [39]
-updated: "08 December 2026"
+updated: "28 December 2026"
 ---
 
 <div class="translation-note">
@@ -18,7 +18,7 @@ updated: "08 December 2026"
 that contain unknown words
 from the content you read, watch or listen to in your target language
 and adding them to Anki in a form of
-[targeted sentence cards](discussing-various-card-templates.html#targeted-sentence-cards) (TSCs).
+[targeted sentence cards](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii) (TSCs).
 You put an example sentence in the question field
 and the definitions, pictures and pronunciations in the answer field (fields).
 
@@ -99,14 +99,14 @@ Later go back to the sentences you've saved and finish making the cards.
 ## Words and sentences
 
 Though in certain cases it's fine to make a word card,
-making a [targeted sentence card](discussing-various-card-templates.html#targeted-sentence-cards)
+making a [targeted sentence card](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii)
 instead brings more advantage.
 The meaning is only half of the picture.
 To understand a word, how it's used, and be able to use it correctly when speaking
 you need to know how the word connects with other words.
 Without an example you may misunderstand the word's meaning without realizing it.
 That's why making word cards is only recommended
-[for concrete nouns](discussing-various-card-templates.html#pros-and-cons-of-swcs).
+[for concrete nouns](discussing-various-card-templates.html#pliusy-i-minusy-swc).
 It is unlikely that you will misunderstand the meaning of a concrete noun,
 but you can cut a corner and save some time if you don't add an example to your card.
 

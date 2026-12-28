@@ -3,7 +3,7 @@ title: "Should I make cards for grammar to study in my SRS?"
 date: 1669839115
 tags: ["faq", "anki", "grammar"]
 position: [-9921, 0]
-updated: "08 August 2026"
+updated: "28 December 2026"
 ---
 
 <div class="translation-note">
@@ -28,5 +28,5 @@ The same grammar point should not already in your SRS,
 even if the example sentence is different.
 
 Mining grammar very much like mining regular words.
-You [create](sentence-mining.html) [TSCs](discussing-various-card-templates.html#targeted-sentence-cards) as usual.
+You [create](sentence-mining.html) [TSCs](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii) as usual.
 Grammar points become *target words*.

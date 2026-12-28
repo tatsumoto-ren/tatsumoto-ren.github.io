@@ -3,7 +3,7 @@ title: "One target sentences"
 date: 1631221476
 tags: ["guide"]
 position: [38]
-updated: "23 December 2026"
+updated: "28 December 2026"
 ---
 
 <div class="translation-note">
@@ -35,7 +35,7 @@ or reading the explanation of the unknown grammar structure.
 If you still don't understand it after a lookup then it's not a 1T sentence.
 
 When making
-[TSCs](discussing-various-card-templates.html#targeted-sentence-cards),
+[TSCs](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii),
 I recommend that you only take 1T sentences and avoid MT sentences.
 In other words, stick to the
 [minimum information principle](https://web.archive.org/web/20140605022438if_/http://www.super-memory.com/articles/20rules.htm#minimum%20information%20principle).

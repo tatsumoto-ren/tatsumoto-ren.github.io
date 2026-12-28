@@ -1,8 +1,9 @@
 ---
-title: Ankidrone Sentence Pack
+title: "Ankidrone Sentence Pack"
 date: 1630978085
-tags: ['vocab', 'decks', 'guide']
+tags: ["vocab", "decks", "guide"]
 position: [99, 99, 54]
+updated: "28 December 2026"
 ---
 
 <div class="translation-note">
@@ -26,7 +27,7 @@ but the sentence it appears in is not
 [1T](one-target-sentences.html)
 for you.
 In such situations you can either make a
-[SWC](discussing-various-card-templates.html#simple-word-cards)
+[SWC](discussing-various-card-templates.html#prostye-kartochki-so-slovami)
 or search in a sentence bank.
 I encourage you to build your own sentence bank
 using tools like

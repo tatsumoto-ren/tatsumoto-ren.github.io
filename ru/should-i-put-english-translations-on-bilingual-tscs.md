@@ -1,8 +1,9 @@
 ---
-title: Should I put English translations on Bilingual TSCs?
+title: "Should I put English translations on Bilingual TSCs?"
 date: 1669834542
-tags: ['faq']
+tags: ["faq"]
 position: -9903
+updated: "28 December 2026"
 ---
 
 <div class="translation-note">
@@ -13,7 +14,7 @@ position: -9903
 
 </div>
 
-On a bilingual [TSC](discussing-various-card-templates.html#targeted-sentence-cards) you'd normally have:
+On a bilingual [TSC](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii) you'd normally have:
 
 1) Sentence.
 2) Target word.

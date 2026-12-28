@@ -3,6 +3,7 @@ title: "Thoughts on books that teach kanji by breaking down kanji into radicals"
 tags: ["kanji", "faq"]
 filename: "specific-kanji-books"
 date: "23 May 2026"
+updated: "28 December 2026"
 ---
 
 <div class="translation-note">
@@ -38,7 +39,7 @@ then you haven't really learned the kanji.
 So typically,
 after you finish a kanji book,
 you start learning to read real Japanese with
-[targeted sentence cards](discussing-various-card-templates.html#targeted-sentence-cards).
+[targeted sentence cards](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii).
 
 Beginner kanji books for foreigners help you learn to recognize kanji and tell them apart.
 They teach you that kanji aren't just random scribbles,

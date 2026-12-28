@@ -3,7 +3,7 @@ title: "How to review"
 date: 1626142570
 tags: ["anki", "guide"]
 position: [0, 40]
-updated: "08 December 2026"
+updated: "28 December 2026"
 ---
 
 <div class="translation-note">
@@ -401,7 +401,7 @@ There are several effective strategies for dealing with leeches:
   For example, on [Weblio](https://ejje.weblio.jp/sentence/).
   Reset the card and edit it,
   or make a new
-  [targeted sentence card](discussing-various-card-templates.html#targeted-sentence-cards)
+  [targeted sentence card](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii)
   using the same target word but a different sentence.
 
 In my experience, most leeches pop up as a result of failed attempts to memorize kanji readings.

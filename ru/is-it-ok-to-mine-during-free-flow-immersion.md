@@ -1,8 +1,9 @@
 ---
-title: Is it OK to sentence mine during free-flow immersion instead of intensive-immersion?
+title: "Is it OK to sentence mine during free-flow immersion instead of intensive-immersion?"
 date: 1679948985
-tags: ['faq']
-filename: is-it-ok-to-mine-during-free-flow-immersion
+tags: ["faq"]
+filename: "is-it-ok-to-mine-during-free-flow-immersion"
+updated: "28 December 2026"
 ---
 
 <div class="translation-note">
@@ -26,7 +27,7 @@ If that is the method that works best for you,
 then go for it.
 But you'll have to rearrange the process of making your flashcards.
 When watching a movie, for example, you usually pause to look up an unknown word
-and then make a [targeted sentence card](discussing-various-card-templates.html#targeted-sentence-cards)
+and then make a [targeted sentence card](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii)
 with a chosen dictionary definition.
 But since free-flow immersion doesn't involve looking up words,
 when you come across a new word,

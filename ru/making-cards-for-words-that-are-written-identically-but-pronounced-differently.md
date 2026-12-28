@@ -1,8 +1,9 @@
 ---
-title: How should I go about making cards for words that are written identically but pronounced differently?
+title: "How should I go about making cards for words that are written identically but pronounced differently?"
 date: 1670223974
-tags: ['faq']
+tags: ["faq"]
 position: -9965
+updated: "28 December 2026"
 ---
 
 <div class="translation-note">
@@ -20,7 +21,7 @@ For example, you can read `昨日` either `きのう` or `さくじつ`.
 Make a card where on the front you have `昨日[×きのう]` and `昨日[さくじつ]` on the back
 if you want to train recalling one reading but not the other.
 
-I have given examples [here](discussing-various-card-templates.html#distinguishing-readings).
+I have given examples [here](discussing-various-card-templates.html#kak-razlichat-chteniia).
 
 This trick works for words that share the same meaning
 and for words that have different meanings.

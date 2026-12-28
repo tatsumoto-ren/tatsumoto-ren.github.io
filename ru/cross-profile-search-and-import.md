@@ -1,8 +1,9 @@
 ---
-title: Cross Profile Search And Import
+title: "Cross Profile Search And Import"
 date: 1710139196
-tags: ['guide']
+tags: ["guide"]
 position: [49]
+updated: "28 December 2026"
 ---
 
 <div class="translation-note">
@@ -48,7 +49,7 @@ which you can then use to select cards to study
 by searching for words that you want to learn.
 Sentence banks are useful when there's a word you want to learn,
 but you don't have a [1T](one-target-sentences.html) example sentence
-to create a [targeted sentence card](discussing-various-card-templates.html#targeted-sentence-cards).
+to create a [targeted sentence card](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii).
 You then use the bank to find a suitable sentence.
 
 ## Setup

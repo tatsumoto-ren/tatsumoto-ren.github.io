@@ -3,7 +3,7 @@ title: "How to make monolingual TSCs for vocab and grammar?"
 date: 1674943245
 tags: ["faq", "grammar"]
 position: [-9957, 0]
-updated: "23 December 2026"
+updated: "28 December 2026"
 ---
 
 <div class="translation-note">
@@ -14,7 +14,7 @@ updated: "23 December 2026"
 
 </div>
 
-The process of making monolingual [TSCs](discussing-various-card-templates.html#targeted-sentence-cards)
+The process of making monolingual [TSCs](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii)
 for grammar and vocabulary is essentially the same,
 as there's no significant difference between the two.
 

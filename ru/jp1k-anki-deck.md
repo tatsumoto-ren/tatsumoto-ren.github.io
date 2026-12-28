@@ -1,8 +1,9 @@
 ---
-title: Ankidrone Foundation
+title: "Ankidrone Foundation"
 date: 1723344192
-tags: ['decks', 'kanji', 'vocab', 'guide']
+tags: ["decks", "kanji", "vocab", "guide"]
 position: [2, -1, 0, 27]
+updated: "28 December 2026"
 ---
 
 <div class="translation-note">
@@ -106,7 +107,7 @@ and you don't want to add another level of complexity just yet.
 
 Once you've completed *Ankidrone Foundation*,
 you'll start using regular
-[Targeted Sentence Cards](discussing-various-card-templates.html#targeted-sentence-cards).
+[Targeted Sentence Cards](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii).
 When reviewing TSCs,
 you'll need to accurately recall **both** the reading and meaning to pass each card.
 But the difference is that when doing *Ankidrone Foundation*,
@@ -133,7 +134,7 @@ The following sections explain what these decks are.
 
 At [AJATT](whats-ajatt.html),
 we believe that the most effective way to learn vocabulary is through
-[targeted sentence cards](discussing-various-card-templates.html#targeted-sentence-cards).
+[targeted sentence cards](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii).
 The target word on the cards is highlighted.
 You decide if you want to read the whole sentence or just the word.
 This deck contains **modified** targeted sentence cards.

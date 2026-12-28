@@ -3,7 +3,7 @@ title: "Что такое AJATT?"
 date: 1666824718
 tags: ["faq", "guide"]
 position: [-9992, 3]
-updated: "06 December 2026"
+updated: "28 December 2026"
 ---
 
 AJATT это метод,
@@ -33,7 +33,7 @@ AJATT это метод,
 изучение кандзи по методу [JP1K](learning-kanji.html#jp1k-method),
 упор на [изучение предложений](sentence-mining.html) (sentence mining)
 вместо отдельных слов и грамматических правил,
-а также использование [целевых карточек с предложениями](discussing-various-card-templates.html#targeted-sentence-cards)
+а также использование [целевых карточек с предложениями](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii)
 (targeted sentence cards, TSC).
 
 На AJATT также повлиял [Antimoon](https://www.antimoon.com/),

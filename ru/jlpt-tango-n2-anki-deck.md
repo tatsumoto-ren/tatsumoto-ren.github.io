@@ -1,7 +1,8 @@
 ---
-title: JLPT Tango N2 Anki deck
+title: "JLPT Tango N2 Anki deck"
 date: 1640034837
-tags: ['vocab']
+tags: ["vocab"]
+updated: "28 December 2026"
 ---
 
 <div class="translation-note">
@@ -44,7 +45,7 @@ frontload <span title="JLPT N2 vocabulary is rather basic">basic vocabulary</spa
 to increase your comprehension or to aid the process of [sentence mining](sentence-mining.html).
 
 The deck has cards formatted as bilingual
-[targeted sentence cards](discussing-various-card-templates.html#targeted-sentence-cards).
+[targeted sentence cards](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii).
 A sentence is shown on the front,
 the target word on the front is highlighted.
 Readings, translation, word meanings and audio are on the back.

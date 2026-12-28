@@ -1,8 +1,9 @@
 ---
-title: If a word has more than one kanji spellings, which do I mine?
+title: "If a word has more than one kanji spellings, which do I mine?"
 date: 1674594011
-tags: ['faq']
+tags: ["faq"]
 position: -9952
+updated: "28 December 2026"
 ---
 
 <div class="translation-note">
@@ -23,9 +24,9 @@ A less efficient but more mistake-proof approach would be to mine all spellings
 that appear in a dictionary.
 But since making several targeted sentence cards for one word is more work,
 I would make a
-[TSC](discussing-various-card-templates.html#targeted-sentence-cards)
+[TSC](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii)
 for one spelling and
-[SWCs](discussing-various-card-templates.html#simple-word-cards)
+[SWCs](discussing-various-card-templates.html#prostye-kartochki-so-slovami)
 for all other spellings.
 
 A more optimized approach is to put each spelling in a search engine.

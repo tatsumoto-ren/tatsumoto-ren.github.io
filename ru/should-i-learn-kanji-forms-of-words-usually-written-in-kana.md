@@ -1,8 +1,9 @@
 ---
-title: If I come across a word in kana, but the dictionary says the word also has kanji, do I kanjify the word when I make a targeted sentence card for it?
+title: "If I come across a word in kana, but the dictionary says the word also has kanji, do I kanjify the word when I make a targeted sentence card for it?"
 date: 1669858271
-tags: ['faq']
+tags: ["faq"]
 position: -9953
+updated: "28 December 2026"
 ---
 
 <div class="translation-note">
@@ -39,7 +40,7 @@ Moreover,
 learning kanjified words helps create stronger memories.
 
 If you already have a
-[targeted sentence card](discussing-various-card-templates.html#targeted-sentence-cards)
+[targeted sentence card](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii)
 that teaches the kanji version of a word,
 then the next time you make a card that has that word in it,
 you don't have to change it to kanji because it's not the **target word** anymore.

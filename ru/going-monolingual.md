@@ -1,8 +1,9 @@
 ---
-title: Going monolingual
+title: "Going monolingual"
 date: 1711613285
-tags: ['guide']
+tags: ["guide"]
 position: [55]
+updated: "28 December 2026"
 ---
 
 <div class="translation-note">
@@ -356,7 +357,7 @@ but the process is dead simple (add to Anki and review).
 
 ## Learn cards
 
-When you learn monolingual [TSC](discussing-various-card-templates.html#targeted-sentence-cards)s,
+When you learn monolingual [TSC](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii)s,
 your objective is to be able to recall
 how to read the target word (the kana reading) and what it means.
 Essentially it's the same as when learning bilingual TSCs.

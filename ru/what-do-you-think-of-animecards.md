@@ -1,8 +1,9 @@
 ---
-title: What do you think of "animecards" (high quality vocab cards)?
+title: "What do you think of \"animecards\" (high quality vocab cards)?"
 date: 1666824718
-tags: ['faq']
+tags: ["faq"]
 position: -9966
+updated: "28 December 2026"
 ---
 
 <div class="translation-note">
@@ -14,14 +15,14 @@ position: -9966
 </div>
 
 When people say "animecards" or "high quality vocabulary cards", they mean
-[WCCs](discussing-various-card-templates.html#word-context-cards).
+[WCCs](discussing-various-card-templates.html#kartochki-so-slovami-i-kontekstom).
 
-WCCs contain the same information as [TSCs](discussing-various-card-templates.html#targeted-sentence-cards),
+WCCs contain the same information as [TSCs](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii),
 but the information is ordered differently.
 There's only the target word on the front,
 other fields are shown on the back.
 WCCs have context &mdash; an example sentence, and it's shown on the back as well.
-The difference between WCCs and [SWCs](discussing-various-card-templates.html#simple-word-cards)
+The difference between WCCs and [SWCs](discussing-various-card-templates.html#prostye-kartochki-so-slovami)
 is that you have context which is shown on the back of a card.
 
 WCCs are designed with the intention of mining *from anime* and similar audio-visual sources.

@@ -4,7 +4,7 @@ date: 1681292213
 tags: ["guide", "anki"]
 position: [42, 0]
 filename: "anki-japanese-support"
-updated: "08 December 2026"
+updated: "28 December 2026"
 ---
 
 <div class="translation-note">
@@ -91,7 +91,7 @@ The learner needs to be aware that a word can be read different ways
 and learn the reading relevant to the example sentence the word is used in.
 
 **Note:** Apart from some corner cases,
-we always recommend [having an example sentence](discussing-various-card-templates.html#targeted-sentence-cards)
+we always recommend [having an example sentence](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii)
 displayed on the front side of a flashcard.
 Words never exist in isolation, people use them to form sentences.
 Without reading a usage example it is nearly impossible to reason

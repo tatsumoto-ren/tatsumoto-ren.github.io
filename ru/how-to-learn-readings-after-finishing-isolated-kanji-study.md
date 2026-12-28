@@ -1,8 +1,9 @@
 ---
-title: How to learn readings after finishing isolated kanji study?
+title: "How to learn readings after finishing isolated kanji study?"
 date: 1674948051
-tags: ['faq']
+tags: ["faq"]
 position: -9908
+updated: "28 December 2026"
 ---
 
 <div class="translation-note">
@@ -13,7 +14,7 @@ position: -9908
 
 </div>
 
-Through [targeted sentence cards](discussing-various-card-templates.html#targeted-sentence-cards).
+Through [targeted sentence cards](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii).
 
 Various methods of [isolated kanji study](learning-kanji.html#isolated-kanji-study)
 usually don't cover kanji readings.

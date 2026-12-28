@@ -4,7 +4,7 @@ date: 1725217204
 tags: ["faq", "grammar", "guide"]
 position: [0, 0, 20]
 filename: "are-textbooks-bad"
-updated: "08 August 2026"
+updated: "28 December 2026"
 ---
 
 <div class="translation-note">
@@ -147,7 +147,7 @@ you need to see numerous examples of it in context.
 Learn words by understanding sentences.
 To learn words
 AJATT recommends using [Anki](setting-up-anki.html)
-and [TSC](discussing-various-card-templates.html#targeted-sentence-cards).
+and [TSC](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii).
 
 Additionally,
 textbooks typically progress at a slow pace

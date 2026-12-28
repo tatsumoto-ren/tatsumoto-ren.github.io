@@ -1,7 +1,8 @@
 ---
-title: How should I make cards for Japanese words that don't have any kanji?
+title: "How should I make cards for Japanese words that don't have any kanji?"
 date: 1707495904
-tags: ['faq']
+tags: ["faq"]
+updated: "28 December 2026"
 ---
 
 <div class="translation-note">
@@ -82,8 +83,8 @@ It is primarily through immersion that you acquire and master vocabulary.
 
 Therefore, for words without kanji,
 you can create standard
-[SWC](discussing-various-card-templates.html#simple-word-cards)s
-and [TSC](discussing-various-card-templates.html#targeted-sentence-cards)s.
+[SWC](discussing-various-card-templates.html#prostye-kartochki-so-slovami)s
+and [TSC](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii)s.
 Kanjify the words if there's kanji
 but if not then don't worry about it.
 You will still make progress and succeed in your language journey.

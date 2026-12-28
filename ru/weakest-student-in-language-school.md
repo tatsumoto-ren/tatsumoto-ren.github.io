@@ -3,6 +3,7 @@ title: "Я самый слабый ученик в языковой школе. 
 tags: ["faq"]
 date: "02 September 2026"
 filename: "weakest-student-in-language-school"
+updated: "28 December 2026"
 ---
 
 > Я из Вьетнама, и японский мне пока тяжело даётся.
@@ -72,7 +73,7 @@ filename: "weakest-student-in-language-school"
 Вместо этого стоит пользоваться [системой интервальных повторений](spaced-repetition.html)
 (spaced repetition system, SRS), например [Anki](setting-up-anki.html).
 Делайте не карточки с отдельными словами, а
-[карточки с предложениями на конкретное слово](discussing-various-card-templates.html#targeted-sentence-cards)
+[карточки с предложениями на конкретное слово](discussing-various-card-templates.html#kartochki-s-target-slovom-v-predlozhenii)
 (targeted sentence cards, TSC).
 
 Я советую уйти из языковой школы.
