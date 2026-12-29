@@ -3,7 +3,7 @@ title: "Mining from movies and TV-shows"
 date: 1622909216
 tags: ["guide", "mpv"]
 position: [43, 0]
-updated: "08 December 2026"
+updated: "29 December 2026"
 ---
 
 <div class="translation-note">
@@ -245,8 +245,10 @@ you can generate them using [pyTranscriber](https://aur.archlinux.org/packages/p
 You're going to get <abbr title="with errors">cursed subtitles</abbr>, but it's better than nothing.
 I have used it a few times for Japanese.
 
-If you want to synchronize the subtitles, see
-[Retiming subtitles](retiming-subtitles.html).
+Чтобы mpv загружал нужные субтитры для каждой серии,
+[переименуйте файлы субтитров](retiming-subtitles.html#pereimenovanie-subtitrov) так, чтобы их имена совпадали с именами видеофайлов.
+О том, как синхронизировать субтитры с видео, читайте в статье
+[«Изменение таймингов субтитров»](retiming-subtitles.html).
 
 ## SUP subtitles
 
