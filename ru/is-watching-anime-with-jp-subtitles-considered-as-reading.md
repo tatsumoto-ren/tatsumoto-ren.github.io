@@ -3,12 +3,12 @@ title: "Считается ли просмотр аниме с японским�
 date: 1730520137
 tags: ["faq", "guide"]
 position: [0, 62]
-updated: "06 December 2026"
+updated: "29 December 2026"
 ---
 
 Да, считается.
 Просмотр аниме с
-[японскими субтитрами](mining-from-movies-and-tv-shows.html#obtain-subtitles)
+[японскими субтитрами](mining-from-movies-and-tv-shows.html#gde-naiti-subtitry)
 считается иммерсией через чтение (reading immersion),
 потому что, когда вы читаете субтитры, у вас в голове звучит внутренний голос,
 который соперничает за ваше внимание с речью персонажей.
