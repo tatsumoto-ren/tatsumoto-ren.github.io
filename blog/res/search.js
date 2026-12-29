@@ -836,7 +836,9 @@
      */
     function updateSearchHistory(query, hash) {
         const url = new URL(window.location.href);
-        url.hash = hash;
+        // The setter consumes one leading "#". Supply the delimiter so "##section" keeps both.
+        // https://developer.mozilla.org/en-US/docs/Web/API/URL/hash
+        url.hash = hash ? `#${hash}` : "";
         try {
             switch (query) {
                 case NO_VALID_QUERY:
