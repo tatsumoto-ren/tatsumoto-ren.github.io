@@ -101,6 +101,9 @@
         DEBOUNCE_MS: 200,
     });
 
+    // A valid query with no matching articles still belongs in the URL.
+    const NO_VALID_QUERY = Symbol("NO_VALID_QUERY");
+
     // States of the asynchronous search-index request.
     const SearchLoadStatus = Object.freeze({
         LOADING: "loading",
@@ -738,22 +741,22 @@
      * Run a search and render results into the DOM.
      * @param {SearchElements} searchElements — immutable search UI references and messages.
      * @param {SearchIndexEntry[]} searchIndex — normalized index entries.
-     * @returns {void}
+     * @returns {string | typeof NO_VALID_QUERY} The search text or NO_VALID_QUERY if it contains no search terms.
      */
     function performSearch(searchElements, searchIndex) {
         const query = searchElements.input.value.trim();
         if (!query) {
             clearSearch(searchElements);
-            return;
+            return NO_VALID_QUERY;
         }
         const parsedQuery = Query.parse(query);
         if (parsedQuery.words.length === 0) {
             clearSearch(searchElements);
-            return;
+            return NO_VALID_QUERY;
         }
-        setQueryInUrl(query);
         searchElements.resultsContainer.innerHTML = "";
         renderSearchResults(searchElements, collectSearchResults(searchIndex, parsedQuery), parsedQuery);
+        return query;
     }
 
     /** Immutable plain fragment and serialized parameters decoded from a URL hash. */
@@ -803,24 +806,50 @@
 
     /**
      * Write the search query to the URL hash so it persists across reloads.
-     * @param {string} query — the query to store, or "" to remove its hash parameter.
+     * @param {string | typeof NO_VALID_QUERY} query - The query to store or NO_VALID_QUERY to remove it.
      * @returns {void}
      */
     function setQueryInUrl(query) {
         const searchHash = readSearchHash();
         const parameters = new URLSearchParams(searchHash.parameters);
-        if (query) {
-            parameters.set("q", query);
-            window.location.hash = formatSearchHash(searchHash.fragment, parameters.toString());
+        // Empty and missing queries are equivalent. Pushing the same search twice adds a redundant Back step.
+        if ((parameters.get("q") || NO_VALID_QUERY) === query) {
             return;
         }
-        if (!parameters.has("q")) {
-            return;
+        switch (query) {
+            case NO_VALID_QUERY:
+                parameters.delete("q");
+                break;
+            default:
+                parameters.set("q", query);
+                break;
         }
-        parameters.delete("q");
-        const hash = formatSearchHash(searchHash.fragment, parameters.toString());
-        // Remove an empty hash without triggering a scroll to top.
-        history.replaceState(null, "", `${window.location.pathname}${window.location.search}${hash ? `#${hash}` : ""}`);
+        updateSearchHistory(query, formatSearchHash(searchHash.fragment, parameters.toString()));
+    }
+
+    /**
+     * Save searches for Back and Forward without queuing a hashchange that could overwrite newer input.
+     * https://developer.mozilla.org/en-US/docs/Web/API/Window/hashchange_event
+     * @param {string | typeof NO_VALID_QUERY} query - The outcome of the local search.
+     * @param {string} hash - The fragment and parameters without the leading hash sign.
+     * @returns {void}
+     */
+    function updateSearchHistory(query, hash) {
+        const url = new URL(window.location.href);
+        url.hash = hash;
+        try {
+            switch (query) {
+                case NO_VALID_QUERY:
+                    // Remove an empty hash without triggering a scroll to top.
+                    history.replaceState(history.state, "", url.href);
+                    break;
+                default:
+                    history.pushState(history.state, "", url.href);
+                    break;
+            }
+        } catch (error) {
+            console.warn("Search: could not save the query in the URL.", error);
+        }
     }
 
     /**
@@ -844,12 +873,11 @@
     }
 
     /**
-     * Clear the current query and rendered result cards.
+     * Clear rendered results without changing browser history.
      * @param {SearchElements} searchElements — immutable search UI references and messages.
      * @returns {void}
      */
     function clearSearch(searchElements) {
-        setQueryInUrl("");
         searchElements.resultsContainer.innerHTML = "";
         searchElements.statusElement.textContent = "";
     }
@@ -881,7 +909,7 @@
          */
         run() {
             this.timer = null;
-            performSearch(this.searchElements, this.searchIndex);
+            setQueryInUrl(performSearch(this.searchElements, this.searchIndex));
         }
 
         /**
@@ -891,7 +919,7 @@
         schedule() {
             this.cancel();
             if (!this.searchElements.input.value.trim()) {
-                clearSearch(this.searchElements);
+                this.run();
                 return;
             }
             this.timer = setTimeout(() => this.run(), SearchConfig.DEBOUNCE_MS);
@@ -959,10 +987,10 @@
      */
     function syncQueryFromHash(searchElements, scheduler) {
         const query = getQueryFromUrl();
-        if (query !== searchElements.input.value.trim()) {
+        if (scheduler.timer !== null || query !== searchElements.input.value.trim()) {
             scheduler.cancel();
             searchElements.input.value = query;
-            scheduler.run();
+            performSearch(searchElements, scheduler.searchIndex);
         }
     }
 
@@ -988,11 +1016,7 @@
      */
     function initializeLoadedSearch(searchElements, searchIndex) {
         registerSearchListeners(searchElements, searchIndex);
-        if (searchElements.input.value.trim()) {
-            performSearch(searchElements, searchIndex);
-        } else {
-            clearSearch(searchElements);
-        }
+        setQueryInUrl(performSearch(searchElements, searchIndex));
     }
 
     /**
