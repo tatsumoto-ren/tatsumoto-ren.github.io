@@ -120,7 +120,8 @@ async function assertSearchInputIsFocusedImmediately(): Promise<void> {
  */
 async function assertUserInputSupersedesHash(): Promise<void> {
     const { pendingIndex, fixture } = await bootPendingSearch("#q=search");
-    (fixture.input as HTMLInputElement).value = "custom";
+    await typeQuery(fixture.input as HTMLInputElement, "custom");
+    expect(fixture.win.location.hash).toBe("#q=search");
 
     pendingIndex.resolve({
         ok: true,
@@ -129,6 +130,8 @@ async function assertUserInputSupersedesHash(): Promise<void> {
     await vi.waitFor(() => expect(fixture.status?.textContent).toBe("Results: 1"));
 
     expect(fixture.input?.value).toBe("custom");
+    expect(fixture.win.location.hash).toBe("#q=custom");
+    expect(fixture.win.history.length).toBe(2);
     expect(fixture.status?.textContent).toBe("Results: 1");
     expect(resultTitles(fixture.results as HTMLElement)).toEqual(["Custom"]);
 }
@@ -138,16 +141,18 @@ async function assertUserInputSupersedesHash(): Promise<void> {
  * @returns A promise that resolves after the assertions complete.
  */
 async function assertClearedPendingQueryKeepsLoading(): Promise<void> {
-    const { pendingIndex, fixture } = await bootPendingSearch();
+    const { pendingIndex, fixture } = await bootPendingSearch("#q=search");
 
-    await typeQuery(fixture.input as HTMLInputElement, "search");
     await typeQuery(fixture.input as HTMLInputElement, "");
+    expect(fixture.win.location.hash).toBe("#q=search");
     expect(fixture.status?.textContent).toBe("Loading search index...");
     expect(fixture.results?.children).toHaveLength(0);
 
     pendingIndex.resolve({ ok: true, json: () => Promise.resolve([makeEntry()]) });
     await vi.waitFor(() => expect(fixture.status?.textContent).toBe(""));
 
+    expect(fixture.win.location.hash).toBe("");
+    expect(fixture.win.history.length).toBe(1);
     expect(fixture.status?.textContent).toBe("");
     expect(fixture.results?.children).toHaveLength(0);
 }

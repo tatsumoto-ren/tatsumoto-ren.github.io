@@ -57,7 +57,7 @@ async function assertResultStatus(scenario: ResultStatusScenario): Promise<void>
     expect(win.location.hash).toBe(scenario.expectedHash);
 }
 
-/** Verify that navigation restored the selected search without adding a history entry. */
+/** Verify that navigation restored the selected search without rewriting history. */
 function assertRestoredSearch(fixture: SearchFixture, title: string): void {
     const query = title.toLowerCase();
     expect(fixture.input?.value).toBe(query);
@@ -65,6 +65,8 @@ function assertRestoredSearch(fixture: SearchFixture, title: string): void {
     expect(resultTitles(fixture.results as HTMLElement)).toEqual([title]);
     expect(fixture.status?.textContent).toBe("Results: 1");
     expect(fixture.win.history.length).toBe(3);
+    expect(fixture.win.history.pushState).not.toHaveBeenCalled();
+    expect(fixture.win.history.replaceState).not.toHaveBeenCalled();
 }
 
 describe("query clearing", (): void => {
@@ -162,6 +164,9 @@ describe("changed hash query navigation", (): void => {
         await typeQuery(input, "beta");
         await vi.runAllTimersAsync();
         expect(history.length).toBe(3);
+        // Start observing after the local searches. Replacing an entry would leave the length unchanged.
+        vi.spyOn(history, "pushState");
+        vi.spyOn(history, "replaceState");
         typeQueryNoFlush(input, "unfinished");
         for (const [direction, title] of [
             ["back", "Alpha"],
@@ -171,6 +176,22 @@ describe("changed hash query navigation", (): void => {
             await vi.runAllTimersAsync();
             assertRestoredSearch(fixture, title);
         }
+    });
+
+    test("Back preserves typing between popstate and hashchange", async (): Promise<void> => {
+        const fixture = await bootSearch({ hash: "#q=first" });
+        const input = fixture.input as HTMLInputElement;
+        await typeQuery(input, "second");
+        // Chromium can deliver a queued keystroke after popstate renders but before hashchange runs.
+        fixture.win.addEventListener("popstate", () => typeQueryNoFlush(input, "search"), { once: true });
+        const onHashChange = vi.fn();
+        fixture.win.addEventListener("hashchange", onHashChange);
+        fixture.win.history.back();
+        await vi.runAllTimersAsync();
+        expect(onHashChange).toHaveBeenCalledTimes(1);
+        expect(input.value).toBe("search");
+        expect(fixture.win.location.hash).toBe("#q=search");
+        expect(fixture.status?.textContent).toBe("Results: 1");
     });
 
     test("Back cancels pending typing when clearing left two identical URLs", async (): Promise<void> => {
