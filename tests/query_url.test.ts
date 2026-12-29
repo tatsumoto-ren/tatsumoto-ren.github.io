@@ -36,6 +36,31 @@ function dispatchHashChange(win: DOMWindow, hash: string = win.location.hash): v
     win.dispatchEvent(new win.HashChangeEvent("hashchange"));
 }
 
+/** Simulate a browser refusing a history write without changing the current URL. */
+function denyHistoryWrite(win: DOMWindow, method: "pushState" | "replaceState"): void {
+    vi.spyOn(win.history, method).mockImplementation(() => {
+        throw new win.DOMException("History unavailable", "SecurityError");
+    });
+}
+
+/** Reproduce input arriving after Back renders the previous query but before Chromium delivers hashchange. */
+async function navigateBackWithInput(fixture: SearchFixture, values: readonly string[]): Promise<void> {
+    const onHashChange = vi.fn();
+    fixture.win.addEventListener("hashchange", onHashChange);
+    fixture.win.addEventListener(
+        "popstate",
+        () => {
+            for (const value of values) {
+                typeQueryNoFlush(fixture.input as HTMLInputElement, value);
+            }
+        },
+        { once: true },
+    );
+    fixture.win.history.back();
+    await vi.runAllTimersAsync();
+    expect(onHashChange).toHaveBeenCalledTimes(1);
+}
+
 /** Assert one query-clearing URL scenario. */
 async function assertQueryClearing(scenario: ClearingScenario): Promise<void> {
     const { input, status, results, win } = await bootSearch({ hash: scenario.hash });
@@ -154,6 +179,25 @@ describe("changed hash query navigation", (): void => {
         expect(fixture.win.location.hash).toBe(hash);
     });
 
+    test("Back clears results without rewriting a punctuation-only query", async (): Promise<void> => {
+        const fixture = await bootSearch();
+        const history = fixture.win.history;
+        // A local search would remove this query because it contains no searchable words.
+        history.replaceState(null, "", "#q=!!!");
+        await typeQuery(fixture.input as HTMLInputElement, "search");
+        expect(fixture.results?.children).toHaveLength(1);
+        vi.spyOn(history, "pushState");
+        vi.spyOn(history, "replaceState");
+        history.back();
+        await vi.runAllTimersAsync();
+        expect(fixture.input?.value).toBe("!!!");
+        expect(fixture.status?.textContent).toBe("");
+        expect(fixture.results?.children).toHaveLength(0);
+        expect(fixture.win.location.hash).toBe("#q=!!!");
+        expect(history.pushState).not.toHaveBeenCalled();
+        expect(history.replaceState).not.toHaveBeenCalled();
+    });
+
     test("Back cancels pending typing and Forward restores the next search", async (): Promise<void> => {
         const index = [makeEntry({ title: "Alpha" }), makeEntry({ title: "Beta" })];
         const fixture = await bootSearch({ index, hash: "#section&view=advanced" });
@@ -178,20 +222,35 @@ describe("changed hash query navigation", (): void => {
         }
     });
 
-    test("Back preserves typing between popstate and hashchange", async (): Promise<void> => {
+    test.each([
+        { name: "typing", values: ["search"], denied: false, query: "search", hash: "#q=search" },
+        { name: "clearing", values: [""], denied: false, query: "", hash: "" },
+        { name: "clearing and retyping", values: ["", "search"], denied: false, query: "search", hash: "#q=search" },
+        { name: "clearing with replacement denied", values: [""], denied: true, query: "", hash: "#q=first" },
+        {
+            name: "clearing and retyping with replacement denied",
+            values: ["", "search"],
+            denied: true,
+            query: "search",
+            hash: "#q=search",
+        },
+    ])("Back preserves $name between popstate and hashchange", async (scenario): Promise<void> => {
         const fixture = await bootSearch({ hash: "#q=first" });
-        const input = fixture.input as HTMLInputElement;
-        await typeQuery(input, "second");
-        // Chromium can deliver a queued keystroke after popstate renders but before hashchange runs.
-        fixture.win.addEventListener("popstate", () => typeQueryNoFlush(input, "search"), { once: true });
-        const onHashChange = vi.fn();
-        fixture.win.addEventListener("hashchange", onHashChange);
-        fixture.win.history.back();
-        await vi.runAllTimersAsync();
-        expect(onHashChange).toHaveBeenCalledTimes(1);
-        expect(input.value).toBe("search");
-        expect(fixture.win.location.hash).toBe("#q=search");
-        expect(fixture.status?.textContent).toBe("Results: 1");
+        await typeQuery(fixture.input as HTMLInputElement, "second");
+        const onError = vi.fn();
+        fixture.win.addEventListener("error", onError);
+        if (scenario.denied) {
+            denyHistoryWrite(fixture.win, "replaceState");
+        }
+        await navigateBackWithInput(fixture, scenario.values);
+        if (scenario.denied) {
+            expect(fixture.win.history.replaceState).toHaveBeenCalledTimes(1);
+        }
+        expect(onError).not.toHaveBeenCalled();
+        expect(fixture.input?.value).toBe(scenario.query);
+        expect(fixture.win.location.hash).toBe(scenario.hash);
+        expect(fixture.status?.textContent).toBe(scenario.query ? "Results: 1" : "");
+        expect(resultTitles(fixture.results as HTMLElement)).toEqual(scenario.query ? ["Search Guide"] : []);
     });
 
     test("Back cancels pending typing when clearing left two identical URLs", async (): Promise<void> => {
@@ -222,11 +281,8 @@ describe("changed hash query navigation", (): void => {
         // Rendering finishes before the history write, so the results alone cannot reveal an uncaught error.
         const onError = vi.fn();
         fixture.win.addEventListener("error", onError);
-        for (const method of ["pushState", "replaceState"] as const) {
-            vi.spyOn(fixture.win.history, method).mockImplementation(() => {
-                throw new fixture.win.DOMException("History unavailable", "SecurityError");
-            });
-        }
+        denyHistoryWrite(fixture.win, "pushState");
+        denyHistoryWrite(fixture.win, "replaceState");
         await typeQuery(input, "search");
         expect(fixture.win.history.pushState).toHaveBeenCalledTimes(1);
         expect(fixture.win.history.replaceState).not.toHaveBeenCalled();
