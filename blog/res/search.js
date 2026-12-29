@@ -759,7 +759,16 @@
         return query;
     }
 
-    /** Immutable plain fragment and serialized parameters decoded from a URL hash. */
+    /**
+     * Normalize a decoded URL query for the single-line search input.
+     * @param {string} query - Decoded query parameter.
+     * @returns {string} Trimmed query with each run of line breaks replaced by one space.
+     */
+    function normalizeUrlQuery(query) {
+        return query.replace(/[\r\n]+/g, " ").trim();
+    }
+
+    /** Immutable fragment, serialized parameters, and normalized search query from a URL hash. */
     class SearchHash {
         /**
          * Initialize parsed URL hash data.
@@ -769,6 +778,8 @@
         constructor(fragment, parameters) {
             this.fragment = fragment;
             this.parameters = parameters.toString();
+            // Search inputs strip line breaks. Preserve word boundaries before assigning the input value.
+            this.query = normalizeUrlQuery(parameters.get("q") ?? "");
             Object.freeze(this);
         }
     }
@@ -797,27 +808,17 @@
     }
 
     /**
-     * Read the search query from the URL hash (e.g., #q=some+query).
-     * @returns {string} the decoded query, or "" if absent.
-     */
-    function getQueryFromUrl() {
-        return new URLSearchParams(readSearchHash().parameters).get("q") ?? "";
-    }
-
-    /**
      * Write the search query to the URL hash so it persists across reloads.
      * @param {string | typeof NO_VALID_QUERY} query - The query to store or NO_VALID_QUERY to remove it.
      * @returns {void}
      */
     function setQueryInUrl(query) {
         const searchHash = readSearchHash();
-        const parameters = new URLSearchParams(searchHash.parameters);
-        const savedQuery = parameters.get("q");
-        // Compare trimmed text without rewriting the URL. Only missing and empty values count as already cleared.
-        const comparableQuery = savedQuery ? savedQuery.trim() : NO_VALID_QUERY;
-        if (comparableQuery === query) {
+        // Keep the original URL when its query already matches the normalized input.
+        if ((searchHash.query || NO_VALID_QUERY) === query) {
             return;
         }
+        const parameters = new URLSearchParams(searchHash.parameters);
         switch (query) {
             case NO_VALID_QUERY:
                 parameters.delete("q");
@@ -960,7 +961,7 @@
      * @returns {void}
      */
     function restoreInitialQuery(searchElements) {
-        const query = getQueryFromUrl();
+        const query = readSearchHash().query;
         if (query) {
             searchElements.input.value = query;
         }
@@ -990,8 +991,8 @@
      * @returns {void}
      */
     function syncQueryFromHash(searchElements, scheduler) {
-        const query = getQueryFromUrl();
-        if (scheduler.timer !== null || query.trim() !== searchElements.input.value.trim()) {
+        const query = readSearchHash().query;
+        if (scheduler.timer !== null || query !== searchElements.input.value.trim()) {
             scheduler.cancel();
             searchElements.input.value = query;
             performSearch(searchElements, scheduler.searchIndex);
