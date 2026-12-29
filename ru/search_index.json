@@ -3467,11 +3467,11 @@
     "date":"2022-12-24"
   },
   {
-    "title":"How do I make a file executable?",
+    "title":"Как сделать файл исполняемым?",
     "tags":[
       "faq"
     ],
-    "body":"Примечание: Обратите внимание, что эта статья ещё не переведена полностью. Если вы хотите помочь, присоединяйтесь к нашему сообществу и создайте pull request на GitHub. $ chmod +x path/to/file -x will remove the executable flag.",
+    "body":"$ chmod +x path/to/file +x устанавливает флаг выполнения (executable flag). -x снимает его.",
     "url":"how-do-i-make-a-file-executable.html",
     "date":"2022-12-24"
   },
@@ -5580,44 +5580,74 @@
     "parent":"Sentence mining"
   },
   {
-    "title":"Retiming subtitles",
+    "title":"Изменение таймингов субтитров",
     "tags":[
       "guide",
       "mpv"
     ],
-    "body":"Примечание: Обратите внимание, что эта статья ещё не переведена полностью. Если вы хотите помочь, присоединяйтесь к нашему сообществу и создайте pull request на GitHub. Reading target language subtitles is a great way to improve at your target language and grow your vocabulary when watching movies and TV-shows. Often, after downloading an archive with subtitles for a show you find that the subtitles are not in sync with the video files you have on your computer. In this article let's discuss what you can do to sync them.",
+    "body":"Примечание: Обратите внимание, что эта статья ещё не переведена полностью. Если вы хотите помочь, присоединяйтесь к нашему сообществу и создайте pull request на GitHub. Чтение субтитров на изучаемом языке помогает лучше освоить язык и пополнить словарный запас за просмотром фильмов и сериалов. Часто бывает так: вы скачиваете архив с субтитрами к сериалу и обнаруживаете, что они не совпадают по времени с видео у вас на компьютере. В этой статье мы разберём, как синхронизировать субтитры с видео.",
     "url":"retiming-subtitles.html",
     "date":"2021-10-13"
   },
   {
-    "title":"Obtaining subtitles",
+    "title":"Где найти субтитры",
     "tags":[
       "guide",
       "mpv"
     ],
-    "body":"Japanese subtitles can be found in Resources.",
-    "url":"retiming-subtitles.html#obtaining-subtitles",
-    "parent":"Retiming subtitles"
+    "body":"Ссылки на японские субтитры вы найдёте в разделе «Ресурсы».",
+    "url":"retiming-subtitles.html#gde-naiti-subtitry",
+    "parent":"Изменение таймингов субтитров"
   },
   {
-    "title":"Loading subtitles",
+    "title":"Загрузка субтитров",
     "tags":[
       "guide",
       "mpv"
     ],
-    "body":"mpv can automatically detect and load subtitle files when opening a video. To set mpv to load all subs containing media filename, enable fuzzy searching. To be able to store subtitles in their own subfolder, specify a list of desired folder names separated by colons in sub-file-paths parameter. Add the following settings to ~/.config/mpv/mpv.conf. sub-auto=fuzzy subs-with-matching-audio=yes sub-file-paths=ass:srt:sub:subs:subtitles:subs.en:subs.ja Although you can load a subtitle file if you drag and drop it into a mpv window, this requires you to have a graphical file manager installed. These days almost everyone uses terminal-based file managers. I recommend renaming subtitles before opening a video to have mpv load them for you. The best tool for doing it in my opinion is vidir. In addition to vidir, I advise you to install lf. It's an excellent terminal-based file manager. You can configure it to bring vidir for you when you press a certain key. Another helpful program you might need is atool. Atool is going to help you extract archives with subtitles downloaded from the Internet. Add the following settings to ~/.config/lf/lfrc. # Set the `b` key to call vidir. map b $vidir # Extract archives by pressing `E`. map E !atool -x $fx If you don't have vidir installed, you can use this bulkrename cmd. It works the same way as vidir does. Add it to your lfrc file. cmd bulkrename ${{ tmpfile_old=\"$(mktemp)\" tmpfile_new=\"$(mktemp)\" [ -n \"$fs\" ] && fs=$(basename -a $fs) || fs=$(ls -A) echo \"$fs\" > \"$tmpfile_old\" echo \"$fs\" > \"$tmpfile_new\" $EDITOR \"$tmpfile_new\" [ \"$(wc -l < \"$tmpfile_old\")\" -eq \"$(wc -l < \"$tmpfile_new\")\" ] || { rm -f \"$tmpfile_old\" \"$tmpfile_new\"; exit 1; } paste \"$tmpfile_old\" \"$tmpfile_new\" | while IFS=\"$(printf '\\t')\" read -r src dst do [ \"$src\" = \"$dst\" ] || [ -e \"$dst\" ] || mv -- \"$src\" \"$dst\" done rm -f -- \"$tmpfile_old\" \"$tmpfile_new\" lf -remote \"send $id unselect\" }} map b bulkrename",
-    "url":"retiming-subtitles.html#loading-subtitles",
-    "parent":"Retiming subtitles"
+    "body":"mpv может автоматически находить и загружать субтитры, когда вы открываете видео. Чтобы mpv загружал файлы субтитров, в названии которых есть имя видеофайла, включите нечёткий поиск (fuzzy). Если вы хотите хранить субтитры в отдельной подпапке, перечислите в параметре sub-file-paths названия папок, в которых их нужно искать, через двоеточие. Добавьте следующие настройки в ~/.config/mpv/mpv.conf. sub-auto=fuzzy subs-with-matching-audio=yes sub-file-paths=ass:srt:sub:subs:subtitles:subs.en:subs.ja Файл субтитров можно загрузить, перетащив его в окно mpv, но для этого нужен графический файловый менеджер (file manager). Сегодня многие пользуются файловыми менеджерами, которые работают в терминале. Я пользуюсь lf. Советую переименовать файлы субтитров заранее, чтобы mpv сам загружал их при открытии видео. Для этого подойдёт vidir или команда bulkrename в lf.",
+    "url":"retiming-subtitles.html#zagruzka-subtitrov",
+    "parent":"Изменение таймингов субтитров"
   },
   {
-    "title":"Renaming subtitles",
+    "title":"Распаковка архивов",
     "tags":[
       "guide",
       "mpv"
     ],
-    "body":"Let's see how you can quickly rename subtitles with vidir. For this example I took subs for Steins;Gate from Kitsunekko.net. Watch this video on to get a gist of how it's done. By default, vidir will try to use the text editor that is set via the EDITOR environment variable. I have it set to nvim. To use nvim, install Neovim and add export EDITOR=\"nvim\" as a new environment variable.",
-    "url":"retiming-subtitles.html#renaming-subtitles",
-    "parent":"Retiming subtitles"
+    "body":"Ещё одна полезная программа для работы с субтитрами называется atool. Если вы скачиваете субтитры в архивах, распакуйте их с помощью atool. Чтобы распаковывать выбранные архивы по нажатию E, добавьте эту строку в ~/.config/lf/lfrc: # Extract archives by pressing `E`. map E !atool -x $fx",
+    "url":"retiming-subtitles.html#raspakovka-arkhivov",
+    "parent":"Изменение таймингов субтитров"
+  },
+  {
+    "title":"Переименование субтитров",
+    "tags":[
+      "guide",
+      "mpv"
+    ],
+    "body":"Чтобы mpv автоматически загружал субтитры, дайте каждому файлу субтитров то же имя, что и у соответствующего видеофайла, но сохраните исходное расширение. Например, если видеофайл называется Steins;Gate 01.mkv, назовите файл субтитров Steins;Gate 01.srt. Я предпочитаю один раз переименовать файлы, чтобы mpv каждый раз загружал нужные субтитры. Переименовать сразу все файлы в папке или только выбранные можно в lf, файловом менеджере для терминала. Чтобы переименовывать несколько файлов за раз в lf, укажите в переменной окружения (environment variable) EDITOR свой любимый текстовый редактор. Я пользуюсь Neovim, поэтому в настройках командной оболочки (shell) у меня прописано export EDITOR=\"nvim\".",
+    "url":"retiming-subtitles.html#pereimenovanie-subtitrov",
+    "parent":"Изменение таймингов субтитров"
+  },
+  {
+    "title":"Как пользоваться bulkrename",
+    "tags":[
+      "guide",
+      "mpv"
+    ],
+    "body":"Добавьте следующую команду и привязку клавиши в ~/.config/lf/lfrc. cmd bulkrename ${{ tmpfile_old=\"$(mktemp)\" tmpfile_new=\"$(mktemp)\" [ -n \"$fs\" ] && fs=$(basename -a $fs) || fs=$(ls -A) echo \"$fs\" > \"$tmpfile_old\" echo \"$fs\" > \"$tmpfile_new\" $EDITOR \"$tmpfile_new\" [ \"$(wc -l < \"$tmpfile_old\")\" -eq \"$(wc -l < \"$tmpfile_new\")\" ] || { rm -f \"$tmpfile_old\" \"$tmpfile_new\"; exit 1; } paste \"$tmpfile_old\" \"$tmpfile_new\" | while IFS=\"$(printf '\\t')\" read -r src dst do [ \"$src\" = \"$dst\" ] || [ -e \"$dst\" ] || mv -- \"$src\" \"$dst\" done rm -f -- \"$tmpfile_old\" \"$tmpfile_new\" lf -remote \"send $id unselect\" }} # Set the `b` key to call bulkrename. map b bulkrename Откройте в lf папку с субтитрами. Выберите пробелом (Space) каждый файл субтитров, который хотите переименовать. Если ничего не выбрать, в список попадут все файлы и папки, в том числе скрытые. Нажмите b, чтобы открыть список имён файлов в текстовом редакторе. Отредактируйте имена прямо в списке, оставляя по одному имени на строку. Не добавляйте и не удаляйте строки и не меняйте их порядок. Команда сопоставляет новые имена со старыми по номерам строк. Сохраните изменения и закройте редактор, чтобы переименовать файлы субтитров. Если файл с новым именем уже существует, команда пропустит этот пункт списка. Я использую эти настройки Zsh, чтобы lf разбивал список выбранных файлов по строкам и сохранял пробелы в именах файлов.",
+    "url":"retiming-subtitles.html#kak-polzovatsia-bulkrename",
+    "parent":"Изменение таймингов субтитров"
+  },
+  {
+    "title":"Как пользоваться vidir",
+    "tags":[
+      "guide",
+      "mpv"
+    ],
+    "body":"vidir тоже позволяет переименовать сразу несколько файлов. Установите moreutils и добавьте в ~/.config/lf/lfrc следующую привязку клавиши: # Set the `b` key to call vidir. map b $vidir Действуйте так же, как в разделе «Как пользоваться bulkrename»: откройте папку с субтитрами в lf, нажмите b, отредактируйте имена файлов, оставив номера в начале каждой строки без изменений, затем сохраните изменения и закройте редактор. Посмотрите это видео на , чтобы увидеть, как это работает. Для этого примера я скачал субтитры к аниме Steins;Gate с сайта Kitsunekko.net.",
+    "url":"retiming-subtitles.html#kak-polzovatsia-vidir",
+    "parent":"Изменение таймингов субтитров"
   },
   {
     "title":"Extracting internal subtitles",
@@ -5627,7 +5657,7 @@
     ],
     "body":"Often you want to extract internal subtitles to use them as reference for retiming. Most likely the internal subtitles are going to be English fansubs and the ones you want to retime are Japanese subtitles downloaded from kitsunekko. To extract all internal subtitles from videos in a folder in one go you can use a bash loop. for video in ./*.mkv; do ffmpeg -i \"$video\" -f srt \"${video%.*}\".srt done Sometimes a video contains multiple subtitle tracks. To find out which one to extract, use ffprobe. ffprobe -loglevel error -select_streams s -show_entries stream_tags=language,title:stream=index -of compact video.mkv To select a stream to extract, specify the -map parameter. E.g., to extract track #1 you use -map 0:1. ffmpeg -i video.mkv -map 0:1 -f srt subs.srt Similarly, use a bash loop to convert existing subtitles from one format to another. You can swap ass and srt in the example. for sub in ./*.ass; do ffmpeg -i \"$sub\" -f srt \"${sub%.*}\".srt done",
     "url":"retiming-subtitles.html#extracting-internal-subtitles",
-    "parent":"Retiming subtitles"
+    "parent":"Изменение таймингов субтитров"
   },
   {
     "title":"Retiming methods",
@@ -5637,7 +5667,7 @@
     ],
     "body":"There are two methods of retiming subtitles available today: Manually adjusting timings using the retimer included with subs2srs or by adjusting the subtitle delay in mpv. Using an automatic tool, ffsubsync or alass. FFsubsync and alass fail to retime subtitle files with lots of commercial breaks unless the same breaks are present in the video file, which is almost never the case. Otherwise, the automatic tools are almost always faster than using a manual retimer.",
     "url":"retiming-subtitles.html#retiming-methods",
-    "parent":"Retiming subtitles"
+    "parent":"Изменение таймингов субтитров"
   },
   {
     "title":"Manual retiming",
@@ -5647,7 +5677,7 @@
     ],
     "body":"",
     "url":"retiming-subtitles.html#manual-retiming",
-    "parent":"Retiming subtitles"
+    "parent":"Изменение таймингов субтитров"
   },
   {
     "title":"In mpv",
@@ -5657,7 +5687,7 @@
     ],
     "body":"If the timings are not too far off, you can adjust them in mpv by using built-in commands. Add the following lines to ~/.config/mpv/input.conf. # Add/subtract 100 ms delay from subs Z add sub-delay +0.1 z add sub-delay -0.1 # Adjust timing to previous/next subtitle X sub-step 1 x sub-step -1 Try to find the right timings by pressing z, Z, x and X. z and Z change the subtitle delay, x and X jump between adjacent subtitles. In my experience, this method is usually sufficient. However, if you are unable to adjust your subtitles using MPV alone, consider other options.",
     "url":"retiming-subtitles.html#in-mpv",
-    "parent":"Retiming subtitles"
+    "parent":"Изменение таймингов субтитров"
   },
   {
     "title":"With subs2srs",
@@ -5667,7 +5697,7 @@
     ],
     "body":"Subs2srs ships with a sub retimer tool. After you install subs2srs, you can find the retimer by its desktop entry. This tool is helpful when you have a reference subtitle file that is already synced. By selecting subtitle lines and pressing \"Time shift\" you \"copy\" timings from one file to the other. The retimer tool automatically applies time shifts to all subtitle lines following the one you select. Screenshot.",
     "url":"retiming-subtitles.html#with-subs2srs",
-    "parent":"Retiming subtitles"
+    "parent":"Изменение таймингов субтитров"
   },
   {
     "title":"Automatic retiming",
@@ -5677,7 +5707,7 @@
     ],
     "body":"",
     "url":"retiming-subtitles.html#automatic-retiming",
-    "parent":"Retiming subtitles"
+    "parent":"Изменение таймингов субтитров"
   },
   {
     "title":"With FFsubsync",
@@ -5687,7 +5717,7 @@
     ],
     "body":"FFsubsync is an automatic synchronization utility. When synchronizing, you can use a correctly synchronized subtitle file or a video as a reference for synchronization. To install FFsubsync, first install ffmpeg, pipx, then the program itself. sudo pacman -S --needed ffmpeg python-pipx pipx install ffsubsync Read Usage on GitHub to understand how to use the program to retime individual files. I recommend retiming subtitles in bulk, using a bash-loop. For this example let's say the videos are stored in the current directory, the subtitle files I want to retime are stored in the subs.ja directory the reference subtitles are stored in the subs.en directory and all subtitles are in ass format. This loop retimes all Japanese subs in the folder using the corresponding English subs as reference. for reference in ./subs.en/*.ass; do to_retime=${reference//.en/.ja} retimed=${to_retime%.*}_retimed.${to_retime##*.} ffsubsync \"$reference\" -i \"$to_retime\" -o \"$retimed\" done This loop retimes all Japanese subs using the corresponding videos as reference. for reference in ./*.mkv; do to_retime=./subs.ja/$(basename \"${reference/.mkv/.ass}\") retimed=${to_retime%.*}_retimed.${to_retime##*.} ffsubsync \"$reference\" -i \"$to_retime\" -o \"$retimed\" done",
     "url":"retiming-subtitles.html#with-ffsubsync",
-    "parent":"Retiming subtitles"
+    "parent":"Изменение таймингов субтитров"
   },
   {
     "title":"With alass",
@@ -5697,7 +5727,7 @@
     ],
     "body":"alass is a program similar to FFsubsync. It works exactly like FFsubsync but its command line interface differs a little. Arch Linux users can install alass from the AUR. You can use the example bash loops shown above with alass if you remove -i and -o since alass doesn't need them. Refer to the docs on GitHub for more detailed instructions.",
     "url":"retiming-subtitles.html#with-alass",
-    "parent":"Retiming subtitles"
+    "parent":"Изменение таймингов субтитров"
   },
   {
     "title":"With autosubsync-mpv",
@@ -5707,7 +5737,7 @@
     ],
     "body":"Retiming with FFsubsync and alass can be further automated by using autosubsync-mpv. Autosubsync-mpv is an add-on for the mpv media player. Watch this video to see how it works and how to set it up. To use autosubsync-mpv first ensure that mpv, ffmpeg, pipx and ffsubsync are installed. Run the following commands. sudo pacman -S --needed mpv ffmpeg python-pipx pipx install ffsubsync Download and install the mpv add-on. mkdir -p ~/.config/mpv/scripts/ git clone 'https://github.com/Ajatt-Tools/autosubsync-mpv' ~/.config/mpv/scripts/autosubsync When you watch a video in mpv, press n to bring the add-on's menu. It's going to give you the following options: Sync to audio Sync to another subtitle Save current timings. Choose Sync to another subtitle if you have a reference subtitle in another language. Otherwise, choose Sync to audio. If you have made changes to the timings by pressing z and Z in mpv, you have an option to permanently save them to a file if you choose Save current timings.",
     "url":"retiming-subtitles.html#with-autosubsync-mpv",
-    "parent":"Retiming subtitles"
+    "parent":"Изменение таймингов субтитров"
   },
   {
     "title":"Setting up Qolibri",
@@ -6601,7 +6631,7 @@
       "guide",
       "mpv"
     ],
-    "body":"To learn Japanese from visual content such as anime or jdramas, you need Japanese subtitles. Subtitles can be found on the Resources page. Don't forget that if you have English subtitles enabled, at best you're going to improve your English, but your Japanese is not going to get any better. I find that it's easier to download all the subtitles for all the shows and have them saved locally. This may require a few GiB of disk space, but it will save you the hassle of having to visit subtitle catalogs every time you need to find subtitles. For example, if you download the mirror of kitsunekko, you can use lf to browse it, and fzf to search it. Watch a demonstration on . In the video, I'm using a shell alias to enter the directory with Japanese anime subtitles. I'm also using keyboard shortcuts to call fzf and lf. Shortcuts and aliases can be configured in the .zshrc file. # Change directory alias subs='cd -- \"/path/to/directory\"' # Ctrl+O to launch lf file manager. bindkey -s '^o' '^ulf\\n' # Ctrl+F to search directory with fzf. bindkey -s '^f' '^ucd -- \"$(dirname -- \"$(fzf)\")\"\\n' To create your own local mirror of kitsunekko, use kitsunekko-tools. This simple program downloads all files from kitsunekko and saves them in a specified directory on your hard drive. You need roughly 8 GiB on your disk to store a copy of the entire subtitle catalogue. If you can't find target language subtitles for a video, you can generate them using pyTranscriber. You're going to get cursed subtitles, but it's better than nothing. I have used it a few times for Japanese. If you want to synchronize the subtitles, see Retiming subtitles.",
+    "body":"To learn Japanese from visual content such as anime or jdramas, you need Japanese subtitles. Subtitles can be found on the Resources page. Don't forget that if you have English subtitles enabled, at best you're going to improve your English, but your Japanese is not going to get any better. I find that it's easier to download all the subtitles for all the shows and have them saved locally. This may require a few GiB of disk space, but it will save you the hassle of having to visit subtitle catalogs every time you need to find subtitles. For example, if you download the mirror of kitsunekko, you can use lf to browse it, and fzf to search it. Watch a demonstration on . In the video, I'm using a shell alias to enter the directory with Japanese anime subtitles. I'm also using keyboard shortcuts to call fzf and lf. Shortcuts and aliases can be configured in the .zshrc file. # Change directory alias subs='cd -- \"/path/to/directory\"' # Ctrl+O to launch lf file manager. bindkey -s '^o' '^ulf\\n' # Ctrl+F to search directory with fzf. bindkey -s '^f' '^ucd -- \"$(dirname -- \"$(fzf)\")\"\\n' To create your own local mirror of kitsunekko, use kitsunekko-tools. This simple program downloads all files from kitsunekko and saves them in a specified directory on your hard drive. You need roughly 8 GiB on your disk to store a copy of the entire subtitle catalogue. If you can't find target language subtitles for a video, you can generate them using pyTranscriber. You're going to get cursed subtitles, but it's better than nothing. I have used it a few times for Japanese. Чтобы mpv загружал нужные субтитры для каждой серии, переименуйте файлы субтитров так, чтобы их имена совпадали с именами видеофайлов. О том, как синхронизировать субтитры с видео, читайте в статье «Изменение таймингов субтитров».",
     "url":"mining-from-movies-and-tv-shows.html#obtain-subtitles",
     "parent":"Mining from movies and TV-shows"
   },
@@ -8094,7 +8124,7 @@
   {
     "title":"Содержание",
     "tags":[],
-    "body":"Предисловие О сайте Введение Что такое AJATT? Введение в изучение японского План изучения Как избегать плохих советов Усвоение и изучение Массовая иммерсия Интервальные повторения Как работает Anki Настройка Японская локаль Как печатать по-японски Anki Дополнения Anki Шаблоны карточек Шрифты Иммерсия Активная иммерсия Пассивная иммерсия Домены Сомнительные вещи Учебники Занятия Адаптированные книги Машинный перевод Приложения Основы Кана Кандзи Ankidrone Foundation Базовая лексика Ankidrone Essentials Грамматика Словарные программы GoldenDict Qolibri Rikaitan Словарные файлы EPWING MDX Rikaitan В процессе Предложения с одним целевым словом Создание карточек из предложений Повторение карточек Anki Инструменты и создание карточек Наш набор инструментов для иммерсии Дополнение Japanese Support Фильмы и сериалы YouTube Манга Книги Техника для пассивной иммерсии Изменение таймингов субтитров Банки предложений Сжатие активной иммерсии Пайплайн Таймбоксинг Руководство пользователя Pitch Artist Продвинутые темы Ankidrone Sentence Pack Переход на моноязычные словари Понимание моноязычных определений Питч-акцент в японском Тренировка восприятия питч-акцента Карточки для изучения питч-акцента Письмо от руки чтение против слушания Чтение до того, как вы научились понимать речь на слух Просмотр с японскими субтитрами считается чтением Как раннее чтение влияет на восприятие звуков Просмотр аниме с английскими субтитрами Чем мешают постоянно включённые японские субтитры Японские субтитры на этапе изучения кандзи Манга как основной материал для начинающих Развитие навыков слушания до начала чтения Японские и английские субтитры одновременно Когда начинать читать романы FAQ Апокрифы Список ресурсов Компоненты кандзи Изучение радикалов кандзи Как печатать что-либо с Fcitx О мотивации Смягчение последствий раннего говорения Связь и поддержка Присоединяйтесь к сообществу Поддержать",
+    "body":"Ниже статьи перечислены в том порядке, в котором мы рекомендуем их читать. Если вы только знакомитесь с AJATT, начните с предисловия и читайте статьи по порядку. Если вы уже знакомы с методом, найти статьи на интересующую вас тему можно в этом списке или с помощью поиска. Предисловие О сайте Введение Что такое AJATT? Введение в изучение японского План изучения Как избегать плохих советов Усвоение и изучение Массовая иммерсия Интервальные повторения Как работает Anki Настройка Японская локаль Как печатать по-японски Anki Дополнения Anki Шаблоны карточек Шрифты Иммерсия Активная иммерсия Пассивная иммерсия Домены Сомнительные вещи Учебники Занятия Адаптированные книги Машинный перевод Приложения Основы Кана Кандзи Ankidrone Foundation Базовая лексика Ankidrone Essentials Грамматика Словарные программы GoldenDict Qolibri Rikaitan Словарные файлы EPWING MDX Rikaitan В процессе Предложения с одним целевым словом Создание карточек из предложений Повторение карточек Anki Инструменты и создание карточек Наш набор инструментов для иммерсии Дополнение Japanese Support Фильмы и сериалы YouTube Манга Книги Техника для пассивной иммерсии Изменение таймингов субтитров Банки предложений Сжатие активной иммерсии Пайплайн Таймбоксинг Руководство пользователя Pitch Artist Продвинутые темы Ankidrone Sentence Pack Переход на моноязычные словари Понимание моноязычных определений Питч-акцент в японском Тренировка восприятия питч-акцента Карточки для изучения питч-акцента Письмо от руки чтение против слушания Чтение до того, как вы научились понимать речь на слух Просмотр с японскими субтитрами считается чтением Как раннее чтение влияет на восприятие звуков Просмотр аниме с английскими субтитрами Чем мешают постоянно включённые японские субтитры Японские субтитры на этапе изучения кандзи Манга как основной материал для начинающих Развитие навыков слушания до начала чтения Японские и английские субтитры одновременно Когда начинать читать романы FAQ Апокрифы Список ресурсов Компоненты кандзи Изучение радикалов кандзи Как печатать что-либо с Fcitx О мотивации Смягчение последствий раннего говорения Связь и поддержка Присоединяйтесь к сообществу Поддержать",
     "url":"table-of-contents.html",
     "date":"2021-03-22"
   },
@@ -9058,7 +9088,7 @@
       "guide",
       "anki"
     ],
-    "body":"Многие из тех, кто изучает японский, сходятся во мнении, что эффективнее всего усваивать язык, сочетая систему интервальных повторений (spaced repetition system, SRS) с иммерсией (immersion). Когда вы выучите кану и кандзи, вы по-прежнему будете заниматься в Anki, но теперь уже для того, чтобы запоминать новые слова. Для изучения новых слов в Anki можно выбрать один из нескольких шаблонов карточек. Шаблоны различаются тем, что вы помещаете на лицевую сторону карточки. Чаще всего используют два основных формата: карточки с предложениями (sentence cards) и карточки со словами (word cards). У обоих есть свои разновидности в зависимости от того, что ещё есть на карточке. В этой статье мы разберём карточки на узнавание (recognition cards). О карточках на воспроизведение (production cards) читайте здесь.",
+    "body":"Многие из тех, кто изучает японский, сходятся во мнении, что эффективнее всего усваивать язык, сочетая систему интервальных повторений (spaced repetition system, SRS) с иммерсией (immersion). Когда вы выучите кану и кандзи, вы продолжите пользоваться Anki, чтобы учить новые слова. Для этого можно выбрать один из нескольких шаблонов карточек. Шаблоны различаются тем, что вы видите на лицевой стороне карточки. Есть два основных типа карточек: карточки с предложениями (sentence cards) и карточки со словами (word cards). У каждого типа есть свои разновидности в зависимости от того, что ещё указано на карточке. В этой статье мы разберём карточки на узнавание (recognition cards). О карточках на воспроизведение (production cards) читайте здесь.",
     "url":"discussing-various-card-templates.html",
     "date":"2021-01-14"
   },
@@ -9068,7 +9098,7 @@
       "guide",
       "anki"
     ],
-    "body":"В Anki вы создаёте записи (notes), в которых хранится то, что вы хотите запомнить. Запись делится на поля (fields), и в каждом поле можно хранить текст. В простейшей записи всего два поля: «Вопрос» и «Ответ» или «Лицевая сторона» и «Обратная сторона». Из созданных вами записей Anki формирует карточки (cards) по шаблонам карточек (card templates). Шаблон карточки, или тип карточки (card type), задаёт её внешний вид с помощью HTML и CSS. В зависимости от того, какие шаблоны вы создали, из одной записи может получиться несколько карточек. Например, для каждого предложения можно сделать одну карточку на чтение и одну на письмо от руки.",
+    "body":"В Anki вы создаёте записи (notes), в которых хранится то, что вы хотите запомнить. Запись делится на поля (fields), и в каждом поле можно хранить текст. В простейшей записи всего два поля: «Вопрос» и «Ответ» или «Лицевая сторона» и «Обратная сторона». Anki создаёт карточки (cards) из записей по шаблонам карточек (card templates). Шаблон карточки, или тип карточки (card type), задаёт её внешний вид с помощью HTML и CSS. В зависимости от того, какие шаблоны вы создали, из одной записи можно получить несколько карточек. Например, для каждого предложения, которое вы добавили в Anki, можно создать одну карточку на чтение и другую на письмо от руки.",
     "url":"discussing-various-card-templates.html#kak-sozdaiutsia-kartochki",
     "parent":"Шаблоны карточек Anki"
   },
@@ -9078,7 +9108,7 @@
       "guide",
       "anki"
     ],
-    "body":"Деление шаблонов на виды условно. Мы его вводим, потому что при изучении языка важно, что именно мы проверяем у себя. Здесь мы различаем шаблоны по тому, какое поле записи выводится на лицевой стороне карточки. Поля на обороте менее важны. Они нужны, чтобы вы лучше поняли то, что видите на лицевой стороне. Карточки со словами проверяют, понимаете ли вы отдельное слово при чтении. Простые карточки со словами (simple word cards, SWC) содержат минимум информации, необходимой для понимания слова. Карточки со словами и контекстом (word context cards, WCC) дополнительно содержат на обороте пример предложения. Карточки с предложениями проверяют, понимаете ли вы предложение или его часть при чтении. Карточки с таргет-словом в предложении (targeted sentence cards, TSC) проверяют, понимаете ли вы при чтении одно слово в контексте. Другие виды карточек, в том числе со звуком на лицевой стороне, используются редко. При выборе шаблона мы исходим из того, что в Anki вы должны делать примерно то же, что и в жизни. Иными словами, тренируйтесь так, как будете играть. А в жизни мы читаем и пишем предложениями. Поэтому мы отдаём предпочтение карточкам, на которых есть предложения. Впрочем, в вашей SRS найдётся место и для карточек со словами. Они очень эффективны для запоминания конкретных существительных (concrete nouns). Какой бы шаблон вы ни выбрали, карточки вы создаёте из слов и предложений, которые встречаете, когда читаете или слушаете по-японски. Люди, изучающие японский, пользуются GoldenDict, Qolibri, скриптами для mpv, Rikaitan и другими программами, чтобы создавать карточки было проще и быстрее.",
+    "body":"Деление шаблонов на виды условно. Мы проводим это различие, потому что при изучении языка важно, что именно вы проверяете с помощью карточек. Здесь мы различаем шаблоны по тому, какое поле записи выводится на лицевой стороне карточки. Поля на обороте менее важны. Они помогают вам лучше понять то, что вы видите на лицевой стороне. Карточки со словами проверяют, понимаете ли вы отдельное слово при чтении. Простые карточки со словами (simple word cards, SWC) содержат минимум информации, необходимой для понимания слова. Карточки со словами и контекстом (word context cards, WCC) дополнительно содержат на обороте пример предложения. Карточки с предложениями проверяют, понимаете ли вы предложение или его часть при чтении. Карточки с таргет-словом в предложении (targeted sentence cards, TSC) проверяют, понимаете ли вы при чтении одно слово в контексте. Другие виды карточек, в том числе со звуком на лицевой стороне, используются редко. При выборе шаблона мы исходим из того, что в Anki вы должны делать примерно то же, что и в жизни. Иными словами, тренируйтесь так, как будете играть. А в жизни мы читаем и пишем предложения. Поэтому мы отдаём предпочтение карточкам, на которых есть предложения. Впрочем, в вашей SRS найдётся место и для карточек со словами. Они очень эффективны для запоминания конкретных существительных (concrete nouns). Какой бы шаблон вы ни выбрали, карточки вы создаёте из слов и предложений, которые встречаете, когда читаете или слушаете по-японски. Люди, изучающие японский, пользуются GoldenDict, Qolibri, скриптами для mpv, Rikaitan и другими программами, чтобы создавать карточки было проще и быстрее.",
     "url":"discussing-various-card-templates.html#vidy-shablonov-kartochek",
     "parent":"Шаблоны карточек Anki"
   },
@@ -9158,7 +9188,7 @@
       "guide",
       "anki"
     ],
-    "body":"Изначально этот порядок действий описал Khatz в своём блоге. Я его немного упростил. Вот основные шаги: Прочитайте предложение целиком. Убедитесь, что знаете значение каждого слова в предложении. Убедитесь, что понимаете смысл всего предложения. Если все три условия выполнены, нажмите «Хорошо». Иначе нажмите «Снова», чтобы карточка появилась раньше. Khatz предлагал и другие шаги и обращал внимание на некоторые тонкости, но большинство тех, кто пользуется карточками с предложениями, их пропускает. В частности, я сомневаюсь, что многие читают предложения вслух или переписывают их от руки на бумагу. Пользы от этого нет, а повторения занимают больше времени.",
+    "body":"Когда вы повторяете карточку с предложением, на лицевой стороне вы видите целое предложение или фразу на изучаемом языке. Чтобы поставить оценку «Хорошо» (Good), вам нужно: Прочитать предложение целиком. Знать значение каждого слова в нём. Знать, как читаются слова, записанные кандзи. Понимать смысл предложения в целом. Если вы справились со всеми четырьмя пунктами, нажмите «Хорошо». В противном случае нажмите «Снова» (Again), чтобы повторить карточку пораньше. Впервые этот порядок действий описал Khatz в своём блоге. Но большинство тех, кто пользуется карточками с предложениями, не следуют его рекомендациям в точности. В частности, мало кто читает предложения вслух или переписывают их от руки на бумагу. Пользы от этого нет, а повторения занимают больше времени.",
     "url":"discussing-various-card-templates.html#kak-povtoriat-kartochki-s-predlozheniiami",
     "parent":"Шаблоны карточек Anki"
   },
