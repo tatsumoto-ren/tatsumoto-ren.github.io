@@ -1,138 +1,118 @@
 ---
-title: "Have you ever tried using AI to analyze grammar?"
+title: "Вы пробовали разбирать грамматику с помощью ИИ?"
 date: "20 May 2026"
 tags: ["faq", "grammar"]
-updated: "08 August 2026"
+updated: "29 December 2026"
 ---
 
-<div class="translation-note">
-
-**Примечание:** Обратите внимание, что эта статья ещё не переведена полностью.
-Если вы хотите помочь, [присоединяйтесь к нашему сообществу](join-our-community.html)
-и [создайте pull request на GitHub](https://github.com/tatsumoto-ren/tatsumoto-ren.github.io).
-
-</div>
-
-> Have you ever tried using AI to analyze grammar in sentences
-> in the Foundation or Essentials decks?
-> If you tell it to "Do a word by word analysis of the following sentences"
-> with an example of what you want the format to be,
-> it will produce a pretty nice analysis.
+> Вы когда-нибудь пробовали с помощью ИИ разбирать грамматику предложений
+> из колод Foundation или Essentials?
+> Если дать ему задание «Разбери следующие предложения по словам»
+> и показать на примере, как оформить ответ,
+> получится довольно хороший разбор.
 >
-> My own experience is that it is about 95% right, but it is so fast.
-> It might be good enough to eliminate the need for learners to add in Tae Kim or something.
+> По моему опыту, он прав примерно в 95% случаев. Зато как быстро отвечает!
+> Может, этого вполне хватит и тем, кто учит язык, даже не придётся дополнительно читать Тэ Кима или что-то подобное.
 
 ****
 
-## LLM and language learning
+## Языковые модели и изучение языков
 
-With the rise of LLM chatbots,
-many people have started asking them to explain Japanese,
-help with learning Japanese, and things like that.
+С появлением чат-ботов на основе больших языковых моделей (large language models, LLM)
+многие стали просить их объяснить, как устроен японский язык,
+помочь с его изучением и так далее.
 
-There's nothing wrong with using
-[AI](https://gnu.org/philosophy/words-to-avoid.html#ArtificialIntelligence)
-to help you understand Japanese,
-but there are some caveats.
-Don't rely on it exclusively.
-Use it only when other options aren't available.
+В том, чтобы прибегать к помощи
+[искусственного интеллекта](https://gnu.org/philosophy/words-to-avoid.html#ArtificialIntelligence) (ИИ),
+когда вы пытаетесь понять что-то на японском, нет ничего плохого,
+но есть несколько оговорок.
+Не полагайтесь на него во всём.
+Обращайтесь к нему только тогда, когда других вариантов нет.
 
-I wouldn't trust AI for grammar explanations.
-Instead, try to understand sentences intuitively and use the provided translations.
-If you truly need a grammar explanation,
-consult a verified source first.
-See [grammar resources](resources.html#grammatika) for recommended grammar guides.
-One such resource is the
-[DJT guide grammar master reference](https://djtguide.github.io/grammar/masterreference).
+Я бы не стал доверять объяснениям грамматики, которые даёт ИИ.
+Попробуйте понять предложения интуитивно и воспользуйтесь переводами, которые есть в колоде.
+Если вам действительно нужно объяснение грамматики,
+сначала обратитесь к проверенному источнику.
+Список рекомендуемых пособий вы найдёте в разделе [«Грамматика»](resources.html#grammatika).
+Один из таких источников называется
+[DJT Guide Grammar Master Reference](https://djtguide.github.io/grammar/masterreference).
 
-Now let's cover the problems with asking LLMs to help you learn a foreign language.
+Подробнее о плюсах и минусах использования языковых моделей при изучении языка
+читайте в статье [«Полезны ли ИИ-ассистенты при изучении японского?»](are-ai-assistants-good-for-learning-japanese.html)
 
-## Errors
+А теперь разберём, с какими проблемами вы столкнётесь, если попросите LLM помочь вам выучить иностранный язык.
 
-[AI](https://gnu.org/philosophy/words-to-avoid.html#ArtificialIntelligence)
-explanations can be wrong.
-In short,
-LLMs generate text based on probabilities.
-You give them input and they auto-complete it.
-They don't actually understand what they produce.
-It only appears that way.
+## Усвоение и изучение
 
-Richard Stallman calls LLMs "[bullshit generators](https://stallman.org/chatgpt.html)."
-Trusting them 100% would be too much.
-That said, modern LLMs can be **quite accurate**.
-The problem is that beginner language learners cannot easily verify what's correct and what isn't.
-One option is to use a different large language model
-and ask it to review and verify an explanation given by another model.
+Когда вы просите кого-нибудь,
+в том числе языковую модель,
+объяснить вам грамматику,
+вы приучаете себя сознательно анализировать японский язык.
+Вы просите объяснить вам что-то, а потом пытаетесь разобраться в объяснении.
+Это совсем не то же самое, что интуитивно улавливать смысл,
+как мы это делаем на родном языке.
+Читая объяснения того, как устроен язык, мы его не усваиваем.
+Наш мозг работает иначе.
+Когда нам был год, родители не усаживали нас за учебник грамматики.
 
-## Acquisition vs. Study
+ИИ может помочь вам понять смысл,
+но при этом у вас сформируются другие нейронные связи, чем у носителей языка.
+Иными словами,
+ваш мозг будет работать иначе, чем мозг носителя языка,
+и вам будет труднее мыслить так же, как носители.
+Носители языка усваивают грамматику естественным путём во время иммерсии (immersion),
+а с формулировками правил обычно знакомятся гораздо позже.
 
-When you ask someone,
-including an LLM,
-to explain grammar,
-you train your conscious brain to analyze Japanese.
-You request explanations and then try to make sense of them.
-That's different from absorbing meaning intuitively,
-as we do with our native language.
-We don't learn our target language by reading explanations about how it works.
-Our brains are wired differently.
-Our parents didn't sit us down with a grammar book when we were 1 year old.
+Вот
+[цитата](learning-grammar.html#the-role-of-grammar-study)
+из нашего руководства:
 
-AI can help you understand,
-but the neural pathways you build will differ from those of native speakers.
-In other words,
-your brain will work differently from native speakers,
-impeding your ability to think like one.
-Native speakers acquire grammar naturally through immersion
-and usually learn explicit rules much later in life.
+> Носители воспринимают язык целиком на подсознательном уровне, поэтому логично
+> предположить, что лучше всего усваивать язык через иммерсию. Когда вы
+> разбираете язык, изучая грамматические правила, у вас задействованы совсем
+> другие участки мозга, чем у носителей. Стоит мозгу привыкнуть
+> воспринимать язык через призму такого анализа, и вернуться назад будет почти
+> невозможно. В лучшем случае вы сумеете довести этот процесс
+> до автоматизма, но ощущаться это всё равно будет иначе, чем у носителя языка.
 
-This is a citation from our guide:
+Сосредоточьтесь на просмотре аниме.
+Пожалуй, это самый простой способ усвоить язык естественным путём.
+Если вы пользуетесь языковыми моделями,
+просите их приводить побольше **примеров предложений** вместо объяснений грамматики.
+Люди усваивают язык, когда понимают смысл сказанного.
+Важно, что сказано, а не как.
+Помните, что, разбирая предложения,
+вы задействуете аналитическое мышление, а не естественную для вас интуицию.
 
-> Native speakers perceive language entirely on a subconscious level, so it makes
-> sense that the best way to learn a language is through immersion. When you
-> analyze the language by studying grammar rules, you end up using completely
-> different parts of your brain than native speakers do. Once your brain gets
-> used to perceiving language through that analytical lens, it's nearly
-> impossible to revert. At best, you can train yourself until it becomes
-> automatic, but it will still feel different from a native speaker.
+## Стоит ли добавлять сгенерированный текст в SRS
 
-Focus on watching anime.
-It's probably the easiest way to acquire the language naturally.
-If you use LLMs,
-ask them to give you more **example sentences** rather than explain grammar.
-Humans acquire language by understanding messages.
-What is being said, not how it's said.
-Remember that when you analyze sentences,
-you activate your analytical brain, not the natural, intuitive one.
+Если предложение кажется вам настолько сложным, что для его понимания приходится обращаться к LLM,
+скорее всего, для вас это не [предложение с одним неизвестным элементом](one-target-sentences.html) (one-target sentence, 1T).
+Не добавляйте предложения с несколькими неизвестными элементами (multi-target, MT) вместе с объяснениями модели в [систему интервальных повторений](spaced-repetition.html) (SRS).
+Если в предложении несколько неизвестных вам элементов,
+оно не станет 1T оттого, что вы прочитали объяснение.
+Будет ли предложение для вас 1T, зависит от того, сколько вы уже успели усвоить.
+К тому же объяснения языковых моделей обычно довольно длинные, и вы зря потратите на них время при повторении.
 
-## Putting generated text in SRS
+## Как использовать языковые модели для работы с определениями
 
-If a sentence seems too difficult and you have to ask an LLM to understand it,
-it probably is not [1T](one-target-sentences.html) for you.
-Do not put an MT sentence with a generated explanation into your [SRS](spaced-repetition.html).
-If a sentence is not 1T,
-it will not become 1T just because you read the explanation.
-Whether a sentence is 1T depends on how much you have already acquired.
-And LLM-generated explanations are usually quite long, which will waste your review time.
+Пока вы не [перешли на одноязычные словари](going-monolingual.html),
+переводить определения из них с помощью языковой модели вполне разумно.
+Так вы сможете пользоваться определениями из японских толковых словарей (например, Daijirin и Meikyo),
+не ограничиваясь статьями из JMdict или Jisho.
 
-## Using LLM for definitions
+Когда вы переводите настоящее определение из толкового словаря,
+меньше вероятность, что модель что-нибудь выдумает.
+У неё остаётся меньше простора для фантазии,
+когда нужно просто перевести уже готовое определение.
+Такие переводы могут пригодиться начинающим.
 
-Until you [go monolingual](going-monolingual.html),
-it's a good idea to translate monolingual dictionary definitions with an LLM.
-That lets you use native-Japanese definitions (e.g., Daijirin, Meikyo)
-instead of relying only on JMdict/Jisho entries.
+Например, в аниме и книгах часто встречается слово `奇抜`.
+В [JMdict](https://jisho.org/search?keyword=%E5%A5%87%E6%8A%9C) для него приводятся такие синонимы:
+*unusual, unconventional, eccentric, novel, original, striking, bizarre, wild*.
+Это полезно, но определение из толкового словаря лучше передаёт оттенки значения.
 
-If you translate a real monolingual definition,
-there's less chance that the LLM will make things up
-because there's less room to be creative and invent things
-when you are directly translating an existing defintion.
-Such translated definitions can be helpful for beginners.
-
-For example, the word `奇抜` often appears in anime or books.
-[Jmdict](https://jisho.org/search?keyword=%E5%A5%87%E6%8A%9C) lists synonyms like:
-*unusual; unconventional; eccentric; novel; original; striking; bizarre; wild*.
-That helps, but a monolingual definition gives clearer nuance.
-
-明鏡 (Meikyo) definition and examples:
+Определение и примеры из 明鏡 (Meikyo):
 
 ```
 思いも及ばないほどすぐれていること。また、人の意表をつくほど風変わりなこと。
@@ -140,38 +120,38 @@ That helps, but a monolingual definition gives clearer nuance.
 「奇抜なデザイン」
 ```
 
-Machine-translated:
+Машинный перевод:
 
 ```
-Something extraordinarily original or striking.
-Far beyond what you'd expect.
-It can also mean unusually eccentric or surprising.
+Нечто необычайно оригинальное или поразительное.
+Далеко за пределами того, что можно было ожидать.
+Может также означать что-то на редкость эксцентричное или неожиданное.
 
-Examples:
-"The concept is unconventional."
-"A striking/eye‑catching design."
+Примеры:
+«Замысел нестандартный».
+«Броский, привлекающий внимание дизайн».
 ```
 
-This kind of translated monolingual definition usually conveys nuance better
-than a bare list of synonyms.
+Даже в переводе такое определение из толкового словаря обычно передаёт оттенки значения лучше,
+чем простой перечень синонимов.
 
-## Writing style
+## Стиль письма
 
-Finally,
-a big problem is that AI doesn't talk like humans.
-You've probably noticed this in English,
-and it's true in other languages too.
-AI sounds emotionless and formal, academic in tone.
-It's too perfect, lifeless, and boring.
-Sentences are often long and convoluted.
-Talking with an LLM can make you pick up that style of writing.
-You don't want to consume that kind of input,
-especially when authentic alternatives exist.
-For grammar,
-you can simply open a [DoJG reference](https://djtguide.github.io/grammar/masterreference)
-and read example sentences.
-Or just watch more anime.
+Наконец,
+есть ещё одна серьёзная проблема: ИИ говорит не так, как люди.
+Наверное, вы уже замечали это на примере английского,
+но и с другими языками дело обстоит так же.
+ИИ пишет сухо и формально, в академическом стиле.
+Всё слишком гладко, безжизненно и скучно.
+Предложения часто получаются длинными и запутанными.
+Общаясь с языковой моделью, вы рискуете перенять эту манеру письма.
+Вряд ли вам нужен такой входной материал (input),
+особенно когда есть тексты, написанные носителями языка.
+Если вас интересует грамматика,
+можно просто открыть справочник DoJG по ссылке на DJT Guide выше
+и почитать примеры предложений.
+Или посмотреть ещё немного аниме.
 
 <p align="center">
-<img alt="watch more anime" src="../blog/img/watch_more_anime.webp">
+<img alt="Смотрите больше аниме" src="../blog/img/watch_more_anime.webp">
 </p>
