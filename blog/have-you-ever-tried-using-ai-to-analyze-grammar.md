@@ -63,7 +63,9 @@ impeding your ability to think like one.
 Native speakers acquire grammar naturally through immersion
 and usually learn explicit rules much later in life.
 
-This is a citation from our guide:
+This is a
+[citation](learning-grammar.html#the-role-of-grammar-study)
+from our guide:
 
 > Native speakers perceive language entirely on a subconscious level, so it makes
 > sense that the best way to learn a language is through immersion. When you
