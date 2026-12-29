@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
     <!-- title -->
-    <title>Retiming subtitles | All Japanese All The Time | AJATT</title>
+    <title>Изменение таймингов субтитров | All Japanese All The Time | AJATT</title>
 
     <!-- meta -->
     <meta charset="UTF-8">
@@ -12,7 +12,7 @@
     <meta name="keywords" content="руководство по изучению японского языка, путь к овладению японским, AJATT, All Japanese All The Time">
 
     <!-- properties -->
-    <meta property="og:title" content="Retiming subtitles | All Japanese All The Time | AJATT">
+    <meta property="og:title" content="Изменение таймингов субтитров | All Japanese All The Time | AJATT">
     <meta property="og:site_name" content="All Japanese All The Time | AJATT">
     <meta property="og:url" content="https://ajatt.top/ru/retiming-subtitles.html">
     <meta property="og:description" content="Примечание: Обратите внимание, что эта статья ещё не переведена полностью. Если вы хотите помочь, присоединяйтесь к нашему сообществу и создайте pull request…">
@@ -80,13 +80,25 @@
         <div class="page-contents">
             <ol>
     <li>
-        <a href="#obtaining-subtitles">Obtaining subtitles</a>
+        <a href="#gde-naiti-subtitry">Где найти субтитры</a>
     </li>
     <li>
-        <a href="#loading-subtitles">Loading subtitles</a>
+        <a href="#zagruzka-subtitrov">Загрузка субтитров</a>
     </li>
     <li>
-        <a href="#renaming-subtitles">Renaming subtitles</a>
+        <a href="#raspakovka-arkhivov">Распаковка архивов</a>
+    </li>
+    <li>
+        <a href="#pereimenovanie-subtitrov">Переименование субтитров</a>
+            <ol>
+    <li>
+        <a href="#kak-polzovatsia-bulkrename">Как пользоваться bulkrename</a>
+    </li>
+    <li>
+        <a href="#kak-polzovatsia-vidir">Как пользоваться vidir</a>
+    </li>
+</ol>
+
     </li>
     <li>
         <a href="#extracting-internal-subtitles">Extracting internal subtitles</a>
@@ -136,60 +148,70 @@
             <main>
     <!-- entry begin -->
     <article timestamp="1634149975">
-        <h1 class="title"><a class="ablack" href="retiming-subtitles.html">Retiming subtitles</a></h1>
-        <div class="subtitle">13 октября 2021 &mdash; Тацумото Рен</div>
+        <h1 class="title"><a class="ablack" href="retiming-subtitles.html">Изменение таймингов субтитров</a></h1>
+        <div class="subtitle">13 октября 2021 (обновлено 29 декабря 2026) &mdash; Тацумото Рен</div>
         <!-- text begin -->
         <div class="translation-note">
 <p><strong>Примечание:</strong> Обратите внимание, что эта статья ещё не переведена полностью.
 Если вы хотите помочь, <a href="join-our-community.html">присоединяйтесь к нашему сообществу</a>
 и <a href="https://github.com/tatsumoto-ren/tatsumoto-ren.github.io" rel="noopener noreferrer nofollow" target="_blank">создайте pull request на GitHub</a>.</p>
 </div>
-<p>Reading target language subtitles
-is a great way to improve at your target language
-and grow your vocabulary when watching movies and TV-shows.
-Often,
-after downloading an archive with subtitles for a show
-you find that the subtitles are not in sync with the video files you have on your computer.
-In this article let's discuss what you can do to sync them.</p>
+<p>Чтение субтитров на изучаемом языке
+помогает лучше освоить язык
+и пополнить словарный запас за просмотром фильмов и сериалов.
+Часто бывает так:
+вы скачиваете архив с субтитрами к сериалу
+и обнаруживаете, что они не совпадают по времени с видео у вас на компьютере.
+В этой статье мы разберём, как синхронизировать субтитры с видео.</p>
 <hr />
-<h2 id="obtaining-subtitles"><a class="anchor" href="#obtaining-subtitles" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Obtaining subtitles</h2>
-<p>Japanese subtitles can be found in
-<a href="resources.html#iaponskie-subtitry">Resources</a>.</p>
-<h2 id="loading-subtitles"><a class="anchor" href="#loading-subtitles" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Loading subtitles</h2>
+<h2 id="gde-naiti-subtitry"><a class="anchor" href="#gde-naiti-subtitry" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Где найти субтитры</h2>
+<p>Ссылки на японские субтитры вы найдёте в разделе
+<a href="resources.html#iaponskie-subtitry">«Ресурсы»</a>.</p>
+<h2 id="zagruzka-subtitrov"><a class="anchor" href="#zagruzka-subtitrov" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Загрузка субтитров</h2>
 <p><a href="https://wiki.archlinux.org/title/Mpv" rel="noopener noreferrer nofollow" target="_blank">mpv</a>
-can automatically detect and load subtitle files when opening a video.
-To set mpv to load all subs containing media filename, enable <code>fuzzy</code> searching.
-To be able to store subtitles in their own subfolder,
-specify a list of desired folder names separated by colons in <code>sub-file-paths</code> parameter.</p>
-<p>Add the following settings to <code>~/.config/mpv/mpv.conf</code>.</p>
+может автоматически находить и загружать субтитры, когда вы открываете видео.
+Чтобы mpv загружал файлы субтитров, в названии которых есть имя видеофайла, включите нечёткий поиск (<strong>fuzzy</strong>).
+Если вы хотите хранить субтитры в отдельной подпапке,
+перечислите в параметре <code>sub-file-paths</code> названия папок, в которых их нужно искать, через двоеточие.</p>
+<p>Добавьте следующие настройки в <code>~/.config/mpv/mpv.conf</code>.</p>
 <div class="pre-wrap"><pre><code>sub-auto=fuzzy
 subs-with-matching-audio=yes
 sub-file-paths=ass:srt:sub:subs:subtitles:subs.en:subs.ja
 </code></pre></div>
-<p>Although you can load a subtitle file if you drag and drop it into a mpv window,
-this requires you to have a graphical file manager installed.
-These days almost everyone uses terminal-based file managers.
-I recommend renaming subtitles before opening a video to have mpv load them for you.
-The best tool for doing it in my opinion is
-<a href="https://archlinux.org/packages/extra/x86_64/moreutils/" rel="noopener noreferrer nofollow" target="_blank">vidir</a>.
-In addition to vidir, I advise you to install
-<a href="https://github.com/gokcehan/lf" rel="noopener noreferrer nofollow" target="_blank">lf</a>.
-It's an excellent terminal-based file manager.
-You can configure it to bring <code>vidir</code> for you when you press a certain key.</p>
-<p>Another helpful program you might need is
+<p>Файл субтитров можно загрузить, перетащив его в окно mpv,
+но для этого нужен графический файловый менеджер (file manager).
+Сегодня многие пользуются файловыми менеджерами, которые работают в терминале.
+Я пользуюсь <a href="https://github.com/gokcehan/lf" rel="noopener noreferrer nofollow" target="_blank">lf</a>.
+Советую переименовать файлы субтитров заранее, чтобы mpv сам загружал их при открытии видео.
+Для этого подойдёт
+<a href="https://archlinux.org/packages/extra/x86_64/moreutils/" rel="noopener noreferrer nofollow" target="_blank">vidir</a>
+или команда <a href="https://github.com/tatsumoto-ren/dotfiles/blob/f610dd8d0c6903a805835d311824340215b420de/.config/lf/lfrc#L179-L198" rel="noopener noreferrer nofollow" target="_blank">bulkrename</a>
+в lf.</p>
+<h2 id="raspakovka-arkhivov"><a class="anchor" href="#raspakovka-arkhivov" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Распаковка архивов</h2>
+<p>Ещё одна полезная программа для работы с субтитрами называется
 <a href="https://archlinux.org/packages/community/any/atool/" rel="noopener noreferrer nofollow" target="_blank">atool</a>.
-Atool is going to help you extract archives
-with subtitles downloaded from the Internet.</p>
-<p>Add the following settings to <code>~/.config/lf/lfrc</code>.</p>
-<div class="pre-wrap"><pre><code># Set the `b` key to call vidir.
-map b $vidir
-# Extract archives by pressing `E`.
+Если вы скачиваете субтитры в архивах, распакуйте их с помощью atool.
+Чтобы распаковывать выбранные архивы по нажатию <kbd>E</kbd>, добавьте эту строку в <code>~/.config/lf/lfrc</code>:</p>
+<div class="pre-wrap"><pre><code># Extract archives by pressing `E`.
 map E !atool -x $fx
 </code></pre></div>
-<p>If you don't have vidir installed, you can use
-<a href="https://github.com/tatsumoto-ren/dotfiles/blob/main/.config/lf/lfrc#L177" rel="noopener noreferrer nofollow" target="_blank">this bulkrename cmd</a>.
-It works the same way as vidir does.
-Add it to your <code>lfrc</code> file.</p>
+<h2 id="pereimenovanie-subtitrov"><a class="anchor" href="#pereimenovanie-subtitrov" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Переименование субтитров</h2>
+<p>Чтобы <code>mpv</code> автоматически загружал субтитры, дайте каждому файлу субтитров
+то же имя, что и у соответствующего видеофайла, но сохраните исходное расширение.
+Например, если видеофайл называется <code>Steins;Gate 01.mkv</code>, назовите файл субтитров <code>Steins;Gate 01.srt</code>.
+Я предпочитаю один раз переименовать файлы, чтобы mpv каждый раз загружал нужные субтитры.
+Переименовать сразу все файлы в папке или только выбранные можно в
+<code>lf</code>,
+файловом менеджере для терминала.</p>
+<p>Чтобы переименовывать несколько файлов за раз в <code>lf</code>, укажите в
+<a href="how-do-i-change-an-environment-variable.html">переменной окружения</a> (environment variable) <code>EDITOR</code>
+свой любимый текстовый редактор.
+Я пользуюсь <a href="https://wiki.archlinux.org/title/Neovim" rel="noopener noreferrer nofollow" target="_blank">Neovim</a>,
+поэтому в настройках командной оболочки (shell) у меня прописано <code>export EDITOR=&quot;nvim&quot;</code>.</p>
+<h3 id="kak-polzovatsia-bulkrename"><a class="anchor" href="#kak-polzovatsia-bulkrename" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Как пользоваться bulkrename</h3>
+<p>Добавьте следующую <a href="https://github.com/tatsumoto-ren/dotfiles/blob/f610dd8d0c6903a805835d311824340215b420de/.config/lf/lfrc#L179-L198" rel="noopener noreferrer nofollow" target="_blank">команду</a>
+и <a href="https://github.com/tatsumoto-ren/dotfiles/blob/f610dd8d0c6903a805835d311824340215b420de/.config/lf/lfrc#L313" rel="noopener noreferrer nofollow" target="_blank">привязку клавиши</a>
+в <code>~/.config/lf/lfrc</code>.</p>
 <div class="pre-wrap"><pre><code>cmd bulkrename ${{
     tmpfile_old=&quot;$(mktemp)&quot;
     tmpfile_new=&quot;$(mktemp)&quot;
@@ -211,29 +233,48 @@ Add it to your <code>lfrc</code> file.</p>
     lf -remote &quot;send $id unselect&quot;
 }}
 
+# Set the `b` key to call bulkrename.
 map b bulkrename
 </code></pre></div>
-<h2 id="renaming-subtitles"><a class="anchor" href="#renaming-subtitles" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Renaming subtitles</h2>
-<p>Let's see how you can quickly rename subtitles with vidir.
-For this example I took
-<a href="https://kitsunekko.net/dirlist.php?dir=subtitles/japanese/Stein;Gate/&amp;sort=date&amp;order=desc" rel="noopener noreferrer nofollow" target="_blank">subs</a>
-for
-<a href="https://myanimelist.net/anime/9253/" rel="noopener noreferrer nofollow" target="_blank">Steins;Gate</a>
-from
-<a href="resources.html#iaponskie-subtitry">Kitsunekko.net</a>.
-Watch
-<a href="https://redirect.invidious.io/watch?v=qasLFv8Rv7o" rel="noopener noreferrer nofollow" target="_blank">this video on <img src="../blog/img/youtube_logo.webp" alt="YouTube" /></a>
-to get a gist of how it's done.</p>
+<ol>
+<li>Откройте в lf папку с субтитрами.</li>
+<li>Выберите пробелом (<code>Space</code>) каждый файл субтитров, который хотите переименовать.
+Если ничего не выбрать, в список попадут все файлы и папки, в том числе скрытые.</li>
+<li>Нажмите <code>b</code>, чтобы открыть список имён файлов в текстовом редакторе.</li>
+<li>Отредактируйте имена прямо в списке, оставляя по одному имени на строку.
+Не добавляйте и не удаляйте строки и не меняйте их порядок.
+Команда сопоставляет новые имена со старыми по номерам строк.</li>
+<li>Сохраните изменения и закройте редактор, чтобы переименовать файлы субтитров.
+Если файл с новым именем уже существует, команда пропустит этот пункт списка.</li>
+</ol>
+<p>Я использую эти <a href="https://github.com/tatsumoto-ren/dotfiles/blob/f610dd8d0c6903a805835d311824340215b420de/.config/lf/lfrc#L16-L18" rel="noopener noreferrer nofollow" target="_blank">настройки Zsh</a>,
+чтобы lf разбивал список выбранных файлов по строкам и сохранял пробелы в именах файлов.</p>
+<h3 id="kak-polzovatsia-vidir"><a class="anchor" href="#kak-polzovatsia-vidir" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Как пользоваться vidir</h3>
+<p><code>vidir</code>
+тоже позволяет переименовать сразу несколько файлов.
+Установите <code>moreutils</code> и добавьте в <code>~/.config/lf/lfrc</code> следующую привязку клавиши:</p>
+<div class="pre-wrap"><pre><code># Set the `b` key to call vidir.
+map b $vidir
+</code></pre></div>
+<p>Действуйте так же, как в разделе <a href="#kak-polzovatsia-bulkrename">«Как пользоваться bulkrename»</a>:
+откройте папку с субтитрами в lf, нажмите <code>b</code>,
+отредактируйте имена файлов,
+оставив номера в начале каждой строки без изменений,
+затем сохраните изменения и закройте редактор.</p>
+<p>Посмотрите
+<a href="https://redirect.invidious.io/watch?v=qasLFv8Rv7o" rel="noopener noreferrer nofollow" target="_blank">это видео на <img src="../blog/img/youtube_logo.webp" alt="YouTube" /></a>,
+чтобы увидеть, как это работает.</p>
 <video width="1920" muted controls>
 	<source src="../blog/vid/bulk_renaming_japanese_subtitles.mp4" type="video/mp4">
 	<source src="https://tatsumoto-ren.github.io/blog/vid/bulk_renaming_japanese_subtitles.mp4" type="video/mp4">
 	<source src="https://ajatt.top/blog/vid/bulk_renaming_japanese_subtitles.mp4" type="video/mp4">
 </video>
-<p>By default, <code>vidir</code> will try to use the text editor
-that is set via the <code>EDITOR</code> <a href="how-do-i-change-an-environment-variable.html">environment variable</a>.
-I have it set to <code>nvim</code>.
-To use <code>nvim</code>, install <a href="https://wiki.archlinux.org/title/Neovim" rel="noopener noreferrer nofollow" target="_blank">Neovim</a>
-and add <code>export EDITOR=&quot;nvim&quot;</code> as a new environment variable.</p>
+<p>Для этого примера я скачал
+<a href="https://kitsunekko.net/dirlist.php?dir=subtitles/japanese/Stein;Gate/&amp;sort=date&amp;order=desc" rel="noopener noreferrer nofollow" target="_blank">субтитры</a>
+к аниме
+<a href="https://myanimelist.net/anime/9253/" rel="noopener noreferrer nofollow" target="_blank">Steins;Gate</a>
+с сайта
+<a href="resources.html#iaponskie-subtitry">Kitsunekko.net</a>.</p>
 <h2 id="extracting-internal-subtitles"><a class="anchor" href="#extracting-internal-subtitles" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Extracting internal subtitles</h2>
 <p>Often you want to extract internal subtitles to use them as reference for retiming.
 Most likely the internal subtitles are going to be English fansubs

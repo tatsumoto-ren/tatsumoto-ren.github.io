@@ -1,8 +1,9 @@
 ---
-title: Retiming subtitles
+title: "Изменение таймингов субтитров"
 date: 1634149975
-tags: [guide, mpv]
+tags: ["guide", "mpv"]
 position: [48, 0]
+updated: "29 December 2026"
 ---
 
 <div class="translation-note">
@@ -13,30 +14,30 @@ position: [48, 0]
 
 </div>
 
-Reading target language subtitles
-is a great way to improve at your target language
-and grow your vocabulary when watching movies and TV-shows.
-Often,
-after downloading an archive with subtitles for a show
-you find that the subtitles are not in sync with the video files you have on your computer.
-In this article let's discuss what you can do to sync them.
+Чтение субтитров на изучаемом языке
+помогает лучше освоить язык
+и пополнить словарный запас за просмотром фильмов и сериалов.
+Часто бывает так:
+вы скачиваете архив с субтитрами к сериалу
+и обнаруживаете, что они не совпадают по времени с видео у вас на компьютере.
+В этой статье мы разберём, как синхронизировать субтитры с видео.
 
 ****
 
-## Obtaining subtitles
+## Где найти субтитры
 
-Japanese subtitles can be found in
-[Resources](resources.html#iaponskie-subtitry).
+Ссылки на японские субтитры вы найдёте в разделе
+[«Ресурсы»](resources.html#iaponskie-subtitry).
 
-## Loading subtitles
+## Загрузка субтитров
 
 [mpv](https://wiki.archlinux.org/title/Mpv)
-can automatically detect and load subtitle files when opening a video.
-To set mpv to load all subs containing media filename, enable `fuzzy` searching.
-To be able to store subtitles in their own subfolder,
-specify a list of desired folder names separated by colons in `sub-file-paths` parameter.
+может автоматически находить и загружать субтитры, когда вы открываете видео.
+Чтобы mpv загружал файлы субтитров, в названии которых есть имя видеофайла, включите нечёткий поиск (**fuzzy**).
+Если вы хотите хранить субтитры в отдельной подпапке,
+перечислите в параметре `sub-file-paths` названия папок, в которых их нужно искать, через двоеточие.
 
-Add the following settings to `~/.config/mpv/mpv.conf`.
+Добавьте следующие настройки в `~/.config/mpv/mpv.conf`.
 
 ```
 sub-auto=fuzzy
@@ -44,35 +45,49 @@ subs-with-matching-audio=yes
 sub-file-paths=ass:srt:sub:subs:subtitles:subs.en:subs.ja
 ```
 
-Although you can load a subtitle file if you drag and drop it into a mpv window,
-this requires you to have a graphical file manager installed.
-These days almost everyone uses terminal-based file managers.
-I recommend renaming subtitles before opening a video to have mpv load them for you.
-The best tool for doing it in my opinion is
-[vidir](https://archlinux.org/packages/extra/x86_64/moreutils/).
-In addition to vidir, I advise you to install
-[lf](https://github.com/gokcehan/lf).
-It's an excellent terminal-based file manager.
-You can configure it to bring `vidir` for you when you press a certain key.
+Файл субтитров можно загрузить, перетащив его в окно mpv,
+но для этого нужен графический файловый менеджер (file manager).
+Сегодня многие пользуются файловыми менеджерами, которые работают в терминале.
+Я пользуюсь [lf](https://github.com/gokcehan/lf).
+Советую переименовать файлы субтитров заранее, чтобы mpv сам загружал их при открытии видео.
+Для этого подойдёт
+[vidir](https://archlinux.org/packages/extra/x86_64/moreutils/)
+или команда [bulkrename](https://github.com/tatsumoto-ren/dotfiles/blob/f610dd8d0c6903a805835d311824340215b420de/.config/lf/lfrc#L179-L198)
+в lf.
 
-Another helpful program you might need is
+## Распаковка архивов
+
+Ещё одна полезная программа для работы с субтитрами называется
 [atool](https://archlinux.org/packages/community/any/atool/).
-Atool is going to help you extract archives
-with subtitles downloaded from the Internet.
-
-Add the following settings to `~/.config/lf/lfrc`.
+Если вы скачиваете субтитры в архивах, распакуйте их с помощью atool.
+Чтобы распаковывать выбранные архивы по нажатию <kbd>E</kbd>, добавьте эту строку в `~/.config/lf/lfrc`:
 
 ```
-# Set the `b` key to call vidir.
-map b $vidir
 # Extract archives by pressing `E`.
 map E !atool -x $fx
 ```
 
-If you don't have vidir installed, you can use
-[this bulkrename cmd](https://github.com/tatsumoto-ren/dotfiles/blob/main/.config/lf/lfrc#L177).
-It works the same way as vidir does.
-Add it to your `lfrc` file.
+## Переименование субтитров
+
+Чтобы `mpv` автоматически загружал субтитры, дайте каждому файлу субтитров
+то же имя, что и у соответствующего видеофайла, но сохраните исходное расширение.
+Например, если видеофайл называется `Steins;Gate 01.mkv`, назовите файл субтитров `Steins;Gate 01.srt`.
+Я предпочитаю один раз переименовать файлы, чтобы mpv каждый раз загружал нужные субтитры.
+Переименовать сразу все файлы в папке или только выбранные можно в
+`lf`,
+файловом менеджере для терминала.
+
+Чтобы переименовывать несколько файлов за раз в `lf`, укажите в
+[переменной окружения](how-do-i-change-an-environment-variable.html) (environment variable) `EDITOR`
+свой любимый текстовый редактор.
+Я пользуюсь [Neovim](https://wiki.archlinux.org/title/Neovim),
+поэтому в настройках командной оболочки (shell) у меня прописано `export EDITOR="nvim"`.
+
+### Как пользоваться bulkrename
+
+Добавьте следующую [команду](https://github.com/tatsumoto-ren/dotfiles/blob/f610dd8d0c6903a805835d311824340215b420de/.config/lf/lfrc#L179-L198)
+и [привязку клавиши](https://github.com/tatsumoto-ren/dotfiles/blob/f610dd8d0c6903a805835d311824340215b420de/.config/lf/lfrc#L313)
+в `~/.config/lf/lfrc`.
 
 ```
 cmd bulkrename ${{
@@ -96,21 +111,43 @@ cmd bulkrename ${{
     lf -remote "send $id unselect"
 }}
 
+# Set the `b` key to call bulkrename.
 map b bulkrename
 ```
 
-## Renaming subtitles
+1. Откройте в lf папку с субтитрами.
+2. Выберите пробелом (`Space`) каждый файл субтитров, который хотите переименовать.
+   Если ничего не выбрать, в список попадут все файлы и папки, в том числе скрытые.
+3. Нажмите `b`, чтобы открыть список имён файлов в текстовом редакторе.
+4. Отредактируйте имена прямо в списке, оставляя по одному имени на строку.
+   Не добавляйте и не удаляйте строки и не меняйте их порядок.
+   Команда сопоставляет новые имена со старыми по номерам строк.
+5. Сохраните изменения и закройте редактор, чтобы переименовать файлы субтитров.
+   Если файл с новым именем уже существует, команда пропустит этот пункт списка.
 
-Let's see how you can quickly rename subtitles with vidir.
-For this example I took
-[subs](https://kitsunekko.net/dirlist.php?dir=subtitles/japanese/Stein;Gate/&sort=date&order=desc)
-for
-[Steins;Gate](https://myanimelist.net/anime/9253/)
-from
-[Kitsunekko.net](resources.html#iaponskie-subtitry).
-Watch
-[this video on ![YouTube](../blog/img/youtube_logo.webp)](https://redirect.invidious.io/watch?v=qasLFv8Rv7o)
-to get a gist of how it's done.
+Я использую эти [настройки Zsh](https://github.com/tatsumoto-ren/dotfiles/blob/f610dd8d0c6903a805835d311824340215b420de/.config/lf/lfrc#L16-L18),
+чтобы lf разбивал список выбранных файлов по строкам и сохранял пробелы в именах файлов.
+
+### Как пользоваться vidir
+
+`vidir`
+тоже позволяет переименовать сразу несколько файлов.
+Установите `moreutils` и добавьте в `~/.config/lf/lfrc` следующую привязку клавиши:
+
+```
+# Set the `b` key to call vidir.
+map b $vidir
+```
+
+Действуйте так же, как в разделе [«Как пользоваться bulkrename»](#kak-polzovatsia-bulkrename):
+откройте папку с субтитрами в lf, нажмите `b`,
+отредактируйте имена файлов,
+оставив номера в начале каждой строки без изменений,
+затем сохраните изменения и закройте редактор.
+
+Посмотрите
+[это видео на ![YouTube](../blog/img/youtube_logo.webp)](https://redirect.invidious.io/watch?v=qasLFv8Rv7o),
+чтобы увидеть, как это работает.
 
 <video width="1920" muted controls>
 	<source src="../blog/vid/bulk_renaming_japanese_subtitles.mp4" type="video/mp4">
@@ -118,11 +155,12 @@ to get a gist of how it's done.
 	<source src="https://ajatt.top/blog/vid/bulk_renaming_japanese_subtitles.mp4" type="video/mp4">
 </video>
 
-By default, `vidir` will try to use the text editor
-that is set via the `EDITOR` [environment variable](how-do-i-change-an-environment-variable.html).
-I have it set to `nvim`.
-To use `nvim`, install [Neovim](https://wiki.archlinux.org/title/Neovim)
-and add `export EDITOR="nvim"` as a new environment variable.
+Для этого примера я скачал
+[субтитры](https://kitsunekko.net/dirlist.php?dir=subtitles/japanese/Stein;Gate/&sort=date&order=desc)
+к аниме
+[Steins;Gate](https://myanimelist.net/anime/9253/)
+с сайта
+[Kitsunekko.net](resources.html#iaponskie-subtitry).
 
 ## Extracting internal subtitles
 
