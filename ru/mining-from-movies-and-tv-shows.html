@@ -2,20 +2,20 @@
 <html lang="ru">
 <head>
     <!-- title -->
-    <title>Mining from movies and TV-shows | All Japanese All The Time | AJATT</title>
+    <title>Как майнить предложения из фильмов и сериалов | All Japanese All The Time | AJATT</title>
 
     <!-- meta -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Примечание: Обратите внимание, что эта статья ещё не переведена полностью. Если вы хотите помочь, присоединяйтесь к нашему сообществу и создайте pull request…">
+    <meta name="description" content="Майнинг предложений (sentence mining) заключается в том, что вы выбираете предложения во время иммерсии (immersion) и создаёте по ним карточки (cards) в Anki.">
     <meta name="author" content="Тацумото Рен">
     <meta name="keywords" content="руководство по изучению японского языка, путь к овладению японским, AJATT, All Japanese All The Time">
 
     <!-- properties -->
-    <meta property="og:title" content="Mining from movies and TV-shows | All Japanese All The Time | AJATT">
+    <meta property="og:title" content="Как майнить предложения из фильмов и сериалов | All Japanese All The Time | AJATT">
     <meta property="og:site_name" content="All Japanese All The Time | AJATT">
     <meta property="og:url" content="https://ajatt.top/ru/mining-from-movies-and-tv-shows.html">
-    <meta property="og:description" content="Примечание: Обратите внимание, что эта статья ещё не переведена полностью. Если вы хотите помочь, присоединяйтесь к нашему сообществу и создайте pull request…">
+    <meta property="og:description" content="Майнинг предложений (sentence mining) заключается в том, что вы выбираете предложения во время иммерсии (immersion) и создаёте по ним карточки (cards) в Anki.">
     <meta property="og:image" content="https://ajatt.top/img/logo.webp">
 
     <!-- scripts -->
@@ -83,46 +83,46 @@
         <a href="#mpv">MPV</a>
     </li>
     <li>
-        <a href="#mpv-configuration">MPV configuration</a>
+        <a href="#nastroika-mpv">Настройка mpv</a>
     </li>
     <li>
-        <a href="#obtain-content">Obtain content</a>
+        <a href="#gde-brat-video">Где брать видео</a>
     </li>
     <li>
-        <a href="#obtain-subtitles">Obtain subtitles</a>
+        <a href="#gde-naiti-subtitry">Где найти субтитры</a>
     </li>
     <li>
-        <a href="#sup-subtitles">SUP subtitles</a>
+        <a href="#subtitry-v-formate-sup">Субтитры в формате SUP</a>
     </li>
     <li>
-        <a href="#user-scripts-for-mpv">User-scripts for MPV</a>
+        <a href="#polzovatelskie-skripty-dlia-mpv">Пользовательские скрипты для mpv</a>
     </li>
     <li>
         <a href="#mpvacious">Mpvacious</a>
             <ol>
     <li>
-        <a href="#requirements">Requirements</a>
+        <a href="#chto-ponadobitsia">Что понадобится</a>
     </li>
     <li>
-        <a href="#installation">Installation</a>
+        <a href="#ustanovka">Установка</a>
     </li>
     <li>
-        <a href="#configuration">Configuration</a>
+        <a href="#nastroika">Настройка</a>
     </li>
     <li>
-        <a href="#usage">Usage</a>
+        <a href="#kak-polzovatsia-mpvacious">Как пользоваться Mpvacious</a>
     </li>
     <li>
-        <a href="#creating-cards-without-pausing">Creating cards without pausing</a>
+        <a href="#kak-sozdavat-kartochki-bez-pauz">Как создавать карточки без пауз</a>
     </li>
     <li>
-        <a href="#updating">Updating</a>
+        <a href="#obnovlenie">Обновление</a>
     </li>
 </ol>
 
     </li>
     <li>
-        <a href="#should-i-use-a-text-hooker-page">Should I use a &#34;text hooker&#34; page?</a>
+        <a href="#stoit-li-polzovatsia-stranitsei-dlia-perekhvata-teksta-text-hooker">Стоит ли пользоваться страницей для перехвата текста (text hooker)?</a>
     </li>
 </ol>
 
@@ -139,60 +139,56 @@
             <main>
     <!-- entry begin -->
     <article timestamp="1622909216">
-        <h1 class="title"><a class="ablack" href="mining-from-movies-and-tv-shows.html">Mining from movies and TV-shows</a></h1>
+        <h1 class="title"><a class="ablack" href="mining-from-movies-and-tv-shows.html">Как майнить предложения из фильмов и сериалов</a></h1>
         <div class="subtitle">5 июня 2021 (обновлено 29 декабря 2026) &mdash; Тацумото Рен</div>
         <!-- text begin -->
-        <div class="translation-note">
-<p><strong>Примечание:</strong> Обратите внимание, что эта статья ещё не переведена полностью.
-Если вы хотите помочь, <a href="join-our-community.html">присоединяйтесь к нашему сообществу</a>
-и <a href="https://github.com/tatsumoto-ren/tatsumoto-ren.github.io" rel="noopener noreferrer nofollow" target="_blank">создайте pull request на GitHub</a>.</p>
-</div>
-<p><a href="sentence-mining.html">Sentence mining</a>
-is the process of picking sentences from your immersion and making Anki cards.
-Each sentence has one unknown piece of information,
-which is referred to as <em>target word</em>.</p>
-<p>To mine sentences from movies and TV-shows
-you are going to need the <code>mpv</code> video player,
-and a plugin for mpv called Mpvacious.</p>
+        <p><a href="sentence-mining.html">Майнинг предложений</a> (sentence mining)
+заключается в том, что вы выбираете предложения во время иммерсии (immersion) и создаёте по ним карточки (cards) в Anki.
+В каждом таком предложении есть один незнакомый вам элемент,
+который называют <em>таргет-словом</em> (target word).</p>
+<p>Чтобы майнить предложения из фильмов и сериалов,
+вам понадобятся видеоплеер <code>mpv</code>
+и дополнение к нему под названием Mpvacious.</p>
 <hr />
 <h2 id="mpv"><a class="anchor" href="#mpv" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>MPV</h2>
-<img float="right" src="../blog/img/movies.webp" alt="movies and tv shows">
-<p><code>mpv</code> is the best video player for language learners.
-It is fast, minimal, extensible and compatible with all video formats.
-<code>mpv</code> is available on most distributions of GNU/Linux.
-To install it on Arch Linux, execute the following command:</p>
+<img float="right" src="../blog/img/movies.webp" alt="Фильмы и сериалы">
+<p><a href="https://wiki.archlinux.org/title/Mpv" rel="noopener noreferrer nofollow" target="_blank">mpv</a> лучший видеоплеер для тех, кто изучает языки.
+Он быстрый, в нём нет ничего лишнего, он поддерживает расширения и все форматы видео.
+<code>mpv</code> доступен в большинстве дистрибутивов GNU/Linux.
+Чтобы установить его в <a href="https://wiki.archlinux.org/title/Arch_Linux" rel="noopener noreferrer nofollow" target="_blank">Arch Linux</a>,
+выполните следующую команду:</p>
 <div class="pre-wrap"><pre><code>$ sudo pacman -S mpv
 </code></pre></div>
-<p>Make sure you have version 0.33.0 or later.
-If such a version is not available on your distribution, see
-<a href="https://mpv.io/installation/" rel="noopener noreferrer nofollow" target="_blank">here</a>
-for different installation options.</p>
-<h2 id="mpv-configuration"><a class="anchor" href="#mpv-configuration" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>MPV configuration</h2>
-<p>Start <code>mpv</code> at least once to create the config folder
-which will be located at <code>~/.config/mpv/</code>.</p>
-<p><code>mpv</code> reads its configuration from the following directories/files:</p>
+<p>Убедитесь, что у вас установлена версия 0.33.0 или новее.
+Если в вашем дистрибутиве такой версии нет,
+<a href="https://mpv.io/installation/" rel="noopener noreferrer nofollow" target="_blank">здесь</a>
+описаны другие способы установки.</p>
+<h2 id="nastroika-mpv"><a class="anchor" href="#nastroika-mpv" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Настройка mpv</h2>
+<p>Запустите <code>mpv</code> хотя бы один раз, чтобы он создал папку с настройками
+по адресу <code>~/.config/mpv/</code>.</p>
+<p><code>mpv</code> читает настройки из следующих папок и файлов:</p>
 <ul>
 <li><code>~/.config/mpv/mpv.conf</code>.
-The main config file.
-Contains settings related to the player itself.</li>
-<li><code>~/.config/mpv/input.conf</code>. Key bindings.
-Apart from the player's key bindings,
-it can also contain key bindings of third-party user-scripts.</li>
+Основной файл конфигурации (configuration file).
+В нём хранятся настройки самого плеера.</li>
+<li><code>~/.config/mpv/input.conf</code>. Привязки клавиш (key bindings).
+Помимо клавиш для управления самим плеером,
+здесь можно назначить клавиши для сторонних скриптов.</li>
 <li><code>~/.config/mpv/scripts</code>.
-Contains user-scrips.
-User scripts are small programs that extend the player's functionality.
-Usually each user-script is installed in its own folder.</li>
+Здесь хранятся пользовательские скрипты (user scripts).
+Это небольшие программы, которые расширяют возможности плеера.
+Обычно каждый скрипт устанавливают в отдельную папку.</li>
 <li><code>~/.config/mpv/script-opts</code>.
-Config files used by the installed user-scripts.
-Some user-scripts don't have configuration files.</li>
+Файлы настроек установленных скриптов.
+У некоторых скриптов таких файлов нет.</li>
 </ul>
-<p>Note that
-not all the directories or files listed above are created automatically.</p>
-<p>To configure mpv,
-create and open <code>~/.config/mpv/mpv.conf</code>.
-This step is not strictly necessary.</p>
+<p>Обратите внимание,
+что не все перечисленные папки и файлы создаются автоматически.</p>
+<p>Чтобы настроить mpv,
+создайте и откройте файл <code>~/.config/mpv/mpv.conf</code>.
+Этот шаг можно пропустить.</p>
 <details>
-<summary>Example configuration file</summary>
+<summary>Пример файла конфигурации</summary>
 <div class="pre-wrap"><pre><code># Define language preferences
 alang=ja,jp,jpn,japanese,en,eng,english,English,enUS,en-US
 slang=ja,jp,jpn,japanese,en,eng,english,English,enUS,en-US
@@ -230,13 +226,13 @@ screenshot-jpeg-quality=90
 screenshot-high-bit-depth=yes
 </code></pre></div>
 </details>
-<p><span class="article-note">Note</span>:
-To tell mpv to show subtitles in the font you selected in the config, press <code>u</code>.
-If you want to make the setting permanent, add <code>sub-ass-override=force</code> to <code>mpv.conf</code>.</p>
-<p><code>~/.config/mpv/input.conf</code> contains key bindings.
-For all available bindings, see <code>/usr/share/doc/mpv/input.conf</code>.</p>
+<p><strong>Примечание:</strong>
+Чтобы mpv показывал субтитры тем шрифтом, который вы выбрали в настройках, нажмите <code>u</code>.
+Чтобы этот шрифт использовался всегда, добавьте <code>sub-ass-override=force</code> в <code>mpv.conf</code>.</p>
+<p>В файле <code>~/.config/mpv/input.conf</code> задаются привязки клавиш.
+Все доступные привязки перечислены в <code>/usr/share/doc/mpv/input.conf</code>.</p>
 <details>
-<summary>Example input.conf</summary>
+<summary>Пример input.conf</summary>
 <div class="pre-wrap"><pre><code># Increase / decrease subtitle font size
 # Works only when sub-ass-override=force
 # https://www.reddit.com/r/mpv/comments/dg5yzj/trouble_decreasing_subtitles_size/
@@ -280,49 +276,49 @@ x sub-step -1
 V script-binding visibility
 </code></pre></div>
 </details>
-<h2 id="obtain-content"><a class="anchor" href="#obtain-content" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Obtain content</h2>
-<p>Always download what you watch.
-This way it's easier to work with the files,
-make Anki cards,
-take screenshots,
-cut clips,
-<a href="passive-listening.html">make condensed audio</a>,
-and so on.
-Don't use &quot;services&quot; that spy on you such as Netflix, Hulu, VRV, Funimation or Crunchyroll.</p>
-<p>Attempts to create flashcards from streamed video files often fail.
-As a workaround,
-the user can record audio and take a screenshot manually,
-but it is not convenient at all.</p>
-<p>Explore <a href="resources.html#materialy-dlia-immersii">Immersion material</a> to find Japanese content
-and <a href="resources.html#programmy-dlia-skachivaniia">Download tools</a> for a ways to download it.</p>
-<h2 id="obtain-subtitles"><a class="anchor" href="#obtain-subtitles" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Obtain subtitles</h2>
-<p>To learn Japanese from visual content such as anime or jdramas,
-you need Japanese subtitles.
-Subtitles can be found on the <a href="resources.html#iaponskie-subtitry">Resources page</a>.
-Don't forget that if you have English subtitles enabled,
-at best you're going to improve your English,
-but your Japanese is not going to get any better.</p>
-<p>I find that it's easier to download all the subtitles for all the shows and have them saved locally.
-This may require a few GiB of disk space,
-but it will save you the hassle of having to visit subtitle catalogs
-every time you need to find subtitles.
-For example, if you download
-the <a href="https://github.com/Ajatt-Tools/kitsunekko-mirror" rel="noopener noreferrer nofollow" target="_blank">mirror of kitsunekko</a>,
-you can use
-<a href="https://wiki.archlinux.org/title/Lf" rel="noopener noreferrer nofollow" target="_blank">lf</a> to browse it,
-and <a href="https://wiki.archlinux.org/title/Fzf" rel="noopener noreferrer nofollow" target="_blank">fzf</a> to search it.
-<a href="https://redirect.invidious.io/watch?v=WVDRbR7C6js" rel="noopener noreferrer nofollow" target="_blank">Watch a demonstration on <img src="../blog/img/youtube_logo.webp" alt="YouTube" /></a>.</p>
+<h2 id="gde-brat-video"><a class="anchor" href="#gde-brat-video" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Где брать видео</h2>
+<p>Всегда скачивайте то, что смотрите.
+Так удобнее работать с файлами,
+создавать карточки в Anki,
+делать снимки экрана,
+вырезать фрагменты видео,
+<a href="passive-listening.html">делать аудиозаписи без пауз между репликами</a> (condensed audio)
+и так далее.
+Не пользуйтесь «сервисами», которые за вами следят, такими как Netflix, Hulu, VRV, Funimation или Crunchyroll.</p>
+<p>При просмотре потокового видео часто не удаётся создать карточку.
+Есть обходной путь:
+можно вручную записать звук и сделать снимок экрана,
+но это очень неудобно.</p>
+<p>Видео на японском ищите в разделе <a href="resources.html#materialy-dlia-immersii">«Материалы для иммерсии»</a>,
+а о том, как их скачать, читайте в разделе <a href="resources.html#programmy-dlia-skachivaniia">«Программы для скачивания»</a>.</p>
+<h2 id="gde-naiti-subtitry"><a class="anchor" href="#gde-naiti-subtitry" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Где найти субтитры</h2>
+<p>Чтобы учить японский по видео, например по аниме или японским дорамам,
+вам понадобятся японские субтитры.
+Найти их можно на странице <a href="resources.html#iaponskie-subtitry">«Ресурсы»</a>.
+Не забывайте, что с английскими субтитрами
+вы в лучшем случае подтянете английский,
+а вот ваш японский лучше не станет.</p>
+<p>Мне проще сразу скачать все субтитры ко всем сериалам и хранить их у себя на компьютере.
+Это может занять несколько гибибайт на диске,
+зато не придётся заходить на сайты с каталогами субтитров
+каждый раз, когда вам понадобятся субтитры.
+Например, если вы скачаете
+<a href="https://github.com/Ajatt-Tools/kitsunekko-mirror" rel="noopener noreferrer nofollow" target="_blank">зеркало Kitsunekko</a>,
+то сможете
+просматривать файлы в <a href="https://wiki.archlinux.org/title/Lf" rel="noopener noreferrer nofollow" target="_blank">lf</a>,
+а искать их с помощью <a href="https://wiki.archlinux.org/title/Fzf" rel="noopener noreferrer nofollow" target="_blank">fzf</a>.
+<a href="https://redirect.invidious.io/watch?v=WVDRbR7C6js" rel="noopener noreferrer nofollow" target="_blank">Посмотрите, как это работает, на <img src="../blog/img/youtube_logo.webp" alt="YouTube" /></a>.</p>
 <video width="1920" controls>
 	<source src="../blog/vid/search_anime_subtitles.mp4" type="video/mp4">
 	<source src="https://tatsumoto-ren.github.io/blog/vid/search_anime_subtitles.mp4" type="video/mp4">
 	<source src="https://ajatt.top/blog/vid/search_anime_subtitles.mp4" type="video/mp4">
 </video>
-<p>In the video,
-I'm using a <a href="https://wiki.archlinux.org/title/Bash#Aliases" rel="noopener noreferrer nofollow" target="_blank">shell alias</a>
-to enter the directory with Japanese anime subtitles.
-I'm also using keyboard shortcuts to call <code>fzf</code> and <code>lf</code>.
-Shortcuts and aliases can be
-<a href="https://wiki.archlinux.org/title/Zsh#Configure_Zsh" rel="noopener noreferrer nofollow" target="_blank">configured</a> in the <code>.zshrc</code> file.</p>
+<p>В этом видео
+я использую <a href="https://wiki.archlinux.org/title/Bash#Aliases" rel="noopener noreferrer nofollow" target="_blank">псевдоним команды</a> (shell alias),
+чтобы перейти в папку с японскими субтитрами к аниме.
+А для запуска <code>fzf</code> и <code>lf</code> я использую сочетания клавиш.
+Сочетания клавиш и псевдонимы можно
+<a href="https://wiki.archlinux.org/title/Zsh#Configure_Zsh" rel="noopener noreferrer nofollow" target="_blank">настроить</a> в файле <code>.zshrc</code>.</p>
 <div class="pre-wrap"><pre><code># Change directory
 alias subs='cd -- &quot;/path/to/directory&quot;'
 # Ctrl+O to launch lf file manager.
@@ -330,137 +326,137 @@ bindkey -s '^o' '^ulf\n'
 # Ctrl+F to search directory with fzf.
 bindkey -s '^f' '^ucd -- &quot;$(dirname -- &quot;$(fzf)&quot;)&quot;\n'
 </code></pre></div>
-<p>To create your own local mirror of <code>kitsunekko</code>,
-use <a href="https://github.com/Ajatt-Tools/kitsunekko-tools" rel="noopener noreferrer nofollow" target="_blank">kitsunekko-tools</a>.
-This simple program downloads all files from <code>kitsunekko</code>
-and saves them in a specified directory on your hard drive.
-You need roughly <code>8</code> GiB on your disk
-to store a copy of the entire subtitle catalogue.</p>
-<p>If you can't find target language subtitles for a video,
-you can generate them using <a href="https://aur.archlinux.org/packages/pytranscriber-bin" rel="noopener noreferrer nofollow" target="_blank">pyTranscriber</a>.
-You're going to get <abbr title="with errors">cursed subtitles</abbr>, but it's better than nothing.
-I have used it a few times for Japanese.</p>
+<p>Чтобы создать локальное зеркало (local mirror) <code>kitsunekko</code>,
+воспользуйтесь <a href="https://github.com/Ajatt-Tools/kitsunekko-tools" rel="noopener noreferrer nofollow" target="_blank">kitsunekko-tools</a>.
+Эта простая программа скачивает все файлы с <code>kitsunekko</code>
+и сохраняет их в указанной папке на вашем жёстком диске.
+Вам понадобится около <code>8</code> ГиБ свободного места на диске,
+чтобы сохранить копию всего каталога субтитров.</p>
+<p>Если вы не можете найти субтитры к видео на изучаемом языке,
+их можно сгенерировать с помощью <a href="https://aur.archlinux.org/packages/pytranscriber-bin" rel="noopener noreferrer nofollow" target="_blank">pyTranscriber</a>.
+Получатся <abbr title="с ошибками">кривые субтитры</abbr>, но это лучше, чем ничего.
+Я несколько раз пользовался этой программой для японского.</p>
 <p>Чтобы mpv загружал нужные субтитры для каждой серии,
 <a href="retiming-subtitles.html#pereimenovanie-subtitrov">переименуйте файлы субтитров</a> так, чтобы их имена совпадали с именами видеофайлов.
 О том, как синхронизировать субтитры с видео, читайте в статье
 <a href="retiming-subtitles.html">«Изменение таймингов субтитров»</a>.</p>
-<h2 id="sup-subtitles"><a class="anchor" href="#sup-subtitles" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>SUP subtitles</h2>
-<p>Sometimes the only subtitle files
-available for a particular video are image-based (<code>.sup</code> or <code>.sub</code>).
-Often this is the case with subtitles for movies.
-They don't contain any text and by themselves are not very useful.
-SUP files can be converted to plain text (<code>.srt</code>)
-using OCR (Optical Character Recognition) programs
-such as <a href="https://aur.archlinux.org/packages/subtitleedit" rel="noopener noreferrer nofollow" target="_blank">subtitleedit</a>.</p>
-<h2 id="user-scripts-for-mpv"><a class="anchor" href="#user-scripts-for-mpv" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>User-scripts for MPV</h2>
-<p><code>mpv</code> is highly configurable and extensible,
-allowing users to customize its interface and functionality.
-One way to do this is through user-scripts,
-which are scripts that can modify <code>mpv</code>'s behavior and add new features.
-User-scripts are written in languages such as Lua or JavaScript.</p>
-<p>You can find a list of user-scripts for <code>mpv</code> <a href="https://github.com/mpv-player/mpv/wiki/User-Scripts" rel="noopener noreferrer nofollow" target="_blank">here</a>.</p>
+<h2 id="subtitry-v-formate-sup"><a class="anchor" href="#subtitry-v-formate-sup" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Субтитры в формате SUP</h2>
+<p>Иногда к видео удаётся найти только субтитры
+в виде изображений (<code>.sup</code> или <code>.sub</code>).
+Особенно часто такое бывает с фильмами.
+В таких файлах нет текста, поэтому сами по себе они мало чем полезны.
+Субтитры в формате SUP можно преобразовать в обычный текст (<code>.srt</code>)
+с помощью программ для оптического распознавания символов (Optical Character Recognition, OCR),
+например <a href="https://aur.archlinux.org/packages/subtitleedit" rel="noopener noreferrer nofollow" target="_blank">Subtitle Edit</a>.</p>
+<h2 id="polzovatelskie-skripty-dlia-mpv"><a class="anchor" href="#polzovatelskie-skripty-dlia-mpv" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Пользовательские скрипты для mpv</h2>
+<p>У <code>mpv</code> много настроек, и его возможности легко расширить.
+Вы можете подстроить под себя и интерфейс, и функции плеера.
+Например, можно установить пользовательские скрипты,
+которые меняют поведение <code>mpv</code> и добавляют новые функции.
+Их пишут на таких языках, как Lua и JavaScript.</p>
+<p>Список пользовательских скриптов для <code>mpv</code> вы найдёте <a href="https://github.com/mpv-player/mpv/wiki/User-Scripts" rel="noopener noreferrer nofollow" target="_blank">здесь</a>.</p>
 <h2 id="mpvacious"><a class="anchor" href="#mpvacious" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Mpvacious</h2>
-<p><a href="https://github.com/Ajatt-Tools/mpvacious" rel="noopener noreferrer nofollow" target="_blank">Mpvacious</a>
-is a user-script for the mpv video player
-that allows you to make Anki cards
-while watching movies and TV shows in your target language.</p>
-<p>Mpvacious can update Anki cards you add with
+<p><a href="https://github.com/Ajatt-Tools/mpvacious" rel="noopener noreferrer nofollow" target="_blank">Mpvacious</a> это
+пользовательский скрипт для видеоплеера mpv,
+с помощью которого можно создавать карточки в Anki
+во время просмотра фильмов и сериалов на изучаемом языке.</p>
+<p>Mpvacious умеет обновлять карточки, которые вы добавляете в Anki с помощью
 <a href="setting-up-goldendict.html">GoldenDict</a>,
-<a href="setting-up-yomichan.html">Rikaitan</a>,
-or any other tool that works with AnkiConnect.
-When you create a new note,
-Mpvacious adds media (audio and images) to the note.
-<a href="https://redirect.invidious.io/watch?v=vU85ramvyo4" rel="noopener noreferrer nofollow" target="_blank">Watch a demonstration on <img src="../blog/img/youtube_logo.webp" alt="YouTube" /></a>.</p>
+<a href="setting-up-yomichan.html">Rikaitan</a>
+или любой другой программы, которая работает с AnkiConnect.
+Когда вы создаёте новую запись (note),
+Mpvacious добавляет в неё медиафайлы (аудиозаписи и изображения).
+<a href="https://redirect.invidious.io/watch?v=vU85ramvyo4" rel="noopener noreferrer nofollow" target="_blank">Посмотрите, как это работает, на <img src="../blog/img/youtube_logo.webp" alt="YouTube" /></a>.</p>
 <video width="1920" controls>
 	<source src="../blog/vid/sentence_mining_with_mpvacious.mp4" type="video/mp4">
 	<source src="https://tatsumoto-ren.github.io/blog/vid/sentence_mining_with_mpvacious.mp4" type="video/mp4">
 	<source src="https://ajatt.top/blog/vid/sentence_mining_with_mpvacious.mp4" type="video/mp4">
 </video>
-<p>The user-script has a long list of features and configuration options.
-For details explore the <a href="https://github.com/Ajatt-Tools/mpvacious/blob/master/README.md" rel="noopener noreferrer nofollow" target="_blank">documentation on GitHub</a>.
-Below I'm going to write about how I use it.</p>
-<h3 id="requirements"><a class="anchor" href="#requirements" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Requirements</h3>
-<p>Mpvacious needs
+<p>У скрипта много функций и настроек.
+Подробности вы найдёте в <a href="https://github.com/Ajatt-Tools/mpvacious/blob/master/README.md" rel="noopener noreferrer nofollow" target="_blank">документации на GitHub</a>.
+Ниже я расскажу, как сам им пользуюсь.</p>
+<h3 id="chto-ponadobitsia"><a class="anchor" href="#chto-ponadobitsia" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Что понадобится</h3>
+<p>Для работы Mpvacious понадобится дополнение
 <a href="https://ankiweb.net/shared/info/2055492159" rel="noopener noreferrer nofollow" target="_blank">AnkiConnect</a>
-to work.
-If you're using X11 (<a href="https://wiki.archlinux.org/title/XLibre" rel="noopener noreferrer nofollow" target="_blank">XLibre</a>),
+для Anki.
+Если вы пользуетесь X11 (<a href="https://wiki.archlinux.org/title/XLibre" rel="noopener noreferrer nofollow" target="_blank">XLibre</a>), установите
 <a href="https://archlinux.org/packages/extra/x86_64/xclip/" rel="noopener noreferrer nofollow" target="_blank">xclip</a>
-is required to copy text to the clipboard.
-<a href="https://archlinux.org/packages/extra/x86_64/wl-clipboard/" rel="noopener noreferrer nofollow" target="_blank">wl-copy</a>
-is required on Wayland.</p>
-<h3 id="installation"><a class="anchor" href="#installation" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Installation</h3>
-<p>Mpvacious can be installed with <code>git</code>:</p>
+для копирования текста в буфер обмена (clipboard).
+В Wayland для этого нужна программа
+<a href="https://archlinux.org/packages/extra/x86_64/wl-clipboard/" rel="noopener noreferrer nofollow" target="_blank">wl-copy</a>.</p>
+<h3 id="ustanovka"><a class="anchor" href="#ustanovka" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Установка</h3>
+<p>Mpvacious можно установить с помощью <code>git</code>:</p>
 <div class="pre-wrap"><pre><code>$ git clone 'https://github.com/Ajatt-Tools/mpvacious.git' ~/.config/mpv/scripts/subs2srs
 </code></pre></div>
-<h3 id="configuration"><a class="anchor" href="#configuration" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Configuration</h3>
-<p>Download the
-<a href="https://github.com/Ajatt-Tools/mpvacious/blob/master/mpvacious/config/default_config.conf" rel="noopener noreferrer nofollow" target="_blank">example config file</a>
-and save it to <code>~/.config/mpv/script-opts/subs2srs.conf</code>.
-If you use the Note Type from the
-<a href="setting-up-anki.html#import-obraztsa-kolody-dlia-maininga">recommended mining deck</a>,
-you don't need to change any settings at all.
-If you don't, make sure to adjust at least the following variables:</p>
+<h3 id="nastroika"><a class="anchor" href="#nastroika" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Настройка</h3>
+<p>Скачайте
+<a href="https://github.com/Ajatt-Tools/mpvacious/blob/master/mpvacious/config/default_config.conf" rel="noopener noreferrer nofollow" target="_blank">образец файла настроек</a>
+и сохраните его под именем <code>~/.config/mpv/script-opts/subs2srs.conf</code>.
+Если вы используете тип записи (Note Type) из
+<a href="setting-up-anki.html#import-obraztsa-kolody-dlia-maininga">рекомендуемой колоды для майнинга</a>,
+менять настройки вообще не придётся.
+Иначе обязательно измените значения хотя бы следующих переменных:</p>
 <ul>
 <li><code>sentence_field</code></li>
 <li><code>audio_field</code></li>
 <li><code>image_field</code></li>
 </ul>
-<h3 id="usage"><a class="anchor" href="#usage" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Usage</h3>
+<h3 id="kak-polzovatsia-mpvacious"><a class="anchor" href="#kak-polzovatsia-mpvacious" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Как пользоваться Mpvacious</h3>
 <ol>
 <li>
-<p>Make sure Anki is running.</p>
+<p>Убедитесь, что Anki запущена.</p>
 </li>
 <li>
-<p>Open a video in mpv.</p>
+<p>Откройте видео в mpv.</p>
 </li>
 <li>
-<p>Press <kbd>Ctrl</kbd>+<kbd>T</kbd> to activate clipboard autocopy.</p>
+<p>Нажмите <kbd>Ctrl</kbd>+<kbd>T</kbd>, чтобы включить автоматическое копирование субтитров в буфер обмена.</p>
 </li>
 <li>
-<p>Open <a href="setting-up-goldendict.html">GoldenDict</a>
-or open your web browser and activate <a href="what-is-yomichan-search.html">Rikaitan Search</a>.</p>
+<p>Откройте GoldenDict
+или запустите браузер и откройте <a href="what-is-yomichan-search.html">страницу поиска Rikaitan</a> (Rikaitan Search).</p>
 </li>
 <li>
-<p>Enable GoldendDict's &quot;Scan Popup&quot; or enable clipboard monitor in Rikaitan Search.</p>
+<p>Включите всплывающее окно (Scan Popup) в GoldenDict или отслеживание буфера обмена в Rikaitan Search.</p>
 </li>
 <li>
-<p>When there is a word you want to mine, create a new card.</p>
+<p>Когда встретите слово, которое хотите замайнить, создайте новую карточку.</p>
 </li>
 <li>
-<p>By default,
-Mpvacious will automatically add media to your card.</p>
-<p>If the &quot;new note timer&quot; is disabled,
-go back to the <code>mpv</code> window and press <kbd>Ctrl</kbd>+<kbd>M</kbd>.</p>
-<p>If you want to grab a sentence that spans multiple lines,
-press <kbd>A</kbd> to open the advanced menu.
-Then mark the lines you want to appear on the card
-by pressing <kbd>C</kbd> and moving the position with <kbd>Shift</kbd>+<kbd>H</kbd> and <kbd>Shift</kbd>+<kbd>L</kbd>.
-Finish by pressing <kbd>M</kbd>.</p>
+<p>По умолчанию
+Mpvacious автоматически добавит медиафайлы на карточку.</p>
+<p>Если таймер отслеживания новых записей (new note timer) отключён,
+вернитесь в окно <code>mpv</code> и нажмите <kbd>Ctrl</kbd>+<kbd>M</kbd>.</p>
+<p>Если предложение занимает несколько строк субтитров,
+нажмите <kbd>A</kbd>, чтобы открыть расширенное меню (advanced menu).
+Затем отметьте строки, которые хотите добавить на карточку:
+нажмите <kbd>C</kbd> и перемещайтесь по строкам клавишами <kbd>Shift</kbd>+<kbd>H</kbd> и <kbd>Shift</kbd>+<kbd>L</kbd>.
+В конце нажмите <kbd>M</kbd>.</p>
 </li>
 <li>
-<p>The Anki Browser window should appear with the card updated.</p>
+<p>Должно открыться окно списка карточек Anki (Browser) с обновлённой карточкой.</p>
 </li>
 </ol>
-<p>See <a href="https://github.com/Ajatt-Tools/mpvacious/tree/master/howto" rel="noopener noreferrer nofollow" target="_blank">How to</a> for more detailed explanations.</p>
-<h3 id="creating-cards-without-pausing"><a class="anchor" href="#creating-cards-without-pausing" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Creating cards without pausing</h3>
-<p>You can save sentences for later without adding definitions.
-Since you don't have to pause to read the dictionary, this approach is less disruptive.
-Press <code>Ctrl+n</code> to add the current subtitle line to Anki as a new card.
-When you finish watching, open the Anki Browser and type <code>added:1</code> to display cards added today.
-Finally, add dictionary definitions to the cards.</p>
-<p>If you want to create a card from multiple adjacent subtitle lines,
-do it using the advanced menu as described in the previous section.</p>
-<h3 id="updating"><a class="anchor" href="#updating" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Updating</h3>
-<p>To update Mpvacious, run the command below:</p>
+<p>Более подробные инструкции вы найдёте в разделе <a href="https://github.com/Ajatt-Tools/mpvacious/tree/master/howto" rel="noopener noreferrer nofollow" target="_blank">How to</a>.</p>
+<h3 id="kak-sozdavat-kartochki-bez-pauz"><a class="anchor" href="#kak-sozdavat-kartochki-bez-pauz" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Как создавать карточки без пауз</h3>
+<p>Можно сохранять предложения на потом, пока не добавляя определений.
+Так вы меньше отвлекаетесь от просмотра, ведь не приходится ставить видео на паузу, чтобы заглянуть в словарь.
+Нажмите <code>Ctrl+n</code>, чтобы создать в Anki карточку с текущей строкой субтитров.
+После просмотра откройте список карточек Anki и введите <code>added:1</code>, чтобы увидеть все карточки, добавленные сегодня.
+Остаётся добавить на карточки определения из словаря.</p>
+<p>Если вы хотите создать карточку из нескольких идущих подряд строк субтитров,
+воспользуйтесь расширенным меню, как описано в предыдущем разделе.</p>
+<h3 id="obnovlenie"><a class="anchor" href="#obnovlenie" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Обновление</h3>
+<p>Чтобы обновить Mpvacious, выполните следующую команду:</p>
 <div class="pre-wrap"><pre><code>$ cd ~/.config/mpv/scripts/subs2srs &amp;&amp; git pull
 </code></pre></div>
-<h2 id="should-i-use-a-text-hooker-page"><a class="anchor" href="#should-i-use-a-text-hooker-page" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Should I use a &quot;text hooker&quot; page?</h2>
-<p>No.</p>
-<p>Though you often see such recommendations,
-I think it unnecessarily complicates your setup.
-<a href="setting-up-goldendict.html">GoldenDict</a> or
-<a href="what-is-yomichan-search.html">Rikaitan Search</a>
-can do the same thing simpler.</p>
+<h2 id="stoit-li-polzovatsia-stranitsei-dlia-perekhvata-teksta-text-hooker"><a class="anchor" href="#stoit-li-polzovatsia-stranitsei-dlia-perekhvata-teksta-text-hooker" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Стоит ли пользоваться страницей для перехвата текста (text hooker)?</h2>
+<p>Нет.</p>
+<p>Хотя такие советы встречаются часто,
+по-моему, это только усложняет настройку.
+С помощью GoldenDict или
+Rikaitan Search
+добиться того же результата гораздо проще.</p>
 
         <!-- text end -->
         <div class="blog_tags_list">

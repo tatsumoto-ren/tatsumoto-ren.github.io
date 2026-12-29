@@ -1,79 +1,72 @@
 ---
-title: "Mining from movies and TV-shows"
+title: "Как майнить предложения из фильмов и сериалов"
 date: 1622909216
 tags: ["guide", "mpv"]
 position: [43, 0]
 updated: "29 December 2026"
 ---
 
-<div class="translation-note">
+[Майнинг предложений](sentence-mining.html) (sentence mining)
+заключается в том, что вы выбираете предложения во время иммерсии (immersion) и создаёте по ним карточки (cards) в Anki.
+В каждом таком предложении есть один незнакомый вам элемент,
+который называют *таргет-словом* (target word).
 
-**Примечание:** Обратите внимание, что эта статья ещё не переведена полностью.
-Если вы хотите помочь, [присоединяйтесь к нашему сообществу](join-our-community.html)
-и [создайте pull request на GitHub](https://github.com/tatsumoto-ren/tatsumoto-ren.github.io).
-
-</div>
-
-[Sentence mining](sentence-mining.html)
-is the process of picking sentences from your immersion and making Anki cards.
-Each sentence has one unknown piece of information,
-which is referred to as *target word*.
-
-To mine sentences from movies and TV-shows
-you are going to need the `mpv` video player,
-and a plugin for mpv called Mpvacious.
+Чтобы майнить предложения из фильмов и сериалов,
+вам понадобятся видеоплеер `mpv`
+и дополнение к нему под названием Mpvacious.
 
 ****
 
 ## MPV
 
-<img float="right" src="../blog/img/movies.webp" alt="movies and tv shows">
+<img float="right" src="../blog/img/movies.webp" alt="Фильмы и сериалы">
 
-`mpv` is the best video player for language learners.
-It is fast, minimal, extensible and compatible with all video formats.
-`mpv` is available on most distributions of GNU/Linux.
-To install it on Arch Linux, execute the following command:
+[mpv](https://wiki.archlinux.org/title/Mpv) лучший видеоплеер для тех, кто изучает языки.
+Он быстрый, в нём нет ничего лишнего, он поддерживает расширения и все форматы видео.
+`mpv` доступен в большинстве дистрибутивов GNU/Linux.
+Чтобы установить его в [Arch Linux](https://wiki.archlinux.org/title/Arch_Linux),
+выполните следующую команду:
 
 ```
 $ sudo pacman -S mpv
 ```
 
-Make sure you have version 0.33.0 or later.
-If such a version is not available on your distribution, see
-[here](https://mpv.io/installation/)
-for different installation options.
+Убедитесь, что у вас установлена версия 0.33.0 или новее.
+Если в вашем дистрибутиве такой версии нет,
+[здесь](https://mpv.io/installation/)
+описаны другие способы установки.
 
-## MPV configuration
+## Настройка mpv
 
-Start `mpv` at least once to create the config folder
-which will be located at `~/.config/mpv/`.
+Запустите `mpv` хотя бы один раз, чтобы он создал папку с настройками
+по адресу `~/.config/mpv/`.
 
-`mpv` reads its configuration from the following directories/files:
+`mpv` читает настройки из следующих папок и файлов:
 
 * `~/.config/mpv/mpv.conf`.
-  The main config file.
-  Contains settings related to the player itself.
-* `~/.config/mpv/input.conf`. Key bindings.
-  Apart from the player's key bindings,
-  it can also contain key bindings of third-party user-scripts.
+  Основной файл конфигурации (configuration file).
+  В нём хранятся настройки самого плеера.
+* `~/.config/mpv/input.conf`. Привязки клавиш (key bindings).
+  Помимо клавиш для управления самим плеером,
+  здесь можно назначить клавиши для сторонних скриптов.
 * `~/.config/mpv/scripts`.
-  Contains user-scrips.
-  User scripts are small programs that extend the player's functionality.
-  Usually each user-script is installed in its own folder.
+  Здесь хранятся пользовательские скрипты (user scripts).
+  Это небольшие программы, которые расширяют возможности плеера.
+  Обычно каждый скрипт устанавливают в отдельную папку.
 * `~/.config/mpv/script-opts`.
-  Config files used by the installed user-scripts.
-  Some user-scripts don't have configuration files.
+  Файлы настроек установленных скриптов.
+  У некоторых скриптов таких файлов нет.
 
-Note that
-not all the directories or files listed above are created automatically.
+Обратите внимание,
+что не все перечисленные папки и файлы создаются автоматически.
 
-To configure mpv,
-create and open `~/.config/mpv/mpv.conf`.
-This step is not strictly necessary.
+Чтобы настроить mpv,
+создайте и откройте файл `~/.config/mpv/mpv.conf`.
+Этот шаг можно пропустить.
 
 <details>
 
-<summary>Example configuration file</summary>
+<summary>Пример файла конфигурации</summary>
 
 ```
 # Define language preferences
@@ -115,16 +108,16 @@ screenshot-high-bit-depth=yes
 
 </details>
 
-**Note:**
-To tell mpv to show subtitles in the font you selected in the config, press `u`.
-If you want to make the setting permanent, add `sub-ass-override=force` to `mpv.conf`.
+**Примечание:**
+Чтобы mpv показывал субтитры тем шрифтом, который вы выбрали в настройках, нажмите `u`.
+Чтобы этот шрифт использовался всегда, добавьте `sub-ass-override=force` в `mpv.conf`.
 
-`~/.config/mpv/input.conf` contains key bindings.
-For all available bindings, see `/usr/share/doc/mpv/input.conf`.
+В файле `~/.config/mpv/input.conf` задаются привязки клавиш.
+Все доступные привязки перечислены в `/usr/share/doc/mpv/input.conf`.
 
 <details>
 
-<summary>Example input.conf</summary>
+<summary>Пример input.conf</summary>
 
 ```
 # Increase / decrease subtitle font size
@@ -172,44 +165,44 @@ V script-binding visibility
 
 </details>
 
-## Obtain content
+## Где брать видео
 
-Always download what you watch.
-This way it's easier to work with the files,
-make Anki cards,
-take screenshots,
-cut clips,
-[make condensed audio](passive-listening.html),
-and so on.
-Don't use "services" that spy on you such as Netflix, Hulu, VRV, Funimation or Crunchyroll.
+Всегда скачивайте то, что смотрите.
+Так удобнее работать с файлами,
+создавать карточки в Anki,
+делать снимки экрана,
+вырезать фрагменты видео,
+[делать аудиозаписи без пауз между репликами](passive-listening.html) (condensed audio)
+и так далее.
+Не пользуйтесь «сервисами», которые за вами следят, такими как Netflix, Hulu, VRV, Funimation или Crunchyroll.
 
-Attempts to create flashcards from streamed video files often fail.
-As a workaround,
-the user can record audio and take a screenshot manually,
-but it is not convenient at all.
+При просмотре потокового видео часто не удаётся создать карточку.
+Есть обходной путь:
+можно вручную записать звук и сделать снимок экрана,
+но это очень неудобно.
 
-Explore [Immersion material](resources.html#materialy-dlia-immersii) to find Japanese content
-and [Download tools](resources.html#programmy-dlia-skachivaniia) for a ways to download it.
+Видео на японском ищите в разделе [«Материалы для иммерсии»](resources.html#materialy-dlia-immersii),
+а о том, как их скачать, читайте в разделе [«Программы для скачивания»](resources.html#programmy-dlia-skachivaniia).
 
-## Obtain subtitles
+## Где найти субтитры
 
-To learn Japanese from visual content such as anime or jdramas,
-you need Japanese subtitles.
-Subtitles can be found on the [Resources page](resources.html#iaponskie-subtitry).
-Don't forget that if you have English subtitles enabled,
-at best you're going to improve your English,
-but your Japanese is not going to get any better.
+Чтобы учить японский по видео, например по аниме или японским дорамам,
+вам понадобятся японские субтитры.
+Найти их можно на странице [«Ресурсы»](resources.html#iaponskie-subtitry).
+Не забывайте, что с английскими субтитрами
+вы в лучшем случае подтянете английский,
+а вот ваш японский лучше не станет.
 
-I find that it's easier to download all the subtitles for all the shows and have them saved locally.
-This may require a few GiB of disk space,
-but it will save you the hassle of having to visit subtitle catalogs
-every time you need to find subtitles.
-For example, if you download
-the [mirror of kitsunekko](https://github.com/Ajatt-Tools/kitsunekko-mirror),
-you can use
-[lf](https://wiki.archlinux.org/title/Lf) to browse it,
-and [fzf](https://wiki.archlinux.org/title/Fzf) to search it.
-[Watch a demonstration on ![YouTube](../blog/img/youtube_logo.webp)](https://redirect.invidious.io/watch?v=WVDRbR7C6js).
+Мне проще сразу скачать все субтитры ко всем сериалам и хранить их у себя на компьютере.
+Это может занять несколько гибибайт на диске,
+зато не придётся заходить на сайты с каталогами субтитров
+каждый раз, когда вам понадобятся субтитры.
+Например, если вы скачаете
+[зеркало Kitsunekko](https://github.com/Ajatt-Tools/kitsunekko-mirror),
+то сможете
+просматривать файлы в [lf](https://wiki.archlinux.org/title/Lf),
+а искать их с помощью [fzf](https://wiki.archlinux.org/title/Fzf).
+[Посмотрите, как это работает, на ![YouTube](../blog/img/youtube_logo.webp)](https://redirect.invidious.io/watch?v=WVDRbR7C6js).
 
 <video width="1920" controls>
 	<source src="../blog/vid/search_anime_subtitles.mp4" type="video/mp4">
@@ -217,12 +210,12 @@ and [fzf](https://wiki.archlinux.org/title/Fzf) to search it.
 	<source src="https://ajatt.top/blog/vid/search_anime_subtitles.mp4" type="video/mp4">
 </video>
 
-In the video,
-I'm using a [shell alias](https://wiki.archlinux.org/title/Bash#Aliases)
-to enter the directory with Japanese anime subtitles.
-I'm also using keyboard shortcuts to call `fzf` and `lf`.
-Shortcuts and aliases can be
-[configured](https://wiki.archlinux.org/title/Zsh#Configure_Zsh) in the `.zshrc` file.
+В этом видео
+я использую [псевдоним команды](https://wiki.archlinux.org/title/Bash#Aliases) (shell alias),
+чтобы перейти в папку с японскими субтитрами к аниме.
+А для запуска `fzf` и `lf` я использую сочетания клавиш.
+Сочетания клавиш и псевдонимы можно
+[настроить](https://wiki.archlinux.org/title/Zsh#Configure_Zsh) в файле `.zshrc`.
 
 ```
 # Change directory
@@ -233,57 +226,57 @@ bindkey -s '^o' '^ulf\n'
 bindkey -s '^f' '^ucd -- "$(dirname -- "$(fzf)")"\n'
 ```
 
-To create your own local mirror of `kitsunekko`,
-use [kitsunekko-tools](https://github.com/Ajatt-Tools/kitsunekko-tools).
-This simple program downloads all files from `kitsunekko`
-and saves them in a specified directory on your hard drive.
-You need roughly `8` GiB on your disk
-to store a copy of the entire subtitle catalogue.
+Чтобы создать локальное зеркало (local mirror) `kitsunekko`,
+воспользуйтесь [kitsunekko-tools](https://github.com/Ajatt-Tools/kitsunekko-tools).
+Эта простая программа скачивает все файлы с `kitsunekko`
+и сохраняет их в указанной папке на вашем жёстком диске.
+Вам понадобится около `8` ГиБ свободного места на диске,
+чтобы сохранить копию всего каталога субтитров.
 
-If you can't find target language subtitles for a video,
-you can generate them using [pyTranscriber](https://aur.archlinux.org/packages/pytranscriber-bin).
-You're going to get <abbr title="with errors">cursed subtitles</abbr>, but it's better than nothing.
-I have used it a few times for Japanese.
+Если вы не можете найти субтитры к видео на изучаемом языке,
+их можно сгенерировать с помощью [pyTranscriber](https://aur.archlinux.org/packages/pytranscriber-bin).
+Получатся <abbr title="с ошибками">кривые субтитры</abbr>, но это лучше, чем ничего.
+Я несколько раз пользовался этой программой для японского.
 
 Чтобы mpv загружал нужные субтитры для каждой серии,
 [переименуйте файлы субтитров](retiming-subtitles.html#pereimenovanie-subtitrov) так, чтобы их имена совпадали с именами видеофайлов.
 О том, как синхронизировать субтитры с видео, читайте в статье
 [«Изменение таймингов субтитров»](retiming-subtitles.html).
 
-## SUP subtitles
+## Субтитры в формате SUP
 
-Sometimes the only subtitle files
-available for a particular video are image-based (`.sup` or `.sub`).
-Often this is the case with subtitles for movies.
-They don't contain any text and by themselves are not very useful.
-SUP files can be converted to plain text (`.srt`)
-using OCR (Optical Character Recognition) programs
-such as [subtitleedit](https://aur.archlinux.org/packages/subtitleedit).
+Иногда к видео удаётся найти только субтитры
+в виде изображений (`.sup` или `.sub`).
+Особенно часто такое бывает с фильмами.
+В таких файлах нет текста, поэтому сами по себе они мало чем полезны.
+Субтитры в формате SUP можно преобразовать в обычный текст (`.srt`)
+с помощью программ для оптического распознавания символов (Optical Character Recognition, OCR),
+например [Subtitle Edit](https://aur.archlinux.org/packages/subtitleedit).
 
-## User-scripts for MPV
+## Пользовательские скрипты для mpv
 
-`mpv` is highly configurable and extensible,
-allowing users to customize its interface and functionality.
-One way to do this is through user-scripts,
-which are scripts that can modify `mpv`'s behavior and add new features.
-User-scripts are written in languages such as Lua or JavaScript.
+У `mpv` много настроек, и его возможности легко расширить.
+Вы можете подстроить под себя и интерфейс, и функции плеера.
+Например, можно установить пользовательские скрипты,
+которые меняют поведение `mpv` и добавляют новые функции.
+Их пишут на таких языках, как Lua и JavaScript.
 
-You can find a list of user-scripts for `mpv` [here](https://github.com/mpv-player/mpv/wiki/User-Scripts).
+Список пользовательских скриптов для `mpv` вы найдёте [здесь](https://github.com/mpv-player/mpv/wiki/User-Scripts).
 
 ## Mpvacious
 
-[Mpvacious](https://github.com/Ajatt-Tools/mpvacious)
-is a user-script for the mpv video player
-that allows you to make Anki cards
-while watching movies and TV shows in your target language.
+[Mpvacious](https://github.com/Ajatt-Tools/mpvacious) это
+пользовательский скрипт для видеоплеера mpv,
+с помощью которого можно создавать карточки в Anki
+во время просмотра фильмов и сериалов на изучаемом языке.
 
-Mpvacious can update Anki cards you add with
+Mpvacious умеет обновлять карточки, которые вы добавляете в Anki с помощью
 [GoldenDict](setting-up-goldendict.html),
-[Rikaitan](setting-up-yomichan.html),
-or any other tool that works with AnkiConnect.
-When you create a new note,
-Mpvacious adds media (audio and images) to the note.
-[Watch a demonstration on ![YouTube](../blog/img/youtube_logo.webp)](https://redirect.invidious.io/watch?v=vU85ramvyo4).
+[Rikaitan](setting-up-yomichan.html)
+или любой другой программы, которая работает с AnkiConnect.
+Когда вы создаёте новую запись (note),
+Mpvacious добавляет в неё медиафайлы (аудиозаписи и изображения).
+[Посмотрите, как это работает, на ![YouTube](../blog/img/youtube_logo.webp)](https://redirect.invidious.io/watch?v=vU85ramvyo4).
 
 <video width="1920" controls>
 	<source src="../blog/vid/sentence_mining_with_mpvacious.mp4" type="video/mp4">
@@ -291,91 +284,91 @@ Mpvacious adds media (audio and images) to the note.
 	<source src="https://ajatt.top/blog/vid/sentence_mining_with_mpvacious.mp4" type="video/mp4">
 </video>
 
-The user-script has a long list of features and configuration options.
-For details explore the [documentation on GitHub](https://github.com/Ajatt-Tools/mpvacious/blob/master/README.md).
-Below I'm going to write about how I use it.
+У скрипта много функций и настроек.
+Подробности вы найдёте в [документации на GitHub](https://github.com/Ajatt-Tools/mpvacious/blob/master/README.md).
+Ниже я расскажу, как сам им пользуюсь.
 
-### Requirements
+### Что понадобится
 
-Mpvacious needs
+Для работы Mpvacious понадобится дополнение
 [AnkiConnect](https://ankiweb.net/shared/info/2055492159)
-to work.
-If you're using X11 ([XLibre](https://wiki.archlinux.org/title/XLibre)),
+для Anki.
+Если вы пользуетесь X11 ([XLibre](https://wiki.archlinux.org/title/XLibre)), установите
 [xclip](https://archlinux.org/packages/extra/x86_64/xclip/)
-is required to copy text to the clipboard.
-[wl-copy](https://archlinux.org/packages/extra/x86_64/wl-clipboard/)
-is required on Wayland.
+для копирования текста в буфер обмена (clipboard).
+В Wayland для этого нужна программа
+[wl-copy](https://archlinux.org/packages/extra/x86_64/wl-clipboard/).
 
-### Installation
+### Установка
 
-Mpvacious can be installed with `git`:
+Mpvacious можно установить с помощью `git`:
 
 ```
 $ git clone 'https://github.com/Ajatt-Tools/mpvacious.git' ~/.config/mpv/scripts/subs2srs
 ```
 
-### Configuration
+### Настройка
 
-Download the
-[example config file](https://github.com/Ajatt-Tools/mpvacious/blob/master/mpvacious/config/default_config.conf)
-and save it to `~/.config/mpv/script-opts/subs2srs.conf`.
-If you use the Note Type from the
-[recommended mining deck](setting-up-anki.html#import-obraztsa-kolody-dlia-maininga),
-you don't need to change any settings at all.
-If you don't, make sure to adjust at least the following variables:
+Скачайте
+[образец файла настроек](https://github.com/Ajatt-Tools/mpvacious/blob/master/mpvacious/config/default_config.conf)
+и сохраните его под именем `~/.config/mpv/script-opts/subs2srs.conf`.
+Если вы используете тип записи (Note Type) из
+[рекомендуемой колоды для майнинга](setting-up-anki.html#import-obraztsa-kolody-dlia-maininga),
+менять настройки вообще не придётся.
+Иначе обязательно измените значения хотя бы следующих переменных:
 * `sentence_field`
 * `audio_field`
 * `image_field`
 
-### Usage
+### Как пользоваться Mpvacious
 
-1) Make sure Anki is running.
-1) Open a video in mpv.
-1) Press <kbd>Ctrl</kbd>+<kbd>T</kbd> to activate clipboard autocopy.
-1) Open [GoldenDict](setting-up-goldendict.html)
-   or open your web browser and activate [Rikaitan Search](what-is-yomichan-search.html).
-1) Enable GoldendDict's "Scan Popup" or enable clipboard monitor in Rikaitan Search.
-1) When there is a word you want to mine, create a new card.
-1) By default,
-   Mpvacious will automatically add media to your card.
+1) Убедитесь, что Anki запущена.
+1) Откройте видео в mpv.
+1) Нажмите <kbd>Ctrl</kbd>+<kbd>T</kbd>, чтобы включить автоматическое копирование субтитров в буфер обмена.
+1) Откройте GoldenDict
+   или запустите браузер и откройте [страницу поиска Rikaitan](what-is-yomichan-search.html) (Rikaitan Search).
+1) Включите всплывающее окно (Scan Popup) в GoldenDict или отслеживание буфера обмена в Rikaitan Search.
+1) Когда встретите слово, которое хотите замайнить, создайте новую карточку.
+1) По умолчанию
+   Mpvacious автоматически добавит медиафайлы на карточку.
 
-   If the "new note timer" is disabled,
-   go back to the `mpv` window and press <kbd>Ctrl</kbd>+<kbd>M</kbd>.
+   Если таймер отслеживания новых записей (new note timer) отключён,
+   вернитесь в окно `mpv` и нажмите <kbd>Ctrl</kbd>+<kbd>M</kbd>.
 
-   If you want to grab a sentence that spans multiple lines,
-   press <kbd>A</kbd> to open the advanced menu.
-   Then mark the lines you want to appear on the card
-   by pressing <kbd>C</kbd> and moving the position with <kbd>Shift</kbd>+<kbd>H</kbd> and <kbd>Shift</kbd>+<kbd>L</kbd>.
-   Finish by pressing <kbd>M</kbd>.
-1) The Anki Browser window should appear with the card updated.
+   Если предложение занимает несколько строк субтитров,
+   нажмите <kbd>A</kbd>, чтобы открыть расширенное меню (advanced menu).
+   Затем отметьте строки, которые хотите добавить на карточку:
+   нажмите <kbd>C</kbd> и перемещайтесь по строкам клавишами <kbd>Shift</kbd>+<kbd>H</kbd> и <kbd>Shift</kbd>+<kbd>L</kbd>.
+   В конце нажмите <kbd>M</kbd>.
+1) Должно открыться окно списка карточек Anki (Browser) с обновлённой карточкой.
 
-See [How to](https://github.com/Ajatt-Tools/mpvacious/tree/master/howto) for more detailed explanations.
+Более подробные инструкции вы найдёте в разделе [How to](https://github.com/Ajatt-Tools/mpvacious/tree/master/howto).
 
-### Creating cards without pausing
+### Как создавать карточки без пауз
 
-You can save sentences for later without adding definitions.
-Since you don't have to pause to read the dictionary, this approach is less disruptive.
-Press `Ctrl+n` to add the current subtitle line to Anki as a new card.
-When you finish watching, open the Anki Browser and type `added:1` to display cards added today.
-Finally, add dictionary definitions to the cards.
+Можно сохранять предложения на потом, пока не добавляя определений.
+Так вы меньше отвлекаетесь от просмотра, ведь не приходится ставить видео на паузу, чтобы заглянуть в словарь.
+Нажмите `Ctrl+n`, чтобы создать в Anki карточку с текущей строкой субтитров.
+После просмотра откройте список карточек Anki и введите `added:1`, чтобы увидеть все карточки, добавленные сегодня.
+Остаётся добавить на карточки определения из словаря.
 
-If you want to create a card from multiple adjacent subtitle lines,
-do it using the advanced menu as described in the previous section.
+Если вы хотите создать карточку из нескольких идущих подряд строк субтитров,
+воспользуйтесь расширенным меню, как описано в предыдущем разделе.
 
-### Updating
+### Обновление
 
-To update Mpvacious, run the command below:
+Чтобы обновить Mpvacious, выполните следующую команду:
 
 ```
 $ cd ~/.config/mpv/scripts/subs2srs && git pull
 ```
 
-## Should I use a "text hooker" page?
+## Стоит ли пользоваться страницей для перехвата текста (text hooker)?
 
-No.
+Нет.
 
-Though you often see such recommendations,
-I think it unnecessarily complicates your setup.
-[GoldenDict](setting-up-goldendict.html) or
-[Rikaitan Search](what-is-yomichan-search.html)
-can do the same thing simpler.
+Хотя такие советы встречаются часто,
+по-моему, это только усложняет настройку.
+С помощью GoldenDict или
+Rikaitan Search
+добиться того же результата гораздо проще.
