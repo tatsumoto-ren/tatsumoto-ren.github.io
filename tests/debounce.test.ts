@@ -18,7 +18,7 @@ describe("search debounce", (): void => {
     test.each([
         { prefix: "kat", query: "kata" },
         { prefix: "日本", query: "日本語" },
-    ])("keeps $query when the previous search just updated the URL", async scenario => {
+    ])("keeps $query when the previous search just updated the URL", async (scenario): Promise<void> => {
         const index = [makeEntry({ title: scenario.prefix }), makeEntry({ title: scenario.query })];
         const fixture = await bootSearch({ index });
         const input = fixture.input as HTMLInputElement;
@@ -63,24 +63,27 @@ describe("search debounce", (): void => {
         expect(resultTitles(results as HTMLElement)).toEqual(["Alpha"]);
     });
 
-    test.each(["alpha", "beta"])("cancels pending %s when hash navigation supplies beta", async pending => {
-        const { input, results, status, win } = await bootSearch({ index: searchIndex });
+    test.each(["alpha", "beta"])(
+        "cancels pending %s when hash navigation supplies beta",
+        async (pending): Promise<void> => {
+            const { input, results, status, win } = await bootSearch({ index: searchIndex });
 
-        typeQueryNoFlush(input as HTMLInputElement, pending);
-        expect(vi.getTimerCount()).toBe(1);
+            typeQueryNoFlush(input as HTMLInputElement, pending);
+            expect(vi.getTimerCount()).toBe(1);
 
-        win.history.replaceState(null, "", "#q=beta");
-        win.dispatchEvent(new win.HashChangeEvent("hashchange"));
+            win.history.replaceState(null, "", "#q=beta");
+            win.dispatchEvent(new win.HashChangeEvent("hashchange"));
 
-        // Hash navigation must cancel, not merely supersede, the stale search.
-        expect(vi.getTimerCount()).toBe(0);
-        expect(status?.textContent).toBe("Results: 1");
-        expect(resultTitles(results as HTMLElement)).toEqual(["Beta"]);
+            // Hash navigation must cancel, not merely supersede, the stale search.
+            expect(vi.getTimerCount()).toBe(0);
+            expect(status?.textContent).toBe("Results: 1");
+            expect(resultTitles(results as HTMLElement)).toEqual(["Beta"]);
 
-        vi.advanceTimersByTime(DEBOUNCE_MS);
+            vi.advanceTimersByTime(DEBOUNCE_MS);
 
-        expect(resultTitles(results as HTMLElement)).toEqual(["Beta"]);
-    });
+            expect(resultTitles(results as HTMLElement)).toEqual(["Beta"]);
+        },
+    );
 
     test("clears immediately and cancels a pending debounce for empty input", async (): Promise<void> => {
         const { input, results, status, win } = await bootSearch({ hash: "#q=alpha", index: searchIndex });

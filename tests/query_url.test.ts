@@ -135,17 +135,22 @@ describe("query result status", (): void => {
 });
 
 describe("changed hash query navigation", (): void => {
-    test.each(["search guide", "  search guide "])(
-        'restoring and repeating "%s" preserves the history entry',
-        async (query): Promise<void> => {
-            const hash = `#section&view=advanced&q=${encodeURIComponent(query)}`;
-            const fixture = await bootSearch({ hash });
-            expect(fixture.input?.value).toBe(query);
-            await typeQuery(fixture.input as HTMLInputElement, "search guide");
-            expect(fixture.win.history.length).toBe(1);
-            expect(fixture.win.location.hash).toBe(hash);
-        },
-    );
+    test.each([
+        "search%20guide",
+        "%20%20search%20guide%20",
+        "search%0Dguide",
+        "search%0Aguide",
+        "search%0D%0Aguide",
+        "%20search%0D%0A%0A%0Dguide%20",
+    ])('restoring and repeating "%s" preserves the history entry', async (encodedQuery): Promise<void> => {
+        const hash = `#section&view=advanced&q=${encodedQuery}`;
+        const fixture = await bootSearch({ hash });
+        expect(fixture.input?.value).toBe("search guide");
+        expect(fixture.status?.textContent).toBe("Results: 1");
+        await typeQuery(fixture.input as HTMLInputElement, "search guide");
+        expect(fixture.win.history.length).toBe(1);
+        expect(fixture.win.location.hash).toBe(hash);
+    });
 
     test("Back cancels pending typing and Forward restores the next search", async (): Promise<void> => {
         const index = [makeEntry({ title: "Alpha" }), makeEntry({ title: "Beta" })];
@@ -193,6 +198,9 @@ describe("changed hash query navigation", (): void => {
     test("a denied history write does not interrupt searching or clearing", async (): Promise<void> => {
         const fixture = await bootSearch({ hash: "#q=missing" });
         const input = fixture.input as HTMLInputElement;
+        // Rendering finishes before the history write, so the results alone cannot reveal an uncaught error.
+        const onError = vi.fn();
+        fixture.win.addEventListener("error", onError);
         for (const method of ["pushState", "replaceState"] as const) {
             vi.spyOn(fixture.win.history, method).mockImplementation(() => {
                 throw new fixture.win.DOMException("History unavailable", "SecurityError");
@@ -207,14 +215,15 @@ describe("changed hash query navigation", (): void => {
         expect(fixture.win.history.replaceState).toHaveBeenCalledTimes(1);
         expect(fixture.status?.textContent).toBe("");
         expect(fixture.results?.children).toHaveLength(0);
+        expect(onError).not.toHaveBeenCalled();
     });
 
     test("responds to changed hash queries and ignores unchanged hash queries", async (): Promise<void> => {
         const { input, status, results, win } = await bootSearch({
             index: [makeEntry({ title: "Alpha", body: "alpha" }), makeEntry({ title: "Beta", body: "beta" })],
         });
-        dispatchHashChange(win, "#q=%20alpha%20");
-        expect(input?.value).toBe(" alpha ");
+        dispatchHashChange(win, "#q=%20alpha%0A%0Dalpha%20");
+        expect(input?.value).toBe("alpha alpha");
         expect(status?.textContent).toBe("Results: 1");
         expect(resultTitles(results as HTMLElement)).toEqual(["Alpha"]);
         (results as HTMLElement).innerHTML = "<p>unchanged</p>";
