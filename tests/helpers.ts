@@ -61,7 +61,7 @@ type BootSearchOptions = SearchDomOptions &
         waitForLoad?: boolean;
     }>;
 
-type SearchFixture = Readonly<{
+export type SearchFixture = Readonly<{
     dom: JSDOM;
     win: DOMWindow;
     fetchMock: ReturnType<typeof vi.fn>;

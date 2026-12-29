@@ -4,7 +4,15 @@
 import { describe, expect, test, vi } from "vitest";
 import type { DOMWindow } from "jsdom";
 
-import { bootSearch, makeEntry, resultTitles, typeQuery, typeQueryNoFlush, type SearchEntry } from "./helpers.ts";
+import {
+    bootSearch,
+    makeEntry,
+    resultTitles,
+    typeQuery,
+    typeQueryNoFlush,
+    type SearchEntry,
+    type SearchFixture,
+} from "./helpers.ts";
 
 type ClearingScenario = Readonly<{ hash: string; input: string; name: string; expectedHash: string }>;
 type ResultStatusScenario = Readonly<{
@@ -47,6 +55,16 @@ async function assertResultStatus(scenario: ResultStatusScenario): Promise<void>
     expect(status?.textContent).toBe(scenario.expectedStatus);
     expect(resultTitles(results as HTMLElement)).toEqual(scenario.expectedTitles);
     expect(win.location.hash).toBe(scenario.expectedHash);
+}
+
+/** Verify that navigation restored the selected search without adding a history entry. */
+function assertRestoredSearch(fixture: SearchFixture, title: string): void {
+    const query = title.toLowerCase();
+    expect(fixture.input?.value).toBe(query);
+    expect(fixture.win.location.hash).toBe(`#section&view=advanced&q=${query}`);
+    expect(resultTitles(fixture.results as HTMLElement)).toEqual([title]);
+    expect(fixture.status?.textContent).toBe("Results: 1");
+    expect(fixture.win.history.length).toBe(3);
 }
 
 describe("query clearing", (): void => {
@@ -146,11 +164,7 @@ describe("changed hash query navigation", (): void => {
         ] as const) {
             history[direction]();
             await vi.runAllTimersAsync();
-            expect(input.value).toBe(title.toLowerCase());
-            expect(fixture.win.location.hash).toBe(`#section&view=advanced&q=${input.value}`);
-            expect(resultTitles(fixture.results as HTMLElement)).toEqual([title]);
-            expect(fixture.status?.textContent).toBe("Results: 1");
-            expect(history.length).toBe(3);
+            assertRestoredSearch(fixture, title);
         }
     });
 
@@ -185,9 +199,12 @@ describe("changed hash query navigation", (): void => {
             });
         }
         await typeQuery(input, "search");
+        expect(fixture.win.history.pushState).toHaveBeenCalledTimes(1);
+        expect(fixture.win.history.replaceState).not.toHaveBeenCalled();
         expect(fixture.status?.textContent).toBe("Results: 1");
         expect(fixture.results?.children).toHaveLength(1);
         await typeQuery(input, "");
+        expect(fixture.win.history.replaceState).toHaveBeenCalledTimes(1);
         expect(fixture.status?.textContent).toBe("");
         expect(fixture.results?.children).toHaveLength(0);
     });
