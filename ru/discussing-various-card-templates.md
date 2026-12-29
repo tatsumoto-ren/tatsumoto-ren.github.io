@@ -66,7 +66,7 @@ Anki создаёт *карточки* (cards) из записей по *шаб�
 Люди, изучающие японский, пользуются
 [GoldenDict](setting-up-goldendict.html),
 [Qolibri](setting-up-qolibri.html),
-[скриптами для mpv](mining-from-movies-and-tv-shows.html#user-scripts-for-mpv),
+[скриптами для mpv](mining-from-movies-and-tv-shows.html#polzovatelskie-skripty-dlia-mpv),
 [Rikaitan](setting-up-yomichan.html)
 и [другими программами](resources.html#slovari),
 чтобы создавать карточки было проще и быстрее.
