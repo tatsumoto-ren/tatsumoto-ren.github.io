@@ -6,14 +6,6 @@ position: [48, 0]
 updated: "29 December 2026"
 ---
 
-<div class="translation-note">
-
-**Примечание:** Обратите внимание, что эта статья ещё не переведена полностью.
-Если вы хотите помочь, [присоединяйтесь к нашему сообществу](join-our-community.html)
-и [создайте pull request на GitHub](https://github.com/tatsumoto-ren/tatsumoto-ren.github.io).
-
-</div>
-
 Чтение субтитров на изучаемом языке
 помогает лучше освоить язык
 и пополнить словарный запас за просмотром фильмов и сериалов.
@@ -162,13 +154,13 @@ map b $vidir
 с сайта
 [Kitsunekko.net](resources.html#iaponskie-subtitry).
 
-## Extracting internal subtitles
+## Извлечение встроенных субтитров
 
-Often you want to extract internal subtitles to use them as reference for retiming.
-Most likely the internal subtitles are going to be English fansubs
-and the ones you want to retime are Japanese subtitles downloaded from kitsunekko.
+Часто бывает полезно извлечь встроенные субтитры, чтобы по ним подогнать время показа других субтитров.
+Скорее всего, в видео встроены любительские субтитры на английском,
+а подогнать вы хотите японские субтитры, скачанные с Kitsunekko.
 
-To extract all internal subtitles from videos in a folder in one go you can use a bash loop.
+Чтобы за один раз извлечь встроенные субтитры из всех видео в папке, воспользуйтесь циклом в Bash.
 
 ```bash
 for video in ./*.mkv; do
@@ -176,22 +168,22 @@ for video in ./*.mkv; do
 done
 ```
 
-Sometimes a video contains multiple subtitle tracks.
-To find out which one to extract, use `ffprobe`.
+Иногда в видео несколько дорожек субтитров.
+Чтобы узнать, какую из них извлечь, воспользуйтесь `ffprobe`.
 
 ```bash
 ffprobe -loglevel error -select_streams s -show_entries stream_tags=language,title:stream=index -of compact video.mkv
 ```
 
-To select a stream to extract, specify the `-map` parameter.
-E.g., to extract track #1 you use `-map 0:1`.
+Чтобы указать, какой поток извлечь, используйте параметр `-map`.
+Например, для дорожки номер 1 укажите `-map 0:1`.
 
 ```bash
 ffmpeg -i video.mkv -map 0:1 -f srt subs.srt
 ```
 
-Similarly, use a bash loop to convert existing subtitles from one format to another.
-You can swap `ass` and `srt` in the example.
+С помощью похожего цикла в Bash можно преобразовать имеющиеся субтитры из одного формата в другой.
+В этом примере можно поменять `ass` и `srt` местами.
 
 ```bash
 for sub in ./*.ass; do
@@ -199,29 +191,29 @@ for sub in ./*.ass; do
 done
 ```
 
-## Retiming methods
+## Способы синхронизации субтитров
 
-There are two methods of retiming subtitles available today:
+Сегодня синхронизировать субтитры можно двумя способами:
 
-1) Manually adjusting timings using the retimer included with
+1) Вручную подогнать время показа субтитров с помощью утилиты из комплекта
    [subs2srs](our-immersion-learning-toolset.html#subs2srs)
-   or by adjusting the subtitle delay in mpv.
-2) Using an automatic tool,
+   или настроить задержку субтитров в mpv.
+2) Воспользоваться программой для автоматической синхронизации:
    [ffsubsync](https://github.com/smacke/ffsubsync)
-   or
+   или
    [alass](https://github.com/kaegi/alass).
 
-FFsubsync and alass fail to retime subtitle files with lots of commercial breaks
-unless the same breaks are present in the video file, which is almost never the case.
-Otherwise, the automatic tools are almost always faster than using a manual retimer.
+Если в субтитрах много пауз на рекламу, FFsubsync и alass не справятся с синхронизацией,
+разве что в самом видео есть точно такие же паузы, а такое почти не встречается.
+В остальных случаях автоматически подогнать субтитры почти всегда быстрее, чем вручную.
 
-## Manual retiming
+## Синхронизация вручную
 
-### In mpv
+### В mpv
 
-If the timings are not too far off, you can adjust them in mpv by using built-in commands.
+Если субтитры лишь немного отстают от видео или опережают его, помогут встроенные команды mpv.
 
-Add the following lines to `~/.config/mpv/input.conf`.
+Добавьте следующие строки в `~/.config/mpv/input.conf`.
 
 ```
 # Add/subtract 100 ms delay from subs
@@ -233,59 +225,59 @@ X sub-step 1
 x sub-step -1
 ```
 
-Try to find the right timings
-by pressing `z`, `Z`, `x` and `X`.
+Попробуйте подобрать подходящее время показа субтитров,
+нажимая `z`, `Z`, `x` и `X`.
 
-* `z` and `Z` change the subtitle delay,
-* `x` and `X` jump between adjacent subtitles.
+* `z` и `Z` меняют задержку субтитров.
+* `x` и `X` позволяют перейти к предыдущей или следующей реплике.
 
-In my experience,
-this method is usually sufficient.
-However,
-if you are unable to adjust your subtitles using MPV alone,
-consider other options.
+По моему опыту,
+обычно этого хватает.
+Но бывает,
+что одними средствами mpv подогнать субтитры не удаётся.
+Тогда стоит попробовать другие способы.
 
-### With subs2srs
+### В subs2srs
 
-[Subs2srs](our-immersion-learning-toolset.html#subs2srs) ships with a
-[sub retimer tool](http://subs2srs.sourceforge.net/SubsReTimer/usage.html).
-After you install subs2srs, you can find the retimer by its desktop entry.
-This tool is helpful when you have a reference subtitle file that is already synced.
-By selecting subtitle lines and pressing "Time shift"
-you "copy" timings from one file to the other.
-The retimer tool automatically applies time shifts
-to all subtitle lines following the one you select.
+В комплект subs2srs входит
+[утилита для изменения таймингов субтитров](http://subs2srs.sourceforge.net/SubsReTimer/usage.html).
+После установки subs2srs вы найдёте её в меню приложений.
+Она пригодится, если у вас есть другой файл субтитров, уже синхронизированный с видео.
+Выберите строки субтитров и нажмите `Time shift`,
+чтобы «скопировать» время показа из одного файла в другой.
+Утилита автоматически сдвинет на тот же промежуток времени
+все строки субтитров, которые идут после выбранной.
 
-<p align="center"><img class="shadow" alt="subs2srs retimer" src="../blog/img/subs2srs-retimer.webp"></p>
-<p align="center"><i>Screenshot.</i></p>
+<p align="center"><img class="shadow" alt="Утилита для синхронизации субтитров из комплекта subs2srs" src="../blog/img/subs2srs-retimer.webp"></p>
+<p align="center"><i>Снимок экрана.</i></p>
 
-## Automatic retiming
+## Автоматическая синхронизация
 
-### With FFsubsync
+### С помощью FFsubsync
 
-[FFsubsync](https://github.com/smacke/ffsubsync)
-is an automatic synchronization utility.
-When synchronizing,
-you can use a correctly synchronized subtitle file or a video
-as a reference for synchronization.
+Программа FFsubsync
+автоматически синхронизирует субтитры.
+За основу при синхронизации
+можно взять другой файл субтитров с правильными таймингами
+или само видео.
 
-To install FFsubsync, first install `ffmpeg`, `pipx`, then the program itself.
+Сначала установите `ffmpeg` и `pipx`, затем саму программу FFsubsync.
 
 ```bash
 sudo pacman -S --needed ffmpeg python-pipx
 pipx install ffsubsync
 ```
 
-Read [Usage](https://github.com/smacke/ffsubsync#usage) on GitHub
-to understand how to use the program to retime individual files.
+Прочитайте [инструкцию по применению](https://github.com/smacke/ffsubsync#usage) на GitHub,
+чтобы узнать, как синхронизировать отдельные файлы.
 
-I recommend retiming subtitles in bulk, using a bash-loop.
-For this example let's say the videos are stored in the current directory,
-the subtitle files I want to retime are stored in the `subs.ja` directory
-the reference subtitles are stored in the `subs.en` directory
-and all subtitles are in `ass` format.
+Я советую синхронизировать сразу несколько файлов с помощью цикла в Bash.
+Допустим, видеофайлы лежат в текущей папке,
+субтитры, которые я хочу синхронизировать, находятся в папке `subs.ja`,
+субтитры с правильными таймингами лежат в папке `subs.en`,
+а все файлы субтитров имеют формат `ass`.
 
-This loop retimes all Japanese subs in the folder using the corresponding English subs as reference.
+Этот цикл подгоняет все японские субтитры в папке по соответствующим английским субтитрам.
 
 ```bash
 for reference in ./subs.en/*.ass; do
@@ -295,7 +287,7 @@ for reference in ./subs.en/*.ass; do
 done
 ```
 
-This loop retimes all Japanese subs using the corresponding videos as reference.
+А этот цикл подгоняет все японские субтитры по соответствующим видеофайлам.
 
 ```bash
 for reference in ./*.mkv; do
@@ -305,50 +297,50 @@ for reference in ./*.mkv; do
 done
 ```
 
-### With alass
+### С помощью alass
 
-[alass](https://github.com/kaegi/alass)
-is a program similar to FFsubsync.
-It works exactly like FFsubsync but its command line interface differs a little.
-Arch Linux users can install alass from
-[the AUR](https://aur.archlinux.org/packages/?O=0&K=alass).
-You can use the example bash loops shown above with alass
-if you remove `-i` and `-o` since alass doesn't need them.
-Refer to the docs on GitHub for more detailed instructions.
+Программа alass
+похожа на FFsubsync.
+Работает она точно так же, только интерфейс командной строки (command line interface) немного отличается.
+В Arch Linux установить alass можно из
+[AUR](https://aur.archlinux.org/packages/?O=0&K=alass).
+Примеры циклов на Bash, приведённые выше, подойдут и для alass,
+если убрать параметры `-i` и `-o`, которые этой программе не нужны.
+Подробные инструкции вы найдёте в документации на GitHub.
 
-### With autosubsync-mpv
+### С помощью autosubsync-mpv
 
-Retiming with FFsubsync and alass can be further automated by using
+Чтобы ещё больше автоматизировать работу с FFsubsync и alass, воспользуйтесь
 [autosubsync-mpv](https://github.com/Ajatt-Tools/autosubsync-mpv).
-Autosubsync-mpv is an add-on for the mpv media player.
-Watch
-[this video](https://redirect.invidious.io/watch?v=w1vwnUiF6Bc)
-to see how it works and how to set it up.
+Это дополнение для медиаплеера mpv.
+Посмотрите
+[это видео](https://redirect.invidious.io/watch?v=w1vwnUiF6Bc),
+чтобы узнать, как оно работает и как его настроить.
 
-To use autosubsync-mpv first ensure that `mpv`, `ffmpeg`, `pipx` and `ffsubsync` are installed.
-Run the following commands.
+Прежде чем пользоваться autosubsync-mpv, убедитесь, что у вас установлены `mpv`, `ffmpeg`, `pipx` и `ffsubsync`.
+Выполните следующие команды.
 
 ```bash
 sudo pacman -S --needed mpv ffmpeg python-pipx
 pipx install ffsubsync
 ```
 
-Download and install the mpv add-on.
+Скачайте и установите дополнение для mpv.
 
 ```bash
 mkdir -p ~/.config/mpv/scripts/
 git clone 'https://github.com/Ajatt-Tools/autosubsync-mpv' ~/.config/mpv/scripts/autosubsync
 ```
 
-When you watch a video in mpv,
-press `n` to bring the add-on's menu.
-It's going to give you the following options:
+Во время просмотра видео в mpv
+нажмите `n`, чтобы открыть меню дополнения.
+В нём три пункта:
 
-* Sync to audio
-* Sync to another subtitle
-* Save current timings.
+* Синхронизировать по звуку (`Sync to audio`)
+* Синхронизировать по другим субтитрам (`Sync to another subtitle`)
+* Сохранить текущие тайминги (`Save current timings`).
 
-Choose `Sync to another subtitle` if you have a reference subtitle in another language.
-Otherwise, choose `Sync to audio`.
-If you have made changes to the timings by pressing `z` and `Z` in mpv,
-you have an option to permanently save them to a file if you choose `Save current timings`.
+Если у вас есть синхронизированные субтитры на другом языке, выберите `Sync to another subtitle`.
+В противном случае выберите `Sync to audio`.
+Если вы подогнали время показа субтитров клавишами `z` и `Z` в mpv,
+выберите `Save current timings`, чтобы сохранить изменения в файле.
