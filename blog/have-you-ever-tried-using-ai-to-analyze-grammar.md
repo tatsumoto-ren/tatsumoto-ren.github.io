@@ -2,7 +2,7 @@
 title: "Have you ever tried using AI to analyze grammar?"
 date: "20 May 2026"
 tags: ["faq", "grammar"]
-updated: "08 August 2026"
+updated: "29 December 2026"
 ---
 
 > Have you ever tried using AI to analyze grammar in sentences
@@ -37,24 +37,10 @@ See [grammar resources](resources.html#grammar) for recommended grammar guides.
 One such resource is the
 [DJT guide grammar master reference](https://djtguide.github.io/grammar/masterreference).
 
+For more pros and cons of using LLMs to learn a language,
+see [Are AI assistants good for learning Japanese?](are-ai-assistants-good-for-learning-japanese.html)
+
 Now let's cover the problems with asking LLMs to help you learn a foreign language.
-
-## Errors
-
-[AI](https://gnu.org/philosophy/words-to-avoid.html#ArtificialIntelligence)
-explanations can be wrong.
-In short,
-LLMs generate text based on probabilities.
-You give them input and they auto-complete it.
-They don't actually understand what they produce.
-It only appears that way.
-
-Richard Stallman calls LLMs "[bullshit generators](https://stallman.org/chatgpt.html)."
-Trusting them 100% would be too much.
-That said, modern LLMs can be **quite accurate**.
-The problem is that beginner language learners cannot easily verify what's correct and what isn't.
-One option is to use a different large language model
-and ask it to review and verify an explanation given by another model.
 
 ## Acquisition vs. Study
 
