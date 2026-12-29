@@ -62,16 +62,19 @@ describe("query clearing", (): void => {
 });
 
 describe("plain fragment preservation", (): void => {
-    test("round-trips a plain fragment while adding and clearing a query", async (): Promise<void> => {
-        const { input, results, status, win } = await bootSearch({ hash: "#section" });
-        expect(win.location.hash).toBe("#section");
-        expect(status?.textContent).toBe("");
-        expect(results?.children).toHaveLength(0);
-        await typeQuery(input as HTMLInputElement, "search");
-        expect(win.location.hash).toBe("#section&q=search");
-        await typeQuery(input as HTMLInputElement, "");
-        expect(win.location.hash).toBe("#section");
-    });
+    test.each(["#section", "##section&view=advanced"])(
+        "preserves %s while adding and clearing a query",
+        async (hash): Promise<void> => {
+            const fixture = await bootSearch({ hash });
+            expect(fixture.win.location.hash).toBe(hash);
+            expect(fixture.status?.textContent).toBe("");
+            expect(fixture.results?.children).toHaveLength(0);
+            await typeQuery(fixture.input as HTMLInputElement, "search");
+            expect(fixture.win.location.hash).toBe(`${hash}&q=search`);
+            await typeQuery(fixture.input as HTMLInputElement, "");
+            expect(fixture.win.location.hash).toBe(hash);
+        },
+    );
 });
 
 describe("removed hash query navigation", (): void => {
@@ -114,14 +117,17 @@ describe("query result status", (): void => {
 });
 
 describe("changed hash query navigation", (): void => {
-    test("restoring and repeating an equivalent query preserves the history entry", async (): Promise<void> => {
-        const hash = "#section&view=advanced&q=search%20guide";
-        const fixture = await bootSearch({ hash });
-        expect(fixture.input?.value).toBe("search guide");
-        await typeQuery(fixture.input as HTMLInputElement, "search guide");
-        expect(fixture.win.history.length).toBe(1);
-        expect(fixture.win.location.hash).toBe(hash);
-    });
+    test.each(["search guide", "  search guide "])(
+        'restoring and repeating "%s" preserves the history entry',
+        async (query): Promise<void> => {
+            const hash = `#section&view=advanced&q=${encodeURIComponent(query)}`;
+            const fixture = await bootSearch({ hash });
+            expect(fixture.input?.value).toBe(query);
+            await typeQuery(fixture.input as HTMLInputElement, "search guide");
+            expect(fixture.win.history.length).toBe(1);
+            expect(fixture.win.location.hash).toBe(hash);
+        },
+    );
 
     test("Back cancels pending typing and Forward restores the next search", async (): Promise<void> => {
         const index = [makeEntry({ title: "Alpha" }), makeEntry({ title: "Beta" })];
@@ -190,8 +196,8 @@ describe("changed hash query navigation", (): void => {
         const { input, status, results, win } = await bootSearch({
             index: [makeEntry({ title: "Alpha", body: "alpha" }), makeEntry({ title: "Beta", body: "beta" })],
         });
-        dispatchHashChange(win, "#q=alpha");
-        expect(input?.value).toBe("alpha");
+        dispatchHashChange(win, "#q=%20alpha%20");
+        expect(input?.value).toBe(" alpha ");
         expect(status?.textContent).toBe("Results: 1");
         expect(resultTitles(results as HTMLElement)).toEqual(["Alpha"]);
         (results as HTMLElement).innerHTML = "<p>unchanged</p>";
