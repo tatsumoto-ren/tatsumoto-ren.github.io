@@ -1009,8 +1009,12 @@
         // Deliberately register only after a successful load.
         // Avoiding mutable pre-load UI state keeps this script easier to reason about.
         searchElements.input.addEventListener("input", () => scheduler.schedule());
-        // Clearing the first search can leave two identical URLs. Back then fires only popstate.
-        // https://developer.mozilla.org/en-US/docs/Web/API/Window/popstate_event
+        /**
+         * Synchronize the search UI with the current history entry.
+         * Clearing the first search can leave two identical URLs. Back then fires only popstate.
+         * https://developer.mozilla.org/en-US/docs/Web/API/Window/popstate_event
+         * @returns {void}
+         */
         const syncNavigation = () => syncQueryFromHash(searchElements, scheduler);
         window.addEventListener("popstate", syncNavigation);
         window.addEventListener("hashchange", syncNavigation);
