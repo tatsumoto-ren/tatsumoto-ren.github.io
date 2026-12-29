@@ -812,8 +812,10 @@
     function setQueryInUrl(query) {
         const searchHash = readSearchHash();
         const parameters = new URLSearchParams(searchHash.parameters);
-        // Empty and missing queries are equivalent. Pushing the same search twice adds a redundant Back step.
-        if ((parameters.get("q") || NO_VALID_QUERY) === query) {
+        const savedQuery = parameters.get("q");
+        // Compare trimmed text without rewriting the URL. Only missing and empty values count as already cleared.
+        const comparableQuery = savedQuery ? savedQuery.trim() : NO_VALID_QUERY;
+        if (comparableQuery === query) {
             return;
         }
         switch (query) {
@@ -989,7 +991,7 @@
      */
     function syncQueryFromHash(searchElements, scheduler) {
         const query = getQueryFromUrl();
-        if (scheduler.timer !== null || query !== searchElements.input.value.trim()) {
+        if (scheduler.timer !== null || query.trim() !== searchElements.input.value.trim()) {
             scheduler.cancel();
             searchElements.input.value = query;
             performSearch(searchElements, scheduler.searchIndex);
