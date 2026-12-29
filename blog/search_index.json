@@ -1,5 +1,50 @@
 [
   {
+    "title":"Are AI assistants good for learning Japanese?",
+    "tags":[
+      "faq"
+    ],
+    "body":"Is ChatGPT a good tool for learning Japanese? I'm mainly relying on it to tell me which kanji readings are archaic and not worth learning. I mostly use Jisho.org to look up kanji, but it lists words for every reading. ChatGPT says many of those readings are archaic and rarely used. I'm not sure how to approach kanji or sort out outdated, rarely used entries from the readings and words that are actually useful in everyday Japanese. In your case, using an AI assistant is probably fine, but unnecessary. In other cases, it depends, and it can be a bad idea. Learn from the content you immerse yourself in every day. Look up new words in a dictionary instead of asking a chatbot.",
+    "url":"are-ai-assistants-good-for-learning-japanese.html",
+    "date":"2026-12-29"
+  },
+  {
+    "title":"Chatbots and freedom",
+    "tags":[
+      "faq"
+    ],
+    "body":"Chatbots like ChatGPT have a fundamental flaw, as Richard Stallman discusses on his site. Another reason to reject ChatGPT in particular is that users cannot get a copy of it. It is unreleased software. Users cannot get even an executable to run, let alone the source code. The only way to use it is by talking to a server which keeps users at arm's length. Doing your own computing via software running on someone else's server inherently trashes your computing freedom. — Reasons not to use ChatGPT So ChatGPT isn't available to install and run locally. It's proprietary, so users can't access its source code. Your prompts are sent to remote servers, so there's no privacy. Consider running a local model with a tool such as Ollama.",
+    "url":"are-ai-assistants-good-for-learning-japanese.html#chatbots-and-freedom",
+    "parent":"Are AI assistants good for learning Japanese?"
+  },
+  {
+    "title":"Chatbots and language learning",
+    "tags":[
+      "faq"
+    ],
+    "body":"The thing about LLMs is that although they can be useful for many things, using them for language learning hardly makes sense. Language acquisition depends on immersion and comprehensible input in the target language. Language cannot be explained, only acquired. LLMs mostly generate textual explanations. Generating input (content in the target language) with LLMs also makes little sense because we already have an abundance of native input. You can, however, ask your agent to search for example sentences. For example, query Massif with https://massif.la/ja/search?q=<query>&fmt=json. But that's more of a task automation problem.",
+    "url":"are-ai-assistants-good-for-learning-japanese.html#chatbots-and-language-learning",
+    "parent":"Are AI assistants good for learning Japanese?"
+  },
+  {
+    "title":"Mistakes",
+    "tags":[
+      "faq"
+    ],
+    "body":"AI explanations can be wrong. In short, LLMs generate text based on probabilities. You give them input, and they autocomplete it. They don't actually understand what they're producing. It only appears that way. Richard Stallman calls LLMs \"bullshit generators.\" Trusting them 100% would be too much. LLMs are often quite accurate, but you still have to verify their output. The problem is that beginner language learners can't easily tell what's correct and what isn't. One option is to use another large language model to review and verify an explanation from the first model, but that still doesn't guarantee it's correct. A more reliable approach is to consult a grammar book or a dictionary.",
+    "url":"are-ai-assistants-good-for-learning-japanese.html#mistakes",
+    "parent":"Are AI assistants good for learning Japanese?"
+  },
+  {
+    "title":"Which words to learn",
+    "tags":[
+      "faq"
+    ],
+    "body":"Don't learn readings in isolation. Learn words. Some kanji have 10 or more readings. The best way to learn the useful ones is to see which words use them. If you come across a new word in your immersion, mine that word. Don't mine random words from a dictionary. Even if some are used often, you may not come across them in your immersion, so learning them wouldn't make much sense. As I see it, you're approaching this backward: you look up kanji first, then look up their readings and the words they appear in. Sure, every kanji can be used to form some words, but most of those words aren't useful. A more natural approach is to watch anime, read manga, or browse Japanese sites, find unknown words, and then learn them. It doesn't matter which kanji those words use. Learn each word as a whole. I usually don't use Jisho to look up individual kanji. I only use dictionaries to look up words. See this page for detailed instructions. This program helps a lot. You can import a huge collection of dictionaries into it. When you look up a kanji in Jisho or another dictionary, it lists all the words that use it. If you'd rather learn those words than pick words from your immersion, then it's fine to ask an LLM which ones are more common. You can also consult a frequency list or simply search example sentences for those words. Rare words will have very few example sentences, or only very obscure ones.",
+    "url":"are-ai-assistants-good-for-learning-japanese.html#which-words-to-learn",
+    "parent":"Are AI assistants good for learning Japanese?"
+  },
+  {
     "title":"Should I rewatch a specific piece of content over and over to master it?",
     "tags":[
       "faq"
@@ -478,18 +523,8 @@
       "faq",
       "grammar"
     ],
-    "body":"With the rise of LLM chatbots, many people have started asking them to explain Japanese, help with learning Japanese, and things like that. There's nothing wrong with using AI to help you understand Japanese, but there are some caveats. Don't rely on it exclusively. Use it only when other options aren't available. I wouldn't trust AI for grammar explanations. Instead, try to understand sentences intuitively and use the provided translations. If you truly need a grammar explanation, consult a verified source first. See grammar resources for recommended grammar guides. One such resource is the DJT guide grammar master reference. Now let's cover the problems with asking LLMs to help you learn a foreign language.",
+    "body":"With the rise of LLM chatbots, many people have started asking them to explain Japanese, help with learning Japanese, and things like that. There's nothing wrong with using AI to help you understand Japanese, but there are some caveats. Don't rely on it exclusively. Use it only when other options aren't available. I wouldn't trust AI for grammar explanations. Instead, try to understand sentences intuitively and use the provided translations. If you truly need a grammar explanation, consult a verified source first. See grammar resources for recommended grammar guides. One such resource is the DJT guide grammar master reference. For more pros and cons of using LLMs to learn a language, see Are AI assistants good for learning Japanese? Now let's cover the problems with asking LLMs to help you learn a foreign language.",
     "url":"have-you-ever-tried-using-ai-to-analyze-grammar.html#llm-and-language-learning",
-    "parent":"Have you ever tried using AI to analyze grammar?"
-  },
-  {
-    "title":"Errors",
-    "tags":[
-      "faq",
-      "grammar"
-    ],
-    "body":"AI explanations can be wrong. In short, LLMs generate text based on probabilities. You give them input and they auto-complete it. They don't actually understand what they produce. It only appears that way. Richard Stallman calls LLMs \"bullshit generators.\" Trusting them 100% would be too much. That said, modern LLMs can be quite accurate. The problem is that beginner language learners cannot easily verify what's correct and what isn't. One option is to use a different large language model and ask it to review and verify an explanation given by another model.",
-    "url":"have-you-ever-tried-using-ai-to-analyze-grammar.html#errors",
     "parent":"Have you ever tried using AI to analyze grammar?"
   },
   {
