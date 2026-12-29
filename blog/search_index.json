@@ -6666,8 +6666,18 @@
       "guide",
       "mpv"
     ],
-    "body":"To learn Japanese from visual content such as anime or jdramas, you need Japanese subtitles. Subtitles can be found on the Resources page. Don't forget that if you have English subtitles enabled, at best you're going to improve your English, but your Japanese is not going to get any better. I find that it's easier to download all the subtitles for all the shows and have them saved locally. This may require a few GiB of disk space, but it will save you the hassle of having to visit subtitle catalogs every time you need to find subtitles. For example, if you download the mirror of kitsunekko, you can use lf to browse it, and fzf to search it. Watch a demonstration on . In the video, I'm using a shell alias to enter the directory with Japanese anime subtitles. I'm also using keyboard shortcuts to call fzf and lf. Shortcuts and aliases can be configured in the .zshrc file. # Change directory alias subs='cd -- \"/path/to/directory\"' # Ctrl+O to launch lf file manager. bindkey -s '^o' '^ulf\\n' # Ctrl+F to search directory with fzf. bindkey -s '^f' '^ucd -- \"$(dirname -- \"$(fzf)\")\"\\n' To create your own local mirror of kitsunekko, use kitsunekko-tools. This simple program downloads all files from kitsunekko and saves them in a specified directory on your hard drive. You need roughly 8 GiB on your disk to store a copy of the entire subtitle catalogue. If you can't find target language subtitles for a video, you can generate them using pyTranscriber. You're going to get cursed subtitles, but it's better than nothing. I have used it a few times for Japanese. To have mpv load the right subtitles for each episode, rename the subtitle files to match the videos. If you want to synchronize the subtitles, see Retiming subtitles.",
+    "body":"To learn Japanese from visual content such as anime or jdramas, you need Japanese subtitles. Subtitles can be found on the Resources page. Don't forget that if you have English subtitles enabled, at best you're going to improve your English, but your Japanese is not going to get any better. I find that it's easier to download all the subtitles for all the shows and have them saved locally. This may require a few GiB of disk space, but it will save you the hassle of having to visit subtitle catalogs every time you need to find subtitles. For example, if you download the mirror of kitsunekko, you can use lf to browse it, and fzf to search it. Watch a demonstration on . In the video, I'm using a shell alias to enter the directory with Japanese anime subtitles. I'm also using keyboard shortcuts to call fzf and lf. Shortcuts and aliases can be configured in the .zshrc file. # Change directory alias subs='cd -- \"/path/to/directory\"' # Ctrl+O to launch lf file manager. bindkey -s '^o' '^ulf\\n' # Ctrl+F to search directory with fzf. bindkey -s '^f' '^ucd -- \"$(dirname -- \"$(fzf)\")\"\\n' To create your own local mirror of kitsunekko, use kitsunekko-tools. This simple program downloads all files from kitsunekko and saves them in a specified directory on your hard drive. You need roughly 8 GiB on your disk to store a copy of the entire subtitle catalogue. To have mpv load the right subtitles for each episode, rename the subtitle files to match the videos. If you want to synchronize the subtitles, see Retiming subtitles.",
     "url":"mining-from-movies-and-tv-shows.html#obtain-subtitles",
+    "parent":"Mining from movies and TV-shows"
+  },
+  {
+    "title":"Generate subtitles",
+    "tags":[
+      "guide",
+      "mpv"
+    ],
+    "body":"If you can't find target language subtitles for a video, you can generate them using pyTranscriber. You're going to get cursed subtitles, but it's better than nothing. I have used it a few times for Japanese. Another alternative is whisper. With uv installed: uvx --from openai-whisper whisper \"/path/to/video.mkv\" \\ --model medium \\ --language ja \\ --output_format srt \\ --output_dir /path/to \\ --verbose False \\ --threads \"$(nproc)\" --model medium selects the medium-sized speech-recognition model. Choose large, small, or others depending on available VRAM.",
+    "url":"mining-from-movies-and-tv-shows.html#generate-subtitles",
     "parent":"Mining from movies and TV-shows"
   },
   {
@@ -6716,7 +6726,7 @@
       "guide",
       "mpv"
     ],
-    "body":"Mpvacious can be installed with git: $ git clone 'https://github.com/Ajatt-Tools/mpvacious.git' ~/.config/mpv/scripts/subs2srs",
+    "body":"Mpvacious can be installed with git: $ git clone 'https://github.com/Ajatt-Tools/mpvacious.git' ~/.config/mpv/scripts/mpvacious",
     "url":"mining-from-movies-and-tv-shows.html#installation",
     "parent":"Mining from movies and TV-shows"
   },
@@ -6756,7 +6766,7 @@
       "guide",
       "mpv"
     ],
-    "body":"To update Mpvacious, run the command below: $ cd ~/.config/mpv/scripts/subs2srs && git pull",
+    "body":"To update Mpvacious, run the command below: $ cd ~/.config/mpv/scripts/mpvacious && git pull",
     "url":"mining-from-movies-and-tv-shows.html#updating",
     "parent":"Mining from movies and TV-shows"
   },

@@ -1,5 +1,50 @@
 [
   {
+    "title":"Полезны ли ИИ-ассистенты при изучении японского?",
+    "tags":[
+      "faq"
+    ],
+    "body":"Стоит ли пользоваться ChatGPT при изучении японского? Я в основном полагаюсь на него, чтобы определить, какие чтения кандзи архаичны и не стоят того, чтобы их учить. Обычно я ищу кандзи на Jisho.org, но там для каждого чтения приводятся примеры слов. По словам ChatGPT, многие из этих чтений архаичны и редко встречаются. Я не знаю, как подступиться к изучению кандзи и как отличить устаревшие и редкие слова и чтения от тех, которые действительно пригодятся в повседневной жизни. В вашем случае пользоваться ИИ-ассистентом, пожалуй, можно, хотя особой нужды в этом нет. В других случаях всё зависит от задачи. Порой это плохая идея. Учите то, что встречаете каждый день во время иммерсии (immersion). Значения новых слов ищите в словаре, а не спрашивайте у чат-бота.",
+    "url":"are-ai-assistants-good-for-learning-japanese.html",
+    "date":"2026-12-29"
+  },
+  {
+    "title":"Чат-боты и свобода",
+    "tags":[
+      "faq"
+    ],
+    "body":"У чат-ботов вроде ChatGPT есть принципиальный недостаток, о котором Ричард Столлман пишет у себя на сайте. Ещё одна причина отказаться именно от ChatGPT в том, что пользователи не могут получить его копию. Эту программу так и не выпустили в свет. Пользователям недоступен даже исполняемый файл, который можно было бы запустить, не говоря уже об исходном коде. Пользоваться ею можно только через сервер, который не даёт вам прямого доступа к программе. Когда вы поручаете свои вычисления программе, которая работает на чужом сервере, вы тем самым лишаетесь свободы в сфере вычислений. — Почему не стоит пользоваться ChatGPT Итак, установить и запустить ChatGPT на своём компьютере нельзя. Это несвободная программа (proprietary software), и у пользователей нет доступа к её исходному коду. Ваши запросы уходят на удалённые серверы, так что о конфиденциальности речи не идёт. Подумайте о том, чтобы запустить модель у себя на компьютере, например с помощью Ollama.",
+    "url":"are-ai-assistants-good-for-learning-japanese.html#chat-boty-i-svoboda",
+    "parent":"Полезны ли ИИ-ассистенты при изучении японского?"
+  },
+  {
+    "title":"Чат-боты и изучение языков",
+    "tags":[
+      "faq"
+    ],
+    "body":"Большие языковые модели (large language models, LLM) могут пригодиться для самых разных задач, но использовать их для изучения языков вряд ли имеет смысл. Чтобы усвоить язык, нужны иммерсия и понятный входной материал (comprehensible input) на изучаемом языке. Язык невозможно объяснить, его можно только усвоить. А языковые модели в основном выдают текстовые объяснения. Генерировать входной материал (тексты и другие материалы на изучаемом языке) с помощью LLM тоже нет особого смысла, ведь у нас и так в избытке материалов, созданных носителями языка. Впрочем, можно попросить ИИ-агента найти примеры предложений. Например, отправить запрос к Massif по адресу https://massif.la/ja/search?q=<query>&fmt=json. Но это уже скорее вопрос автоматизации поиска.",
+    "url":"are-ai-assistants-good-for-learning-japanese.html#chat-boty-i-izuchenie-iazykov",
+    "parent":"Полезны ли ИИ-ассистенты при изучении японского?"
+  },
+  {
+    "title":"Ошибки",
+    "tags":[
+      "faq"
+    ],
+    "body":"В объяснениях, которые даёт искусственный интеллект (ИИ), могут быть ошибки. Если коротко, языковые модели генерируют текст на основе вероятностей. Вы даёте им начало текста, а они его дописывают. На самом деле они не понимают, что пишут. Это только так кажется. Ричард Столлман называет языковые модели «генераторами чуши» (bullshit generators). Доверять им на все сто я бы не стал. Языковые модели часто дают довольно точные ответы, но их всё равно приходится проверять. Беда в том, что новичку трудно отличить верное объяснение от ошибочного. Можно попросить другую большую языковую модель разобрать и проверить объяснение первой, но и это не гарантирует, что оно верное. Надёжнее заглянуть в справочник по грамматике или в словарь.",
+    "url":"are-ai-assistants-good-for-learning-japanese.html#oshibki",
+    "parent":"Полезны ли ИИ-ассистенты при изучении японского?"
+  },
+  {
+    "title":"Какие слова учить",
+    "tags":[
+      "faq"
+    ],
+    "body":"Не учите чтения кандзи в отрыве от слов. Учите слова. У некоторых кандзи по десять и более чтений. Чтобы выучить те, которые вам пригодятся, лучше всего посмотреть, в каких словах они встречаются. Встретили новое слово во время иммерсии? Майните (mine) его. Не майните случайные слова из словаря. Даже если некоторые из них широко употребляются, они могут так и не встретиться вам во время иммерсии, и тогда учить их нет особого смысла. На мой взгляд, вы начинаете не с того конца: сначала ищете в словаре кандзи, а потом смотрите, как он читается и в каких словах встречается. Конечно, с любым кандзи можно составить какие-нибудь слова, но большинство из них вам не пригодится. Гораздо естественнее смотреть аниме, читать мангу или просматривать японские сайты, замечать незнакомые слова и потом учить их. Какими кандзи они записаны, неважно. Учите каждое слово целиком. Я обычно не ищу отдельные кандзи в Jisho. В словарях я ищу только слова. Подробные инструкции вы найдёте здесь. Мне очень помогает эта программа. В неё можно импортировать огромную коллекцию словарей. Когда вы ищете кандзи в Jisho или другом словаре, вы видите список всех слов, в которых он встречается. Если вы предпочитаете учить слова из этого списка, а не выбирать их во время иммерсии, вполне можно спросить у языковой модели, какие из них встречаются чаще. Можно также заглянуть в частотный список (frequency list) или просто поискать примеры предложений с этими словами. Если слово редкое, примеров будет совсем мало или все они окажутся очень специфическими.",
+    "url":"are-ai-assistants-good-for-learning-japanese.html#kakie-slova-uchit",
+    "parent":"Полезны ли ИИ-ассистенты при изучении японского?"
+  },
+  {
     "title":"Стоит ли пересматривать одно и то же, пока не поймёшь всё?",
     "tags":[
       "faq"
@@ -463,74 +508,64 @@
     "parent":"Thoughts on books that teach kanji by breaking down kanji into radicals"
   },
   {
-    "title":"Have you ever tried using AI to analyze grammar?",
+    "title":"Вы пробовали разбирать грамматику с помощью ИИ?",
     "tags":[
       "faq",
       "grammar"
     ],
-    "body":"Примечание: Обратите внимание, что эта статья ещё не переведена полностью. Если вы хотите помочь, присоединяйтесь к нашему сообществу и создайте pull request на GitHub. Have you ever tried using AI to analyze grammar in sentences in the Foundation or Essentials decks? If you tell it to \"Do a word by word analysis of the following sentences\" with an example of what you want the format to be, it will produce a pretty nice analysis. My own experience is that it is about 95% right, but it is so fast. It might be good enough to eliminate the need for learners to add in Tae Kim or something.",
+    "body":"Вы когда-нибудь пробовали с помощью ИИ разбирать грамматику предложений из колод Foundation или Essentials? Если дать ему задание «Разбери следующие предложения по словам» и показать на примере, как оформить ответ, получится довольно хороший разбор. По моему опыту, он прав примерно в 95% случаев. Зато как быстро отвечает! Может, этого вполне хватит и тем, кто учит язык, даже не придётся дополнительно читать Тэ Кима или что-то подобное.",
     "url":"have-you-ever-tried-using-ai-to-analyze-grammar.html",
     "date":"2026-05-20"
   },
   {
-    "title":"LLM and language learning",
+    "title":"Языковые модели и изучение языков",
     "tags":[
       "faq",
       "grammar"
     ],
-    "body":"With the rise of LLM chatbots, many people have started asking them to explain Japanese, help with learning Japanese, and things like that. There's nothing wrong with using AI to help you understand Japanese, but there are some caveats. Don't rely on it exclusively. Use it only when other options aren't available. I wouldn't trust AI for grammar explanations. Instead, try to understand sentences intuitively and use the provided translations. If you truly need a grammar explanation, consult a verified source first. See grammar resources for recommended grammar guides. One such resource is the DJT guide grammar master reference. Now let's cover the problems with asking LLMs to help you learn a foreign language.",
-    "url":"have-you-ever-tried-using-ai-to-analyze-grammar.html#llm-and-language-learning",
-    "parent":"Have you ever tried using AI to analyze grammar?"
+    "body":"С появлением чат-ботов на основе больших языковых моделей (large language models, LLM) многие стали просить их объяснить, как устроен японский язык, помочь с его изучением и так далее. В том, чтобы прибегать к помощи искусственного интеллекта (ИИ), когда вы пытаетесь понять что-то на японском, нет ничего плохого, но есть несколько оговорок. Не полагайтесь на него во всём. Обращайтесь к нему только тогда, когда других вариантов нет. Я бы не стал доверять объяснениям грамматики, которые даёт ИИ. Попробуйте понять предложения интуитивно и воспользуйтесь переводами, которые есть в колоде. Если вам действительно нужно объяснение грамматики, сначала обратитесь к проверенному источнику. Список рекомендуемых пособий вы найдёте в разделе «Грамматика». Один из таких источников называется DJT Guide Grammar Master Reference. Подробнее о плюсах и минусах использования языковых моделей при изучении языка читайте в статье «Полезны ли ИИ-ассистенты при изучении японского?» А теперь разберём, с какими проблемами вы столкнётесь, если попросите LLM помочь вам выучить иностранный язык.",
+    "url":"have-you-ever-tried-using-ai-to-analyze-grammar.html#iazykovye-modeli-i-izuchenie-iazykov",
+    "parent":"Вы пробовали разбирать грамматику с помощью ИИ?"
   },
   {
-    "title":"Errors",
+    "title":"Усвоение и изучение",
     "tags":[
       "faq",
       "grammar"
     ],
-    "body":"AI explanations can be wrong. In short, LLMs generate text based on probabilities. You give them input and they auto-complete it. They don't actually understand what they produce. It only appears that way. Richard Stallman calls LLMs \"bullshit generators.\" Trusting them 100% would be too much. That said, modern LLMs can be quite accurate. The problem is that beginner language learners cannot easily verify what's correct and what isn't. One option is to use a different large language model and ask it to review and verify an explanation given by another model.",
-    "url":"have-you-ever-tried-using-ai-to-analyze-grammar.html#errors",
-    "parent":"Have you ever tried using AI to analyze grammar?"
+    "body":"Когда вы просите кого-нибудь, в том числе языковую модель, объяснить вам грамматику, вы приучаете себя сознательно анализировать японский язык. Вы просите объяснить вам что-то, а потом пытаетесь разобраться в объяснении. Это совсем не то же самое, что интуитивно улавливать смысл, как мы это делаем на родном языке. Читая объяснения того, как устроен язык, мы его не усваиваем. Наш мозг работает иначе. Когда нам был год, родители не усаживали нас за учебник грамматики. ИИ может помочь вам понять смысл, но при этом у вас сформируются другие нейронные связи, чем у носителей языка. Иными словами, ваш мозг будет работать иначе, чем мозг носителя языка, и вам будет труднее мыслить так же, как носители. Носители языка усваивают грамматику естественным путём во время иммерсии (immersion), а с формулировками правил обычно знакомятся гораздо позже. Вот цитата из нашего руководства: Носители воспринимают язык целиком на подсознательном уровне, поэтому логично предположить, что лучше всего усваивать язык через иммерсию. Когда вы разбираете язык, изучая грамматические правила, у вас задействованы совсем другие участки мозга, чем у носителей. Стоит мозгу привыкнуть воспринимать язык через призму такого анализа, и вернуться назад будет почти невозможно. В лучшем случае вы сумеете довести этот процесс до автоматизма, но ощущаться это всё равно будет иначе, чем у носителя языка. Сосредоточьтесь на просмотре аниме. Пожалуй, это самый простой способ усвоить язык естественным путём. Если вы пользуетесь языковыми моделями, просите их приводить побольше примеров предложений вместо объяснений грамматики. Люди усваивают язык, когда понимают смысл сказанного. Важно, что сказано, а не как. Помните, что, разбирая предложения, вы задействуете аналитическое мышление, а не естественную для вас интуицию.",
+    "url":"have-you-ever-tried-using-ai-to-analyze-grammar.html#usvoenie-i-izuchenie",
+    "parent":"Вы пробовали разбирать грамматику с помощью ИИ?"
   },
   {
-    "title":"Acquisition vs. Study",
+    "title":"Стоит ли добавлять сгенерированный текст в SRS",
     "tags":[
       "faq",
       "grammar"
     ],
-    "body":"When you ask someone, including an LLM, to explain grammar, you train your conscious brain to analyze Japanese. You request explanations and then try to make sense of them. That's different from absorbing meaning intuitively, as we do with our native language. We don't learn our target language by reading explanations about how it works. Our brains are wired differently. Our parents didn't sit us down with a grammar book when we were 1 year old. AI can help you understand, but the neural pathways you build will differ from those of native speakers. In other words, your brain will work differently from native speakers, impeding your ability to think like one. Native speakers acquire grammar naturally through immersion and usually learn explicit rules much later in life. This is a citation from our guide: Native speakers perceive language entirely on a subconscious level, so it makes sense that the best way to learn a language is through immersion. When you analyze the language by studying grammar rules, you end up using completely different parts of your brain than native speakers do. Once your brain gets used to perceiving language through that analytical lens, it's nearly impossible to revert. At best, you can train yourself until it becomes automatic, but it will still feel different from a native speaker. Focus on watching anime. It's probably the easiest way to acquire the language naturally. If you use LLMs, ask them to give you more example sentences rather than explain grammar. Humans acquire language by understanding messages. What is being said, not how it's said. Remember that when you analyze sentences, you activate your analytical brain, not the natural, intuitive one.",
-    "url":"have-you-ever-tried-using-ai-to-analyze-grammar.html#acquisition-vs-study",
-    "parent":"Have you ever tried using AI to analyze grammar?"
+    "body":"Если предложение кажется вам настолько сложным, что для его понимания приходится обращаться к LLM, скорее всего, для вас это не предложение с одним неизвестным элементом (one-target sentence, 1T). Не добавляйте предложения с несколькими неизвестными элементами (multi-target, MT) вместе с объяснениями модели в систему интервальных повторений (SRS). Если в предложении несколько неизвестных вам элементов, оно не станет 1T оттого, что вы прочитали объяснение. Будет ли предложение для вас 1T, зависит от того, сколько вы уже успели усвоить. К тому же объяснения языковых моделей обычно довольно длинные, и вы зря потратите на них время при повторении.",
+    "url":"have-you-ever-tried-using-ai-to-analyze-grammar.html#stoit-li-dobavliat-sgenerirovannyi-tekst-v-srs",
+    "parent":"Вы пробовали разбирать грамматику с помощью ИИ?"
   },
   {
-    "title":"Putting generated text in SRS",
+    "title":"Как использовать языковые модели для работы с определениями",
     "tags":[
       "faq",
       "grammar"
     ],
-    "body":"If a sentence seems too difficult and you have to ask an LLM to understand it, it probably is not 1T for you. Do not put an MT sentence with a generated explanation into your SRS. If a sentence is not 1T, it will not become 1T just because you read the explanation. Whether a sentence is 1T depends on how much you have already acquired. And LLM-generated explanations are usually quite long, which will waste your review time.",
-    "url":"have-you-ever-tried-using-ai-to-analyze-grammar.html#putting-generated-text-in-srs",
-    "parent":"Have you ever tried using AI to analyze grammar?"
+    "body":"Пока вы не перешли на одноязычные словари, переводить определения из них с помощью языковой модели вполне разумно. Так вы сможете пользоваться определениями из японских толковых словарей (например, Daijirin и Meikyo), не ограничиваясь статьями из JMdict или Jisho. Когда вы переводите настоящее определение из толкового словаря, меньше вероятность, что модель что-нибудь выдумает. У неё остаётся меньше простора для фантазии, когда нужно просто перевести уже готовое определение. Такие переводы могут пригодиться начинающим. Например, в аниме и книгах часто встречается слово 奇抜. В JMdict для него приводятся такие синонимы: unusual, unconventional, eccentric, novel, original, striking, bizarre, wild. Это полезно, но определение из толкового словаря лучше передаёт оттенки значения. Определение и примеры из 明鏡 (Meikyo): 思いも及ばないほどすぐれていること。また、人の意表をつくほど風変わりなこと。 「着想が奇抜だ」 「奇抜なデザイン」 Машинный перевод: Нечто необычайно оригинальное или поразительное. Далеко за пределами того, что можно было ожидать. Может также означать что-то на редкость эксцентричное или неожиданное. Примеры: «Замысел нестандартный». «Броский, привлекающий внимание дизайн». Даже в переводе такое определение из толкового словаря обычно передаёт оттенки значения лучше, чем простой перечень синонимов.",
+    "url":"have-you-ever-tried-using-ai-to-analyze-grammar.html#kak-ispolzovat-iazykovye-modeli-dlia-raboty-s-opredeleniiami",
+    "parent":"Вы пробовали разбирать грамматику с помощью ИИ?"
   },
   {
-    "title":"Using LLM for definitions",
+    "title":"Стиль письма",
     "tags":[
       "faq",
       "grammar"
     ],
-    "body":"Until you go monolingual, it's a good idea to translate monolingual dictionary definitions with an LLM. That lets you use native-Japanese definitions (e.g., Daijirin, Meikyo) instead of relying only on JMdict/Jisho entries. If you translate a real monolingual definition, there's less chance that the LLM will make things up because there's less room to be creative and invent things when you are directly translating an existing defintion. Such translated definitions can be helpful for beginners. For example, the word 奇抜 often appears in anime or books. Jmdict lists synonyms like: unusual; unconventional; eccentric; novel; original; striking; bizarre; wild. That helps, but a monolingual definition gives clearer nuance. 明鏡 (Meikyo) definition and examples: 思いも及ばないほどすぐれていること。また、人の意表をつくほど風変わりなこと。 「着想が奇抜だ」 「奇抜なデザイン」 Machine-translated: Something extraordinarily original or striking. Far beyond what you'd expect. It can also mean unusually eccentric or surprising. Examples: \"The concept is unconventional.\" \"A striking/eye‑catching design.\" This kind of translated monolingual definition usually conveys nuance better than a bare list of synonyms.",
-    "url":"have-you-ever-tried-using-ai-to-analyze-grammar.html#using-llm-for-definitions",
-    "parent":"Have you ever tried using AI to analyze grammar?"
-  },
-  {
-    "title":"Writing style",
-    "tags":[
-      "faq",
-      "grammar"
-    ],
-    "body":"Finally, a big problem is that AI doesn't talk like humans. You've probably noticed this in English, and it's true in other languages too. AI sounds emotionless and formal, academic in tone. It's too perfect, lifeless, and boring. Sentences are often long and convoluted. Talking with an LLM can make you pick up that style of writing. You don't want to consume that kind of input, especially when authentic alternatives exist. For grammar, you can simply open a DoJG reference and read example sentences. Or just watch more anime.",
-    "url":"have-you-ever-tried-using-ai-to-analyze-grammar.html#writing-style",
-    "parent":"Have you ever tried using AI to analyze grammar?"
+    "body":"Наконец, есть ещё одна серьёзная проблема: ИИ говорит не так, как люди. Наверное, вы уже замечали это на примере английского, но и с другими языками дело обстоит так же. ИИ пишет сухо и формально, в академическом стиле. Всё слишком гладко, безжизненно и скучно. Предложения часто получаются длинными и запутанными. Общаясь с языковой моделью, вы рискуете перенять эту манеру письма. Вряд ли вам нужен такой входной материал (input), особенно когда есть тексты, написанные носителями языка. Если вас интересует грамматика, можно просто открыть справочник DoJG по ссылке на DJT Guide выше и почитать примеры предложений. Или посмотреть ещё немного аниме.",
+    "url":"have-you-ever-tried-using-ai-to-analyze-grammar.html#stil-pisma",
+    "parent":"Вы пробовали разбирать грамматику с помощью ИИ?"
   },
   {
     "title":"Ankidrone decks: Audio issues on iOS",
@@ -5585,7 +5620,7 @@
       "guide",
       "mpv"
     ],
-    "body":"Примечание: Обратите внимание, что эта статья ещё не переведена полностью. Если вы хотите помочь, присоединяйтесь к нашему сообществу и создайте pull request на GitHub. Чтение субтитров на изучаемом языке помогает лучше освоить язык и пополнить словарный запас за просмотром фильмов и сериалов. Часто бывает так: вы скачиваете архив с субтитрами к сериалу и обнаруживаете, что они не совпадают по времени с видео у вас на компьютере. В этой статье мы разберём, как синхронизировать субтитры с видео.",
+    "body":"Чтение субтитров на изучаемом языке помогает лучше освоить язык и пополнить словарный запас за просмотром фильмов и сериалов. Часто бывает так: вы скачиваете архив с субтитрами к сериалу и обнаруживаете, что они не совпадают по времени с видео у вас на компьютере. В этой статье мы разберём, как синхронизировать субтитры с видео.",
     "url":"retiming-subtitles.html",
     "date":"2021-10-13"
   },
@@ -5650,93 +5685,93 @@
     "parent":"Изменение таймингов субтитров"
   },
   {
-    "title":"Extracting internal subtitles",
+    "title":"Извлечение встроенных субтитров",
     "tags":[
       "guide",
       "mpv"
     ],
-    "body":"Often you want to extract internal subtitles to use them as reference for retiming. Most likely the internal subtitles are going to be English fansubs and the ones you want to retime are Japanese subtitles downloaded from kitsunekko. To extract all internal subtitles from videos in a folder in one go you can use a bash loop. for video in ./*.mkv; do ffmpeg -i \"$video\" -f srt \"${video%.*}\".srt done Sometimes a video contains multiple subtitle tracks. To find out which one to extract, use ffprobe. ffprobe -loglevel error -select_streams s -show_entries stream_tags=language,title:stream=index -of compact video.mkv To select a stream to extract, specify the -map parameter. E.g., to extract track #1 you use -map 0:1. ffmpeg -i video.mkv -map 0:1 -f srt subs.srt Similarly, use a bash loop to convert existing subtitles from one format to another. You can swap ass and srt in the example. for sub in ./*.ass; do ffmpeg -i \"$sub\" -f srt \"${sub%.*}\".srt done",
-    "url":"retiming-subtitles.html#extracting-internal-subtitles",
+    "body":"Часто бывает полезно извлечь встроенные субтитры, чтобы по ним подогнать время показа других субтитров. Скорее всего, в видео встроены любительские субтитры на английском, а подогнать вы хотите японские субтитры, скачанные с Kitsunekko. Чтобы за один раз извлечь встроенные субтитры из всех видео в папке, воспользуйтесь циклом в Bash. for video in ./*.mkv; do ffmpeg -i \"$video\" -f srt \"${video%.*}\".srt done Иногда в видео несколько дорожек субтитров. Чтобы узнать, какую из них извлечь, воспользуйтесь ffprobe. ffprobe -loglevel error -select_streams s -show_entries stream_tags=language,title:stream=index -of compact video.mkv Чтобы указать, какой поток извлечь, используйте параметр -map. Например, для дорожки номер 1 укажите -map 0:1. ffmpeg -i video.mkv -map 0:1 -f srt subs.srt С помощью похожего цикла в Bash можно преобразовать имеющиеся субтитры из одного формата в другой. В этом примере можно поменять ass и srt местами. for sub in ./*.ass; do ffmpeg -i \"$sub\" -f srt \"${sub%.*}\".srt done",
+    "url":"retiming-subtitles.html#izvlechenie-vstroennykh-subtitrov",
     "parent":"Изменение таймингов субтитров"
   },
   {
-    "title":"Retiming methods",
+    "title":"Способы синхронизации субтитров",
     "tags":[
       "guide",
       "mpv"
     ],
-    "body":"There are two methods of retiming subtitles available today: Manually adjusting timings using the retimer included with subs2srs or by adjusting the subtitle delay in mpv. Using an automatic tool, ffsubsync or alass. FFsubsync and alass fail to retime subtitle files with lots of commercial breaks unless the same breaks are present in the video file, which is almost never the case. Otherwise, the automatic tools are almost always faster than using a manual retimer.",
-    "url":"retiming-subtitles.html#retiming-methods",
+    "body":"Сегодня синхронизировать субтитры можно двумя способами: Вручную подогнать время показа субтитров с помощью утилиты из комплекта subs2srs или настроить задержку субтитров в mpv. Воспользоваться программой для автоматической синхронизации: ffsubsync или alass. Если в субтитрах много пауз на рекламу, FFsubsync и alass не справятся с синхронизацией, разве что в самом видео есть точно такие же паузы, а такое почти не встречается. В остальных случаях автоматически подогнать субтитры почти всегда быстрее, чем вручную.",
+    "url":"retiming-subtitles.html#sposoby-sinkhronizatsii-subtitrov",
     "parent":"Изменение таймингов субтитров"
   },
   {
-    "title":"Manual retiming",
+    "title":"Синхронизация вручную",
     "tags":[
       "guide",
       "mpv"
     ],
     "body":"",
-    "url":"retiming-subtitles.html#manual-retiming",
+    "url":"retiming-subtitles.html#sinkhronizatsiia-vruchnuiu",
     "parent":"Изменение таймингов субтитров"
   },
   {
-    "title":"In mpv",
+    "title":"В mpv",
     "tags":[
       "guide",
       "mpv"
     ],
-    "body":"If the timings are not too far off, you can adjust them in mpv by using built-in commands. Add the following lines to ~/.config/mpv/input.conf. # Add/subtract 100 ms delay from subs Z add sub-delay +0.1 z add sub-delay -0.1 # Adjust timing to previous/next subtitle X sub-step 1 x sub-step -1 Try to find the right timings by pressing z, Z, x and X. z and Z change the subtitle delay, x and X jump between adjacent subtitles. In my experience, this method is usually sufficient. However, if you are unable to adjust your subtitles using MPV alone, consider other options.",
-    "url":"retiming-subtitles.html#in-mpv",
+    "body":"Если субтитры лишь немного отстают от видео или опережают его, помогут встроенные команды mpv. Добавьте следующие строки в ~/.config/mpv/input.conf. # Add/subtract 100 ms delay from subs Z add sub-delay +0.1 z add sub-delay -0.1 # Adjust timing to previous/next subtitle X sub-step 1 x sub-step -1 Попробуйте подобрать подходящее время показа субтитров, нажимая z, Z, x и X. z и Z меняют задержку субтитров. x и X позволяют перейти к предыдущей или следующей реплике. По моему опыту, обычно этого хватает. Но бывает, что одними средствами mpv подогнать субтитры не удаётся. Тогда стоит попробовать другие способы.",
+    "url":"retiming-subtitles.html#v-mpv",
     "parent":"Изменение таймингов субтитров"
   },
   {
-    "title":"With subs2srs",
+    "title":"В subs2srs",
     "tags":[
       "guide",
       "mpv"
     ],
-    "body":"Subs2srs ships with a sub retimer tool. After you install subs2srs, you can find the retimer by its desktop entry. This tool is helpful when you have a reference subtitle file that is already synced. By selecting subtitle lines and pressing \"Time shift\" you \"copy\" timings from one file to the other. The retimer tool automatically applies time shifts to all subtitle lines following the one you select. Screenshot.",
-    "url":"retiming-subtitles.html#with-subs2srs",
+    "body":"В комплект subs2srs входит утилита для изменения таймингов субтитров. После установки subs2srs вы найдёте её в меню приложений. Она пригодится, если у вас есть другой файл субтитров, уже синхронизированный с видео. Выберите строки субтитров и нажмите Time shift, чтобы «скопировать» время показа из одного файла в другой. Утилита автоматически сдвинет на тот же промежуток времени все строки субтитров, которые идут после выбранной. Снимок экрана.",
+    "url":"retiming-subtitles.html#v-subs2srs",
     "parent":"Изменение таймингов субтитров"
   },
   {
-    "title":"Automatic retiming",
+    "title":"Автоматическая синхронизация",
     "tags":[
       "guide",
       "mpv"
     ],
     "body":"",
-    "url":"retiming-subtitles.html#automatic-retiming",
+    "url":"retiming-subtitles.html#avtomaticheskaia-sinkhronizatsiia",
     "parent":"Изменение таймингов субтитров"
   },
   {
-    "title":"With FFsubsync",
+    "title":"С помощью FFsubsync",
     "tags":[
       "guide",
       "mpv"
     ],
-    "body":"FFsubsync is an automatic synchronization utility. When synchronizing, you can use a correctly synchronized subtitle file or a video as a reference for synchronization. To install FFsubsync, first install ffmpeg, pipx, then the program itself. sudo pacman -S --needed ffmpeg python-pipx pipx install ffsubsync Read Usage on GitHub to understand how to use the program to retime individual files. I recommend retiming subtitles in bulk, using a bash-loop. For this example let's say the videos are stored in the current directory, the subtitle files I want to retime are stored in the subs.ja directory the reference subtitles are stored in the subs.en directory and all subtitles are in ass format. This loop retimes all Japanese subs in the folder using the corresponding English subs as reference. for reference in ./subs.en/*.ass; do to_retime=${reference//.en/.ja} retimed=${to_retime%.*}_retimed.${to_retime##*.} ffsubsync \"$reference\" -i \"$to_retime\" -o \"$retimed\" done This loop retimes all Japanese subs using the corresponding videos as reference. for reference in ./*.mkv; do to_retime=./subs.ja/$(basename \"${reference/.mkv/.ass}\") retimed=${to_retime%.*}_retimed.${to_retime##*.} ffsubsync \"$reference\" -i \"$to_retime\" -o \"$retimed\" done",
-    "url":"retiming-subtitles.html#with-ffsubsync",
+    "body":"Программа FFsubsync автоматически синхронизирует субтитры. За основу при синхронизации можно взять другой файл субтитров с правильными таймингами или само видео. Сначала установите ffmpeg и pipx, затем саму программу FFsubsync. sudo pacman -S --needed ffmpeg python-pipx pipx install ffsubsync Прочитайте инструкцию по применению на GitHub, чтобы узнать, как синхронизировать отдельные файлы. Я советую синхронизировать сразу несколько файлов с помощью цикла в Bash. Допустим, видеофайлы лежат в текущей папке, субтитры, которые я хочу синхронизировать, находятся в папке subs.ja, субтитры с правильными таймингами лежат в папке subs.en, а все файлы субтитров имеют формат ass. Этот цикл подгоняет все японские субтитры в папке по соответствующим английским субтитрам. for reference in ./subs.en/*.ass; do to_retime=${reference//.en/.ja} retimed=${to_retime%.*}_retimed.${to_retime##*.} ffsubsync \"$reference\" -i \"$to_retime\" -o \"$retimed\" done А этот цикл подгоняет все японские субтитры по соответствующим видеофайлам. for reference in ./*.mkv; do to_retime=./subs.ja/$(basename \"${reference/.mkv/.ass}\") retimed=${to_retime%.*}_retimed.${to_retime##*.} ffsubsync \"$reference\" -i \"$to_retime\" -o \"$retimed\" done",
+    "url":"retiming-subtitles.html#s-pomoshchiu-ffsubsync",
     "parent":"Изменение таймингов субтитров"
   },
   {
-    "title":"With alass",
+    "title":"С помощью alass",
     "tags":[
       "guide",
       "mpv"
     ],
-    "body":"alass is a program similar to FFsubsync. It works exactly like FFsubsync but its command line interface differs a little. Arch Linux users can install alass from the AUR. You can use the example bash loops shown above with alass if you remove -i and -o since alass doesn't need them. Refer to the docs on GitHub for more detailed instructions.",
-    "url":"retiming-subtitles.html#with-alass",
+    "body":"Программа alass похожа на FFsubsync. Работает она точно так же, только интерфейс командной строки (command line interface) немного отличается. В Arch Linux установить alass можно из AUR. Примеры циклов на Bash, приведённые выше, подойдут и для alass, если убрать параметры -i и -o, которые этой программе не нужны. Подробные инструкции вы найдёте в документации на GitHub.",
+    "url":"retiming-subtitles.html#s-pomoshchiu-alass",
     "parent":"Изменение таймингов субтитров"
   },
   {
-    "title":"With autosubsync-mpv",
+    "title":"С помощью autosubsync-mpv",
     "tags":[
       "guide",
       "mpv"
     ],
-    "body":"Retiming with FFsubsync and alass can be further automated by using autosubsync-mpv. Autosubsync-mpv is an add-on for the mpv media player. Watch this video to see how it works and how to set it up. To use autosubsync-mpv first ensure that mpv, ffmpeg, pipx and ffsubsync are installed. Run the following commands. sudo pacman -S --needed mpv ffmpeg python-pipx pipx install ffsubsync Download and install the mpv add-on. mkdir -p ~/.config/mpv/scripts/ git clone 'https://github.com/Ajatt-Tools/autosubsync-mpv' ~/.config/mpv/scripts/autosubsync When you watch a video in mpv, press n to bring the add-on's menu. It's going to give you the following options: Sync to audio Sync to another subtitle Save current timings. Choose Sync to another subtitle if you have a reference subtitle in another language. Otherwise, choose Sync to audio. If you have made changes to the timings by pressing z and Z in mpv, you have an option to permanently save them to a file if you choose Save current timings.",
-    "url":"retiming-subtitles.html#with-autosubsync-mpv",
+    "body":"Чтобы ещё больше автоматизировать работу с FFsubsync и alass, воспользуйтесь autosubsync-mpv. Это дополнение для медиаплеера mpv. Посмотрите это видео, чтобы узнать, как оно работает и как его настроить. Прежде чем пользоваться autosubsync-mpv, убедитесь, что у вас установлены mpv, ffmpeg, pipx и ffsubsync. Выполните следующие команды. sudo pacman -S --needed mpv ffmpeg python-pipx pipx install ffsubsync Скачайте и установите дополнение для mpv. mkdir -p ~/.config/mpv/scripts/ git clone 'https://github.com/Ajatt-Tools/autosubsync-mpv' ~/.config/mpv/scripts/autosubsync Во время просмотра видео в mpv нажмите n, чтобы открыть меню дополнения. В нём три пункта: Синхронизировать по звуку (Sync to audio) Синхронизировать по другим субтитрам (Sync to another subtitle) Сохранить текущие тайминги (Save current timings). Если у вас есть синхронизированные субтитры на другом языке, выберите Sync to another subtitle. В противном случае выберите Sync to audio. Если вы подогнали время показа субтитров клавишами z и Z в mpv, выберите Save current timings, чтобы сохранить изменения в файле.",
+    "url":"retiming-subtitles.html#s-pomoshchiu-autosubsync-mpv",
     "parent":"Изменение таймингов субтитров"
   },
   {
@@ -6586,12 +6621,12 @@
     "parent":"Japanese fonts"
   },
   {
-    "title":"Mining from movies and TV-shows",
+    "title":"Как майнить предложения из фильмов и сериалов",
     "tags":[
       "guide",
       "mpv"
     ],
-    "body":"Примечание: Обратите внимание, что эта статья ещё не переведена полностью. Если вы хотите помочь, присоединяйтесь к нашему сообществу и создайте pull request на GitHub. Sentence mining is the process of picking sentences from your immersion and making Anki cards. Each sentence has one unknown piece of information, which is referred to as target word. To mine sentences from movies and TV-shows you are going to need the mpv video player, and a plugin for mpv called Mpvacious.",
+    "body":"Майнинг предложений (sentence mining) заключается в том, что вы выбираете предложения во время иммерсии (immersion) и создаёте по ним карточки (cards) в Anki. В каждом таком предложении есть один незнакомый вам элемент, который называют таргет-словом (target word). Чтобы майнить предложения из фильмов и сериалов, вам понадобятся видеоплеер mpv и дополнение к нему под названием Mpvacious.",
     "url":"mining-from-movies-and-tv-shows.html",
     "date":"2021-06-05"
   },
@@ -6601,59 +6636,59 @@
       "guide",
       "mpv"
     ],
-    "body":"mpv is the best video player for language learners. It is fast, minimal, extensible and compatible with all video formats. mpv is available on most distributions of GNU/Linux. To install it on Arch Linux, execute the following command: $ sudo pacman -S mpv Make sure you have version 0.33.0 or later. If such a version is not available on your distribution, see here for different installation options.",
+    "body":"mpv лучший видеоплеер для тех, кто изучает языки. Он быстрый, в нём нет ничего лишнего, он поддерживает расширения и все форматы видео. mpv доступен в большинстве дистрибутивов GNU/Linux. Чтобы установить его в Arch Linux, выполните следующую команду: $ sudo pacman -S mpv Убедитесь, что у вас установлена версия 0.33.0 или новее. Если в вашем дистрибутиве такой версии нет, здесь описаны другие способы установки.",
     "url":"mining-from-movies-and-tv-shows.html#mpv",
-    "parent":"Mining from movies and TV-shows"
+    "parent":"Как майнить предложения из фильмов и сериалов"
   },
   {
-    "title":"MPV configuration",
+    "title":"Настройка mpv",
     "tags":[
       "guide",
       "mpv"
     ],
-    "body":"Start mpv at least once to create the config folder which will be located at ~/.config/mpv/. mpv reads its configuration from the following directories/files: ~/.config/mpv/mpv.conf. The main config file. Contains settings related to the player itself. ~/.config/mpv/input.conf. Key bindings. Apart from the player's key bindings, it can also contain key bindings of third-party user-scripts. ~/.config/mpv/scripts. Contains user-scrips. User scripts are small programs that extend the player's functionality. Usually each user-script is installed in its own folder. ~/.config/mpv/script-opts. Config files used by the installed user-scripts. Some user-scripts don't have configuration files. Note that not all the directories or files listed above are created automatically. To configure mpv, create and open ~/.config/mpv/mpv.conf. This step is not strictly necessary. Example configuration file # Define language preferences alang=ja,jp,jpn,japanese,en,eng,english,English,enUS,en-US slang=ja,jp,jpn,japanese,en,eng,english,English,enUS,en-US # mpv will resume where you left off when you reopen a media file save-position-on-quit=yes # Automatically use external subtitle files that contain the name of the media file sub-auto=fuzzy subs-with-matching-audio=yes # Additional folders for storing subtitle files. # You can drop all subs in the \"subs\" folder to keep files organized. sub-file-paths=ass:srt:sub:subs:subtitles # Subtitle font. Make sure the font you select is installed # and contains all characters that are included in your subtitle files. # https://archlinux.org/packages/extra/any/noto-fonts-cjk/ sub-font=\"Noto Sans CJK JP Regular\" # Change subtitle font size. sub-font-size=40 # Uncomment this if you want mpv to override styles from SubStation Alpha (.ssa/.ass) subtitles # sub-ass-override=force # Improves audio when the playback speed is changed. af-add=scaletempo2 # Screenshots screenshot-directory=\"~/Pictures/Screenshots/\" screenshot-template=\"%F_%wHh%wMm%wSs%wTms\" screenshot-format=jpg screenshot-jpeg-quality=90 screenshot-high-bit-depth=yes Note: To tell mpv to show subtitles in the font you selected in the config, press u. If you want to make the setting permanent, add sub-ass-override=force to mpv.conf. ~/.config/mpv/input.conf contains key bindings. For all available bindings, see /usr/share/doc/mpv/input.conf. Example input.conf # Increase / decrease subtitle font size # Works only when sub-ass-override=force # https://www.reddit.com/r/mpv/comments/dg5yzj/trouble_decreasing_subtitles_size/ / add sub-scale +0.1 ? add sub-scale -0.1 # Cycle video aspect ratios; \"-1\" is the container aspect A cycle-values video-aspect \"16:9\" \"16:10\" \"4:3\" \"2.35:1\" \"-1\" # Vim-like seeking l seek 5 h seek -5 j seek -60 k seek 60 # Cycle between subtitle files K cycle sub J cycle sub down # Skip to previous/next subtitle line (disabled - use Mpvacioius) #H no-osd sub-seek -1 #L no-osd sub-seek 1 # Search sub-text on Jisho.org # https://github.com/mpv-player/mpv/issues/4695#issuecomment-609876072 Ctrl+j run \"/bin/sh\" \"-c\" \"xdg-open 'https://jisho.org/search?keyword=${sub-text}'\" # skip to next/previous file > playlist-next < playlist-prev # Add/subtract 50 ms delay from subs Z add sub-delay +0.05 z add sub-delay -0.05 # Adjust timing to previous/next subtitle X sub-step 1 x sub-step -1 # Toggle OSD visibility V script-binding visibility",
-    "url":"mining-from-movies-and-tv-shows.html#mpv-configuration",
-    "parent":"Mining from movies and TV-shows"
+    "body":"Запустите mpv хотя бы один раз, чтобы он создал папку с настройками по адресу ~/.config/mpv/. mpv читает настройки из следующих папок и файлов: ~/.config/mpv/mpv.conf. Основной файл конфигурации (configuration file). В нём хранятся настройки самого плеера. ~/.config/mpv/input.conf. Привязки клавиш (key bindings). Помимо клавиш для управления самим плеером, здесь можно назначить клавиши для сторонних скриптов. ~/.config/mpv/scripts. Здесь хранятся пользовательские скрипты (user scripts). Это небольшие программы, которые расширяют возможности плеера. Обычно каждый скрипт устанавливают в отдельную папку. ~/.config/mpv/script-opts. Файлы настроек установленных скриптов. У некоторых скриптов таких файлов нет. Обратите внимание, что не все перечисленные папки и файлы создаются автоматически. Чтобы настроить mpv, создайте и откройте файл ~/.config/mpv/mpv.conf. Этот шаг можно пропустить. Пример файла конфигурации # Define language preferences alang=ja,jp,jpn,japanese,en,eng,english,English,enUS,en-US slang=ja,jp,jpn,japanese,en,eng,english,English,enUS,en-US # mpv will resume where you left off when you reopen a media file save-position-on-quit=yes # Automatically use external subtitle files that contain the name of the media file sub-auto=fuzzy subs-with-matching-audio=yes # Additional folders for storing subtitle files. # You can drop all subs in the \"subs\" folder to keep files organized. sub-file-paths=ass:srt:sub:subs:subtitles # Subtitle font. Make sure the font you select is installed # and contains all characters that are included in your subtitle files. # https://archlinux.org/packages/extra/any/noto-fonts-cjk/ sub-font=\"Noto Sans CJK JP Regular\" # Change subtitle font size. sub-font-size=40 # Uncomment this if you want mpv to override styles from SubStation Alpha (.ssa/.ass) subtitles # sub-ass-override=force # Improves audio when the playback speed is changed. af-add=scaletempo2 # Screenshots screenshot-directory=\"~/Pictures/Screenshots/\" screenshot-template=\"%F_%wHh%wMm%wSs%wTms\" screenshot-format=jpg screenshot-jpeg-quality=90 screenshot-high-bit-depth=yes Примечание: Чтобы mpv показывал субтитры тем шрифтом, который вы выбрали в настройках, нажмите u. Чтобы этот шрифт использовался всегда, добавьте sub-ass-override=force в mpv.conf. В файле ~/.config/mpv/input.conf задаются привязки клавиш. Все доступные привязки перечислены в /usr/share/doc/mpv/input.conf. Пример input.conf # Increase / decrease subtitle font size # Works only when sub-ass-override=force # https://www.reddit.com/r/mpv/comments/dg5yzj/trouble_decreasing_subtitles_size/ / add sub-scale +0.1 ? add sub-scale -0.1 # Cycle video aspect ratios; \"-1\" is the container aspect A cycle-values video-aspect \"16:9\" \"16:10\" \"4:3\" \"2.35:1\" \"-1\" # Vim-like seeking l seek 5 h seek -5 j seek -60 k seek 60 # Cycle between subtitle files K cycle sub J cycle sub down # Skip to previous/next subtitle line (disabled - use Mpvacioius) #H no-osd sub-seek -1 #L no-osd sub-seek 1 # Search sub-text on Jisho.org # https://github.com/mpv-player/mpv/issues/4695#issuecomment-609876072 Ctrl+j run \"/bin/sh\" \"-c\" \"xdg-open 'https://jisho.org/search?keyword=${sub-text}'\" # skip to next/previous file > playlist-next < playlist-prev # Add/subtract 50 ms delay from subs Z add sub-delay +0.05 z add sub-delay -0.05 # Adjust timing to previous/next subtitle X sub-step 1 x sub-step -1 # Toggle OSD visibility V script-binding visibility",
+    "url":"mining-from-movies-and-tv-shows.html#nastroika-mpv",
+    "parent":"Как майнить предложения из фильмов и сериалов"
   },
   {
-    "title":"Obtain content",
+    "title":"Где брать видео",
     "tags":[
       "guide",
       "mpv"
     ],
-    "body":"Always download what you watch. This way it's easier to work with the files, make Anki cards, take screenshots, cut clips, make condensed audio, and so on. Don't use \"services\" that spy on you such as Netflix, Hulu, VRV, Funimation or Crunchyroll. Attempts to create flashcards from streamed video files often fail. As a workaround, the user can record audio and take a screenshot manually, but it is not convenient at all. Explore Immersion material to find Japanese content and Download tools for a ways to download it.",
-    "url":"mining-from-movies-and-tv-shows.html#obtain-content",
-    "parent":"Mining from movies and TV-shows"
+    "body":"Всегда скачивайте то, что смотрите. Так удобнее работать с файлами, создавать карточки в Anki, делать снимки экрана, вырезать фрагменты видео, делать аудиозаписи без пауз между репликами (condensed audio) и так далее. Не пользуйтесь «сервисами», которые за вами следят, такими как Netflix, Hulu, VRV, Funimation или Crunchyroll. При просмотре потокового видео часто не удаётся создать карточку. Есть обходной путь: можно вручную записать звук и сделать снимок экрана, но это очень неудобно. Видео на японском ищите в разделе «Материалы для иммерсии», а о том, как их скачать, читайте в разделе «Программы для скачивания».",
+    "url":"mining-from-movies-and-tv-shows.html#gde-brat-video",
+    "parent":"Как майнить предложения из фильмов и сериалов"
   },
   {
-    "title":"Obtain subtitles",
+    "title":"Где найти субтитры",
     "tags":[
       "guide",
       "mpv"
     ],
-    "body":"To learn Japanese from visual content such as anime or jdramas, you need Japanese subtitles. Subtitles can be found on the Resources page. Don't forget that if you have English subtitles enabled, at best you're going to improve your English, but your Japanese is not going to get any better. I find that it's easier to download all the subtitles for all the shows and have them saved locally. This may require a few GiB of disk space, but it will save you the hassle of having to visit subtitle catalogs every time you need to find subtitles. For example, if you download the mirror of kitsunekko, you can use lf to browse it, and fzf to search it. Watch a demonstration on . In the video, I'm using a shell alias to enter the directory with Japanese anime subtitles. I'm also using keyboard shortcuts to call fzf and lf. Shortcuts and aliases can be configured in the .zshrc file. # Change directory alias subs='cd -- \"/path/to/directory\"' # Ctrl+O to launch lf file manager. bindkey -s '^o' '^ulf\\n' # Ctrl+F to search directory with fzf. bindkey -s '^f' '^ucd -- \"$(dirname -- \"$(fzf)\")\"\\n' To create your own local mirror of kitsunekko, use kitsunekko-tools. This simple program downloads all files from kitsunekko and saves them in a specified directory on your hard drive. You need roughly 8 GiB on your disk to store a copy of the entire subtitle catalogue. If you can't find target language subtitles for a video, you can generate them using pyTranscriber. You're going to get cursed subtitles, but it's better than nothing. I have used it a few times for Japanese. Чтобы mpv загружал нужные субтитры для каждой серии, переименуйте файлы субтитров так, чтобы их имена совпадали с именами видеофайлов. О том, как синхронизировать субтитры с видео, читайте в статье «Изменение таймингов субтитров».",
-    "url":"mining-from-movies-and-tv-shows.html#obtain-subtitles",
-    "parent":"Mining from movies and TV-shows"
+    "body":"Чтобы учить японский по видео, например по аниме или японским дорамам, вам понадобятся японские субтитры. Найти их можно на странице «Ресурсы». Не забывайте, что с английскими субтитрами вы в лучшем случае подтянете английский, а вот ваш японский лучше не станет. Мне проще сразу скачать все субтитры ко всем сериалам и хранить их у себя на компьютере. Это может занять несколько гибибайт на диске, зато не придётся заходить на сайты с каталогами субтитров каждый раз, когда вам понадобятся субтитры. Например, если вы скачаете зеркало Kitsunekko, то сможете просматривать файлы в lf, а искать их с помощью fzf. Посмотрите, как это работает, на . В этом видео я использую псевдоним команды (shell alias), чтобы перейти в папку с японскими субтитрами к аниме. А для запуска fzf и lf я использую сочетания клавиш. Сочетания клавиш и псевдонимы можно настроить в файле .zshrc. # Change directory alias subs='cd -- \"/path/to/directory\"' # Ctrl+O to launch lf file manager. bindkey -s '^o' '^ulf\\n' # Ctrl+F to search directory with fzf. bindkey -s '^f' '^ucd -- \"$(dirname -- \"$(fzf)\")\"\\n' Чтобы создать локальное зеркало (local mirror) kitsunekko, воспользуйтесь kitsunekko-tools. Эта простая программа скачивает все файлы с kitsunekko и сохраняет их в указанной папке на вашем жёстком диске. Вам понадобится около 8 ГиБ свободного места на диске, чтобы сохранить копию всего каталога субтитров. Если вы не можете найти субтитры к видео на изучаемом языке, их можно сгенерировать с помощью pyTranscriber. Получатся кривые субтитры, но это лучше, чем ничего. Я несколько раз пользовался этой программой для японского. Чтобы mpv загружал нужные субтитры для каждой серии, переименуйте файлы субтитров так, чтобы их имена совпадали с именами видеофайлов. О том, как синхронизировать субтитры с видео, читайте в статье «Изменение таймингов субтитров».",
+    "url":"mining-from-movies-and-tv-shows.html#gde-naiti-subtitry",
+    "parent":"Как майнить предложения из фильмов и сериалов"
   },
   {
-    "title":"SUP subtitles",
+    "title":"Субтитры в формате SUP",
     "tags":[
       "guide",
       "mpv"
     ],
-    "body":"Sometimes the only subtitle files available for a particular video are image-based (.sup or .sub). Often this is the case with subtitles for movies. They don't contain any text and by themselves are not very useful. SUP files can be converted to plain text (.srt) using OCR (Optical Character Recognition) programs such as subtitleedit.",
-    "url":"mining-from-movies-and-tv-shows.html#sup-subtitles",
-    "parent":"Mining from movies and TV-shows"
+    "body":"Иногда к видео удаётся найти только субтитры в виде изображений (.sup или .sub). Особенно часто такое бывает с фильмами. В таких файлах нет текста, поэтому сами по себе они мало чем полезны. Субтитры в формате SUP можно преобразовать в обычный текст (.srt) с помощью программ для оптического распознавания символов (Optical Character Recognition, OCR), например Subtitle Edit.",
+    "url":"mining-from-movies-and-tv-shows.html#subtitry-v-formate-sup",
+    "parent":"Как майнить предложения из фильмов и сериалов"
   },
   {
-    "title":"User-scripts for MPV",
+    "title":"Пользовательские скрипты для mpv",
     "tags":[
       "guide",
       "mpv"
     ],
-    "body":"mpv is highly configurable and extensible, allowing users to customize its interface and functionality. One way to do this is through user-scripts, which are scripts that can modify mpv's behavior and add new features. User-scripts are written in languages such as Lua or JavaScript. You can find a list of user-scripts for mpv here.",
-    "url":"mining-from-movies-and-tv-shows.html#user-scripts-for-mpv",
-    "parent":"Mining from movies and TV-shows"
+    "body":"У mpv много настроек, и его возможности легко расширить. Вы можете подстроить под себя и интерфейс, и функции плеера. Например, можно установить пользовательские скрипты, которые меняют поведение mpv и добавляют новые функции. Их пишут на таких языках, как Lua и JavaScript. Список пользовательских скриптов для mpv вы найдёте здесь.",
+    "url":"mining-from-movies-and-tv-shows.html#polzovatelskie-skripty-dlia-mpv",
+    "parent":"Как майнить предложения из фильмов и сериалов"
   },
   {
     "title":"Mpvacious",
@@ -6661,79 +6696,79 @@
       "guide",
       "mpv"
     ],
-    "body":"Mpvacious is a user-script for the mpv video player that allows you to make Anki cards while watching movies and TV shows in your target language. Mpvacious can update Anki cards you add with GoldenDict, Rikaitan, or any other tool that works with AnkiConnect. When you create a new note, Mpvacious adds media (audio and images) to the note. Watch a demonstration on . The user-script has a long list of features and configuration options. For details explore the documentation on GitHub. Below I'm going to write about how I use it.",
+    "body":"Mpvacious это пользовательский скрипт для видеоплеера mpv, с помощью которого можно создавать карточки в Anki во время просмотра фильмов и сериалов на изучаемом языке. Mpvacious умеет обновлять карточки, которые вы добавляете в Anki с помощью GoldenDict, Rikaitan или любой другой программы, которая работает с AnkiConnect. Когда вы создаёте новую запись (note), Mpvacious добавляет в неё медиафайлы (аудиозаписи и изображения). Посмотрите, как это работает, на . У скрипта много функций и настроек. Подробности вы найдёте в документации на GitHub. Ниже я расскажу, как сам им пользуюсь.",
     "url":"mining-from-movies-and-tv-shows.html#mpvacious",
-    "parent":"Mining from movies and TV-shows"
+    "parent":"Как майнить предложения из фильмов и сериалов"
   },
   {
-    "title":"Requirements",
+    "title":"Что понадобится",
     "tags":[
       "guide",
       "mpv"
     ],
-    "body":"Mpvacious needs AnkiConnect to work. If you're using X11 (XLibre), xclip is required to copy text to the clipboard. wl-copy is required on Wayland.",
-    "url":"mining-from-movies-and-tv-shows.html#requirements",
-    "parent":"Mining from movies and TV-shows"
+    "body":"Для работы Mpvacious понадобится дополнение AnkiConnect для Anki. Если вы пользуетесь X11 (XLibre), установите xclip для копирования текста в буфер обмена (clipboard). В Wayland для этого нужна программа wl-copy.",
+    "url":"mining-from-movies-and-tv-shows.html#chto-ponadobitsia",
+    "parent":"Как майнить предложения из фильмов и сериалов"
   },
   {
-    "title":"Installation",
+    "title":"Установка",
     "tags":[
       "guide",
       "mpv"
     ],
-    "body":"Mpvacious can be installed with git: $ git clone 'https://github.com/Ajatt-Tools/mpvacious.git' ~/.config/mpv/scripts/subs2srs",
-    "url":"mining-from-movies-and-tv-shows.html#installation",
-    "parent":"Mining from movies and TV-shows"
+    "body":"Mpvacious можно установить с помощью git: $ git clone 'https://github.com/Ajatt-Tools/mpvacious.git' ~/.config/mpv/scripts/subs2srs",
+    "url":"mining-from-movies-and-tv-shows.html#ustanovka",
+    "parent":"Как майнить предложения из фильмов и сериалов"
   },
   {
-    "title":"Configuration",
+    "title":"Настройка",
     "tags":[
       "guide",
       "mpv"
     ],
-    "body":"Download the example config file and save it to ~/.config/mpv/script-opts/subs2srs.conf. If you use the Note Type from the recommended mining deck, you don't need to change any settings at all. If you don't, make sure to adjust at least the following variables: sentence_field audio_field image_field",
-    "url":"mining-from-movies-and-tv-shows.html#configuration",
-    "parent":"Mining from movies and TV-shows"
+    "body":"Скачайте образец файла настроек и сохраните его под именем ~/.config/mpv/script-opts/subs2srs.conf. Если вы используете тип записи (Note Type) из рекомендуемой колоды для майнинга, менять настройки вообще не придётся. Иначе обязательно измените значения хотя бы следующих переменных: sentence_field audio_field image_field",
+    "url":"mining-from-movies-and-tv-shows.html#nastroika",
+    "parent":"Как майнить предложения из фильмов и сериалов"
   },
   {
-    "title":"Usage",
+    "title":"Как пользоваться Mpvacious",
     "tags":[
       "guide",
       "mpv"
     ],
-    "body":"Make sure Anki is running. Open a video in mpv. Press Ctrl+T to activate clipboard autocopy. Open GoldenDict or open your web browser and activate Rikaitan Search. Enable GoldendDict's \"Scan Popup\" or enable clipboard monitor in Rikaitan Search. When there is a word you want to mine, create a new card. By default, Mpvacious will automatically add media to your card. If the \"new note timer\" is disabled, go back to the mpv window and press Ctrl+M. If you want to grab a sentence that spans multiple lines, press A to open the advanced menu. Then mark the lines you want to appear on the card by pressing C and moving the position with Shift+H and Shift+L. Finish by pressing M. The Anki Browser window should appear with the card updated. See How to for more detailed explanations.",
-    "url":"mining-from-movies-and-tv-shows.html#usage",
-    "parent":"Mining from movies and TV-shows"
+    "body":"Убедитесь, что Anki запущена. Откройте видео в mpv. Нажмите Ctrl+T, чтобы включить автоматическое копирование субтитров в буфер обмена. Откройте GoldenDict или запустите браузер и откройте страницу поиска Rikaitan (Rikaitan Search). Включите всплывающее окно (Scan Popup) в GoldenDict или отслеживание буфера обмена в Rikaitan Search. Когда встретите слово, которое хотите замайнить, создайте новую карточку. По умолчанию Mpvacious автоматически добавит медиафайлы на карточку. Если таймер отслеживания новых записей (new note timer) отключён, вернитесь в окно mpv и нажмите Ctrl+M. Если предложение занимает несколько строк субтитров, нажмите A, чтобы открыть расширенное меню (advanced menu). Затем отметьте строки, которые хотите добавить на карточку: нажмите C и перемещайтесь по строкам клавишами Shift+H и Shift+L. В конце нажмите M. Должно открыться окно списка карточек Anki (Browser) с обновлённой карточкой. Более подробные инструкции вы найдёте в разделе How to.",
+    "url":"mining-from-movies-and-tv-shows.html#kak-polzovatsia-mpvacious",
+    "parent":"Как майнить предложения из фильмов и сериалов"
   },
   {
-    "title":"Creating cards without pausing",
+    "title":"Как создавать карточки без пауз",
     "tags":[
       "guide",
       "mpv"
     ],
-    "body":"You can save sentences for later without adding definitions. Since you don't have to pause to read the dictionary, this approach is less disruptive. Press Ctrl+n to add the current subtitle line to Anki as a new card. When you finish watching, open the Anki Browser and type added:1 to display cards added today. Finally, add dictionary definitions to the cards. If you want to create a card from multiple adjacent subtitle lines, do it using the advanced menu as described in the previous section.",
-    "url":"mining-from-movies-and-tv-shows.html#creating-cards-without-pausing",
-    "parent":"Mining from movies and TV-shows"
+    "body":"Можно сохранять предложения на потом, пока не добавляя определений. Так вы меньше отвлекаетесь от просмотра, ведь не приходится ставить видео на паузу, чтобы заглянуть в словарь. Нажмите Ctrl+n, чтобы создать в Anki карточку с текущей строкой субтитров. После просмотра откройте список карточек Anki и введите added:1, чтобы увидеть все карточки, добавленные сегодня. Остаётся добавить на карточки определения из словаря. Если вы хотите создать карточку из нескольких идущих подряд строк субтитров, воспользуйтесь расширенным меню, как описано в предыдущем разделе.",
+    "url":"mining-from-movies-and-tv-shows.html#kak-sozdavat-kartochki-bez-pauz",
+    "parent":"Как майнить предложения из фильмов и сериалов"
   },
   {
-    "title":"Updating",
+    "title":"Обновление",
     "tags":[
       "guide",
       "mpv"
     ],
-    "body":"To update Mpvacious, run the command below: $ cd ~/.config/mpv/scripts/subs2srs && git pull",
-    "url":"mining-from-movies-and-tv-shows.html#updating",
-    "parent":"Mining from movies and TV-shows"
+    "body":"Чтобы обновить Mpvacious, выполните следующую команду: $ cd ~/.config/mpv/scripts/subs2srs && git pull",
+    "url":"mining-from-movies-and-tv-shows.html#obnovlenie",
+    "parent":"Как майнить предложения из фильмов и сериалов"
   },
   {
-    "title":"Should I use a \"text hooker\" page?",
+    "title":"Стоит ли пользоваться страницей для перехвата текста (text hooker)?",
     "tags":[
       "guide",
       "mpv"
     ],
-    "body":"No. Though you often see such recommendations, I think it unnecessarily complicates your setup. GoldenDict or Rikaitan Search can do the same thing simpler.",
-    "url":"mining-from-movies-and-tv-shows.html#should-i-use-a-text-hooker-page",
-    "parent":"Mining from movies and TV-shows"
+    "body":"Нет. Хотя такие советы встречаются часто, по-моему, это только усложняет настройку. С помощью GoldenDict или Rikaitan Search добиться того же результата гораздо проще.",
+    "url":"mining-from-movies-and-tv-shows.html#stoit-li-polzovatsia-stranitsei-dlia-perekhvata-teksta-text-hooker",
+    "parent":"Как майнить предложения из фильмов и сериалов"
   },
   {
     "title":"Learning Kanji",

@@ -5,9 +5,34 @@
 <link>https://ajatt.top/ru/index.html</link>
 <description>Руководство по изучению японского языка. Самый быстрый способ достичь уровня носителя в иностранном языке.</description>
 <language>ru</language>
-<lastBuildDate>Tue, 03 Nov 2026 00:00:00 +0000</lastBuildDate>
-<pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+<lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
 <atom:link href="https://ajatt.top/ru/feed.rss" rel="self" type="application/rss+xml" />
+    <item>
+        <title>Полезны ли ИИ-ассистенты при изучении японского?</title>
+        <author>Тацумото Рен</author>
+        <description>
+            <![CDATA[                <blockquote>
+<p>Стоит ли пользоваться ChatGPT при изучении японского?
+Я в основном полагаюсь на него, чтобы определить, какие чтения кандзи архаичны и не стоят того, чтобы их учить.
+Обычно я ищу кандзи на Jisho.org,
+но там для каждого чтения приводятся примеры слов.
+По словам ChatGPT, многие из этих чтений архаичны и редко встречаются.
+Я не знаю, как подступиться к изучению кандзи и как отличить устаревшие и редкие слова и чтения
+от тех, которые действительно пригодятся в повседневной жизни.</p>
+</blockquote>
+<p>В вашем случае пользоваться ИИ-ассистентом, пожалуй, можно, хотя особой нужды в этом нет.
+В других случаях всё зависит от задачи. Порой это плохая идея.
+Учите то, что встречаете каждый день во время иммерсии (immersion).
+Значения новых слов ищите в словаре, а не спрашивайте у чат-бота.</p>
+
+]]>
+        </description>
+        <link>https://ajatt.top/ru/are-ai-assistants-good-for-learning-japanese.html</link>
+        <guid>https://ajatt.top/ru/are-ai-assistants-good-for-learning-japanese.html</guid>
+        <dc:creator>Тацумото Рен</dc:creator>
+        <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
         <title>Стоит ли пересматривать одно и то же, пока не поймёшь всё?</title>
         <author>Тацумото Рен</author>
@@ -173,22 +198,17 @@ you forget what those books teach.</p>
         <pubDate>Sat, 23 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-        <title>Have you ever tried using AI to analyze grammar?</title>
+        <title>Вы пробовали разбирать грамматику с помощью ИИ?</title>
         <author>Тацумото Рен</author>
         <description>
-            <![CDATA[                <div class="translation-note">
-<p><strong>Примечание:</strong> Обратите внимание, что эта статья ещё не переведена полностью.
-Если вы хотите помочь, <a href="join-our-community.html">присоединяйтесь к нашему сообществу</a>
-и <a href="https://github.com/tatsumoto-ren/tatsumoto-ren.github.io" rel="noopener noreferrer nofollow">создайте pull request на GitHub</a>.</p>
-</div>
-<blockquote>
-<p>Have you ever tried using AI to analyze grammar in sentences
-in the Foundation or Essentials decks?
-If you tell it to &quot;Do a word by word analysis of the following sentences&quot;
-with an example of what you want the format to be,
-it will produce a pretty nice analysis.</p>
-<p>My own experience is that it is about 95% right, but it is so fast.
-It might be good enough to eliminate the need for learners to add in Tae Kim or something.</p>
+            <![CDATA[                <blockquote>
+<p>Вы когда-нибудь пробовали с помощью ИИ разбирать грамматику предложений
+из колод Foundation или Essentials?
+Если дать ему задание «Разбери следующие предложения по словам»
+и показать на примере, как оформить ответ,
+получится довольно хороший разбор.</p>
+<p>По моему опыту, он прав примерно в 95% случаев. Зато как быстро отвечает!
+Может, этого вполне хватит и тем, кто учит язык, даже не придётся дополнительно читать Тэ Кима или что-то подобное.</p>
 </blockquote>
 
 ]]>
@@ -271,21 +291,6 @@ Running proprietary software solely for immersion is a bad idea.</p>
         <guid>https://ajatt.top/ru/proprietary-games-and-ajatt.html</guid>
         <dc:creator>Тацумото Рен</dc:creator>
         <pubDate>Mon, 17 Nov 2025 01:14:50 +0000</pubDate>
-    </item>
-    <item>
-        <title>О сайте</title>
-        <author>Тацумото Рен</author>
-        <description>
-            <![CDATA[                <p>На этом сайте размещено руководство по изучению языков по методу <a href="whats-ajatt.html">AJATT</a>
-и сопутствующая информация.
-Здесь вы найдёте всё, что нужно знать об изучении иностранных языков.</p>
-
-]]>
-        </description>
-        <link>https://ajatt.top/ru/about-this-site.html</link>
-        <guid>https://ajatt.top/ru/about-this-site.html</guid>
-        <dc:creator>Тацумото Рен</dc:creator>
-        <pubDate>Thu, 30 Oct 2025 15:53:39 +0000</pubDate>
     </item>
 </channel>
 </rss>
