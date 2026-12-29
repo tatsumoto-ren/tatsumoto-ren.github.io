@@ -233,15 +233,35 @@ and saves them in a specified directory on your hard drive.
 You need roughly `8` GiB on your disk
 to store a copy of the entire subtitle catalogue.
 
-If you can't find target language subtitles for a video,
-you can generate them using [pyTranscriber](https://aur.archlinux.org/packages/pytranscriber-bin).
-You're going to get <abbr title="with errors">cursed subtitles</abbr>, but it's better than nothing.
-I have used it a few times for Japanese.
-
 To have mpv load the right subtitles for each episode,
 [rename the subtitle files](retiming-subtitles.html#renaming-subtitles) to match the videos.
 If you want to synchronize the subtitles, see
 [Retiming subtitles](retiming-subtitles.html).
+
+## Generate subtitles
+
+If you can't find target language subtitles for a video,
+you can generate them using [pyTranscriber](https://aur.archlinux.org/packages/pytranscriber-bin).
+You're going to get <abbr title="with errors">cursed subtitles</abbr>, but it's better than nothing.
+I have used it a few times for Japanese.
+Another alternative is [whisper](https://github.com/openai/whisper).
+
+With [uv](https://archlinux.org/packages/extra/x86_64/uv/) installed:
+
+```
+uvx --from openai-whisper whisper "/path/to/video.mkv" \
+  --model medium \
+  --language ja \
+  --output_format srt \
+  --output_dir /path/to \
+  --verbose False \
+  --threads "$(nproc)"
+```
+
+`--model medium` selects the medium-sized speech-recognition model.
+Choose `large`, `small`,
+or [others](https://github.com/openai/whisper/blob/main/README.md#available-models-and-languages)
+depending on available VRAM.
 
 ## SUP subtitles
 
