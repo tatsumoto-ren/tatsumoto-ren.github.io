@@ -3,9 +3,7 @@
 
 import { describe, expect, test, vi } from "vitest";
 
-import { bootSearch, deferred, indexUrl, makeEntry, resultTitles, typeQuery } from "./helpers.ts";
-
-type SearchFixture = Awaited<ReturnType<typeof bootSearch>>;
+import { bootSearch, deferred, indexUrl, makeEntry, resultTitles, typeQuery, type SearchFixture } from "./helpers.ts";
 
 type PendingSearchFixture = Readonly<{
     pendingIndex: PromiseWithResolvers<unknown>;

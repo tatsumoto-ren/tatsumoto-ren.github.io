@@ -45,8 +45,9 @@ function denyHistoryWrite(win: DOMWindow, method: "pushState" | "replaceState"):
 
 /** Reproduce input arriving after Back renders the previous query but before Chromium delivers hashchange. */
 async function navigateBackWithInput(fixture: SearchFixture, values: readonly string[]): Promise<void> {
-    const onHashChange = vi.fn();
-    fixture.win.addEventListener("hashchange", onHashChange);
+    const events: string[] = [];
+    fixture.input?.addEventListener("input", () => events.push("input"));
+    fixture.win.addEventListener("hashchange", () => events.push("hashchange"));
     fixture.win.addEventListener(
         "popstate",
         () => {
@@ -58,7 +59,20 @@ async function navigateBackWithInput(fixture: SearchFixture, values: readonly st
     );
     fixture.win.history.back();
     await vi.runAllTimersAsync();
-    expect(onHashChange).toHaveBeenCalledTimes(1);
+    // Typing after hashchange would pass the result assertions without exercising the race.
+    expect(events).toEqual([...values.map(() => "input"), "hashchange"]);
+}
+
+/** Observe both ways a search can change the URL, including writes that leave history length unchanged. */
+function observeHistoryWrites(history: History): void {
+    vi.spyOn(history, "pushState");
+    vi.spyOn(history, "replaceState");
+}
+
+/** Verify that the current history entry was neither replaced nor followed by a new entry. */
+function assertNoHistoryWrites(history: History): void {
+    expect(history.pushState).not.toHaveBeenCalled();
+    expect(history.replaceState).not.toHaveBeenCalled();
 }
 
 /** Assert one query-clearing URL scenario. */
@@ -90,8 +104,7 @@ function assertRestoredSearch(fixture: SearchFixture, title: string): void {
     expect(resultTitles(fixture.results as HTMLElement)).toEqual([title]);
     expect(fixture.status?.textContent).toBe("Results: 1");
     expect(fixture.win.history.length).toBe(3);
-    expect(fixture.win.history.pushState).not.toHaveBeenCalled();
-    expect(fixture.win.history.replaceState).not.toHaveBeenCalled();
+    assertNoHistoryWrites(fixture.win.history);
 }
 
 describe("query clearing", (): void => {
@@ -163,18 +176,21 @@ describe("query result status", (): void => {
 
 describe("changed hash query navigation", (): void => {
     test.each([
-        "search%20guide",
-        "%20%20search%20guide%20",
-        "search%0Dguide",
-        "search%0Aguide",
-        "search%0D%0Aguide",
-        "%20search%0D%0A%0A%0Dguide%20",
-    ])('restoring and repeating "%s" preserves the history entry', async (encodedQuery): Promise<void> => {
-        const hash = `#section&view=advanced&q=${encodedQuery}`;
+        { encoded: "search%20guide", query: "search guide" },
+        { encoded: "%20%20search%20guide%20", query: "search guide" },
+        { encoded: "search%0Dguide", query: "search guide" },
+        { encoded: "search%0Aguide", query: "search guide" },
+        { encoded: "search%0D%0Aguide", query: "search guide" },
+        { encoded: "%20search%0D%0A%0A%0Dguide%20", query: "search guide" },
+        { encoded: "%20%0A%20", query: "" },
+    ])('restoring and repeating "$encoded" preserves the history entry', async (scenario): Promise<void> => {
+        const hash = `#section&view=advanced&q=${scenario.encoded}`;
         const fixture = await bootSearch({ hash });
-        expect(fixture.input?.value).toBe("search guide");
-        expect(fixture.status?.textContent).toBe("Results: 1");
-        await typeQuery(fixture.input as HTMLInputElement, "search guide");
+        expect(fixture.input?.value).toBe(scenario.query);
+        expect(fixture.status?.textContent).toBe(scenario.query ? "Results: 1" : "");
+        observeHistoryWrites(fixture.win.history);
+        await typeQuery(fixture.input as HTMLInputElement, scenario.query);
+        assertNoHistoryWrites(fixture.win.history);
         expect(fixture.win.history.length).toBe(1);
         expect(fixture.win.location.hash).toBe(hash);
     });
@@ -186,16 +202,14 @@ describe("changed hash query navigation", (): void => {
         history.replaceState(null, "", "#q=!!!");
         await typeQuery(fixture.input as HTMLInputElement, "search");
         expect(fixture.results?.children).toHaveLength(1);
-        vi.spyOn(history, "pushState");
-        vi.spyOn(history, "replaceState");
+        observeHistoryWrites(history);
         history.back();
         await vi.runAllTimersAsync();
         expect(fixture.input?.value).toBe("!!!");
         expect(fixture.status?.textContent).toBe("");
         expect(fixture.results?.children).toHaveLength(0);
         expect(fixture.win.location.hash).toBe("#q=!!!");
-        expect(history.pushState).not.toHaveBeenCalled();
-        expect(history.replaceState).not.toHaveBeenCalled();
+        assertNoHistoryWrites(history);
     });
 
     test("Back cancels pending typing and Forward restores the next search", async (): Promise<void> => {
@@ -208,9 +222,7 @@ describe("changed hash query navigation", (): void => {
         await typeQuery(input, "beta");
         await vi.runAllTimersAsync();
         expect(history.length).toBe(3);
-        // Start observing after the local searches. Replacing an entry would leave the length unchanged.
-        vi.spyOn(history, "pushState");
-        vi.spyOn(history, "replaceState");
+        observeHistoryWrites(history);
         typeQueryNoFlush(input, "unfinished");
         for (const [direction, title] of [
             ["back", "Alpha"],
@@ -220,6 +232,25 @@ describe("changed hash query navigation", (): void => {
             await vi.runAllTimersAsync();
             assertRestoredSearch(fixture, title);
         }
+    });
+
+    test("a stale hashchange leaves the matching navigation event pending", async (): Promise<void> => {
+        const fixture = await bootSearch({ hash: "#q=first" });
+        const win = fixture.win;
+        const input = fixture.input as HTMLInputElement;
+        win.history.replaceState(null, "", "#q=second");
+        win.dispatchEvent(new win.PopStateEvent("popstate"));
+        expect(input.value).toBe("second");
+        typeQueryNoFlush(input, "search");
+        // A delayed event from the previous URL must not consume the marker for the current one.
+        const staleUrl = new URL("#q=first", win.location.href).href;
+        win.dispatchEvent(new win.HashChangeEvent("hashchange", { newURL: staleUrl }));
+        expect(input.value).toBe("search");
+        win.dispatchEvent(new win.HashChangeEvent("hashchange", { newURL: win.location.href }));
+        await vi.runAllTimersAsync();
+        expect(input.value).toBe("search");
+        expect(win.location.hash).toBe("#q=search");
+        expect(fixture.status?.textContent).toBe("Results: 1");
     });
 
     test.each([

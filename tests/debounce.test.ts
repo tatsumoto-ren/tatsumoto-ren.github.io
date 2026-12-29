@@ -66,22 +66,22 @@ describe("search debounce", (): void => {
     test.each(["alpha", "beta"])(
         "cancels pending %s when hash navigation supplies beta",
         async (pending): Promise<void> => {
-            const { input, results, status, win } = await bootSearch({ index: searchIndex });
+            const fixture = await bootSearch({ index: searchIndex });
 
-            typeQueryNoFlush(input as HTMLInputElement, pending);
+            typeQueryNoFlush(fixture.input as HTMLInputElement, pending);
             expect(vi.getTimerCount()).toBe(1);
 
-            win.history.replaceState(null, "", "#q=beta");
-            win.dispatchEvent(new win.HashChangeEvent("hashchange"));
+            fixture.win.history.replaceState(null, "", "#q=beta");
+            fixture.win.dispatchEvent(new fixture.win.HashChangeEvent("hashchange"));
 
             // Hash navigation must cancel, not merely supersede, the stale search.
             expect(vi.getTimerCount()).toBe(0);
-            expect(status?.textContent).toBe("Results: 1");
-            expect(resultTitles(results as HTMLElement)).toEqual(["Beta"]);
+            expect(fixture.status?.textContent).toBe("Results: 1");
+            expect(resultTitles(fixture.results as HTMLElement)).toEqual(["Beta"]);
 
             vi.advanceTimersByTime(DEBOUNCE_MS);
 
-            expect(resultTitles(results as HTMLElement)).toEqual(["Beta"]);
+            expect(resultTitles(fixture.results as HTMLElement)).toEqual(["Beta"]);
         },
     );
 
