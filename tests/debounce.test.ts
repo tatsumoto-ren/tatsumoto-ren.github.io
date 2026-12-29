@@ -3,7 +3,7 @@
 
 import { describe, expect, test, vi } from "vitest";
 
-import { bootSearch, makeEntry, resultTitles, typeQueryNoFlush } from "./helpers.ts";
+import { bootSearch, makeEntry, resultTitles, type SearchFixture, typeQueryNoFlush } from "./helpers.ts";
 
 // DEBOUNCE_MS in blog/res/search.js. Kept in sync manually because search.js
 // intentionally does not export its internals.
@@ -13,6 +13,29 @@ const searchIndex = Object.freeze([
     makeEntry({ title: "Alpha", body: "alpha" }),
     makeEntry({ title: "Beta", body: "beta" }),
 ]);
+
+/**
+ * Track the page's debounce timer. jsdom also schedules a rendering timer after focus changes,
+ * so counting all fake timers can't tell us whether the pending search was canceled.
+ * https://developer.mozilla.org/en-US/docs/Web/API/Window/clearTimeout
+ * @param fixture - Search page with an input and a loaded index.
+ * @param query - Nonempty query to leave pending.
+ * @returns An assertion to run after the action that should cancel the timer.
+ */
+function startPendingSearch(fixture: SearchFixture, query: string): () => void {
+    const { win, input } = fixture;
+    if (input === null) {
+        throw new Error("Cannot start a pending search without a search input.");
+    }
+    const schedule = vi.spyOn(win, "setTimeout");
+    const cancel = vi.spyOn(win, "clearTimeout");
+    typeQueryNoFlush(input, query);
+    expect(schedule).toHaveBeenCalledExactlyOnceWith(expect.any(Function), DEBOUNCE_MS);
+    const timer = schedule.mock.results[0]?.value;
+    expect(timer).toBeDefined();
+    expect(cancel).not.toHaveBeenCalledWith(timer);
+    return () => expect(cancel).toHaveBeenCalledWith(timer);
+}
 
 describe("search debounce", (): void => {
     test.each([
@@ -68,14 +91,13 @@ describe("search debounce", (): void => {
         async (pending): Promise<void> => {
             const fixture = await bootSearch({ index: searchIndex });
 
-            typeQueryNoFlush(fixture.input as HTMLInputElement, pending);
-            expect(vi.getTimerCount()).toBe(1);
+            const assertCanceled = startPendingSearch(fixture, pending);
 
             fixture.win.history.replaceState(null, "", "#q=beta");
             fixture.win.dispatchEvent(new fixture.win.HashChangeEvent("hashchange"));
 
             // Hash navigation must cancel, not merely supersede, the stale search.
-            expect(vi.getTimerCount()).toBe(0);
+            assertCanceled();
             expect(fixture.status?.textContent).toBe("Results: 1");
             expect(resultTitles(fixture.results as HTMLElement)).toEqual(["Beta"]);
 
@@ -86,15 +108,15 @@ describe("search debounce", (): void => {
     );
 
     test("clears immediately and cancels a pending debounce for empty input", async (): Promise<void> => {
-        const { input, results, status, win } = await bootSearch({ hash: "#q=alpha", index: searchIndex });
+        const fixture = await bootSearch({ hash: "#q=alpha", index: searchIndex });
+        const { input, results, status, win } = fixture;
         expect(resultTitles(results as HTMLElement)).toEqual(["Alpha"]);
 
-        typeQueryNoFlush(input as HTMLInputElement, "beta");
-        expect(vi.getTimerCount()).toBe(1);
+        const assertCanceled = startPendingSearch(fixture, "beta");
 
         typeQueryNoFlush(input as HTMLInputElement, "");
 
-        expect(vi.getTimerCount()).toBe(0);
+        assertCanceled();
         expect(status?.textContent).toBe("");
         expect(results?.children).toHaveLength(0);
         expect(win.location.hash).toBe("");

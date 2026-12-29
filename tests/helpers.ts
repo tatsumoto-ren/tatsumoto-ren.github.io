@@ -71,22 +71,22 @@ export type SearchFixture = Readonly<{
 }>;
 
 /**
- * Evaluate a browser script and initialize it on exactly one DOM-ready event.
+ * Evaluate a browser script on a fresh fixture before jsdom fires DOMContentLoaded.
+ * https://developer.mozilla.org/en-US/docs/Web/API/Document/DOMContentLoaded_event
  * @param win - JSDOM window in which to evaluate the script.
  * @param script - Loaded browser script to evaluate.
  * @returns A promise that resolves after DOM-ready initialization.
  */
 export async function evaluateBrowserScript(win: DOMWindow, script: LoadedScript): Promise<void> {
-    const waitsForDomReady = win.document.readyState === "loading";
-    const domReady = waitsForDomReady
-        ? new Promise<void>(resolve =>
-              win.document.addEventListener("DOMContentLoaded", () => resolve(), { once: true }),
-          )
-        : Promise.resolve();
+    // A fresh document can already be interactive while its DOMContentLoaded event is still queued.
+    // Dispatching a synthetic event here would initialize the page twice.
     win.eval(`${script.source}\n//# sourceURL=${script.sourceUrl}`);
-    if (!waitsForDomReady) {
-        win.document.dispatchEvent(new win.Event("DOMContentLoaded"));
-    }
+    const domReady = new Promise<void>(resolve =>
+        win.document.addEventListener("DOMContentLoaded", () => resolve(), { once: true }),
+    );
+    // Run jsdom's queued task without advancing the page's debounce timers.
+    // https://vitest.dev/api/vi.html#vi-advancetimersbytimeasync
+    await vi.advanceTimersByTimeAsync(0);
     await domReady;
 }
 

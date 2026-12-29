@@ -63,7 +63,8 @@ async function assertMarkupValidation(testCase: MarkupValidationCase): Promise<v
 async function assertInitialHashQueryIsRestored(): Promise<void> {
     const { input, status, results, fetchMock } = await bootSearch({ hash: "#q=search" });
 
-    expect(fetchMock).toHaveBeenCalledWith(indexUrl);
+    // A second initialization can render the same results while registering duplicate input handlers.
+    expect(fetchMock).toHaveBeenCalledExactlyOnceWith(indexUrl);
     expect(input?.value).toBe("search");
     expect(status?.textContent).toBe("Results: 1");
     expect(resultTitles(results as HTMLElement)).toEqual(["Search Guide"]);
