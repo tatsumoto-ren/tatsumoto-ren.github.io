@@ -3,7 +3,7 @@ title: "Список ресурсов"
 date: 1621275994
 tags: ["guide"]
 position: [71]
-updated: "19 December 2026"
+updated: "29 December 2026"
 ---
 
 Здесь собраны ресурсы для изучения японского по методу [AJATT](whats-ajatt.html)
@@ -504,7 +504,7 @@ mpv 'https://gitflic.ru/project/utako/utako/blob/raw?file=jp.m3u'
   Обширная коллекция японских субтитров.
 * [Зеркало kitsunekko](https://github.com/Ajatt-Tools/kitsunekko-mirror).
   Склонируйте репозиторий, чтобы сохранить у себя все субтитры с kitsunekko.
-  Подробнее об этом в [руководстве по поиску субтитров](mining-from-movies-and-tv-shows.html#obtain-subtitles).
+  Подробнее об этом в [руководстве по поиску субтитров](mining-from-movies-and-tv-shows.html#gde-naiti-subtitry).
 * [Xavier's Retimed JP Sub Pack](https://nyaa.iss.ink/view/1044354) или [magnet-ссылка](magnet:?xt=urn:btih:c7e8c1df52b306b2cfc99cb4ded8ad8e234b7447&dn=Xavier%27s%20Retimed%20JP%20Sub%20Pack%20v01%20%28425%20Titles%29&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce).
 * [Jimaku Archive 12/01/2025](https://nyaa.si/view/1920638).
   Архив субтитров к аниме и сериалам.
