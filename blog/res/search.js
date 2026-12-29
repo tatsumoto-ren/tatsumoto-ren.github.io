@@ -887,7 +887,7 @@
         searchElements.statusElement.textContent = "";
     }
 
-    /** Mutable debounce scheduling for one loaded search UI. */
+    /** Coordinate debounced input and history navigation for one loaded search UI. */
     class SearchScheduler {
         /**
          * @param {SearchElements} searchElements — immutable search UI references and messages.
@@ -897,6 +897,24 @@
             this.searchElements = searchElements;
             this.searchIndex = searchIndex;
             this.timer = null;
+            this.popstateUrl = null;
+        }
+
+        /**
+         * Synchronize the search UI with the current history entry.
+         * Clearing the first search can leave two identical URLs. Back then fires only popstate.
+         * https://developer.mozilla.org/en-US/docs/Web/API/Window/popstate_event
+         * @param {PopStateEvent | HashChangeEvent} event - Browser navigation event.
+         * @returns {void}
+         */
+        syncNavigation(event) {
+            // Chromium can deliver a keystroke between popstate and its matching hashchange.
+            const handledUrl = this.popstateUrl;
+            this.popstateUrl = event.type === "popstate" ? window.location.href : null;
+            if (event.type === "hashchange" && event.newURL === handledUrl) {
+                return;
+            }
+            syncQueryFromHash(this.searchElements, this);
         }
 
         /**
@@ -914,6 +932,8 @@
          */
         run() {
             this.timer = null;
+            // A same-URL traversal has no matching hashchange. Forget it when a local search takes over.
+            this.popstateUrl = null;
             setQueryInUrl(performSearch(this.searchElements, this.searchIndex));
         }
 
@@ -1010,13 +1030,7 @@
         // Deliberately register only after a successful load.
         // Avoiding mutable pre-load UI state keeps this script easier to reason about.
         searchElements.input.addEventListener("input", () => scheduler.schedule());
-        /**
-         * Synchronize the search UI with the current history entry.
-         * Clearing the first search can leave two identical URLs. Back then fires only popstate.
-         * https://developer.mozilla.org/en-US/docs/Web/API/Window/popstate_event
-         * @returns {void}
-         */
-        const syncNavigation = () => syncQueryFromHash(searchElements, scheduler);
+        const syncNavigation = scheduler.syncNavigation.bind(scheduler);
         window.addEventListener("popstate", syncNavigation);
         window.addEventListener("hashchange", syncNavigation);
     }
