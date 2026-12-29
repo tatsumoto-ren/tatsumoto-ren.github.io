@@ -3,7 +3,7 @@ title: "Mining from movies and TV-shows"
 date: 1622909216
 tags: ["guide", "mpv"]
 position: [43, 0]
-updated: "27 December 2026"
+updated: "29 December 2026"
 ---
 
 [Sentence mining](sentence-mining.html)
@@ -304,7 +304,7 @@ is required on Wayland.
 Mpvacious can be installed with `git`:
 
 ```
-$ git clone 'https://github.com/Ajatt-Tools/mpvacious.git' ~/.config/mpv/scripts/subs2srs
+$ git clone 'https://github.com/Ajatt-Tools/mpvacious.git' ~/.config/mpv/scripts/mpvacious
 ```
 
 ### Configuration
@@ -360,7 +360,7 @@ do it using the advanced menu as described in the previous section.
 To update Mpvacious, run the command below:
 
 ```
-$ cd ~/.config/mpv/scripts/subs2srs && git pull
+$ cd ~/.config/mpv/scripts/mpvacious && git pull
 ```
 
 ## Should I use a "text hooker" page?
