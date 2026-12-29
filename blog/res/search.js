@@ -887,6 +887,15 @@
         searchElements.statusElement.textContent = "";
     }
 
+    /**
+     * Check whether a queued hashchange points to a URL the browser has already left.
+     * @param {PopStateEvent | HashChangeEvent} event - Browser navigation event.
+     * @returns {boolean} False when the event supplies no destination URL.
+     */
+    function isStaleHashChange(event) {
+        return event.type === "hashchange" && Boolean(event.newURL) && event.newURL !== window.location.href;
+    }
+
     /** Coordinate debounced input and history navigation for one loaded search UI. */
     class SearchScheduler {
         /**
@@ -908,6 +917,10 @@
          * @returns {void}
          */
         syncNavigation(event) {
+            // Clearing can replace the URL before the browser delivers the queued hashchange.
+            if (isStaleHashChange(event)) {
+                return;
+            }
             // Chromium can deliver a keystroke between popstate and its matching hashchange.
             const handledUrl = this.popstateUrl;
             this.popstateUrl = event.type === "popstate" ? window.location.href : null;
@@ -927,14 +940,24 @@
         }
 
         /**
+         * Check whether a local search moved away from the last handled popstate URL.
+         * @returns {boolean} True when the remembered URL is no longer current.
+         */
+        hasLeftPopstateUrl() {
+            return this.popstateUrl !== null && this.popstateUrl !== window.location.href;
+        }
+
+        /**
          * Run the current query and clear its timer reference.
          * @returns {void}
          */
         run() {
             this.timer = null;
-            // A same-URL traversal has no matching hashchange. Forget it when a local search takes over.
-            this.popstateUrl = null;
             setQueryInUrl(performSearch(this.searchElements, this.searchIndex));
+            // If replacement was denied, the paired hashchange still points to the URL we already handled.
+            if (this.hasLeftPopstateUrl()) {
+                this.popstateUrl = null;
+            }
         }
 
         /**
