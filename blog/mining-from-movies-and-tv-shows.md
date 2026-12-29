@@ -260,7 +260,7 @@ uvx --from openai-whisper whisper "/path/to/video.mkv" \
 
 `--model medium` selects the medium-sized speech-recognition model.
 Choose `large`, `small`,
-or [others](https://github.com/openai/whisper/blob/main/README.md#available-models-and-languages)
+or [others](https://github.com/openai/whisper/blob/86098128c0b4f24f0e2aa2994de830614b474227/README.md#available-models-and-languages)
 depending on available VRAM.
 
 ## SUP subtitles
