@@ -233,15 +233,35 @@ bindkey -s '^f' '^ucd -- "$(dirname -- "$(fzf)")"\n'
 Вам понадобится около `8` ГиБ свободного места на диске,
 чтобы сохранить копию всего каталога субтитров.
 
-Если вы не можете найти субтитры к видео на изучаемом языке,
-их можно сгенерировать с помощью [pyTranscriber](https://aur.archlinux.org/packages/pytranscriber-bin).
-Получатся <abbr title="с ошибками">кривые субтитры</abbr>, но это лучше, чем ничего.
-Я несколько раз пользовался этой программой для японского.
-
 Чтобы mpv загружал нужные субтитры для каждой серии,
 [переименуйте файлы субтитров](retiming-subtitles.html#pereimenovanie-subtitrov) так, чтобы их имена совпадали с именами видеофайлов.
 О том, как синхронизировать субтитры с видео, читайте в статье
 [«Изменение таймингов субтитров»](retiming-subtitles.html).
+
+## Как сгенерировать субтитры
+
+Если вы не можете найти субтитры к видео на изучаемом языке,
+их можно сгенерировать с помощью [pyTranscriber](https://aur.archlinux.org/packages/pytranscriber-bin).
+Получатся <abbr title="с ошибками">кривые субтитры</abbr>, но это лучше, чем ничего.
+Я несколько раз пользовался этой программой для японского.
+Ещё один вариант: [Whisper](https://github.com/openai/whisper).
+
+Если у вас установлен [uv](https://archlinux.org/packages/extra/x86_64/uv/), выполните следующую команду:
+
+```
+uvx --from openai-whisper whisper "/path/to/video.mkv" \
+  --model medium \
+  --language ja \
+  --output_format srt \
+  --output_dir /path/to \
+  --verbose False \
+  --threads "$(nproc)"
+```
+
+Параметр `--model medium` задаёт модель распознавания речи среднего размера.
+Вы можете выбрать `large`, `small`
+или [другую модель](https://github.com/openai/whisper/blob/86098128c0b4f24f0e2aa2994de830614b474227/README.md#available-models-and-languages)
+в зависимости от того, сколько видеопамяти (VRAM) у вас доступно.
 
 ## Субтитры в формате SUP
 
@@ -304,7 +324,7 @@ Mpvacious добавляет в неё медиафайлы (аудиозапи�
 Mpvacious можно установить с помощью `git`:
 
 ```
-$ git clone 'https://github.com/Ajatt-Tools/mpvacious.git' ~/.config/mpv/scripts/subs2srs
+$ git clone 'https://github.com/Ajatt-Tools/mpvacious.git' ~/.config/mpv/scripts/mpvacious
 ```
 
 ### Настройка
@@ -360,7 +380,7 @@ $ git clone 'https://github.com/Ajatt-Tools/mpvacious.git' ~/.config/mpv/scripts
 Чтобы обновить Mpvacious, выполните следующую команду:
 
 ```
-$ cd ~/.config/mpv/scripts/subs2srs && git pull
+$ cd ~/.config/mpv/scripts/mpvacious && git pull
 ```
 
 ## Стоит ли пользоваться страницей для перехвата текста (text hooker)?

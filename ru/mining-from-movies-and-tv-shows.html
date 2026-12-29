@@ -92,6 +92,9 @@
         <a href="#gde-naiti-subtitry">Где найти субтитры</a>
     </li>
     <li>
+        <a href="#kak-sgenerirovat-subtitry">Как сгенерировать субтитры</a>
+    </li>
+    <li>
         <a href="#subtitry-v-formate-sup">Субтитры в формате SUP</a>
     </li>
     <li>
@@ -332,14 +335,29 @@ bindkey -s '^f' '^ucd -- &quot;$(dirname -- &quot;$(fzf)&quot;)&quot;\n'
 и сохраняет их в указанной папке на вашем жёстком диске.
 Вам понадобится около <code>8</code> ГиБ свободного места на диске,
 чтобы сохранить копию всего каталога субтитров.</p>
-<p>Если вы не можете найти субтитры к видео на изучаемом языке,
-их можно сгенерировать с помощью <a href="https://aur.archlinux.org/packages/pytranscriber-bin" rel="noopener noreferrer nofollow" target="_blank">pyTranscriber</a>.
-Получатся <abbr title="с ошибками">кривые субтитры</abbr>, но это лучше, чем ничего.
-Я несколько раз пользовался этой программой для японского.</p>
 <p>Чтобы mpv загружал нужные субтитры для каждой серии,
 <a href="retiming-subtitles.html#pereimenovanie-subtitrov">переименуйте файлы субтитров</a> так, чтобы их имена совпадали с именами видеофайлов.
 О том, как синхронизировать субтитры с видео, читайте в статье
 <a href="retiming-subtitles.html">«Изменение таймингов субтитров»</a>.</p>
+<h2 id="kak-sgenerirovat-subtitry"><a class="anchor" href="#kak-sgenerirovat-subtitry" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Как сгенерировать субтитры</h2>
+<p>Если вы не можете найти субтитры к видео на изучаемом языке,
+их можно сгенерировать с помощью <a href="https://aur.archlinux.org/packages/pytranscriber-bin" rel="noopener noreferrer nofollow" target="_blank">pyTranscriber</a>.
+Получатся <abbr title="с ошибками">кривые субтитры</abbr>, но это лучше, чем ничего.
+Я несколько раз пользовался этой программой для японского.
+Ещё один вариант: <a href="https://github.com/openai/whisper" rel="noopener noreferrer nofollow" target="_blank">Whisper</a>.</p>
+<p>Если у вас установлен <a href="https://archlinux.org/packages/extra/x86_64/uv/" rel="noopener noreferrer nofollow" target="_blank">uv</a>, выполните следующую команду:</p>
+<div class="pre-wrap"><pre><code>uvx --from openai-whisper whisper &quot;/path/to/video.mkv&quot; \
+  --model medium \
+  --language ja \
+  --output_format srt \
+  --output_dir /path/to \
+  --verbose False \
+  --threads &quot;$(nproc)&quot;
+</code></pre></div>
+<p>Параметр <code>--model medium</code> задаёт модель распознавания речи среднего размера.
+Вы можете выбрать <code>large</code>, <code>small</code>
+или <a href="https://github.com/openai/whisper/blob/86098128c0b4f24f0e2aa2994de830614b474227/README.md#available-models-and-languages" rel="noopener noreferrer nofollow" target="_blank">другую модель</a>
+в зависимости от того, сколько видеопамяти (VRAM) у вас доступно.</p>
 <h2 id="subtitry-v-formate-sup"><a class="anchor" href="#subtitry-v-formate-sup" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Субтитры в формате SUP</h2>
 <p>Иногда к видео удаётся найти только субтитры
 в виде изображений (<code>.sup</code> или <code>.sub</code>).
@@ -386,7 +404,7 @@ Mpvacious добавляет в неё медиафайлы (аудиозапи�
 <a href="https://archlinux.org/packages/extra/x86_64/wl-clipboard/" rel="noopener noreferrer nofollow" target="_blank">wl-copy</a>.</p>
 <h3 id="ustanovka"><a class="anchor" href="#ustanovka" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Установка</h3>
 <p>Mpvacious можно установить с помощью <code>git</code>:</p>
-<div class="pre-wrap"><pre><code>$ git clone 'https://github.com/Ajatt-Tools/mpvacious.git' ~/.config/mpv/scripts/subs2srs
+<div class="pre-wrap"><pre><code>$ git clone 'https://github.com/Ajatt-Tools/mpvacious.git' ~/.config/mpv/scripts/mpvacious
 </code></pre></div>
 <h3 id="nastroika"><a class="anchor" href="#nastroika" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Настройка</h3>
 <p>Скачайте
@@ -448,7 +466,7 @@ Mpvacious автоматически добавит медиафайлы на к
 воспользуйтесь расширенным меню, как описано в предыдущем разделе.</p>
 <h3 id="obnovlenie"><a class="anchor" href="#obnovlenie" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Обновление</h3>
 <p>Чтобы обновить Mpvacious, выполните следующую команду:</p>
-<div class="pre-wrap"><pre><code>$ cd ~/.config/mpv/scripts/subs2srs &amp;&amp; git pull
+<div class="pre-wrap"><pre><code>$ cd ~/.config/mpv/scripts/mpvacious &amp;&amp; git pull
 </code></pre></div>
 <h2 id="stoit-li-polzovatsia-stranitsei-dlia-perekhvata-teksta-text-hooker"><a class="anchor" href="#stoit-li-polzovatsia-stranitsei-dlia-perekhvata-teksta-text-hooker" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Стоит ли пользоваться страницей для перехвата текста (text hooker)?</h2>
 <p>Нет.</p>
