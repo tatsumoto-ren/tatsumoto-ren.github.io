@@ -3,7 +3,7 @@ title: "Setting up Rikaitan"
 date: 1619220247
 tags: ["guide", "dictionaries", "rikaitan"]
 position: [33, 0, 0]
-updated: "23 December 2026"
+updated: "30 December 2026"
 ---
 
 [Rikaitan](https://rikaitan.github.io/)
@@ -186,14 +186,14 @@ and everyone is welcome to add their templates by making a pull request.
 
 #### Settings overview
 
-| Field                | Value                                             |
-| -----------          | -----------                                       |
-| `SentKanji`          | `{cloze-prefix}<b>{cloze-body}</b>{cloze-suffix}` |
-| `VocabKanji`         | `{expression}`                                    |
-| `VocabFurigana`      | `{furigana-plain}`                                |
-| `VocabPitchPattern`  | `{pitch-accents}`                                 |
-| `VocabPitchNum`      | `{pitch-accent-positions}`                        |
-| `VocabDef`           | `{glossary-brief}`                                |
+| Field               | Value                                                                 |
+| -----------         | -----------                                                           |
+| `SentKanji`         | `{cloze-prefix}<b>{cloze-body}</b>{cloze-suffix}`                     |
+| `VocabKanji`        | `{expression}`                                                        |
+| `VocabFurigana`     | `{furigana-plain}`                                                    |
+| `VocabPitchPattern` | `{pitch-accents}`                                                     |
+| `VocabPitchNum`     | `{pitch-accent-positions}`                                            |
+| `VocabDef`          | `{glossary-plain}`, or `{glossary-brief}` if you can tolerate styles. |
 
 <details>
 <summary>Screenshot</summary>
