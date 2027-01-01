@@ -112,6 +112,18 @@ Below you will find the recommended configuration file for rendering Japanese fo
 
 <p align="center"><a class="download_button" href="https://github.com/tatsumoto-ren/dotfiles/blob/main/.config/fontconfig/conf.d/99-japanese-fonts.conf">Download</a></p>
 
+To check whether Fontconfig loaded the file and see which font it picks for `直` and `置`,
+run these commands:
+
+```
+fc-conflist | grep -F '99-japanese-fonts.conf'
+fc-match 'sans-serif:lang=ja:charset=76f4 7f6e'
+```
+
+In the first command's output, look for a `+` next to the file path.
+The second command shows which sans-serif font Fontconfig selects for those two kanji in Japanese.
+On my computer, it's `Noto Sans CJK JP`.
+
 Without the settings, Japanese text looks pixelated.
 Truly a nightmare.
 
