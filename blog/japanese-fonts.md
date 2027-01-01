@@ -53,7 +53,7 @@ You may have font-rendering issues if you don't do that.
 ## Installing fonts
 
 Essential fonts are
-[otf-ipafont](https://archlinux.org/packages/community/any/otf-ipafont/)
+[otf-ipafont](https://archlinux.org/packages/extra/any/otf-ipafont/)
 or
 [noto-fonts-cjk](https://archlinux.org/packages/extra/any/noto-fonts-cjk/).
 I also recommend installing Noto fonts for non-Asian languages and the Noto Emoji font.
@@ -80,7 +80,7 @@ To update the font cache, run `fc-cache -fv`
 
 <img alt="screenshot" float="right" src="img/font-compare.webp">
 
-Install [font-manager](https://archlinux.org/packages/community/x86_64/font-manager/)
+Install [font-manager](https://archlinux.org/packages/extra/x86_64/font-manager/)
 to preview and manage fonts.
 This program lets you compare fonts side by side which is really useful.
 To compare two or more fonts,
@@ -121,7 +121,7 @@ Truly a nightmare.
 ## Disable text glowing
 
 With sub-pixel rendering
-[set to "rgb"](https://wiki.archlinux.org/title/Font_configuration#Pixel_alignment),
+[set to "rgb"](https://wiki.archlinux.org/title/Font_configuration#Subpixel_layout),
 text glows and becomes hard to read.
 Chances are, your system enables it by default.
 
