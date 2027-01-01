@@ -275,12 +275,13 @@ Alternatively, you can apply settings to `body` to change the font of the entire
 
 ## Anki
 
-Anki has a feature that allows you to store font files in the `collection.media` folder
-and sync them with all your devices, including mobile.
-The purpose of this feature is not to enable Anki to display the right fonts,
-they should work properly as long as you've completed the steps above.
-It is to let you have the same fonts on all your devices
-without the need to install them on each device separately.
+Anki has a feature that allows you to
+[store font files](https://docs.ankiweb.net/manual/templates/styling#installing-fonts) in the `collection.media` folder
+and sync them across all your devices, including mobile.
+This feature isn't needed for Anki to display the fonts correctly.
+They should work as long as you've followed the steps above.
+Instead, it lets you use the same fonts on all your devices
+without having to install them on each device separately.
 
 The
 [recommended example deck](setting-up-anki.html#import-an-example-mining-deck)
