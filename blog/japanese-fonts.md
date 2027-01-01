@@ -1,8 +1,9 @@
 ---
-title: Japanese fonts
+title: "Japanese fonts"
 date: 1624216840
-tags: [guide]
+tags: ["guide"]
 position: [16]
+updated: "01 January 2027"
 ---
 
 On a freshly installed GNU/Linux distro
@@ -60,7 +61,7 @@ I also recommend installing Noto fonts for non-Asian languages and the Noto Emoj
 On Arch-based distros you can do everything with this command:
 
 ```
-$ sudo pacman -S --needed ipa-fonts noto-fonts noto-fonts-cjk noto-fonts-emoji
+$ sudo pacman -S --needed otf-ipafont noto-fonts noto-fonts-cjk noto-fonts-emoji
 ```
 
 In [Resources](resources.html#fonts) you will find other fonts I recommend.
