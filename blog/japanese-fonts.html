@@ -245,7 +245,17 @@ to <code>/etc/fonts/conf.d</code> or <code>~/.config/fontconfig/conf.d</code>.</
 <div class="pre-wrap"><pre><code>cp -- /usr/share/fontconfig/conf.avail/10-sub-pixel-none.conf ~/.config/fontconfig/conf.d/
 </code></pre></div>
 <p>In case this file is not available in your system,
-<a href="https://github.com/tatsumoto-ren/dotfiles/blob/main/.config/fontconfig/conf.d/10-no-sub-pixel.conf" rel="noopener noreferrer nofollow" target="_blank">get it from my dotfiles</a>.</p>
+<a href="https://github.com/tatsumoto-ren/dotfiles/blob/main/.config/fontconfig/conf.d/10-no-sub-pixel.conf" rel="noopener noreferrer nofollow" target="_blank">get it from my dotfiles</a>.
+Or save the following as <code>~/.config/fontconfig/conf.d/10-no-sub-pixel.conf</code>:</p>
+<div class="pre-wrap"><pre><code>&lt;?xml version=&quot;1.0&quot;?&gt;
+&lt;!DOCTYPE fontconfig SYSTEM &quot;urn:fontconfig:fonts.dtd&quot;&gt;
+&lt;fontconfig&gt;
+  &lt;description&gt;Disable sub-pixel rendering&lt;/description&gt;
+  &lt;match target=&quot;pattern&quot;&gt;
+    &lt;edit name=&quot;rgba&quot; mode=&quot;append&quot;&gt;&lt;const&gt;none&lt;/const&gt;&lt;/edit&gt;
+  &lt;/match&gt;
+&lt;/fontconfig&gt;
+</code></pre></div>
 <p>To check whether Fontconfig has disabled sub-pixel rendering, run:</p>
 <div class="pre-wrap"><pre><code>fc-match -v 'sans-serif:lang=ja' | grep -w rgba
 </code></pre></div>

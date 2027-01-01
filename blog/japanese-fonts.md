@@ -156,6 +156,18 @@ cp -- /usr/share/fontconfig/conf.avail/10-sub-pixel-none.conf ~/.config/fontconf
 
 In case this file is not available in your system,
 [get it from my dotfiles](https://github.com/tatsumoto-ren/dotfiles/blob/main/.config/fontconfig/conf.d/10-no-sub-pixel.conf).
+Or save the following as `~/.config/fontconfig/conf.d/10-no-sub-pixel.conf`:
+
+```
+<?xml version="1.0"?>
+<!DOCTYPE fontconfig SYSTEM "urn:fontconfig:fonts.dtd">
+<fontconfig>
+  <description>Disable sub-pixel rendering</description>
+  <match target="pattern">
+    <edit name="rgba" mode="append"><const>none</const></edit>
+  </match>
+</fontconfig>
+```
 
 To check whether Fontconfig has disabled sub-pixel rendering, run:
 
