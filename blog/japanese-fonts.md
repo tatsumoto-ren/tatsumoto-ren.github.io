@@ -219,10 +219,12 @@ font pango: Hack, IPAPGothic, Noto Sans Mono CJK JP, FontAwesome, Hack Nerd Font
 ## Firefox
 
 Firefox should automatically pick up your Fontconfig settings.
-If it doesn't, go to "Settings" > "Fonts and Colors" and set the fonts there.
+These instructions also apply to Firefox forks, including [LibreWolf](https://librewolf.net/).
+If it doesn't, go to "Settings", search for "Fonts" and open the advanced font settings.
+Choose "Japanese" under "Fonts for" and select the Japanese fonts you installed.
 
 It is a good idea to disable the
-"Allow pages to choose their own fonts instead of your selections above" setting.
+"Allow pages to choose their own fonts, instead of your selections above" setting.
 It can interfere with the fonts set with fontconfig.
 
 ## Rikaitan
