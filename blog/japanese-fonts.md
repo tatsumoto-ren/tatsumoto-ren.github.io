@@ -218,7 +218,8 @@ font pango: Hack, IPAPGothic, Noto Sans Mono CJK JP, FontAwesome, Hack Nerd Font
 
 ## Firefox
 
-Firefox should automatically pick up your Fontconfig settings.
+[Firefox](https://wiki.archlinux.org/title/List_of_applications/Internet#Gecko-based)
+should automatically pick up your Fontconfig settings.
 These instructions also apply to Firefox forks, including [LibreWolf](https://librewolf.net/).
 If it doesn't, go to "Settings", search for "Fonts" and open the advanced font settings.
 Choose "Japanese" under "Fonts for" and select the Japanese fonts you installed.
