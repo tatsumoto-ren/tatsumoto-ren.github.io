@@ -201,9 +201,10 @@ If it's set to "RGB", the text turns into a rainbow, so I recommend keeping it a
 <p align="center"><img alt="comparison" src="img/rgb_on_off.webp"></p>
 <p align="center"><i>RGB on and off.</i></p>
 
-Some applications ignore Fontconfig settings.
-You can work around this by using
+Some X11 applications ignore Fontconfig settings.
+If they use Xft, you can try
 [X resources](https://wiki.archlinux.org/title/X_resources).
+This also works for X11 applications running under XWayland.
 Below is a snippet from my `~/.Xresources` file.
 
 ```
@@ -216,8 +217,12 @@ Xft.lcdfilter:	lcddefault
 Xft.rgba:	none
 ```
 
+On Arch Linux, `xrdb` comes with the `xorg-xrdb` package.
+Run `xrdb -merge ~/.Xresources` and restart the application.
+
 **Note:** Make sure that you load the X resources file on login.
-If it doesn't happen automatically, you need to edit your `.xinitrc` file or change other settings.
+If you use `startx` and the file isn't loaded automatically,
+add `xrdb -merge ~/.Xresources` to `~/.xinitrc` before the line that starts your window manager.
 Refer to Arch Wiki for instructions.
 
 ## i3wm
