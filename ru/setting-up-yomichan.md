@@ -3,7 +3,7 @@ title: "Настройка Rikaitan"
 date: 1619220247
 tags: ["guide", "dictionaries", "rikaitan"]
 position: [33, 0, 0]
-updated: "28 December 2026"
+updated: "01 January 2027"
 ---
 
 [Rikaitan](https://rikaitan.github.io/)
@@ -186,14 +186,14 @@ Anki запущена, а AnkiConnect установлен.
 
 #### Обзор настроек
 
-| Поле                 | Значение                                          |
-| -----------          | -----------                                       |
-| `SentKanji`          | `{cloze-prefix}<b>{cloze-body}</b>{cloze-suffix}` |
-| `VocabKanji`         | `{expression}`                                    |
-| `VocabFurigana`      | `{furigana-plain}`                                |
-| `VocabPitchPattern`  | `{pitch-accents}`                                 |
-| `VocabPitchNum`      | `{pitch-accent-positions}`                        |
-| `VocabDef`           | `{glossary-brief}`                                |
+| Поле                | Значение                                                                       |
+| -----------         | -----------                                                                    |
+| `SentKanji`         | `{cloze-prefix}<b>{cloze-body}</b>{cloze-suffix}`                              |
+| `VocabKanji`        | `{expression}`                                                                 |
+| `VocabFurigana`     | `{furigana-plain}`                                                             |
+| `VocabPitchPattern` | `{pitch-accents}`                                                              |
+| `VocabPitchNum`     | `{pitch-accent-positions}`                                                     |
+| `VocabDef`          | `{glossary-plain}` или `{glossary-brief}`, если вас не смущает форматирование. |
 
 <details>
 <summary>Снимок экрана</summary>
