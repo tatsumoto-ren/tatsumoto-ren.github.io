@@ -7,7 +7,7 @@
     <!-- meta -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="On a freshly installed GNU/Linux distro Japanese characters may not look pretty. This can be fixed by installing Japanese fonts and creating a proper…">
+    <meta name="description" content="On a freshly installed GNU/Linux distro, Japanese characters may not look pretty. This can be fixed by installing Japanese fonts and creating a proper…">
     <meta name="author" content="Tatsumoto Ren">
     <meta name="keywords" content="Learn Japanese, Tatsumoto&#39;s Guide to Japanese, Path to Japanese fluency, AJATT, All Japanese All The Time">
 
@@ -15,7 +15,7 @@
     <meta property="og:title" content="Japanese fonts | All Japanese All The Time | AJATT">
     <meta property="og:site_name" content="All Japanese All The Time | AJATT">
     <meta property="og:url" content="https://ajatt.top/blog/japanese-fonts.html">
-    <meta property="og:description" content="On a freshly installed GNU/Linux distro Japanese characters may not look pretty. This can be fixed by installing Japanese fonts and creating a proper…">
+    <meta property="og:description" content="On a freshly installed GNU/Linux distro, Japanese characters may not look pretty. This can be fixed by installing Japanese fonts and creating a proper…">
     <meta property="og:image" content="https://ajatt.top/img/logo.webp">
 
     <!-- scripts -->
@@ -139,7 +139,7 @@
         <h1 class="title"><a class="ablack" href="japanese-fonts.html">Japanese fonts</a></h1>
         <div class="subtitle">June 20, 2021 (updated January 01, 2027) &mdash; Tatsumoto Ren</div>
         <!-- text begin -->
-        <p>On a freshly installed GNU/Linux distro
+        <p>On a freshly installed GNU/Linux distro,
 Japanese characters may not look pretty.
 This can be fixed by installing
 <a href="https://wiki.archlinux.org/title/Localization/Japanese#Fonts" rel="noopener noreferrer nofollow" target="_blank">Japanese fonts</a>
@@ -179,10 +179,10 @@ You may have font-rendering issues if you don't do that.</p>
 or
 <a href="https://archlinux.org/packages/extra/any/noto-fonts-cjk/" rel="noopener noreferrer nofollow" target="_blank">noto-fonts-cjk</a>.
 I also recommend installing Noto fonts for non-Asian languages and the Noto Emoji font.</p>
-<p>On Arch-based distros you can do everything with this command:</p>
+<p>On Arch-based distros, you can do everything with this command:</p>
 <div class="pre-wrap"><pre><code>$ sudo pacman -S --needed otf-ipafont noto-fonts noto-fonts-cjk noto-fonts-emoji
 </code></pre></div>
-<p>In <a href="resources.html#fonts">Resources</a> you will find other fonts I recommend.
+<p>In <a href="resources.html#fonts">Resources</a>, you will find other fonts I recommend.
 For example, <code>花園明朝</code> is a good fallback font.
 It supports over 100,000 characters.</p>
 <p>If you're installing fonts manually,
@@ -195,16 +195,16 @@ To update the font cache, run <code>fc-cache -fv</code>
 <img alt="screenshot" float="right" src="img/font-compare.webp">
 <p>Install <a href="https://archlinux.org/packages/extra/x86_64/font-manager/" rel="noopener noreferrer nofollow" target="_blank">font-manager</a>
 to preview and manage fonts.
-This program lets you compare fonts side by side which is really useful.
+This program lets you compare fonts side by side, which is really useful.
 To compare two or more fonts,
-press the <em>three-dots</em> button in the topleft corner of the window and select &quot;compare&quot;.</p>
+press the <em>three-dot</em> button in the top left corner of the window and select &quot;Compare&quot;.</p>
 <h2 id="fontconfig"><a class="anchor" href="#fontconfig" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Fontconfig</h2>
 <p><a href="https://wiki.archlinux.org/title/Font_configuration" rel="noopener noreferrer nofollow" target="_blank">Fontconfig</a>
 determines the system-wide font settings.
 You can use Fontconfig to set the fonts for all the programs you use at once,
 instead of adjusting them one by one.
 This affects the fonts in your browser, Rikaitan popups, Anki, and so on.</p>
-<p><span class="article-note">Note</span>: as with most configurations,
+<p><span class="article-note">Note</span>: As with most configurations,
 it is necessary to manually create the corresponding folder in your home directory
 before creating the configuration file:</p>
 <div class="pre-wrap"><pre><code>mkdir -p -- ~/.config/fontconfig/conf.d/
@@ -233,7 +233,7 @@ Truly a nightmare.</p>
 <a href="https://wiki.archlinux.org/title/Font_configuration#Subpixel_layout" rel="noopener noreferrer nofollow" target="_blank">set to &quot;rgb&quot;</a>,
 text glows and becomes hard to read.
 Chances are, your system enables it by default.</p>
-<p>To disable sub-pixel RGB rendering with fontconfig,
+<p>To disable sub-pixel RGB rendering with Fontconfig,
 remove the corresponding symlink from <code>/etc/fonts/conf.d</code> if it's present.</p>
 <div class="pre-wrap"><pre><code>if [ -L /etc/fonts/conf.d/10-sub-pixel-rgb.conf ]; then
     sudo rm -- /etc/fonts/conf.d/10-sub-pixel-rgb.conf
@@ -244,7 +244,7 @@ from <code>/usr/share/fontconfig/conf.avail</code>
 to <code>/etc/fonts/conf.d</code> or <code>~/.config/fontconfig/conf.d</code>.</p>
 <div class="pre-wrap"><pre><code>cp -- /usr/share/fontconfig/conf.avail/10-sub-pixel-none.conf ~/.config/fontconfig/conf.d/
 </code></pre></div>
-<p>In case this file is not available in your system,
+<p>In case this file is not available on your system,
 <a href="https://github.com/tatsumoto-ren/dotfiles/blob/main/.config/fontconfig/conf.d/10-no-sub-pixel.conf" rel="noopener noreferrer nofollow" target="_blank">get it from my dotfiles</a>.
 Or save the following as <code>~/.config/fontconfig/conf.d/10-no-sub-pixel.conf</code>:</p>
 <div class="pre-wrap"><pre><code>&lt;?xml version=&quot;1.0&quot;?&gt;
@@ -260,9 +260,9 @@ Or save the following as <code>~/.config/fontconfig/conf.d/10-no-sub-pixel.conf<
 <div class="pre-wrap"><pre><code>fc-match -v 'sans-serif:lang=ja' | grep -w rgba
 </code></pre></div>
 <p>If you see <code>rgba: 5(i)(w)</code>, the <code>5</code> means <code>none</code> (sub-pixel rendering is off).</p>
-<p><strong>Tip:</strong> Install <code>etckeeper</code> to see when software updates mess with with your <code>/etc</code> directory.</p>
+<p><strong>Tip:</strong> Install <code>etckeeper</code> to see when software updates mess with your <code>/etc</code> directory.</p>
 <h2 id="bitmap-fonts"><a class="anchor" href="#bitmap-fonts" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Bitmap fonts</h2>
-<p>According to Arch Wiki,
+<p>According to the ArchWiki,
 bitmap fonts are sometimes used as fallbacks for missing fonts,
 which may cause text to be rendered pixelated.
 If you think you need them, open <code>99-japanese-fonts.conf</code> and set <code>embeddedbitmap</code> to <code>true</code>.
@@ -276,9 +276,9 @@ Otherwise, set it to <code>false</code>.</p>
 <h2 id="fonts-in-gtk-apps"><a class="anchor" href="#fonts-in-gtk-apps" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Fonts in GTK apps</h2>
 <p>Install <a href="https://archlinux.org/packages/?name=lxappearance" rel="noopener noreferrer nofollow" target="_blank">lxappearance</a>.
 The program lets you change various font settings.
-In the &quot;Widget&quot; tab select a font that can display Japanese characters.
+In the &quot;Widget&quot; tab, select a font that can display Japanese characters.
 For example, &quot;Noto Sans CJK JP&quot;.
-Antialiasing and hinting aren't too noticeable,
+Antialiasing and hinting aren't too noticeable, so
 feel free to experiment for yourself.
 I just leave them on.</p>
 <p align="center"><img class="shadow" alt="lxappearance" src="img/lxappearance_font_settings.webp"></p>
@@ -304,7 +304,7 @@ Run <code>xrdb -merge ~/.Xresources</code> and restart the application.</p>
 <p><span class="article-note">Note</span>: Make sure that you load the X resources file on login.
 If you use <code>startx</code> and the file isn't loaded automatically,
 add <code>xrdb -merge ~/.Xresources</code> to <code>~/.xinitrc</code> before the line that starts your window manager.
-Refer to Arch Wiki for instructions.</p>
+Refer to the ArchWiki for instructions.</p>
 <h2 id="i3wm"><a class="anchor" href="#i3wm" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>i3wm</h2>
 <p>To render Japanese characters in window titles and in the bar,
 <a href="https://i3wm.org/" rel="noopener noreferrer nofollow" target="_blank">i3wm</a> users can specify Japanese fonts in the config file.</p>
@@ -327,12 +327,12 @@ If it doesn't, go to &quot;Settings&quot;, search for &quot;Fonts&quot; and open
 Choose &quot;Japanese&quot; under &quot;Fonts for&quot; and select the Japanese fonts you installed.</p>
 <p>It is a good idea to disable the
 &quot;Allow pages to choose their own fonts, instead of your selections above&quot; setting.
-It can interfere with the fonts set with fontconfig.</p>
+It can interfere with the fonts set with Fontconfig.</p>
 <h2 id="rikaitan"><a class="anchor" href="#rikaitan" title="Permanent link"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Rikaitan</h2>
-<p>Likewise, no special configuration required.
+<p>Likewise, no special configuration is required.
 If you wish to specify a different font, edit the Popup CSS.</p>
 <p>Go to Rikaitan Settings &gt; &quot;Appearance&quot; &gt; &quot;Configure custom CSS...&quot;.
-Use the browser's &quot;Inspect&quot; feature to find out CSS class names you want to apply font settings to.
+Use the browser's &quot;Inspect&quot; feature to find out the names of the CSS classes you want to apply font settings to.
 For example, the content of dictionary definitions
 can be styled by editing rules for <code>.gloss-content</code>.
 Alternatively, you can apply settings to <code>body</code> to change the font of the entire Popup.</p>
@@ -350,14 +350,14 @@ Instead, it lets you use the same fonts on all your devices
 without having to install them on each device separately.</p>
 <p>The
 <a href="setting-up-anki.html#import-an-example-mining-deck">recommended example deck</a>
-comes with built-in Japanese fonts, no additional action is needed.
+comes with built-in Japanese fonts, so no additional action is needed.
 If you wish to use a different deck, follow the steps below.</p>
 <ol>
 <li>
 <p>Copy the font file of your choice to <code>~/.local/share/Anki2/PROFILE/collection.media</code>,
 where <code>PROFILE</code> is your profile name.
 Start the filename with <code>_</code> so Anki won't list the font as unused when you run &quot;Tools&quot; &gt; &quot;Check Media&quot;.
-For this example I'm going to use a font called <code>_yumin.ttf</code>.</p>
+For this example, I'm going to use a font called <code>_yumin.ttf</code>.</p>
 </li>
 <li>
 <p>Open your Note Type settings.
@@ -381,7 +381,7 @@ that prevents different weights of the same font from loading
 if a locally installed font has been found.</p>
 </li>
 <li>
-<p>Scroll down to <code>.card</code> class and change or append the font's name to <code>font-family</code>.</p>
+<p>Scroll down to the <code>.card</code> class and replace the font name in <code>font-family</code> or add it to the list.</p>
 <div class="pre-wrap"><pre><code>.card {
 	font-family: &quot;My Yu Mincho&quot;;
 }

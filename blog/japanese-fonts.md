@@ -6,7 +6,7 @@ position: [16]
 updated: "01 January 2027"
 ---
 
-On a freshly installed GNU/Linux distro
+On a freshly installed GNU/Linux distro,
 Japanese characters may not look pretty.
 This can be fixed by installing
 [Japanese fonts](https://wiki.archlinux.org/title/Localization/Japanese#Fonts)
@@ -58,13 +58,13 @@ or
 [noto-fonts-cjk](https://archlinux.org/packages/extra/any/noto-fonts-cjk/).
 I also recommend installing Noto fonts for non-Asian languages and the Noto Emoji font.
 
-On Arch-based distros you can do everything with this command:
+On Arch-based distros, you can do everything with this command:
 
 ```
 $ sudo pacman -S --needed otf-ipafont noto-fonts noto-fonts-cjk noto-fonts-emoji
 ```
 
-In [Resources](resources.html#fonts) you will find other fonts I recommend.
+In [Resources](resources.html#fonts), you will find other fonts I recommend.
 For example, `花園明朝` is a good fallback font.
 It supports over 100,000 characters.
 
@@ -82,9 +82,9 @@ To update the font cache, run `fc-cache -fv`
 
 Install [font-manager](https://archlinux.org/packages/extra/x86_64/font-manager/)
 to preview and manage fonts.
-This program lets you compare fonts side by side which is really useful.
+This program lets you compare fonts side by side, which is really useful.
 To compare two or more fonts,
-press the *three-dots* button in the topleft corner of the window and select "compare".
+press the *three-dot* button in the top left corner of the window and select "Compare".
 
 ## Fontconfig
 
@@ -94,7 +94,7 @@ You can use Fontconfig to set the fonts for all the programs you use at once,
 instead of adjusting them one by one.
 This affects the fonts in your browser, Rikaitan popups, Anki, and so on.
 
-**Note**: as with most configurations,
+**Note:** As with most configurations,
 it is necessary to manually create the corresponding folder in your home directory
 before creating the configuration file:
 
@@ -137,7 +137,7 @@ With sub-pixel rendering
 text glows and becomes hard to read.
 Chances are, your system enables it by default.
 
-To disable sub-pixel RGB rendering with fontconfig,
+To disable sub-pixel RGB rendering with Fontconfig,
 remove the corresponding symlink from `/etc/fonts/conf.d` if it's present.
 
 ```
@@ -154,7 +154,7 @@ to `/etc/fonts/conf.d` or `~/.config/fontconfig/conf.d`.
 cp -- /usr/share/fontconfig/conf.avail/10-sub-pixel-none.conf ~/.config/fontconfig/conf.d/
 ```
 
-In case this file is not available in your system,
+In case this file is not available on your system,
 [get it from my dotfiles](https://github.com/tatsumoto-ren/dotfiles/blob/main/.config/fontconfig/conf.d/10-no-sub-pixel.conf).
 Or save the following as `~/.config/fontconfig/conf.d/10-no-sub-pixel.conf`:
 
@@ -177,11 +177,11 @@ fc-match -v 'sans-serif:lang=ja' | grep -w rgba
 
 If you see `rgba: 5(i)(w)`, the `5` means `none` (sub-pixel rendering is off).
 
-**Tip:** Install `etckeeper` to see when software updates mess with with your `/etc` directory.
+**Tip:** Install `etckeeper` to see when software updates mess with your `/etc` directory.
 
 ## Bitmap fonts
 
-According to Arch Wiki,
+According to the ArchWiki,
 bitmap fonts are sometimes used as fallbacks for missing fonts,
 which may cause text to be rendered pixelated.
 If you think you need them, open `99-japanese-fonts.conf` and set `embeddedbitmap` to `true`.
@@ -199,9 +199,9 @@ Otherwise, set it to `false`.
 
 Install [lxappearance](https://archlinux.org/packages/?name=lxappearance).
 The program lets you change various font settings.
-In the "Widget" tab select a font that can display Japanese characters.
+In the "Widget" tab, select a font that can display Japanese characters.
 For example, "Noto Sans CJK JP".
-Antialiasing and hinting aren't too noticeable,
+Antialiasing and hinting aren't too noticeable, so
 feel free to experiment for yourself.
 I just leave them on.
 
@@ -235,7 +235,7 @@ Run `xrdb -merge ~/.Xresources` and restart the application.
 **Note:** Make sure that you load the X resources file on login.
 If you use `startx` and the file isn't loaded automatically,
 add `xrdb -merge ~/.Xresources` to `~/.xinitrc` before the line that starts your window manager.
-Refer to Arch Wiki for instructions.
+Refer to the ArchWiki for instructions.
 
 ## i3wm
 
@@ -266,15 +266,15 @@ Choose "Japanese" under "Fonts for" and select the Japanese fonts you installed.
 
 It is a good idea to disable the
 "Allow pages to choose their own fonts, instead of your selections above" setting.
-It can interfere with the fonts set with fontconfig.
+It can interfere with the fonts set with Fontconfig.
 
 ## Rikaitan
 
-Likewise, no special configuration required.
+Likewise, no special configuration is required.
 If you wish to specify a different font, edit the Popup CSS.
 
 Go to Rikaitan Settings > "Appearance" > "Configure custom CSS...".
-Use the browser's "Inspect" feature to find out CSS class names you want to apply font settings to.
+Use the browser's "Inspect" feature to find out the names of the CSS classes you want to apply font settings to.
 For example, the content of dictionary definitions
 can be styled by editing rules for `.gloss-content`.
 Alternatively, you can apply settings to `body` to change the font of the entire Popup.
@@ -297,13 +297,13 @@ without having to install them on each device separately.
 
 The
 [recommended example deck](setting-up-anki.html#import-an-example-mining-deck)
-comes with built-in Japanese fonts, no additional action is needed.
+comes with built-in Japanese fonts, so no additional action is needed.
 If you wish to use a different deck, follow the steps below.
 
 1) Copy the font file of your choice to `~/.local/share/Anki2/PROFILE/collection.media`,
 where `PROFILE` is your profile name.
 Start the filename with `_` so Anki won't list the font as unused when you run "Tools" > "Check Media".
-For this example I'm going to use a font called `_yumin.ttf`.
+For this example, I'm going to use a font called `_yumin.ttf`.
 2) Open your Note Type settings.
 Go to "Tools" > "Manage Note Types" > choose your Note Type > "Cards" > "Styling".
 3) Paste the following CSS to tell Anki to load the font when you open the Reviewer.
@@ -324,7 +324,7 @@ Go to "Tools" > "Manage Note Types" > choose your Note Type > "Cards" > "Styling
 	It is better if you make it unique because on certain systems you may run into a bug
 	that prevents different weights of the same font from loading
 	if a locally installed font has been found.
-4) Scroll down to `.card` class and change or append the font's name to `font-family`.
+4) Scroll down to the `.card` class and replace the font name in `font-family` or add it to the list.
 
 	```
 	.card {
