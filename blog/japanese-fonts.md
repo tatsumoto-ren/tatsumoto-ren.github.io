@@ -258,7 +258,7 @@ If you wish to use a different deck, follow the steps below.
 
 1) Copy the font file of your choice to `~/.local/share/Anki2/PROFILE/collection.media`,
 where `PROFILE` is your profile name.
-The filename must start with `_` or Anki will delete the file if you run "Tools" > "Check media".
+Start the filename with `_` so Anki won't list the font as unused when you run "Tools" > "Check Media".
 For this example I'm going to use a font called `_yumin.ttf`.
 2) Open your Note Type settings.
 Go to "Tools" > "Manage Note Types" > choose your Note Type > "Cards" > "Styling".
