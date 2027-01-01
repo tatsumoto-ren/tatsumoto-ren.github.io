@@ -157,6 +157,14 @@ cp -- /usr/share/fontconfig/conf.avail/10-sub-pixel-none.conf ~/.config/fontconf
 In case this file is not available in your system,
 [get it from my dotfiles](https://github.com/tatsumoto-ren/dotfiles/blob/main/.config/fontconfig/conf.d/10-no-sub-pixel.conf).
 
+To check whether Fontconfig has disabled sub-pixel rendering, run:
+
+```
+fc-match -v 'sans-serif:lang=ja' | grep -w rgba
+```
+
+If you see `rgba: 5(i)(w)`, the `5` means `none` (sub-pixel rendering is off).
+
 **Tip:** Install `etckeeper` to see when software updates mess with with your `/etc` directory.
 
 ## Bitmap fonts
