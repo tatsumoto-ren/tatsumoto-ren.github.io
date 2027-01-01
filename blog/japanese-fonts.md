@@ -126,10 +126,12 @@ text glows and becomes hard to read.
 Chances are, your system enables it by default.
 
 To disable sub-pixel RGB rendering with fontconfig,
-remove the corresponding config file from `/etc/fonts/conf.d`.
+remove the corresponding symlink from `/etc/fonts/conf.d` if it's present.
 
 ```
-sudo rm -- /etc/fonts/conf.d/10-sub-pixel-rgb.conf
+if [ -L /etc/fonts/conf.d/10-sub-pixel-rgb.conf ]; then
+    sudo rm -- /etc/fonts/conf.d/10-sub-pixel-rgb.conf
+fi
 ```
 
 Copy (or symlink) the file that disables sub-pixel RGB rendering
@@ -137,7 +139,7 @@ from `/usr/share/fontconfig/conf.avail`
 to `/etc/fonts/conf.d` or `~/.config/fontconfig/conf.d`.
 
 ```
-cp -- /usr/share/fontconfig/conf.avail/10-no-sub-pixel.conf ~/.config/fontconfig/conf.d
+cp -- /usr/share/fontconfig/conf.avail/10-sub-pixel-none.conf ~/.config/fontconfig/conf.d/
 ```
 
 In case this file is not available in your system,

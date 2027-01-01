@@ -226,13 +226,15 @@ Truly a nightmare.</p>
 text glows and becomes hard to read.
 Chances are, your system enables it by default.</p>
 <p>To disable sub-pixel RGB rendering with fontconfig,
-remove the corresponding config file from <code>/etc/fonts/conf.d</code>.</p>
-<div class="pre-wrap"><pre><code>sudo rm -- /etc/fonts/conf.d/10-sub-pixel-rgb.conf
+remove the corresponding symlink from <code>/etc/fonts/conf.d</code> if it's present.</p>
+<div class="pre-wrap"><pre><code>if [ -L /etc/fonts/conf.d/10-sub-pixel-rgb.conf ]; then
+    sudo rm -- /etc/fonts/conf.d/10-sub-pixel-rgb.conf
+fi
 </code></pre></div>
 <p>Copy (or symlink) the file that disables sub-pixel RGB rendering
 from <code>/usr/share/fontconfig/conf.avail</code>
 to <code>/etc/fonts/conf.d</code> or <code>~/.config/fontconfig/conf.d</code>.</p>
-<div class="pre-wrap"><pre><code>cp -- /usr/share/fontconfig/conf.avail/10-no-sub-pixel.conf ~/.config/fontconfig/conf.d
+<div class="pre-wrap"><pre><code>cp -- /usr/share/fontconfig/conf.avail/10-sub-pixel-none.conf ~/.config/fontconfig/conf.d/
 </code></pre></div>
 <p>In case this file is not available in your system,
 <a href="https://github.com/tatsumoto-ren/dotfiles/blob/main/.config/fontconfig/conf.d/10-no-sub-pixel.conf" rel="noopener noreferrer nofollow" target="_blank">get it from my dotfiles</a>.</p>
