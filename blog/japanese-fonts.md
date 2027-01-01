@@ -70,7 +70,7 @@ It supports over 100,000 characters.
 
 If you're installing fonts manually,
 they need to be saved in a directory known to Fontconfig.
-This is either `~/.local/share/fonts` or `/usr/share/fonts/`.
+Use `~/.local/share/fonts/` for your account or `/usr/local/share/fonts/` for all users.
 
 To list installed fonts, run `fc-list`.
 To update the font cache, run `fc-cache -fv`
