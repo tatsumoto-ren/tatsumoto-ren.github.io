@@ -3,7 +3,7 @@ title: "Setting up Rikaitan"
 date: 1619220247
 tags: ["guide", "dictionaries", "rikaitan"]
 position: [33, 0, 0]
-updated: "30 December 2026"
+updated: "01 January 2027"
 ---
 
 [Rikaitan](https://rikaitan.github.io/)
@@ -281,7 +281,7 @@ but there are a few important modifications I'd like to mention.
    ruby:hover rt { visibility: visible; }
    ```
 1) **Increase font size.**
-   By default, Rikaitan uses very small font.
+   By default, Rikaitan uses a very small font.
    If you're using monolingual dictionaries, you're going to find the font uncomfortable.
    To increase its size, the following code can be used.
 
@@ -304,6 +304,8 @@ but there are a few important modifications I'd like to mention.
    ```
 
    Adjust the size to suit your preference.
+   You can also [specify a different font](japanese-fonts.html#rikaitan)
+   using the `font-family` property.
 1) **Make tags smaller.**
    Tags aren't that important, so it makes sense to shrink them a bit to save space.
 
