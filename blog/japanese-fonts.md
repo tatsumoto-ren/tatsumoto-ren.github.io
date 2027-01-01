@@ -238,6 +238,9 @@ Here's an example:
 font pango: Hack, IPAPGothic, Noto Sans Mono CJK JP, FontAwesome, Hack Nerd Font Mono 9
 ```
 
+If your `bar` block has its own `font` line, update that line too.
+Save the file and run `i3 reload` to apply the changes.
+
 * My `i3` config can be found [in my dotfiles](https://github.com/tatsumoto-ren/dotfiles/blob/main/.config/i3/config).
 * [i3 config reference](https://i3wm.org/docs/userguide.html#fonts).
 
