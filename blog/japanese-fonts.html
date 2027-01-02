@@ -236,25 +236,14 @@ Truly a nightmare.</p>
 colored fringes appear around letters, making the text glow and become hard to read.
 Chances are, your system enables it by default.</p>
 <p>To disable sub-pixel RGB rendering with Fontconfig,
-remove the corresponding symlink from <code>/etc/fonts/conf.d</code> if it's present.</p>
-<div class="pre-wrap"><pre><code>if [ -L /etc/fonts/conf.d/10-sub-pixel-rgb.conf ]; then
-    sudo rm -- /etc/fonts/conf.d/10-sub-pixel-rgb.conf
-fi
-</code></pre></div>
-<p>Copy (or symlink) the file that disables sub-pixel RGB rendering
-from <code>/usr/share/fontconfig/conf.avail</code>
-to <code>/etc/fonts/conf.d</code> or <code>~/.config/fontconfig/conf.d</code>.</p>
-<div class="pre-wrap"><pre><code>cp -- /usr/share/fontconfig/conf.avail/10-sub-pixel-none.conf ~/.config/fontconfig/conf.d/
-</code></pre></div>
-<p>In case this file is not available on your system,
-<a href="https://github.com/tatsumoto-ren/dotfiles/blob/main/.config/fontconfig/conf.d/10-no-sub-pixel.conf" rel="noopener noreferrer nofollow" target="_blank">get it from my dotfiles</a>.
-Or save the following as <code>~/.config/fontconfig/conf.d/10-no-sub-pixel.conf</code>:</p>
+save the following as <code>~/.config/fontconfig/conf.d/11-no-sub-pixel.conf</code>.
+This overrides the RGB setting for your account without changing any system configuration files.</p>
 <div class="pre-wrap"><pre><code>&lt;?xml version=&quot;1.0&quot;?&gt;
 &lt;!DOCTYPE fontconfig SYSTEM &quot;urn:fontconfig:fonts.dtd&quot;&gt;
 &lt;fontconfig&gt;
   &lt;description&gt;Disable sub-pixel rendering&lt;/description&gt;
-  &lt;match target=&quot;pattern&quot;&gt;
-    &lt;edit name=&quot;rgba&quot; mode=&quot;append&quot;&gt;&lt;const&gt;none&lt;/const&gt;&lt;/edit&gt;
+  &lt;match target=&quot;font&quot;&gt;
+    &lt;edit name=&quot;rgba&quot; mode=&quot;assign&quot;&gt;&lt;const&gt;none&lt;/const&gt;&lt;/edit&gt;
   &lt;/match&gt;
 &lt;/fontconfig&gt;
 </code></pre></div>
