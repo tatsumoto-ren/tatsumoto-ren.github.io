@@ -3,7 +3,7 @@ title: "Настройка Rikaitan"
 date: 1619220247
 tags: ["guide", "dictionaries", "rikaitan"]
 position: [33, 0, 0]
-updated: "01 January 2027"
+updated: "02 January 2027"
 ---
 
 [Rikaitan](https://rikaitan.github.io/)
@@ -304,6 +304,8 @@ ul, ol {
    ```
 
    Подберите удобный для вас размер.
+   Вы также можете [задать другой шрифт](japanese-fonts.html#rikaitan)
+   с помощью свойства `font-family`.
 1) **Уменьшите теги.**
    Теги не так уж важны, поэтому ради экономии места их можно немного уменьшить.
 
