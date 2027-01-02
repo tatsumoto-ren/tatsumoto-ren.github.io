@@ -6490,7 +6490,7 @@
     "tags":[
       "guide"
     ],
-    "body":"On a freshly installed GNU/Linux distro Japanese characters may not look pretty. This can be fixed by installing Japanese fonts and creating a proper Fontconfig configuration file.",
+    "body":"On a freshly installed GNU/Linux distro, Japanese characters may not look pretty. This can be fixed by installing Japanese fonts and creating a proper Fontconfig configuration file.",
     "url":"japanese-fonts.html",
     "date":"2021-06-20"
   },
@@ -6508,7 +6508,7 @@
     "tags":[
       "guide"
     ],
-    "body":"First and foremost, ensure that you have generated the Japanese locale. You may have font-rendering issues if you don't do that.",
+    "body":"First and foremost, ensure that you have generated the Japanese locale. You don't need to change your system language to display Japanese text. However, if Japanese fonts don't display correctly in some applications, launching them with LANG=ja_JP.UTF-8 may fix the problem. Keep in mind that this may also change the application's interface language to Japanese.",
     "url":"japanese-fonts.html#locale",
     "parent":"Japanese fonts"
   },
@@ -6517,7 +6517,7 @@
     "tags":[
       "guide"
     ],
-    "body":"Essential fonts are otf-ipafont or noto-fonts-cjk. I also recommend installing Noto fonts for non-Asian languages and the Noto Emoji font. On Arch-based distros you can do everything with this command: $ sudo pacman -S --needed ipa-fonts noto-fonts noto-fonts-cjk noto-fonts-emoji In Resources you will find other fonts I recommend. For example, 花園明朝 is a good fallback font. It supports over 100,000 characters. If you're installing fonts manually, they need to be saved in a directory known to Fontconfig. This is either ~/.local/share/fonts or /usr/share/fonts/. To list installed fonts, run fc-list. To update the font cache, run fc-cache -fv (usually unnecessary as software using the fontconfig library does this).",
+    "body":"Essential fonts are otf-ipafont or noto-fonts-cjk. I also recommend installing Noto fonts for non-Asian languages and the Noto Emoji font. The command below also installs Fontconfig, which provides the fc-* tools we'll use to check the fonts. On Arch-based distros, you can do everything with this command: sudo pacman -S --needed fontconfig otf-ipafont noto-fonts noto-fonts-cjk noto-fonts-emoji In Resources, you will find other fonts I recommend. For example, 花園明朝 is a good fallback font. It supports over 100,000 characters. If you're installing fonts manually, they need to be saved in a directory known to Fontconfig. Use ~/.local/share/fonts/ for your account or /usr/local/share/fonts/ for all users. To list installed fonts, run fc-list. To update the font cache, run fc-cache -fv (usually unnecessary as software using the fontconfig library does this).",
     "url":"japanese-fonts.html#installing-fonts",
     "parent":"Japanese fonts"
   },
@@ -6526,7 +6526,7 @@
     "tags":[
       "guide"
     ],
-    "body":"Install font-manager to preview and manage fonts. This program lets you compare fonts side by side which is really useful. To compare two or more fonts, press the three-dots button in the topleft corner of the window and select \"compare\".",
+    "body":"Install font-manager to preview and manage fonts. This program lets you compare fonts side by side, which is really useful. To compare two or more fonts, press the three-dot button in the top left corner of the window and select \"Compare\".",
     "url":"japanese-fonts.html#managing-fonts",
     "parent":"Japanese fonts"
   },
@@ -6535,7 +6535,7 @@
     "tags":[
       "guide"
     ],
-    "body":"Fontconfig determines the system-wide font settings. You can use Fontconfig to set the fonts for all the programs you use at once, instead of adjusting them one by one. This affects the fonts in your browser, Rikaitan popups, Anki, and so on. Note: as with most configurations, it is necessary to manually create the corresponding folder in your home directory before creating the configuration file: mkdir -p -- ~/.config/fontconfig/conf.d/ Then, create a config file named ~/.config/fontconfig/conf.d/99-japanese-fonts.conf. The name of the file must always begin with a two-digit number. The system reads this file to discover the preferred fonts and rendering settings. After making changes to the configuration file, you may need to restart the applications to load the new settings. Below you will find the recommended configuration file for rendering Japanese fonts. Download Without the settings, Japanese text looks pixelated. Truly a nightmare. A file manager app before and after applying Fontconfig settings.",
+    "body":"Fontconfig determines the system-wide font settings. You can use Fontconfig to set the fonts for all the programs you use at once, instead of adjusting them one by one. This affects the fonts in your browser, Rikaitan popups, Anki, and so on. The settings below apply only to your user account. Note: As with most configurations, it is necessary to manually create the corresponding folder in your home directory before creating the configuration file: mkdir -p -- ~/.config/fontconfig/conf.d/ Then, create a config file named ~/.config/fontconfig/conf.d/99-japanese-fonts.conf. The filename must start with a digit. Fontconfig reads the numbered .conf files in this directory in alphabetical order. The system reads this file to discover the preferred fonts and rendering settings. After making changes to the configuration file, you may need to restart the applications to load the new settings. Below you will find the recommended configuration file for rendering Japanese fonts. Download To check whether Fontconfig loaded the file and see which font it picks for 直 and 置, run these commands: fc-conflist | grep -F '99-japanese-fonts.conf' fc-match 'sans-serif:lang=ja:charset=76f4 7f6e' In the first command's output, look for a + next to the file path. The second command shows which sans-serif font Fontconfig selects for those two kanji in Japanese. On my computer, it's Noto Sans CJK JP. Without the settings, Japanese text looks pixelated. Truly a nightmare. A file manager app before and after applying Fontconfig settings.",
     "url":"japanese-fonts.html#fontconfig",
     "parent":"Japanese fonts"
   },
@@ -6544,7 +6544,7 @@
     "tags":[
       "guide"
     ],
-    "body":"With sub-pixel rendering set to \"rgb\", text glows and becomes hard to read. Chances are, your system enables it by default. To disable sub-pixel RGB rendering with fontconfig, remove the corresponding config file from /etc/fonts/conf.d. sudo rm -- /etc/fonts/conf.d/10-sub-pixel-rgb.conf Copy (or symlink) the file that disables sub-pixel RGB rendering from /usr/share/fontconfig/conf.avail to /etc/fonts/conf.d or ~/.config/fontconfig/conf.d. cp -- /usr/share/fontconfig/conf.avail/10-no-sub-pixel.conf ~/.config/fontconfig/conf.d In case this file is not available in your system, get it from my dotfiles. Tip: Install etckeeper to see when software updates mess with with your /etc directory.",
+    "body":"With sub-pixel rendering set to \"rgb\", colored fringes appear around letters, making the text glow and become hard to read. Chances are, your system enables it by default. To disable sub-pixel RGB rendering with Fontconfig, save the following as ~/.config/fontconfig/conf.d/11-no-sub-pixel.conf. This overrides the RGB setting for your account without changing any system configuration files. <?xml version=\"1.0\"?> <!DOCTYPE fontconfig SYSTEM \"urn:fontconfig:fonts.dtd\"> <fontconfig> <description>Disable sub-pixel rendering</description> <match target=\"font\"> <edit name=\"rgba\" mode=\"assign\"><const>none</const></edit> </match> </fontconfig> To check whether Fontconfig has disabled sub-pixel rendering, run: fc-match -v 'sans-serif:lang=ja' | grep -w rgba If you see rgba: 5(i)(w), the 5 means none (sub-pixel rendering is off). Tip: Install etckeeper to see when software updates mess with your /etc directory.",
     "url":"japanese-fonts.html#disable-text-glowing",
     "parent":"Japanese fonts"
   },
@@ -6553,7 +6553,7 @@
     "tags":[
       "guide"
     ],
-    "body":"According to Arch Wiki, bitmap fonts are sometimes used as fallbacks for missing fonts, which may cause text to be rendered pixelated. If you think you need them, open 99-japanese-fonts.conf and set embeddedbitmap to true. Otherwise, set it to false. <match target=\"font\"> <edit name=\"embeddedbitmap\" mode=\"assign\"> <bool>true</bool> </edit> </match>",
+    "body":"According to the ArchWiki, bitmap fonts are sometimes used as fallbacks for missing fonts, which may cause text to be rendered pixelated. If you think you need them, open 99-japanese-fonts.conf and set embeddedbitmap to true. Otherwise, set it to false. <match target=\"font\"> <edit name=\"embeddedbitmap\" mode=\"assign\"> <bool>true</bool> </edit> </match>",
     "url":"japanese-fonts.html#bitmap-fonts",
     "parent":"Japanese fonts"
   },
@@ -6562,7 +6562,7 @@
     "tags":[
       "guide"
     ],
-    "body":"Install lxappearance. The program lets you change various font settings. In the \"Widget\" tab select a font that can display Japanese characters. For example, \"Noto Sans CJK JP\". Antialiasing and hinting aren't too noticeable, feel free to experiment for yourself. I just leave them on. The setting that does noticeably affect how text looks is sub-pixel geometry. If it's set to \"RGB\", the text turns into a rainbow, so I recommend keeping it at \"none\". RGB on and off. Some applications ignore Fontconfig settings. You can work around this by using X resources. Below is a snippet from my ~/.Xresources file. Xft.antialias: 1 Xft.autohint: 0 Xft.dpi: 96 Xft.hinting: 1 Xft.hintstyle: hintslight Xft.lcdfilter: lcddefault Xft.rgba: none Note: Make sure that you load the X resources file on login. If it doesn't happen automatically, you need to edit your .xinitrc file or change other settings. Refer to Arch Wiki for instructions.",
+    "body":"Install lxappearance. The program lets you change various font settings. In the \"Widget\" tab, select a font that can display Japanese characters. For example, \"Noto Sans CJK JP\". Antialiasing and hinting aren't too noticeable, so feel free to experiment for yourself. I just leave them on. The setting that does noticeably affect how text looks is sub-pixel geometry. If it's set to \"RGB\", the text turns into a rainbow, so I recommend keeping it at \"none\". RGB on and off. Some X11 applications ignore Fontconfig settings. If they use Xft, you can try X resources. This also works for X11 applications running under XWayland. Below is a snippet from my ~/.Xresources file. Xft.antialias: 1 Xft.autohint: 0 Xft.dpi: 96 Xft.hinting: 1 Xft.hintstyle: hintslight Xft.lcdfilter: lcddefault Xft.rgba: none On Arch Linux, xrdb comes with the xorg-xrdb package. Run xrdb -merge ~/.Xresources and restart the application. Note: Make sure that you load the X resources file on login. If you use startx and the file isn't loaded automatically, add xrdb -merge ~/.Xresources to ~/.xinitrc before the line that starts your window manager. Refer to the ArchWiki for instructions.",
     "url":"japanese-fonts.html#fonts-in-gtk-apps",
     "parent":"Japanese fonts"
   },
@@ -6571,7 +6571,7 @@
     "tags":[
       "guide"
     ],
-    "body":"To render Japanese characters in window titles and in the bar, i3wm users can specify Japanese fonts in the config file. Edit ~/.config/i3/config and define a list of fonts separated by commas. Font size is added once at the end of the line. Here's an example: font pango: Hack, IPAPGothic, Noto Sans Mono CJK JP, FontAwesome, Hack Nerd Font Mono 9 My i3 config can be found in my dotfiles. i3 config reference.",
+    "body":"To render Japanese characters in window titles and in the bar, i3wm users can specify Japanese fonts in the config file. Edit ~/.config/i3/config and define a list of fonts separated by commas. Font size is added once at the end of the line. Here's an example: font pango: Hack, IPAPGothic, Noto Sans Mono CJK JP, FontAwesome, Hack Nerd Font Mono 9 If your bar block has its own font line, update that line too. Save the file and run i3 reload to apply the changes. My i3 config can be found in my dotfiles. i3 config reference.",
     "url":"japanese-fonts.html#i3wm",
     "parent":"Japanese fonts"
   },
@@ -6580,7 +6580,7 @@
     "tags":[
       "guide"
     ],
-    "body":"Firefox should automatically pick up your Fontconfig settings. If it doesn't, go to \"Settings\" > \"Fonts and Colors\" and set the fonts there. It is a good idea to disable the \"Allow pages to choose their own fonts instead of your selections above\" setting. It can interfere with the fonts set with fontconfig.",
+    "body":"Firefox should automatically pick up your Fontconfig settings. These instructions also apply to Firefox forks, including LibreWolf. If it doesn't, go to \"Settings\", search for \"Fonts\" and open the advanced font settings. Choose \"Japanese\" under \"Fonts for\" and select the Japanese fonts you installed. It is a good idea to disable the \"Allow pages to choose their own fonts, instead of your selections above\" setting. It can interfere with the fonts set with Fontconfig.",
     "url":"japanese-fonts.html#firefox",
     "parent":"Japanese fonts"
   },
@@ -6589,7 +6589,7 @@
     "tags":[
       "guide"
     ],
-    "body":"Likewise, no special configuration required. If you wish to specify a different font, edit the Popup CSS. Go to Rikaitan Settings > \"Appearance\" > \"Configure custom CSS...\". Use the browser's \"Inspect\" feature to find out CSS class names you want to apply font settings to. For example, the content of dictionary definitions can be styled by editing rules for .gloss-content. Alternatively, you can apply settings to body to change the font of the entire Popup. .gloss-content { font-family: Yu Mincho; }",
+    "body":"Likewise, no special configuration is required. If you wish to specify a different font, edit the Popup CSS. Go to Rikaitan Settings > \"Appearance\" > \"Configure custom CSS...\". Use the browser's \"Inspect\" feature to find out the names of the CSS classes you want to apply font settings to. For example, the content of dictionary definitions can be styled by editing rules for .gloss-content. Alternatively, you can apply settings to body to change the font of the entire Popup. .gloss-content { font-family: Yu Mincho; }",
     "url":"japanese-fonts.html#rikaitan",
     "parent":"Japanese fonts"
   },
@@ -6598,7 +6598,7 @@
     "tags":[
       "guide"
     ],
-    "body":"Anki has a feature that allows you to store font files in the collection.media folder and sync them with all your devices, including mobile. The purpose of this feature is not to enable Anki to display the right fonts, they should work properly as long as you've completed the steps above. It is to let you have the same fonts on all your devices without the need to install them on each device separately. The recommended example deck comes with built-in Japanese fonts, no additional action is needed. If you wish to use a different deck, follow the steps below. Copy the font file of your choice to ~/.local/share/Anki2/PROFILE/collection.media, where PROFILE is your profile name. The filename must start with _ or Anki will delete the file if you run \"Tools\" > \"Check media\". For this example I'm going to use a font called _yumin.ttf. Open your Note Type settings. Go to \"Tools\" > \"Manage Note Types\" > choose your Note Type > \"Cards\" > \"Styling\". Paste the following CSS to tell Anki to load the font when you open the Reviewer. @font-face { font-family: \"My Yu Mincho\"; src: local(\"Yu Mincho\"), local(\"游明朝\"), url(\"_yumin.ttf\"); } The local setting makes sure the font doesn't get loaded if it's already installed system-wide. Mind what name you specify for the font. It is better if you make it unique because on certain systems you may run into a bug that prevents different weights of the same font from loading if a locally installed font has been found. Scroll down to .card class and change or append the font's name to font-family. .card { font-family: \"My Yu Mincho\"; } If you review on Android, note that there's a bug that causes AnkiDroid to run out of memory and crash when using fonts stored in collection.media. If this happens to you, consider installing a different WebView implementation or not using custom fonts at all.",
+    "body":"Anki has a feature that allows you to store font files in the collection.media folder and sync them across all your devices, including mobile. This feature isn't needed for Anki to display the fonts correctly. They should work as long as you've followed the steps above. Instead, it lets you use the same fonts on all your devices without having to install them on each device separately. The recommended example deck comes with built-in Japanese fonts, so no additional action is needed. If you wish to use a different deck, follow the steps below. Copy the font file of your choice to ~/.local/share/Anki2/PROFILE/collection.media, where PROFILE is your profile name. Start the filename with _ so Anki won't list the font as unused when you run \"Tools\" > \"Check Media\". For this example, I'm going to use a font called _yumin.ttf. Open your Note Type settings. Go to \"Tools\" > \"Manage Note Types\" > choose your Note Type > \"Cards\" > \"Styling\". Paste the following CSS to tell Anki to load the font when you open the Reviewer. @font-face { font-family: \"My Yu Mincho\"; src: local(\"Yu Mincho\"), local(\"游明朝\"), url(\"_yumin.ttf\"); } The local setting makes sure the font doesn't get loaded if it's already installed system-wide. Mind what name you specify for the font. It is better if you make it unique because on certain systems you may run into a bug that prevents different weights of the same font from loading if a locally installed font has been found. Scroll down to the .card class and replace the font name in font-family or add it to the list. .card { font-family: \"My Yu Mincho\"; } If you review on Android, note that there's a bug that causes AnkiDroid to run out of memory and crash when using fonts stored in collection.media. If this happens to you, consider installing a different WebView implementation or not using custom fonts at all.",
     "url":"japanese-fonts.html#anki",
     "parent":"Japanese fonts"
   },
@@ -7766,7 +7766,7 @@
       "dictionaries",
       "rikaitan"
     ],
-    "body":"Rikaitan offers rich capabilities for styling thanks to the use of CSS. The appearance of the popup window can be changed by going to \"Settings\" > \"Appearance\" > \"Configure custom CSS...\". Most people keep their settings rather simple, but there are a few important modifications I'd like to mention. Hide furigana. When you use the popup window, it shows you all kanji readings right away. This is not desirable because you want to recall the readings yourself before looking them up. The code below makes furigana appear only when you hover over words. ruby rt { visibility: hidden; } ruby:hover rt { visibility: visible; } Increase font size. By default, Rikaitan uses very small font. If you're using monolingual dictionaries, you're going to find the font uncomfortable. To increase its size, the following code can be used. .gloss-content { font-size: 1.5em; } Or, more complex rules with the popups and the search page styled separately. /* popup */ [data-page-type=\"popup\"] .gloss-content { font-size: clamp(1rem, 6.5vw, 4rem); font-weight: 300; } /* search page */ [data-page-type=\"search\"] .gloss-content { font-size: 2rem; } Adjust the size to suit your preference. Make tags smaller. Tags aren't that important, so it makes sense to shrink them a bit to save space. .tag-label-content { font-size: 12px; } [data-page-type=\"popup\"] .tag-label-content { font-size: 3vw; font-weight: 300; } Popup page in the Anki-card style. Makes your popups look similar to your targeted sentence cards. .content-body { background-color: #fffaf0; color: #2a1b0a; } [class^=tag], [class*=icon] { filter: sepia(50%); } [class^=tag] { font-size: 0.9rem; font-weight: 300; } Miscellaneous. CSS can do almost everything. To find the right class name to apply your styles to, right-click on the part of the popup window that you're interested in and choose \"Inspect\". You will be presented with the HTML structure of the popup. Classes are defined inside HTML tags. For example, the class name for the tag below is gloss-content. <span class=\"gloss-content\" lang=\"ja\">...</span>",
+    "body":"Rikaitan offers rich capabilities for styling thanks to the use of CSS. The appearance of the popup window can be changed by going to \"Settings\" > \"Appearance\" > \"Configure custom CSS...\". Most people keep their settings rather simple, but there are a few important modifications I'd like to mention. Hide furigana. When you use the popup window, it shows you all kanji readings right away. This is not desirable because you want to recall the readings yourself before looking them up. The code below makes furigana appear only when you hover over words. ruby rt { visibility: hidden; } ruby:hover rt { visibility: visible; } Increase font size. By default, Rikaitan uses a very small font. If you're using monolingual dictionaries, you're going to find the font uncomfortable. To increase its size, the following code can be used. .gloss-content { font-size: 1.5em; } Or, more complex rules with the popups and the search page styled separately. /* popup */ [data-page-type=\"popup\"] .gloss-content { font-size: clamp(1rem, 6.5vw, 4rem); font-weight: 300; } /* search page */ [data-page-type=\"search\"] .gloss-content { font-size: 2rem; } Adjust the size to suit your preference. You can also specify a different font using the font-family property. Make tags smaller. Tags aren't that important, so it makes sense to shrink them a bit to save space. .tag-label-content { font-size: 12px; } [data-page-type=\"popup\"] .tag-label-content { font-size: 3vw; font-weight: 300; } Popup page in the Anki-card style. Makes your popups look similar to your targeted sentence cards. .content-body { background-color: #fffaf0; color: #2a1b0a; } [class^=tag], [class*=icon] { filter: sepia(50%); } [class^=tag] { font-size: 0.9rem; font-weight: 300; } Miscellaneous. CSS can do almost everything. To find the right class name to apply your styles to, right-click on the part of the popup window that you're interested in and choose \"Inspect\". You will be presented with the HTML structure of the popup. Classes are defined inside HTML tags. For example, the class name for the tag below is gloss-content. <span class=\"gloss-content\" lang=\"ja\">...</span>",
     "url":"setting-up-yomichan.html#styling",
     "parent":"Setting up Rikaitan"
   },
