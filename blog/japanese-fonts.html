@@ -211,7 +211,8 @@ before creating the configuration file:</p>
 <div class="pre-wrap"><pre><code>mkdir -p -- ~/.config/fontconfig/conf.d/
 </code></pre></div>
 <p>Then, create a config file named <code>~/.config/fontconfig/conf.d/99-japanese-fonts.conf</code>.
-The name of the file must always begin with a two-digit number.
+The filename must start with a digit.
+Fontconfig reads the numbered <code>.conf</code> files in this directory in alphabetical order.
 The system reads this file to discover the preferred fonts and rendering settings.
 After making changes to the configuration file,
 you may need to restart the applications to load the new settings.</p>
