@@ -3,7 +3,7 @@ title: "Japanese fonts"
 date: 1624216840
 tags: ["guide"]
 position: [16]
-updated: "01 January 2027"
+updated: "02 January 2027"
 ---
 
 On a freshly installed GNU/Linux distro,
@@ -93,6 +93,7 @@ determines the system-wide font settings.
 You can use Fontconfig to set the fonts for all the programs you use at once,
 instead of adjusting them one by one.
 This affects the fonts in your browser, Rikaitan popups, Anki, and so on.
+The settings below apply only to your user account.
 
 **Note:** As with most configurations,
 it is necessary to manually create the corresponding folder in your home directory
