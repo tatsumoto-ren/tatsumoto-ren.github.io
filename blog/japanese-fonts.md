@@ -48,7 +48,10 @@ You need to install Japanese fonts and change your system settings.
 ## Locale
 
 First and foremost, ensure that you have [generated the Japanese locale](japanese-locale.html).
-You may have font-rendering issues if you don't do that.
+You don't need to change your system language to display Japanese text.
+However, if Japanese fonts don't display correctly in some applications,
+launching them with `LANG=ja_JP.UTF-8` may fix the problem.
+Keep in mind that this may also change the application's interface language to Japanese.
 
 ## Installing fonts
 
@@ -58,10 +61,13 @@ or
 [noto-fonts-cjk](https://archlinux.org/packages/extra/any/noto-fonts-cjk/).
 I also recommend installing Noto fonts for non-Asian languages and the Noto Emoji font.
 
+The command below also installs Fontconfig,
+which provides the `fc-*` tools we'll use to check the fonts.
+
 On Arch-based distros, you can do everything with this command:
 
 ```
-sudo pacman -S --needed otf-ipafont noto-fonts noto-fonts-cjk noto-fonts-emoji
+sudo pacman -S --needed fontconfig otf-ipafont noto-fonts noto-fonts-cjk noto-fonts-emoji
 ```
 
 In [Resources](resources.html#fonts), you will find other fonts I recommend.
