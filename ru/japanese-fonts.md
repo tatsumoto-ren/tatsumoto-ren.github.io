@@ -1,165 +1,182 @@
 ---
-title: "Japanese fonts"
+title: "Японские шрифты"
 date: 1624216840
 tags: ["guide"]
 position: [16]
-updated: "08 December 2026"
+updated: "02 January 2027"
 ---
 
-<div class="translation-note">
-
-**Примечание:** Обратите внимание, что эта статья ещё не переведена полностью.
-Если вы хотите помочь, [присоединяйтесь к нашему сообществу](join-our-community.html)
-и [создайте pull request на GitHub](https://github.com/tatsumoto-ren/tatsumoto-ren.github.io).
-
-</div>
-
-On a freshly installed GNU/Linux distro
-Japanese characters may not look pretty.
-This can be fixed by installing
-[Japanese fonts](https://wiki.archlinux.org/title/Localization/Japanese#Fonts)
-and creating a proper
+Сразу после установки дистрибутива GNU/Linux
+японские символы могут выглядеть не очень красиво.
+Чтобы это исправить, установите
+[японские шрифты](https://wiki.archlinux.org/title/Localization/Japanese#Fonts)
+и создайте для
 [Fontconfig](https://wiki.archlinux.org/title/Font_configuration)
-configuration file.
+файл конфигурации (configuration file) с подходящими настройками.
 
 ****
 
-## Chinese glyphs
+## Китайские начертания иероглифов
 
-> Unicode is a retarded pile of crap maintained by morons.
+> Юникод это дебильная куча дерьма, которую поддерживают идиоты.
 >
-> *― A comment on Ask Ubuntu*
+> *&mdash; Комментарий на Ask Ubuntu*
 
-One thing to beware of is Chinese glyphs.
-Unicode uses a unified database for CJK characters called Unihan.
-Unfortunately, kanji characters in Chinese and Japanese don't look the same.
-Depending on the font used,
-a single Unicode character may be represented by different glyphs.
-If your system prioritizes Chinese fonts over Japanese fonts,
-it will display kanji with a Chinese font instead of a Japanese one,
-and it's not what you want.
-No matter what OS or device you use, you may be affected if your settings are off.
+Обратите внимание, не отображаются ли у вас иероглифы в китайском начертании.
+В Юникоде для китайских, японских и корейских иероглифов (CJK) используется единая база данных Unihan.
+К сожалению, в китайском и японском языках одни и те же иероглифы выглядят по-разному.
+В зависимости от шрифта
+одному символу Юникода могут соответствовать разные начертания (глифы, glyphs).
+Если в вашей системе у китайских шрифтов приоритет выше, чем у японских,
+для отображения кандзи система выберет китайский шрифт вместо японского,
+а вам это ни к чему.
+При неправильных настройках с этим можно столкнуться на любом устройстве и в любой ОС.
 
-Certain kanji characters may look drastically different if a Chinese font is used.
-A prominent example is `直`.
-This kanji is quite common and can be seen in words like `正直` or `直ぐ`.
+В китайском шрифте некоторые кандзи могут выглядеть совсем иначе, чем в японском.
+Возьмём для примера `直`.
+Это довольно распространённый кандзи. Он встречается, например, в словах `正直` и `直ぐ`.
 
 <p align="center"><img src="../blog/img/glyph_comparison.webp"></p>
-<p align="center"><i>Noto Serif CJK SC vs Noto Serif CJK JP.</i></p>
+<p align="center"><i>Сравнение Noto Serif CJK SC и Noto Serif CJK JP.</i></p>
 
 <img src="../blog/img/unihan test.webp" float="right">
 
-If `直` and `置` render without the vertical line on the left side,
-your browser is using Chinese fonts for Japanese.
-You need to install Japanese fonts and change your system settings.
+Если в иероглифах `直` и `置` вы не видите вертикальной черты слева,
+значит, ваш браузер отображает японский текст китайским шрифтом.
+Вам нужно установить японские шрифты и изменить настройки системы.
 
-## Locale
+## Локаль
 
-First and foremost, ensure that you have [generated the Japanese locale](japanese-locale.html).
-You may have font-rendering issues if you don't do that.
+Прежде всего убедитесь, что вы [сгенерировали японскую локаль](japanese-locale.html) (locale).
+Для отображения японского текста менять язык системы необязательно.
+Однако если в некоторых приложениях японские шрифты отображаются неправильно,
+запуск этих приложений с `LANG=ja_JP.UTF-8` может решить проблему.
+Учтите, что при этом интерфейс приложения тоже может переключиться на японский язык.
 
-## Installing fonts
+## Установка шрифтов
 
-Essential fonts are
-[otf-ipafont](https://archlinux.org/packages/community/any/otf-ipafont/)
-or
+В первую очередь вам понадобятся шрифты из пакета
+[otf-ipafont](https://archlinux.org/packages/extra/any/otf-ipafont/)
+или
 [noto-fonts-cjk](https://archlinux.org/packages/extra/any/noto-fonts-cjk/).
-I also recommend installing Noto fonts for non-Asian languages and the Noto Emoji font.
+Советую также установить шрифты Noto для неазиатских языков и шрифт Noto Emoji.
 
-On Arch-based distros you can do everything with this command:
+Приведённая ниже команда также устанавливает Fontconfig
+с утилитами `fc-*`, которые понадобятся нам для проверки шрифтов.
+
+В дистрибутивах на базе Arch Linux всё это можно установить одной командой:
 
 ```
-$ sudo pacman -S --needed ipa-fonts noto-fonts noto-fonts-cjk noto-fonts-emoji
+sudo pacman -S --needed fontconfig otf-ipafont noto-fonts noto-fonts-cjk noto-fonts-emoji
 ```
 
-In [Resources](resources.html#shrifty) you will find other fonts I recommend.
-For example, `花園明朝` is a good fallback font.
-It supports over 100,000 characters.
+Другие шрифты, которые я рекомендую, вы найдёте в разделе [«Ресурсы»](resources.html#shrifty).
+Например, в качестве запасного шрифта (fallback font) хорошо подходит `花園明朝`.
+Он поддерживает более 100 000 символов.
 
-If you're installing fonts manually,
-they need to be saved in a directory known to Fontconfig.
-This is either `~/.local/share/fonts` or `/usr/share/fonts/`.
+Если вы устанавливаете шрифты вручную,
+сохраните их в одной из папок, где Fontconfig ищет шрифты.
+Для своей учётной записи используйте `~/.local/share/fonts/`, а для всех пользователей компьютера `/usr/local/share/fonts/`.
 
-To list installed fonts, run `fc-list`.
-To update the font cache, run `fc-cache -fv`
-(usually unnecessary as software using the fontconfig library does this).
+Чтобы посмотреть список установленных шрифтов, выполните `fc-list`.
+Чтобы обновить кеш шрифтов (font cache), выполните `fc-cache -fv`
+(обычно в этом нет нужды, поскольку программы, использующие библиотеку Fontconfig, сами обновляют кеш).
 
-## Managing fonts
+## Управление шрифтами
 
-<img alt="screenshot" float="right" src="../blog/img/font-compare.webp">
+<img alt="Сравнение шрифтов" float="right" src="../blog/img/font-compare.webp">
 
-Install [font-manager](https://archlinux.org/packages/community/x86_64/font-manager/)
-to preview and manage fonts.
-This program lets you compare fonts side by side which is really useful.
-To compare two or more fonts,
-press the *three-dots* button in the topleft corner of the window and select "compare".
+Установите [font-manager](https://archlinux.org/packages/extra/x86_64/font-manager/),
+чтобы просматривать шрифты и управлять ими.
+В этой программе можно расположить образцы разных шрифтов рядом и сравнить их. Это очень удобно.
+Чтобы сравнить два или несколько шрифтов,
+нажмите кнопку с *тремя точками* в левом верхнем углу окна и выберите «Сравнение» (Compare).
 
 ## Fontconfig
 
 [Fontconfig](https://wiki.archlinux.org/title/Font_configuration)
-determines the system-wide font settings.
-You can use Fontconfig to set the fonts for all the programs you use at once,
-instead of adjusting them one by one.
-This affects the fonts in your browser, Rikaitan popups, Anki, and so on.
+отвечает за настройки шрифтов во всей системе.
+С помощью Fontconfig можно задать шрифты сразу для всех программ, которыми вы пользуетесь,
+вместо того чтобы настраивать каждую по отдельности.
+От этих настроек зависит, как выглядит текст в браузере, всплывающих окнах Rikaitan, Anki и т. д.
+Настройки ниже действуют только для вашей учётной записи.
 
-**Note**: as with most configurations,
-it is necessary to manually create the corresponding folder in your home directory
-before creating the configuration file:
+**Примечание:** Как и при настройке большинства программ,
+в домашнем каталоге (home directory) нужно вручную создать соответствующую папку,
+прежде чем создавать сам файл конфигурации:
 
 ```
 mkdir -p -- ~/.config/fontconfig/conf.d/
 ```
 
-Then, create a config file named `~/.config/fontconfig/conf.d/99-japanese-fonts.conf`.
-The name of the file must always begin with a two-digit number.
-The system reads this file to discover the preferred fonts and rendering settings.
-After making changes to the configuration file,
-you may need to restart the applications to load the new settings.
+Затем создайте файл `~/.config/fontconfig/conf.d/99-japanese-fonts.conf`.
+Имя файла должно начинаться с цифры.
+Fontconfig читает пронумерованные файлы `.conf` в этой папке в алфавитном порядке.
+Из этого файла система узнаёт, какие шрифты и настройки отрисовки вы предпочитаете.
+После изменения файла конфигурации
+может понадобиться перезапустить приложения, чтобы они применили новые настройки.
 
-Below you will find the recommended configuration file for rendering Japanese fonts.
+Ниже вы найдёте файл конфигурации, который я рекомендую для отображения японских шрифтов.
 
-<p align="center"><a class="download_button" href="https://github.com/tatsumoto-ren/dotfiles/blob/main/.config/fontconfig/conf.d/99-japanese-fonts.conf">Download</a></p>
+<p align="center"><a class="download_button" href="https://github.com/tatsumoto-ren/dotfiles/blob/main/.config/fontconfig/conf.d/99-japanese-fonts.conf">Скачать</a></p>
 
-Without the settings, Japanese text looks pixelated.
-Truly a nightmare.
-
-<p align="center"><img alt="comparison" src="../blog/img/fontconfig_difference.webp"></p>
-<p align="center"><i>A file manager app before and after applying Fontconfig settings.</i></p>
-
-## Disable text glowing
-
-With sub-pixel rendering
-[set to "rgb"](https://wiki.archlinux.org/title/Font_configuration#Pixel_alignment),
-text glows and becomes hard to read.
-Chances are, your system enables it by default.
-
-To disable sub-pixel RGB rendering with fontconfig,
-remove the corresponding config file from `/etc/fonts/conf.d`.
+Чтобы проверить, загрузил ли Fontconfig файл и какой шрифт он выбирает для `直` и `置`,
+выполните следующие команды:
 
 ```
-sudo rm -- /etc/fonts/conf.d/10-sub-pixel-rgb.conf
+fc-conflist | grep -F '99-japanese-fonts.conf'
+fc-match 'sans-serif:lang=ja:charset=76f4 7f6e'
 ```
 
-Copy (or symlink) the file that disables sub-pixel RGB rendering
-from `/usr/share/fontconfig/conf.avail`
-to `/etc/fonts/conf.d` or `~/.config/fontconfig/conf.d`.
+В выводе первой команды рядом с путём к файлу должен стоять знак `+`.
+Вторая команда покажет, какой шрифт без засечек (sans-serif) Fontconfig выбирает для этих двух кандзи в японском тексте.
+У меня на компьютере это `Noto Sans CJK JP`.
+
+Без этих настроек в японском тексте виден каждый пиксель.
+Просто кошмар.
+
+<p align="center"><img alt="Сравнение шрифтов" src="../blog/img/fontconfig_difference.webp"></p>
+<p align="center"><i>Файловый менеджер до и после настройки Fontconfig.</i></p>
+
+## Как убрать свечение текста
+
+Если в настройках субпиксельного сглаживания (subpixel rendering)
+[выбрано «rgb»](https://wiki.archlinux.org/title/Font_configuration#Subpixel_layout),
+вокруг букв появляются цветные ореолы, из-за которых текст светится и его становится трудно читать.
+Скорее всего, в вашей системе этот режим включён по умолчанию.
+
+Чтобы отключить субпиксельное сглаживание RGB в Fontconfig,
+сохраните следующий XML-код в файле `~/.config/fontconfig/conf.d/11-no-sub-pixel.conf`.
+Так вы переопределите настройку RGB для своей учётной записи, не меняя системные файлы конфигурации.
 
 ```
-cp -- /usr/share/fontconfig/conf.avail/10-no-sub-pixel.conf ~/.config/fontconfig/conf.d
+<?xml version="1.0"?>
+<!DOCTYPE fontconfig SYSTEM "urn:fontconfig:fonts.dtd">
+<fontconfig>
+  <description>Disable sub-pixel rendering</description>
+  <match target="font">
+    <edit name="rgba" mode="assign"><const>none</const></edit>
+  </match>
+</fontconfig>
 ```
 
-In case this file is not available in your system,
-[get it from my dotfiles](https://github.com/tatsumoto-ren/dotfiles/blob/main/.config/fontconfig/conf.d/10-no-sub-pixel.conf).
+Чтобы проверить, отключил ли Fontconfig субпиксельное сглаживание, выполните команду:
 
-**Tip:** Install `etckeeper` to see when software updates mess with with your `/etc` directory.
+```
+fc-match -v 'sans-serif:lang=ja' | grep -w rgba
+```
 
-## Bitmap fonts
+Если вы видите `rgba: 5(i)(w)`, цифра `5` означает `none` (субпиксельное сглаживание отключено).
 
-According to Arch Wiki,
-bitmap fonts are sometimes used as fallbacks for missing fonts,
-which may cause text to be rendered pixelated.
-If you think you need them, open `99-japanese-fonts.conf` and set `embeddedbitmap` to `true`.
-Otherwise, set it to `false`.
+**Совет:** С помощью `etckeeper` можно отследить, что изменилось в `/etc` после обновления программ.
+
+## Растровые шрифты
+
+Как сказано в ArchWiki,
+вместо недостающих шрифтов иногда используются растровые шрифты (bitmap fonts),
+из-за чего в тексте могут быть видны отдельные пиксели.
+Если вы считаете, что они вам нужны, откройте `99-japanese-fonts.conf` и задайте для `embeddedbitmap` значение `true`.
+В противном случае укажите `false`.
 
 ```
 <match target="font">
@@ -169,28 +186,29 @@ Otherwise, set it to `false`.
 </match>
 ```
 
-## Fonts in GTK apps
+## Шрифты в приложениях GTK
 
-Install [lxappearance](https://archlinux.org/packages/?name=lxappearance).
-The program lets you change various font settings.
-In the "Widget" tab select a font that can display Japanese characters.
-For example, "Noto Sans CJK JP".
-Antialiasing and hinting aren't too noticeable,
-feel free to experiment for yourself.
-I just leave them on.
+Установите [lxappearance](https://archlinux.org/packages/?name=lxappearance).
+Эта программа позволяет менять различные настройки шрифтов.
+На вкладке «Виджет» (Widget) выберите шрифт с поддержкой японского языка.
+Например, «Noto Sans CJK JP».
+Сглаживание (antialiasing) и хинтование (hinting) не слишком заметны,
+так что поэкспериментируйте сами.
+Я просто оставляю их включёнными.
 
 <p align="center"><img class="shadow" alt="lxappearance" src="../blog/img/lxappearance_font_settings.webp"></p>
 
-The setting that does noticeably affect how text looks is sub-pixel geometry.
-If it's set to "RGB", the text turns into a rainbow, so I recommend keeping it at "none".
+А вот «Субпиксельная геометрия» (Sub-pixel geometry) заметно влияет на то, как выглядит текст.
+При выборе RGB текст переливается всеми цветами радуги, поэтому я советую оставить «Нет» (none).
 
-<p align="center"><img alt="comparison" src="../blog/img/rgb_on_off.webp"></p>
-<p align="center"><i>RGB on and off.</i></p>
+<p align="center"><img alt="Сравнение режимов сглаживания" src="../blog/img/rgb_on_off.webp"></p>
+<p align="center"><i>С включённым и выключенным сглаживанием RGB.</i></p>
 
-Some applications ignore Fontconfig settings.
-You can work around this by using
+Некоторые приложения X11 игнорируют настройки Fontconfig.
+Если они используют Xft, попробуйте настроить
 [X resources](https://wiki.archlinux.org/title/X_resources).
-Below is a snippet from my `~/.Xresources` file.
+Это работает и в приложениях X11, запущенных через XWayland.
+Вот фрагмент моего файла `~/.Xresources`.
 
 ```
 Xft.antialias:	1
@@ -202,45 +220,55 @@ Xft.lcdfilter:	lcddefault
 Xft.rgba:	none
 ```
 
-**Note:** Make sure that you load the X resources file on login.
-If it doesn't happen automatically, you need to edit your `.xinitrc` file or change other settings.
-Refer to Arch Wiki for instructions.
+В Arch Linux утилита `xrdb` входит в пакет `xorg-xrdb`.
+Выполните `xrdb -merge ~/.Xresources` и перезапустите приложение.
+
+**Примечание:** Убедитесь, что файл ресурсов X загружается при входе в систему.
+Если вы пользуетесь `startx` и файл не загружается автоматически,
+добавьте `xrdb -merge ~/.Xresources` в `~/.xinitrc` перед строкой запуска оконного менеджера (window manager).
+Инструкции вы найдёте в ArchWiki.
 
 ## i3wm
 
-To render Japanese characters in window titles and in the bar,
-[i3wm](https://i3wm.org/) users can specify Japanese fonts in the config file.
+Чтобы японские символы отображались в заголовках окон и на панели,
+укажите японские шрифты в файле настроек [i3wm](https://i3wm.org/).
 
-Edit `~/.config/i3/config` and define a list of fonts separated by commas.
-Font size is added once at the end of the line.
-Here's an example:
+Откройте `~/.config/i3/config` и перечислите шрифты через запятую.
+Размер шрифта укажите один раз в конце строки.
+Вот пример:
 
 ```
 font pango: Hack, IPAPGothic, Noto Sans Mono CJK JP, FontAwesome, Hack Nerd Font Mono 9
 ```
 
-* My `i3` config can be found [in my dotfiles](https://github.com/tatsumoto-ren/dotfiles/blob/main/.config/i3/config).
-* [i3 config reference](https://i3wm.org/docs/userguide.html#fonts).
+Если в блоке `bar` есть отдельная строка `font`, измените и её.
+Сохраните файл и выполните `i3 reload`, чтобы применить изменения.
+
+* Мои настройки `i3` вы найдёте [в моём репозитории dotfiles](https://github.com/tatsumoto-ren/dotfiles/blob/main/.config/i3/config).
+* [Справочник по настройке i3](https://i3wm.org/docs/userguide.html#fonts).
 
 ## Firefox
 
-Firefox should automatically pick up your Fontconfig settings.
-If it doesn't, go to "Settings" > "Fonts and Colors" and set the fonts there.
+[Firefox](https://wiki.archlinux.org/title/List_of_applications/Internet#Gecko-based)
+должен автоматически подхватить настройки Fontconfig.
+Эти инструкции подходят и для форков Firefox, в том числе для [LibreWolf](https://librewolf.net/).
+Если этого не произошло, откройте «Настройки» (Settings), найдите «Шрифты» (Fonts) и перейдите к дополнительным настройкам шрифтов.
+В списке «Шрифты для» (Fonts for) выберите «Японского» (Japanese) и укажите установленные японские шрифты.
 
-It is a good idea to disable the
-"Allow pages to choose their own fonts instead of your selections above" setting.
-It can interfere with the fonts set with fontconfig.
+Советую снять флажок
+«Разрешить веб-сайтам использовать свои шрифты вместо установленных выше» (Allow pages to choose their own fonts, instead of your selections above).
+Иначе сайты могут использовать другие шрифты вместо тех, которые вы выбрали в Fontconfig.
 
 ## Rikaitan
 
-Likewise, no special configuration required.
-If you wish to specify a different font, edit the Popup CSS.
+Здесь тоже ничего специально настраивать не нужно.
+Если хотите выбрать другой шрифт, отредактируйте CSS всплывающего окна (Popup).
 
-Go to Rikaitan Settings > "Appearance" > "Configure custom CSS...".
-Use the browser's "Inspect" feature to find out CSS class names you want to apply font settings to.
-For example, the content of dictionary definitions
-can be styled by editing rules for `.gloss-content`.
-Alternatively, you can apply settings to `body` to change the font of the entire Popup.
+В Rikaitan откройте «Settings» > «Appearance» > «Configure custom CSS...».
+С помощью команды «Inspect» в браузере узнайте имена CSS-классов тех элементов, для которых хотите задать шрифт.
+Например, чтобы изменить оформление словарных определений,
+отредактируйте правила для `.gloss-content`.
+А чтобы поменять шрифт во всём всплывающем окне, задайте его для `body`.
 
 ```
 .gloss-content {
@@ -250,25 +278,26 @@ Alternatively, you can apply settings to `body` to change the font of the entire
 
 ## Anki
 
-Anki has a feature that allows you to store font files in the `collection.media` folder
-and sync them with all your devices, including mobile.
-The purpose of this feature is not to enable Anki to display the right fonts,
-they should work properly as long as you've completed the steps above.
-It is to let you have the same fonts on all your devices
-without the need to install them on each device separately.
+В Anki можно
+[хранить файлы шрифтов](https://docs.ankiweb.net/manual/templates/styling#installing-fonts) в папке `collection.media`
+и синхронизировать их между всеми вашими устройствами, в том числе мобильными.
+Для правильного отображения шрифтов в Anki эта функция не нужна.
+Если вы выполнили все описанные выше действия, шрифты и так должны отображаться правильно.
+Эта функция позволяет вам пользоваться одними и теми же шрифтами на всех устройствах
+и не устанавливать их на каждое устройство отдельно.
 
-The
-[recommended example deck](setting-up-anki.html#import-obraztsa-kolody-dlia-maininga)
-comes with built-in Japanese fonts, no additional action is needed.
-If you wish to use a different deck, follow the steps below.
+В
+[рекомендуемый образец колоды](setting-up-anki.html#import-obraztsa-kolody-dlia-maininga)
+уже встроены японские шрифты, поэтому ничего дополнительно делать не нужно.
+Если хотите пользоваться другой колодой, выполните следующие действия.
 
-1) Copy the font file of your choice to `~/.local/share/Anki2/PROFILE/collection.media`,
-where `PROFILE` is your profile name.
-The filename must start with `_` or Anki will delete the file if you run "Tools" > "Check media".
-For this example I'm going to use a font called `_yumin.ttf`.
-2) Open your Note Type settings.
-Go to "Tools" > "Manage Note Types" > choose your Note Type > "Cards" > "Styling".
-3) Paste the following CSS to tell Anki to load the font when you open the Reviewer.
+1) Скопируйте файл выбранного шрифта в `~/.local/share/Anki2/PROFILE/collection.media`,
+где вместо `PROFILE` укажите имя своего профиля (profile).
+Начните имя файла с `_`, чтобы при проверке через «Инструменты» (Tools) > «Проверить медиафайлы» (Check Media) Anki не включила шрифт в список неиспользуемых файлов.
+В этом примере я буду использовать файл шрифта `_yumin.ttf`.
+2) Откройте настройки типа записи (Note Type).
+Выберите «Инструменты» > «Править типы записей» (Manage Note Types) > нужный тип записи > «Карточки…» (Cards) > «Таблица стилей» (Styling).
+3) Вставьте следующий CSS-код, чтобы Anki загружала шрифт, когда вы открываете окно повторения (Reviewer).
 
 	```
 	@font-face {
@@ -280,13 +309,13 @@ Go to "Tools" > "Manage Note Types" > choose your Note Type > "Cards" > "Styling
 	}
 	```
 
-	The `local` setting makes sure the font doesn't get loaded
-	if it's already installed system-wide.
-	Mind what name you specify for the font.
-	It is better if you make it unique because on certain systems you may run into a bug
-	that prevents different weights of the same font from loading
-	if a locally installed font has been found.
-4) Scroll down to `.card` class and change or append the font's name to `font-family`.
+	Благодаря `local` файл шрифта не будет загружаться,
+	если шрифт уже установлен в системе для всех пользователей.
+	Обратите внимание на то, какое имя вы даёте шрифту.
+	Лучше выбрать уникальное имя, поскольку в некоторых системах встречается ошибка,
+	из-за которой не загружаются варианты одного и того же шрифта с разной толщиной штрихов,
+	если система нашла локально установленный шрифт.
+4) Прокрутите вниз до класса `.card` и замените название шрифта в `font-family` или добавьте его в список.
 
 	```
 	.card {
@@ -294,33 +323,33 @@ Go to "Tools" > "Manage Note Types" > choose your Note Type > "Cards" > "Styling
 	}
 	```
 
-If you review on Android,
-note that there's a bug that causes AnkiDroid to run out of memory
-and crash when using fonts stored in `collection.media`.
-If this happens to you,
-consider installing a different WebView implementation or not using custom fonts at all.
+Если вы повторяете карточки на Android,
+учтите, что из-за ошибки в AnkiDroid приложению может не хватить памяти
+и оно может вылететь при использовании шрифтов из `collection.media`.
+Если у вас такое случается,
+попробуйте установить другую реализацию WebView или вовсе отказаться от собственных шрифтов.
 
 ## Android
 
-If you happen to see Chinese fonts on Android,
-simply add Japanese to the list of system languages.
-To do so, go to "Settings" > "System" > "Language and input".
+Если на Android иероглифы отображаются в китайском начертании,
+просто добавьте японский язык в список языков системы.
+Для этого откройте «Настройки» (Settings) > «Система» (System) > «Язык и ввод» (Language and input).
 
-<p align="center"><img style="width: 400px;" alt="android settings" src="../blog/img/android_languages.webp"></p>
-<p align="center"><i>A list of system languages.</i></p>
+<p align="center"><img style="width: 400px;" alt="Настройки Android" src="../blog/img/android_languages.webp"></p>
+<p align="center"><i>Список языков системы.</i></p>
 
-## Conclusion
+## Заключение
 
-Now that you've configured Japanese fonts, you're ready to learn Japanese.
-You won't accidentally learn Chinese versions of kanji
-because your computer refuses to render them with Japanese glyphs.
+Теперь, когда вы настроили японские шрифты, можно приступать к изучению японского языка.
+Теперь вы не запомните случайно китайские начертания кандзи
+из-за того, что компьютер упорно отказывается отображать их по-японски.
 
 <p align="center"><img style="width: 600px;" src="../blog/img/japanese_text.webp"></p>
-<p align="center"><i>How Japanese looks on my computer.</i></p>
+<p align="center"><i>Так выглядит японский текст на моём компьютере.</i></p>
 
-Now I hope you see why GNU/Linux is the best OS for learning Japanese.
-On Windows, fonts look like shit no matter what you do to fix them.
-They're pixelated, and they literally glow.
+Надеюсь, теперь вы понимаете, почему GNU/Linux лучше всего подходит для изучения японского языка.
+В Windows шрифты выглядят как дерьмо, как их ни настраивай.
+Видны отдельные пиксели, а сами буквы буквально светятся.
 
-<p align="center"><img alt="comparison" src="../blog/img/windows_ui_example.webp"></p>
-<p align="center"><i>How fonts typically look on Windows.</i></p>
+<p align="center"><img alt="Сравнение шрифтов" src="../blog/img/windows_ui_example.webp"></p>
+<p align="center"><i>Так обычно выглядят шрифты в Windows.</i></p>
