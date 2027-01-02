@@ -3,7 +3,7 @@ title: "Чтение книг"
 date: 1678350776
 tags: ["guide"]
 position: [46]
-updated: "19 December 2026"
+updated: "02 January 2027"
 ---
 
 Читать книги просто.
@@ -149,7 +149,7 @@ ffmpeg -i /path/to/audiobook -af silenceremove=stop_periods=-1:stop_duration=0.3
 * Правильно отображает фуригану.
 * Вместо китайских шрифтов можно выбрать японские.
   Это важно, потому что в китайском и японском языках одни и те же иероглифы
-  в печати [выглядят по-разному](japanese-fonts.html#chinese-glyphs).
+  в печати [выглядят по-разному](japanese-fonts.html#kitaiskie-nachertaniia-ieroglifov).
 * Программа не тормозит.
 * Есть режим непрерывной прокрутки.
 * Можно создавать закладки.
@@ -164,7 +164,7 @@ ffmpeg -i /path/to/audiobook -af silenceremove=stop_periods=-1:stop_duration=0.3
 
 После установки откройте настройки (Settings), перейдите на вкладку «Styles»
 и в поле «Default font» выберите японский шрифт, который вам нравится,
-чтобы программа не подставляла [китайские начертания](japanese-fonts.html#chinese-glyphs).
+чтобы программа не подставляла [китайские начертания](japanese-fonts.html#kitaiskie-nachertaniia-ieroglifov).
 Мне подошёл [Yu Mincho](https://disk.yandex.com/d/cj0hetiqGjhDiA/Yu%20Mincho).
 С японскими шрифтами `Noto` часть знаков по-прежнему отображалась в китайском начертании.
 На вкладке «Page» можно выбрать режим просмотра (View Mode).
