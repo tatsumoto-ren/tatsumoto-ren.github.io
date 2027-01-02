@@ -136,7 +136,7 @@ Truly a nightmare.
 
 With sub-pixel rendering
 [set to "rgb"](https://wiki.archlinux.org/title/Font_configuration#Subpixel_layout),
-text glows and becomes hard to read.
+colored fringes appear around letters, making the text glow and become hard to read.
 Chances are, your system enables it by default.
 
 To disable sub-pixel RGB rendering with Fontconfig,
